@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "unincorporated community",
+    "Kentucky",
+    "Meade County",
+    "Midway",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Meade County",
+      "is in",
+      "Kentucky"
+    ],
+    [
+      "Kentucky",
+      "is in",
+      "United States"
+    ],
+    [
+      "Midway",
+      "is in",
+      "Kentucky"
+    ],
+    [
+      "Midway",
+      "is in",
+      "Meade County"
+    ],
+    [
+      "Midway",
+      "is in",
+      "United States"
+    ],
+    [
+      "Midway",
+      "is",
+      "unincorporated community"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

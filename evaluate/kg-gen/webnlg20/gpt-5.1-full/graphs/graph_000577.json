@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "German Papiermark",
+    "Liselotte Grschebina",
+    "Karlsruhe",
+    "German Empire",
+    "115 meters above sea-level"
+  ],
+  "relations": [
+    [
+      "German Empire",
+      "has currency",
+      "German Papiermark"
+    ],
+    [
+      "Karlsruhe",
+      "is located in",
+      "German Empire"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born at altitude",
+      "115 meters above sea-level"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe"
+    ]
+  ],
+  "edges": [
+    "has currency",
+    "was born in",
+    "was born at altitude",
+    "is located in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Trane",
+    "29000 people",
+    "building materials company",
+    "HVAC",
+    "1913-01-01"
+  ],
+  "relations": [
+    [
+      "Trane",
+      "has main product",
+      "HVAC"
+    ],
+    [
+      "Trane",
+      "employs",
+      "29000 people"
+    ],
+    [
+      "Trane",
+      "is a",
+      "building materials company"
+    ],
+    [
+      "Trane",
+      "was founded on",
+      "1913-01-01"
+    ]
+  ],
+  "edges": [
+    "was founded on",
+    "is a",
+    "employs",
+    "has main product"
+  ]
+}

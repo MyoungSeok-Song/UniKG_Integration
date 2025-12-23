@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "Michigan",
+    "assembly line",
+    "Detroit",
+    "1997"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "was assembled in",
+      "Michigan"
+    ],
+    [
+      "Pontiac Rageous",
+      "had assembly line",
+      "assembly line"
+    ],
+    [
+      "assembly line",
+      "was located in",
+      "Detroit"
+    ],
+    [
+      "Pontiac Rageous",
+      "was last produced in",
+      "1997"
+    ]
+  ],
+  "edges": [
+    "had assembly line",
+    "was located in",
+    "was assembled in",
+    "was last produced in"
+  ]
+}

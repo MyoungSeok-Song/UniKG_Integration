@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "It's Nobody's Fault but Mine",
+    "song",
+    "gospel blues",
+    "Columbia Records",
+    "1928",
+    "Blind Willie Johnson"
+  ],
+  "relations": [
+    [
+      "It's Nobody's Fault but Mine",
+      "is a",
+      "song"
+    ],
+    [
+      "It's Nobody's Fault but Mine",
+      "was first recorded by",
+      "Blind Willie Johnson"
+    ],
+    [
+      "It's Nobody's Fault but Mine",
+      "was first recorded in",
+      "1928"
+    ],
+    [
+      "It's Nobody's Fault but Mine",
+      "has genre",
+      "gospel blues"
+    ],
+    [
+      "It's Nobody's Fault but Mine",
+      "was released on",
+      "Columbia Records"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "was first recorded by",
+    "was released on",
+    "is a",
+    "was first recorded in"
+  ]
+}

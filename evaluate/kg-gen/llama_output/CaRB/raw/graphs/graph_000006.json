@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "court",
+    "judge"
+  ],
+  "relations": [
+    [
+      "judge",
+      "ordered",
+      "case"
+    ],
+    [
+      "judge",
+      "reviewed",
+      "court"
+    ]
+  ],
+  "edges": [
+    "ordered",
+    "reviewed"
+  ]
+}

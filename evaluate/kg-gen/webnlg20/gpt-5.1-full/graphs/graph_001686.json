@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "pop rock song",
+    "Happy Xmas (War is Over)",
+    "Train",
+    "This'll be my year",
+    "John Lennon",
+    "Power to the People"
+  ],
+  "relations": [
+    [
+      "Train",
+      "is band of",
+      "This'll be my year"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "pop rock song"
+    ],
+    [
+      "Imagine",
+      "is followed by",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "This'll be my year",
+      "is followed by",
+      "Mermaid"
+    ],
+    [
+      "Happy Xmas (War is Over)",
+      "is preceded by",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Power to the People",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Imagine",
+      "is preceded by",
+      "Power to the People"
+    ],
+    [
+      "This'll be my year",
+      "is by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is preceded by",
+    "is followed by",
+    "is by",
+    "is band of",
+    "is a"
+  ]
+}

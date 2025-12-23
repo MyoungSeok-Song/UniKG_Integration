@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "demonym",
+    "people from India",
+    "India",
+    "people",
+    "Indian"
+  ],
+  "relations": [
+    [
+      "demonym",
+      "for",
+      "people from India"
+    ],
+    [
+      "Indian",
+      "is demonym for",
+      "people from India"
+    ],
+    [
+      "Indian",
+      "is",
+      "demonym"
+    ],
+    [
+      "people from India",
+      "from",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is",
+    "from",
+    "is demonym for",
+    "for"
+  ]
+}

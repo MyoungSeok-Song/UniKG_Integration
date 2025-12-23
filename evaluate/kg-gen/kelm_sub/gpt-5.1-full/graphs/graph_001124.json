@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "1914",
+    "Kansas",
+    "United States",
+    "Chanute High School"
+  ],
+  "relations": [
+    [
+      "Chanute High School",
+      "was founded in",
+      "1914"
+    ],
+    [
+      "Chanute High School",
+      "is located in",
+      "Kansas"
+    ],
+    [
+      "Kansas",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Chanute High School",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is located in"
+  ]
+}

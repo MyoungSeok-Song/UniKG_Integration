@@ -1,0 +1,91 @@
+{
+  "entities": [
+    "Virginia",
+    "the building",
+    "Construction",
+    "March 30th, 2007",
+    "101 Ukrop Way",
+    "Williamsburg",
+    "United States",
+    "Robert A. M. Stern",
+    "current tenant",
+    "Mason School of Business",
+    "Alan B Miller Hall"
+  ],
+  "relations": [
+    [
+      "101 Ukrop Way",
+      "is in",
+      "Williamsburg"
+    ],
+    [
+      "current tenant",
+      "is",
+      "Mason School of Business"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is in",
+      "United States"
+    ],
+    [
+      "Virginia",
+      "is in",
+      "United States"
+    ],
+    [
+      "the building",
+      "was designed by",
+      "Robert A. M. Stern"
+    ],
+    [
+      "Construction",
+      "began on",
+      "March 30th, 2007"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is in",
+      "Williamsburg"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has",
+      "current tenant"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is in",
+      "Virginia"
+    ],
+    [
+      "Alan B Miller Hall",
+      "was designed by",
+      "Robert A. M. Stern"
+    ],
+    [
+      "Construction",
+      "is of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Williamsburg",
+      "is in",
+      "Virginia"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is in",
+    "has",
+    "is",
+    "is located at",
+    "began on",
+    "was designed by"
+  ]
+}

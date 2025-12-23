@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Jordan",
+    "Al-Jalil",
+    "Jordanian Pro League",
+    "Irbid",
+    "Al Hassan Stadium",
+    "association football club"
+  ],
+  "relations": [
+    [
+      "Al-Jalil",
+      "is based in",
+      "Irbid"
+    ],
+    [
+      "Al-Jalil",
+      "is based in",
+      "Jordan"
+    ],
+    [
+      "Al-Jalil",
+      "has home ground",
+      "Al Hassan Stadium"
+    ],
+    [
+      "Irbid",
+      "is in",
+      "Jordan"
+    ],
+    [
+      "Al-Jalil",
+      "plays in",
+      "Jordanian Pro League"
+    ],
+    [
+      "Al-Jalil",
+      "is a",
+      "association football club"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "has home ground"
+  ]
+}

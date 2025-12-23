@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Steve Bright",
+    "BBC",
+    "Bananaman",
+    "Graeme Garden",
+    "London",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "starred",
+      "Graeme Garden"
+    ],
+    [
+      "Broadcasting House",
+      "is in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "was broadcast on",
+      "BBC"
+    ],
+    [
+      "BBC",
+      "is based at",
+      "Broadcasting House"
+    ],
+    [
+      "Graeme Garden",
+      "starred in",
+      "Bananaman"
+    ],
+    [
+      "Steve Bright",
+      "created",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "is based at",
+    "starred in",
+    "is in",
+    "created",
+    "was broadcast on",
+    "starred"
+  ]
+}

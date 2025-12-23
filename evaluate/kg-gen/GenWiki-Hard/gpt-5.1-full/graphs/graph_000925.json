@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Mount Bebetsu",
+    "Hokkaidō",
+    "Japan",
+    "Tokachi Volcanic Group"
+  ],
+  "relations": [
+    [
+      "Mount Bebetsu",
+      "is located in",
+      "Japan"
+    ],
+    [
+      "Mount Bebetsu",
+      "is located in",
+      "Hokkaidō"
+    ],
+    [
+      "Mount Bebetsu",
+      "is located in",
+      "Tokachi Volcanic Group"
+    ],
+    [
+      "Hokkaidō",
+      "is located in",
+      "Japan"
+    ],
+    [
+      "Tokachi Volcanic Group",
+      "is located in",
+      "Hokkaidō"
+    ],
+    [
+      "Tokachi Volcanic Group",
+      "is located in",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

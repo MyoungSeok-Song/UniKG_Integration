@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "pharmaceuticals industry",
+    "Hypermarcas",
+    "company",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is a",
+      "company"
+    ],
+    [
+      "Hypermarcas",
+      "is in the industry",
+      "pharmaceuticals industry"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Brazil"
+    ]
+  ],
+  "edges": [
+    "is in the industry",
+    "is located in",
+    "is a"
+  ]
+}

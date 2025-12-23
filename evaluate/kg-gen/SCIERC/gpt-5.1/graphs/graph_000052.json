@@ -1,0 +1,184 @@
+{
+  "entities": [
+    "action model formalism",
+    "this paper",
+    "re-active agent",
+    "domain-specific models of actions",
+    "agent",
+    "action models",
+    "construction domain",
+    "area of learning",
+    "previous work",
+    "integrated learning system",
+    "variant of GOLEM",
+    "office domain",
+    "simulated construction domains",
+    "noise-handling mechanisms",
+    "observation of a domain expert",
+    "simulated office domains",
+    "methods",
+    "domain expert",
+    "observation",
+    "planning systems",
+    "training instances",
+    "experience",
+    "autonomous agents",
+    "agent's own experience"
+  ],
+  "relations": [
+    [
+      "autonomous agents",
+      "learns from",
+      "domain-specific models of actions"
+    ],
+    [
+      "training instances",
+      "are generated from",
+      "observation"
+    ],
+    [
+      "methods",
+      "uses",
+      "action model formalism"
+    ],
+    [
+      "agent's own experience",
+      "are a kind of",
+      "experience"
+    ],
+    [
+      "variant of GOLEM",
+      "uses",
+      "training instances"
+    ],
+    [
+      "simulated construction domains",
+      "are a kind of",
+      "construction domain"
+    ],
+    [
+      "agent",
+      "observes",
+      "domain expert"
+    ],
+    [
+      "methods",
+      "differ from",
+      "previous work"
+    ],
+    [
+      "domain-specific models of actions",
+      "are used by",
+      "planning systems"
+    ],
+    [
+      "this paper",
+      "presents",
+      "methods"
+    ],
+    [
+      "methods",
+      "implement",
+      "noise-handling mechanisms"
+    ],
+    [
+      "agent",
+      "learns from",
+      "agent's own experience"
+    ],
+    [
+      "variant of GOLEM",
+      "is used to learn",
+      "action models"
+    ],
+    [
+      "integrated learning system",
+      "uses",
+      "variant of GOLEM"
+    ],
+    [
+      "observation of a domain expert",
+      "involves",
+      "domain expert"
+    ],
+    [
+      "integrated learning system",
+      "has been experimentally validated in",
+      "simulated office domains"
+    ],
+    [
+      "training instances",
+      "are generated from",
+      "experience"
+    ],
+    [
+      "autonomous agents",
+      "have as an important area of learning",
+      "area of learning"
+    ],
+    [
+      "methods",
+      "enable",
+      "agent"
+    ],
+    [
+      "area of learning",
+      "concerns",
+      "domain-specific models of actions"
+    ],
+    [
+      "action model formalism",
+      "is suited to the needs of",
+      "re-active agent"
+    ],
+    [
+      "agent",
+      "learns from",
+      "action models"
+    ],
+    [
+      "observation of a domain expert",
+      "are a kind of",
+      "observation"
+    ],
+    [
+      "methods",
+      "are part of",
+      "integrated learning system"
+    ],
+    [
+      "simulated office domains",
+      "are a kind of",
+      "office domain"
+    ],
+    [
+      "agent",
+      "learns from",
+      "observation of a domain expert"
+    ],
+    [
+      "integrated learning system",
+      "has been experimentally validated in",
+      "simulated construction domains"
+    ]
+  ],
+  "edges": [
+    "is used to learn",
+    "are a kind of",
+    "learns from",
+    "implement",
+    "involves",
+    "has been experimentally validated in",
+    "are used by",
+    "uses",
+    "concerns",
+    "have as an important area of learning",
+    "enable",
+    "presents",
+    "are generated from",
+    "differ from",
+    "observes",
+    "are part of",
+    "is suited to the needs of"
+  ]
+}

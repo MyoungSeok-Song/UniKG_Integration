@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "First Moroccan Crisis",
+    "Algeciras Conference",
+    "Triple Entente",
+    "Triple Alliance",
+    "First World War"
+  ],
+  "relations": [
+    [
+      "tensions",
+      "and",
+      "Triple Entente"
+    ],
+    [
+      "Algeciras Conference",
+      "worsened",
+      "tensions"
+    ],
+    [
+      "tensions",
+      "between",
+      "Triple Alliance"
+    ],
+    [
+      "Algeciras Conference",
+      "solved",
+      "First Moroccan Crisis"
+    ],
+    [
+      "tensions",
+      "led to",
+      "First World War"
+    ]
+  ],
+  "edges": [
+    "and",
+    "worsened",
+    "between",
+    "solved",
+    "led to"
+  ]
+}

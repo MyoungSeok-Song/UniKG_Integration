@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Algeria",
+    "El Hadaik",
+    "capital",
+    "El Hadaik District"
+  ],
+  "relations": [
+    [
+      "El Hadaik",
+      "is the capital of",
+      "El Hadaik District"
+    ],
+    [
+      "El Hadaik District",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "El Hadaik",
+      "is",
+      "capital"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "is the capital of"
+  ]
+}

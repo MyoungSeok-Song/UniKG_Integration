@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Danielle Harris",
+    "movie",
+    "Ray Griggs",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Ray Griggs",
+      "wrote",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Danielle Harris",
+      "starred",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "directed",
+      "Ray Griggs"
+    ],
+    [
+      "Super Capers",
+      "starred",
+      "Danielle Harris"
+    ],
+    [
+      "Ray Griggs",
+      "directed",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "was written by",
+      "Ray Griggs"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "starred",
+    "directed",
+    "was written by",
+    "is a"
+  ]
+}

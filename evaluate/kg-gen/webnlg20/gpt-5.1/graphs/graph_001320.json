@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Grozny",
+    "FC Terek Grozny",
+    "FC Spartak Moscow",
+    "FC Amkar Perm",
+    "February 24, 1989",
+    "Aleksandr Prudnikov"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "previously played for",
+      "FC Terek Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "February 24, 1989"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "currently plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played youth football for",
+      "FC Spartak Moscow"
+    ],
+    [
+      "FC Terek Grozny",
+      "is located in",
+      "Grozny"
+    ]
+  ],
+  "edges": [
+    "currently plays for",
+    "was born on",
+    "played youth football for",
+    "previously played for",
+    "is located in"
+  ]
+}

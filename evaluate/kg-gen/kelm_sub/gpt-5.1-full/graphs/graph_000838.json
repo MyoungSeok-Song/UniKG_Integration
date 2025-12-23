@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "species",
+    "taxon",
+    "Proschaliphoraceae",
+    "Proschaliphora lineata"
+  ],
+  "relations": [
+    [
+      "Proschaliphora lineata",
+      "in family",
+      "Proschaliphoraceae"
+    ],
+    [
+      "Proschaliphora lineata",
+      "is a",
+      "species"
+    ],
+    [
+      "Proschaliphora lineata",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "in family"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "unincorporated community",
+    "Kentucky",
+    "Dingus",
+    "Morgan County",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Dingus",
+      "is a",
+      "unincorporated community"
+    ],
+    [
+      "Dingus",
+      "located in",
+      "United States"
+    ],
+    [
+      "Dingus",
+      "located in",
+      "Kentucky"
+    ],
+    [
+      "Dingus",
+      "located in",
+      "Morgan County"
+    ],
+    [
+      "Morgan County",
+      "located in",
+      "Kentucky"
+    ],
+    [
+      "Kentucky",
+      "located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "is a"
+  ]
+}

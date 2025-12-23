@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Italy",
+    "little town",
+    "Sicily",
+    "Niscemi",
+    "province of Caltanissetta"
+  ],
+  "relations": [
+    [
+      "province of Caltanissetta",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Niscemi",
+      "is a",
+      "little town"
+    ],
+    [
+      "Niscemi",
+      "is in",
+      "Sicily"
+    ],
+    [
+      "Niscemi",
+      "is in",
+      "province of Caltanissetta"
+    ],
+    [
+      "Sicily",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Niscemi",
+      "is in",
+      "Italy"
+    ],
+    [
+      "province of Caltanissetta",
+      "is in",
+      "Sicily"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

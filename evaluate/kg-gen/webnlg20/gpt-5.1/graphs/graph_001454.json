@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "J.R.R Tolkien",
+    "literary genre",
+    "juvenile fantasy",
+    "The Two Towers",
+    "sequel",
+    "The Fellowship of the Ring",
+    "The Hobbit",
+    "high fantasy"
+  ],
+  "relations": [
+    [
+      "The Two Towers",
+      "is sequel to",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R Tolkien"
+    ],
+    [
+      "The Hobbit",
+      "has literary genre",
+      "high fantasy"
+    ],
+    [
+      "The Hobbit",
+      "has genre",
+      "juvenile fantasy"
+    ],
+    [
+      "The Two Towers",
+      "is a",
+      "sequel"
+    ],
+    [
+      "high fantasy",
+      "is a",
+      "literary genre"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was preceded by",
+      "The Hobbit"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has literary genre",
+    "is sequel to",
+    "has genre",
+    "was written by",
+    "was preceded by"
+  ]
+}

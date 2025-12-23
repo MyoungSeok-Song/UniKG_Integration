@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "goalkeeper",
+    "footballer",
+    "German",
+    "Raphael Laux",
+    "TuS Dietkirchen"
+  ],
+  "relations": [
+    [
+      "Raphael Laux",
+      "has nationality",
+      "German"
+    ],
+    [
+      "Raphael Laux",
+      "plays as",
+      "goalkeeper"
+    ],
+    [
+      "Raphael Laux",
+      "plays as",
+      "TuS Dietkirchen"
+    ],
+    [
+      "Raphael Laux",
+      "is a",
+      "footballer"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "is a",
+    "plays as"
+  ]
+}

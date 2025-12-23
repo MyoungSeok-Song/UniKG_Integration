@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Android operating system",
+    "Meizu's modified Android operating system",
+    "Meizu M3S",
+    "smartphone",
+    "Chinese manufacturer",
+    "Flyme OS",
+    "Chinese manufacturer Meizu",
+    "Meizu"
+  ],
+  "relations": [
+    [
+      "Chinese manufacturer Meizu",
+      "is manufacturer of",
+      "Meizu M3S"
+    ],
+    [
+      "Meizu M3S",
+      "runs on",
+      "Flyme OS"
+    ],
+    [
+      "Chinese manufacturer Meizu",
+      "is a",
+      "Chinese manufacturer"
+    ],
+    [
+      "Meizu M3S",
+      "is a",
+      "smartphone"
+    ],
+    [
+      "Meizu M3S",
+      "is designed and produced by",
+      "Chinese manufacturer Meizu"
+    ],
+    [
+      "Flyme OS",
+      "is",
+      "Meizu's modified Android operating system"
+    ],
+    [
+      "Meizu's modified Android operating system",
+      "is based on",
+      "Android operating system"
+    ]
+  ],
+  "edges": [
+    "is",
+    "runs on",
+    "is based on",
+    "is manufacturer of",
+    "is a",
+    "is designed and produced by"
+  ]
+}

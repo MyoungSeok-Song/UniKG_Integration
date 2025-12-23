@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "Book Award",
+    "2013",
+    "the most distinguished book of the year",
+    "The American Library in Paris Book Award",
+    "English",
+    "the French-American encounter",
+    "American Library in Paris",
+    "$5,000 award",
+    "the library",
+    "France",
+    "the jury"
+  ],
+  "relations": [
+    [
+      "The American Library in Paris Book Award",
+      "was created in",
+      "2013"
+    ],
+    [
+      "the library",
+      "is",
+      "American Library in Paris"
+    ],
+    [
+      "$5,000 award",
+      "is",
+      "The American Library in Paris Book Award"
+    ],
+    [
+      "the most distinguished book of the year",
+      "is about",
+      "the French-American encounter"
+    ],
+    [
+      "the library",
+      "plans to offer",
+      "$5,000 award"
+    ],
+    [
+      "the most distinguished book of the year",
+      "is about",
+      "France"
+    ],
+    [
+      "the most distinguished book of the year",
+      "is in",
+      "English"
+    ],
+    [
+      "the jury",
+      "considers as",
+      "the most distinguished book of the year"
+    ]
+  ],
+  "edges": [
+    "is about",
+    "is",
+    "considers as",
+    "was created in",
+    "plans to offer",
+    "is in"
+  ]
+}

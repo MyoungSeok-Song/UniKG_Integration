@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Italy",
+    "palace",
+    "city palace",
+    "Palazzo Civena",
+    "Andrea Palladio",
+    "1908",
+    "Construction of the palace",
+    "Vicenza"
+  ],
+  "relations": [
+    [
+      "Palazzo Civena",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Palazzo Civena",
+      "is in",
+      "Vicenza"
+    ],
+    [
+      "Palazzo Civena",
+      "is a",
+      "palace"
+    ],
+    [
+      "Construction of the palace",
+      "began in",
+      "1908"
+    ],
+    [
+      "Palazzo Civena",
+      "is a",
+      "city palace"
+    ],
+    [
+      "Palazzo Civena",
+      "was designed by",
+      "Andrea Palladio"
+    ],
+    [
+      "Construction of the palace",
+      "is of",
+      "palace"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in",
+    "was designed by",
+    "began in",
+    "is of"
+  ]
+}

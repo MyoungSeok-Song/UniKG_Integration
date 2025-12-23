@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "runway \"08/26\"",
+    "Bedford Autodrome",
+    "1095",
+    "83.2 meters above sea level",
+    "sea level",
+    "runway length 1095",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has runway",
+      "runway \"08/26\""
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2 meters above sea level"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "runway length 1095"
+    ],
+    [
+      "83.2 meters above sea level",
+      "is relative to",
+      "sea level"
+    ],
+    [
+      "runway length 1095",
+      "has value",
+      "1095"
+    ],
+    [
+      "runway \"08/26\"",
+      "has length",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has served",
+      "Bedford Autodrome"
+    ]
+  ],
+  "edges": [
+    "has length",
+    "has served",
+    "has runway length",
+    "has value",
+    "is relative to",
+    "has elevation",
+    "has runway"
+  ]
+}

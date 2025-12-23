@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Mexico",
+    "dish",
+    "dessert",
+    "Silvano Aureoles Conejo",
+    "leaders",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "Silvano Aureoles Conejo",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Silvano Aureoles Conejo",
+      "is one of the",
+      "leaders"
+    ],
+    [
+      "leaders",
+      "are in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served in",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ],
+    [
+      "Bionico",
+      "is served in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "are in",
+    "is one of the",
+    "is served in",
+    "is in"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "elevation above sea level",
+    "sea level",
+    "Mount Obihiro",
+    "1089 metres"
+  ],
+  "relations": [
+    [
+      "elevation above sea level",
+      "is measured from",
+      "sea level"
+    ],
+    [
+      "1089 metres",
+      "has elevation above sea level",
+      "Mount Obihiro"
+    ],
+    [
+      "Mount Obihiro",
+      "has elevation above sea level",
+      "1089 metres"
+    ]
+  ],
+  "edges": [
+    "has elevation above sea level",
+    "is measured from"
+  ]
+}

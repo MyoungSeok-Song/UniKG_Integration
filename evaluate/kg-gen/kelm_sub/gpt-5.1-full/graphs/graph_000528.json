@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "country music",
+    "albums",
+    "four albums",
+    "Randy Houser",
+    "discography of Randy Houser",
+    "performer"
+  ],
+  "relations": [
+    [
+      "Randy Houser",
+      "is a",
+      "performer"
+    ],
+    [
+      "discography of Randy Houser",
+      "consists of",
+      "four albums"
+    ],
+    [
+      "performer",
+      "of",
+      "country music"
+    ],
+    [
+      "four albums",
+      "is a",
+      "albums"
+    ]
+  ],
+  "edges": [
+    "of",
+    "consists of",
+    "is a"
+  ]
+}

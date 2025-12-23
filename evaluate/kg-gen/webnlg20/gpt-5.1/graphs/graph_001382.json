@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "The University of Burgundy",
+    "1299 doctoral students",
+    "27400 students",
+    "16800 undergraduate students",
+    "2900 staff members",
+    "9400 postgraduate students"
+  ],
+  "relations": [
+    [
+      "The University of Burgundy",
+      "has",
+      "2900 staff members"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "16800 undergraduate students"
+    ],
+    [
+      "2900 staff members",
+      "educate",
+      "1299 doctoral students"
+    ],
+    [
+      "2900 staff members",
+      "educate",
+      "16800 undergraduate students"
+    ],
+    [
+      "1299 doctoral students",
+      "are part of",
+      "27400 students"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "1299 doctoral students"
+    ],
+    [
+      "16800 undergraduate students",
+      "are part of",
+      "27400 students"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "9400 postgraduate students"
+    ],
+    [
+      "2900 staff members",
+      "educate",
+      "27400 students"
+    ],
+    [
+      "2900 staff members",
+      "educate",
+      "9400 postgraduate students"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "27400 students"
+    ],
+    [
+      "9400 postgraduate students",
+      "are part of",
+      "27400 students"
+    ]
+  ],
+  "edges": [
+    "has",
+    "educate",
+    "are part of"
+  ]
+}

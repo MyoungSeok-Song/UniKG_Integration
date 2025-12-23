@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Carter Constant",
+    "General Relativity",
+    "specialist",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "is",
+      "specialist"
+    ],
+    [
+      "specialist",
+      "in",
+      "General Relativity"
+    ],
+    [
+      "Brandon Carter",
+      "is specialist in",
+      "General Relativity"
+    ],
+    [
+      "Brandon Carter",
+      "is known for",
+      "Carter Constant"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is known for",
+    "in",
+    "is specialist in"
+  ]
+}

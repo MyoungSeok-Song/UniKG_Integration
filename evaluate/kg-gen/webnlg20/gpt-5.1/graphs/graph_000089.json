@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "currency",
+    "Mexicans",
+    "Mexico",
+    "Honey",
+    "food",
+    "Mexican peso",
+    "bionico",
+    "dessert course"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "Mexican peso"
+    ],
+    [
+      "currency",
+      "is a",
+      "Mexican peso"
+    ],
+    [
+      "bionico",
+      "is served at",
+      "dessert course"
+    ],
+    [
+      "currency",
+      "in",
+      "Mexico"
+    ],
+    [
+      "Honey",
+      "can be added to",
+      "bionico"
+    ],
+    [
+      "Mexican peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ]
+  ],
+  "edges": [
+    "can be added to",
+    "is a",
+    "in",
+    "is currency of",
+    "is found in",
+    "is served at",
+    "is inhabited by",
+    "has currency"
+  ]
+}

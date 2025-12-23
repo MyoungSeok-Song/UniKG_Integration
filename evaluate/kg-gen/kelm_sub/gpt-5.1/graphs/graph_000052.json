@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "1968 Summer Olympics",
+    "69 sailors",
+    "Sailing",
+    "sailors",
+    "Dragon class"
+  ],
+  "relations": [
+    [
+      "Dragon class",
+      "was contested at",
+      "1968 Summer Olympics"
+    ],
+    [
+      "Dragon class",
+      "is a class of",
+      "Sailing"
+    ],
+    [
+      "69 sailors",
+      "were in",
+      "Dragon class"
+    ],
+    [
+      "69 sailors",
+      "participated in",
+      "Sailing"
+    ],
+    [
+      "69 sailors",
+      "competed at",
+      "1968 Summer Olympics"
+    ],
+    [
+      "Sailing",
+      "was contested at",
+      "1968 Summer Olympics"
+    ],
+    [
+      "69 sailors",
+      "are",
+      "sailors"
+    ]
+  ],
+  "edges": [
+    "were in",
+    "competed at",
+    "is a class of",
+    "are",
+    "was contested at",
+    "participated in"
+  ]
+}

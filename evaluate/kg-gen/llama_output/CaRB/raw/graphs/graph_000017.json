@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "rebellions",
+    "1746",
+    "Battle of Culloden"
+  ],
+  "relations": [
+    [
+      "rebellions",
+      "were crushed",
+      "Battle of Culloden"
+    ],
+    [
+      "Battle of Culloden",
+      "resulted in",
+      "rebellions"
+    ],
+    [
+      "Battle of Culloden",
+      "occurred in",
+      "1746"
+    ]
+  ],
+  "edges": [
+    "resulted in",
+    "occurred in",
+    "were crushed"
+  ]
+}

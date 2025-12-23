@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Aleksandr Prudnikov",
+    "FC Terek Grozny's ground",
+    "185.0 (centimetres)",
+    "Grozny",
+    "Gadzhi Gadzhiyev",
+    "FC Amkar Perm"
+  ],
+  "relations": [
+    [
+      "FC Terek Grozny's ground",
+      "has ground",
+      "FC Terek Grozny's ground"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "has height",
+      "185.0 (centimetres)"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "FC Terek Grozny's ground",
+      "is located in",
+      "Grozny"
+    ],
+    [
+      "FC Amkar Perm",
+      "is managed by",
+      "Gadzhi Gadzhiyev"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played at",
+      "FC Terek Grozny's ground"
+    ],
+    [
+      "FC Terek Grozny's ground",
+      "is home ground of",
+      "FC Terek Grozny's ground"
+    ]
+  ],
+  "edges": [
+    "is managed by",
+    "is home ground of",
+    "has ground",
+    "plays for",
+    "has height",
+    "is located in",
+    "played at"
+  ]
+}

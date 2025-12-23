@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Aleksandr Prudnikov",
+    "FC Spartak Moscow",
+    "February 24, 1989",
+    "FC Spartak Moscow's youth team"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "February 24, 1989"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Spartak Moscow's youth team"
+    ],
+    [
+      "FC Spartak Moscow's youth team",
+      "is youth team of",
+      "FC Spartak Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Spartak Moscow"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is youth team of",
+    "was born on"
+  ]
+}

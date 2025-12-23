@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "mandal",
+    "30 kilometres (19 mi)",
+    "India",
+    "Kamepalli",
+    "Telangana",
+    "Khammam district",
+    "Khammam"
+  ],
+  "relations": [
+    [
+      "Telangana",
+      "is in",
+      "India"
+    ],
+    [
+      "Kamepalli",
+      "is in",
+      "Khammam district"
+    ],
+    [
+      "Khammam district",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Kamepalli",
+      "is located 30 kilometres (19 mi) from",
+      "Khammam town"
+    ],
+    [
+      "Kamepalli",
+      "is a",
+      "mandal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located 30 kilometres (19 mi) from",
+    "is in"
+  ]
+}

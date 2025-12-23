@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "league",
+    "Campeonato Brasileiro Serie C",
+    "members",
+    "2015",
+    "Agremiação Sportiva Arapiraquense",
+    "17000 members"
+  ],
+  "relations": [
+    [
+      "members",
+      "number is",
+      "17000 members"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "was in",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Campeonato Brasileiro Serie C",
+      "is a",
+      "league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "was in",
+      "2015"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "number is",
+    "was in",
+    "has",
+    "is a"
+  ]
+}

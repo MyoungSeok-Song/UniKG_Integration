@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "species",
+    "Taxus",
+    "main taxon",
+    "Taxus floridana"
+  ],
+  "relations": [
+    [
+      "Taxus floridana",
+      "is species of",
+      "Taxus"
+    ],
+    [
+      "species",
+      "of",
+      "Taxus"
+    ],
+    [
+      "Taxus floridana",
+      "is a",
+      "species"
+    ],
+    [
+      "main taxon",
+      "is main taxon of",
+      "Taxus floridana"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is species of",
+    "is a",
+    "is main taxon of"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "WFVA",
+    "Virginia",
+    "1939",
+    "United States",
+    "Centennial Broadcasting"
+  ],
+  "relations": [
+    [
+      "WFVA",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "WFVA",
+      "was started in",
+      "1939"
+    ],
+    [
+      "WFVA",
+      "is owned by",
+      "Centennial Broadcasting"
+    ],
+    [
+      "Virginia",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WFVA",
+      "refers to",
+      "WFVA"
+    ],
+    [
+      "WFVA",
+      "is a",
+      "WFVA"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is a",
+    "refers to",
+    "was started in",
+    "is located in"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Turn Me On",
+    "Let it Breed",
+    "album",
+    "Take it Off!"
+  ],
+  "relations": [
+    [
+      "Take it Off!",
+      "follows",
+      "Turn Me On"
+    ],
+    [
+      "Take it Off!",
+      "is a",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "is followed by",
+      "Take it Off!"
+    ],
+    [
+      "Let it Breed",
+      "precedes",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "is preceded by",
+      "Let it Breed"
+    ],
+    [
+      "Let it Breed",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "precedes",
+    "is preceded by",
+    "follows",
+    "is followed by",
+    "is a"
+  ]
+}

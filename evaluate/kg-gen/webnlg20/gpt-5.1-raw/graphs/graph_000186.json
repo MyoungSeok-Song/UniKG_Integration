@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Live at Roadburn 2008",
+    "September 6th, 2006",
+    "post-metal",
+    "Nord",
+    "sludge metal",
+    "Year Of No Light",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "has genre",
+      "post-metal"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "September 6th, 2006"
+    ],
+    [
+      "Live at Roadburn 2008",
+      "is an album by",
+      "Year Of No Light"
+    ],
+    [
+      "Nord",
+      "has genre",
+      "sludge metal"
+    ],
+    [
+      "Nord",
+      "is",
+      "album"
+    ],
+    [
+      "Year Of No Light",
+      "released next album",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Nord",
+      "is an album by",
+      "Year Of No Light"
+    ],
+    [
+      "Year Of No Light",
+      "released",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "precedes",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Live at Roadburn 2008",
+      "follows",
+      "Nord"
+    ]
+  ],
+  "edges": [
+    "released next album",
+    "has genre",
+    "was released on",
+    "is an album by",
+    "is",
+    "follows",
+    "released",
+    "precedes"
+  ]
+}

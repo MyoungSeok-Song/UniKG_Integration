@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Singaporean",
+    "S League",
+    "Hougang United",
+    "Midfielder",
+    "Gareth Low Jun Kit",
+    "28 February 1997"
+  ],
+  "relations": [
+    [
+      "Hougang United",
+      "competes in",
+      "S League"
+    ],
+    [
+      "Gareth Low Jun Kit",
+      "plays for",
+      "Hougang United"
+    ],
+    [
+      "Gareth Low Jun Kit",
+      "is a",
+      "Singaporean"
+    ],
+    [
+      "Gareth Low Jun Kit",
+      "plays for",
+      "Midfielder"
+    ],
+    [
+      "Gareth Low Jun Kit",
+      "born on",
+      "28 February 1997"
+    ]
+  ],
+  "edges": [
+    "born on",
+    "plays for",
+    "is a",
+    "competes in"
+  ]
+}

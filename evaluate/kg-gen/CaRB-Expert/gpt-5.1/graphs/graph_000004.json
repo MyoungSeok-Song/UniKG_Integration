@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "map",
+    "country",
+    "country itself",
+    "character",
+    "practical difficulties",
+    "its own map"
+  ],
+  "relations": [
+    [
+      "practical difficulties",
+      "are with",
+      "map"
+    ],
+    [
+      "character",
+      "notes",
+      "practical difficulties"
+    ],
+    [
+      "country",
+      "is",
+      "country itself"
+    ],
+    [
+      "country itself",
+      "is used as",
+      "its own map"
+    ]
+  ],
+  "edges": [
+    "is",
+    "notes",
+    "are with",
+    "is used as"
+  ]
+}

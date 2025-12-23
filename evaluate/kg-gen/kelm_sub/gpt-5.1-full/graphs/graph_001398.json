@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Burbach",
+    "river",
+    "Heller",
+    "Rhine basin",
+    "Buchheller",
+    "North Rhine-Westphalia",
+    "administrative territory",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Buchheller",
+      "has mouth",
+      "Heller"
+    ],
+    [
+      "Buchheller",
+      "is located in",
+      "Rhine basin"
+    ],
+    [
+      "Buchheller",
+      "is",
+      "river"
+    ],
+    [
+      "administrative territory",
+      "is",
+      "Burbach"
+    ],
+    [
+      "Burbach",
+      "is located in",
+      "North Rhine-Westphalia"
+    ],
+    [
+      "Heller",
+      "is mouth of",
+      "Buchheller"
+    ],
+    [
+      "Rhine basin",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Buchheller",
+      "is located in",
+      "administrative territory"
+    ]
+  ],
+  "edges": [
+    "has mouth",
+    "is",
+    "is located in",
+    "is mouth of"
+  ]
+}

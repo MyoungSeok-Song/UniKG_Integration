@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "children's author",
+    "Kayla Perrin",
+    "female children's author",
+    "Harry Jerome Award",
+    "human being",
+    "book"
+  ],
+  "relations": [
+    [
+      "Kayla Perrin",
+      "won",
+      "Harry Jerome Award"
+    ],
+    [
+      "book",
+      "is about",
+      "human being"
+    ],
+    [
+      "Kayla Perrin",
+      "is",
+      "children's author"
+    ],
+    [
+      "Kayla Perrin",
+      "is",
+      "female children's author"
+    ],
+    [
+      "human being",
+      "is",
+      "book"
+    ],
+    [
+      "human being",
+      "is name of",
+      "book"
+    ]
+  ],
+  "edges": [
+    "won",
+    "is name of",
+    "is",
+    "is about"
+  ]
+}

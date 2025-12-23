@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Mumbai",
+    "Powai",
+    "Mirchi and Mime",
+    "local restaurant",
+    "India",
+    "Maharashtra"
+  ],
+  "relations": [
+    [
+      "Maharashtra",
+      "located in",
+      "India"
+    ],
+    [
+      "Mirchi and Mime",
+      "located in",
+      "Powai"
+    ],
+    [
+      "Powai",
+      "located in",
+      "Mumbai"
+    ],
+    [
+      "Maharashtra",
+      "refers to",
+      "Maharashtra"
+    ],
+    [
+      "Mumbai",
+      "located in",
+      "Maharashtra"
+    ],
+    [
+      "Mirchi and Mime",
+      "located in",
+      "Mumbai"
+    ],
+    [
+      "Mirchi and Mime",
+      "is a",
+      "local restaurant"
+    ],
+    [
+      "Maharashtra",
+      "is a state of",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a state of",
+    "located in",
+    "refers to"
+  ]
+}

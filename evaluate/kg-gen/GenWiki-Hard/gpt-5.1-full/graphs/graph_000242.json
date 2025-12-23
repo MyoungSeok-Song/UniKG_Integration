@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "Guru Kelucharan Mohapatra",
+    "Dance",
+    "student",
+    "California",
+    "National Scholarship",
+    "India",
+    "Bombay",
+    "Sur Singar Samsad",
+    "Nandita Behera",
+    "Sur Singar Samsad Bombay",
+    "Odissi",
+    "National Scholarship for Dance in India",
+    "Guru Gangadhar Pradhan",
+    "Sringaramanai"
+  ],
+  "relations": [
+    [
+      "Sur Singar Samsad Bombay",
+      "\"located in\"",
+      "Bombay"
+    ],
+    [
+      "National Scholarship for Dance in India",
+      "is",
+      "National Scholarship"
+    ],
+    [
+      "Nandita Behera",
+      "teaches in",
+      "Odissi"
+    ],
+    [
+      "Nandita Behera",
+      "was awarded",
+      "National Scholarship for Dance in India"
+    ],
+    [
+      "National Scholarship for Dance in India",
+      "\"located in\"",
+      "India"
+    ],
+    [
+      "Nandita Behera",
+      "is student of",
+      "Guru Kelucharan Mohapatra"
+    ],
+    [
+      "Nandita Behera",
+      "teaches in",
+      "California"
+    ],
+    [
+      "Nandita Behera",
+      "is",
+      "student"
+    ],
+    [
+      "National Scholarship for Dance in India",
+      "for",
+      "Dance"
+    ],
+    [
+      "Sringaramanai",
+      "awarded by",
+      "Sur Singar Samsad Bombay"
+    ],
+    [
+      "Nandita Behera",
+      "is student of",
+      "Guru Gangadhar Pradhan"
+    ],
+    [
+      "Nandita Behera",
+      "was awarded",
+      "Sringaramanai"
+    ],
+    [
+      "Sur Singar Samsad Bombay",
+      "includes",
+      "Sur Singar Samsad"
+    ]
+  ],
+  "edges": [
+    "was awarded",
+    "is",
+    "teaches in",
+    "is student of",
+    "for",
+    "includes",
+    "\"located in\"",
+    "awarded by"
+  ]
+}

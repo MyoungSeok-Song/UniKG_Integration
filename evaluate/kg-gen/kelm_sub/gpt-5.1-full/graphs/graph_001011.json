@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "surname",
+    "Evans",
+    "given name",
+    "English language",
+    "human being",
+    "Josiah J. Evans"
+  ],
+  "relations": [
+    [
+      "Evans",
+      "is",
+      "surname"
+    ],
+    [
+      "given name",
+      "belongs to",
+      "Josiah J. Evans"
+    ],
+    [
+      "Evans",
+      "is surname of",
+      "Josiah J. Evans"
+    ],
+    [
+      "surname",
+      "is",
+      "Evans"
+    ],
+    [
+      "Josiah J. Evans",
+      "has surname",
+      "Evans"
+    ],
+    [
+      "Josiah J. Evans",
+      "speaks",
+      "English language"
+    ],
+    [
+      "Josiah J. Evans",
+      "has given name",
+      "given name"
+    ],
+    [
+      "Josiah J. Evans",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is",
+    "is surname of",
+    "speaks",
+    "belongs to",
+    "has surname"
+  ]
+}

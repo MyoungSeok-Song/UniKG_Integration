@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "07-28-1944",
+    "Nicholas Brodszky",
+    "release date",
+    "movie",
+    "running time",
+    "English Without Tears",
+    "89 minutes",
+    "music"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "has",
+      "running time"
+    ],
+    [
+      "music",
+      "was composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "Nicholas Brodszky",
+      "composed music for",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "has",
+      "release date"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "movie"
+    ],
+    [
+      "English Without Tears",
+      "has",
+      "music"
+    ],
+    [
+      "running time",
+      "has value",
+      "89 minutes"
+    ],
+    [
+      "release date",
+      "has value",
+      "07-28-1944"
+    ]
+  ],
+  "edges": [
+    "composed music for",
+    "is a",
+    "was composed by",
+    "has",
+    "has value"
+  ]
+}

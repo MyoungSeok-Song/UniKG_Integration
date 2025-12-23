@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Tierra de Campos",
+    "municipality",
+    "Province of Valladolid",
+    "Villamuriel de Campos",
+    "Spain",
+    "Valladolid",
+    "municipality of Spain"
+  ],
+  "relations": [
+    [
+      "Villamuriel de Campos",
+      "is located on",
+      "Tierra de Campos"
+    ],
+    [
+      "Villamuriel de Campos",
+      "is",
+      "municipality of Spain"
+    ],
+    [
+      "municipality",
+      "is located on",
+      "Tierra de Campos"
+    ],
+    [
+      "Villamuriel de Campos",
+      "is in",
+      "Province of Valladolid"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is located on"
+  ]
+}

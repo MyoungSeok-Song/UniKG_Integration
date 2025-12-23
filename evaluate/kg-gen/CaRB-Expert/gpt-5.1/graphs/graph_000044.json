@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "blind-seer",
+    "Baako",
+    "the ancestors",
+    "Naana",
+    "Baako's grandmother",
+    "grandmother"
+  ],
+  "relations": [
+    [
+      "the ancestors",
+      "is same as",
+      "the ancestors"
+    ],
+    [
+      "Baako's grandmother",
+      "stands in living contact with",
+      "the ancestors"
+    ],
+    [
+      "Baako's grandmother",
+      "is",
+      "blind-seer"
+    ],
+    [
+      "Baako's grandmother",
+      "is",
+      "Naana"
+    ],
+    [
+      "Naana",
+      "is",
+      "grandmother"
+    ],
+    [
+      "Naana",
+      "is",
+      "Baako's grandmother"
+    ],
+    [
+      "Baako",
+      "has grandmother",
+      "Baako's grandmother"
+    ],
+    [
+      "Naana",
+      "stands in living contact with",
+      "the ancestors"
+    ],
+    [
+      "Baako's grandmother",
+      "is",
+      "grandmother"
+    ],
+    [
+      "Naana",
+      "is",
+      "blind-seer"
+    ]
+  ],
+  "edges": [
+    "is same as",
+    "has grandmother",
+    "stands in living contact with",
+    "is"
+  ]
+}

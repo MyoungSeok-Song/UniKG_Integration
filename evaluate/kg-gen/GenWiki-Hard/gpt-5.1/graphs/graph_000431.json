@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "England",
+    "Norfolk",
+    "mixed, all-through school",
+    "Hockwold and Methwold Community School",
+    "two sites",
+    "The Iceni Academy"
+  ],
+  "relations": [
+    [
+      "The Iceni Academy",
+      "was formerly known as",
+      "Hockwold and Methwold Community School"
+    ],
+    [
+      "The Iceni Academy",
+      "is a",
+      "mixed, all-through school"
+    ],
+    [
+      "The Iceni Academy",
+      "is located over",
+      "two sites"
+    ],
+    [
+      "two sites",
+      "are located in",
+      "Norfolk"
+    ],
+    [
+      "The Iceni Academy",
+      "are located in",
+      "Norfolk"
+    ],
+    [
+      "The Iceni Academy",
+      "are located in",
+      "England"
+    ],
+    [
+      "Norfolk",
+      "are located in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "are located in",
+    "was formerly known as",
+    "is located over",
+    "is a"
+  ]
+}

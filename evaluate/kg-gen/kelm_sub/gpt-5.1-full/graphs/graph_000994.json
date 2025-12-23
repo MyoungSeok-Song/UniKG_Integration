@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Birgu",
+    "Auberge d'Auvergne et Provence",
+    "Grade 1 heritage designation",
+    "Malta"
+  ],
+  "relations": [
+    [
+      "Birgu",
+      "is located in",
+      "Malta"
+    ],
+    [
+      "Auberge d'Auvergne et Provence",
+      "has heritage designation",
+      "Grade 1 heritage designation"
+    ],
+    [
+      "Auberge d'Auvergne et Provence",
+      "is located in",
+      "Malta"
+    ],
+    [
+      "Auberge d'Auvergne et Provence",
+      "is located in",
+      "Birgu"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has heritage designation"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "1988",
+    "Prague",
+    "The district",
+    "Czech Republic",
+    "Prague 11"
+  ],
+  "relations": [
+    [
+      "The district",
+      "was created in",
+      "1988"
+    ],
+    [
+      "Prague",
+      "is located in",
+      "Czech Republic"
+    ],
+    [
+      "Prague 11",
+      "is located in",
+      "Prague"
+    ],
+    [
+      "Prague 11",
+      "is located in",
+      "Czech Republic"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was created in"
+  ]
+}

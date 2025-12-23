@@ -1,0 +1,101 @@
+{
+  "entities": [
+    "CDA",
+    "Belgium",
+    "three factions",
+    "Benelux Parliament",
+    "CD & V",
+    "N-VA",
+    "Christian faction",
+    "members of the Benelux Parliament",
+    "CSV",
+    "Luxembourg",
+    "CU",
+    "cdH",
+    "Netherlands"
+  ],
+  "relations": [
+    [
+      "CSV",
+      "is from",
+      "Luxembourg"
+    ],
+    [
+      "N-VA",
+      "is from",
+      "Belgium"
+    ],
+    [
+      "Christian faction",
+      "is one of",
+      "three factions"
+    ],
+    [
+      "Christian faction",
+      "includes members of",
+      "N-VA"
+    ],
+    [
+      "Christian faction",
+      "includes members of",
+      "CU"
+    ],
+    [
+      "Christian faction",
+      "includes members of",
+      "CSV"
+    ],
+    [
+      "Christian faction",
+      "is a faction of",
+      "Benelux Parliament"
+    ],
+    [
+      "CD & V",
+      "is from",
+      "Belgium"
+    ],
+    [
+      "CU",
+      "is from",
+      "Netherlands"
+    ],
+    [
+      "Christian faction",
+      "includes members of",
+      "CD & V"
+    ],
+    [
+      "members of the Benelux Parliament",
+      "are divided into",
+      "three factions"
+    ],
+    [
+      "cdH",
+      "is from",
+      "Belgium"
+    ],
+    [
+      "Christian faction",
+      "includes members of",
+      "CDA"
+    ],
+    [
+      "Christian faction",
+      "includes members of",
+      "cdH"
+    ],
+    [
+      "CDA",
+      "is from",
+      "Netherlands"
+    ]
+  ],
+  "edges": [
+    "is a faction of",
+    "is one of",
+    "are divided into",
+    "is from",
+    "includes members of"
+  ]
+}

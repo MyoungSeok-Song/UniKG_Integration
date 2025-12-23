@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Chunsoft",
+    "sister company",
+    "Spike",
+    "Spike Chunsoft",
+    "2012"
+  ],
+  "relations": [
+    [
+      "Spike",
+      "is",
+      "sister company"
+    ],
+    [
+      "Spike",
+      "merged with",
+      "2012"
+    ],
+    [
+      "Spike Chunsoft",
+      "was formed in",
+      "2012"
+    ],
+    [
+      "sister company",
+      "of",
+      "Chunsoft"
+    ],
+    [
+      "Chunsoft",
+      "merged with",
+      "Spike"
+    ],
+    [
+      "Chunsoft",
+      "merged with",
+      "2012"
+    ],
+    [
+      "Spike",
+      "and",
+      "Spike Chunsoft"
+    ],
+    [
+      "Chunsoft",
+      "and",
+      "Spike Chunsoft"
+    ]
+  ],
+  "edges": [
+    "was formed in",
+    "is",
+    "merged with",
+    "and",
+    "of"
+  ]
+}

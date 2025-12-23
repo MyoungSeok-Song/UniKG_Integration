@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "dish",
+    "Hungary",
+    "Pasternik (disambiguation)",
+    "Poland",
+    "Pasternik",
+    "country of Hungary",
+    "country of Poland"
+  ],
+  "relations": [
+    [
+      "country of Poland",
+      "is",
+      "Poland"
+    ],
+    [
+      "country of Hungary",
+      "is",
+      "Hungary"
+    ],
+    [
+      "Pasternik",
+      "is from",
+      "country of Poland"
+    ],
+    [
+      "Pasternik",
+      "is from",
+      "country of Hungary"
+    ],
+    [
+      "Pasternik",
+      "is",
+      "dish"
+    ],
+    [
+      "Pasternik (disambiguation)",
+      "is",
+      "dish"
+    ],
+    [
+      "Pasternik (disambiguation)",
+      "is from",
+      "country of Hungary"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is from"
+  ]
+}

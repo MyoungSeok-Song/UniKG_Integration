@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Trance music",
+    "genre",
+    "musical artist",
+    "Armin van Buuren",
+    "Andrew Rayel"
+  ],
+  "relations": [
+    [
+      "Andrew Rayel",
+      "is associated with",
+      "Armin van Buuren"
+    ],
+    [
+      "Trance music",
+      "is a",
+      "genre"
+    ],
+    [
+      "Andrew Rayel",
+      "performed genre of",
+      "Trance music"
+    ],
+    [
+      "Armin van Buuren",
+      "is a",
+      "musical artist"
+    ]
+  ],
+  "edges": [
+    "performed genre of",
+    "is a",
+    "is associated with"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "producer",
+    "writer",
+    "cinematography",
+    "89 minutes",
+    "Bernard Knowles",
+    "Anatole de Grunwald",
+    "English Without Tears",
+    "Terence Rattigan",
+    "July 28th, 1944"
+  ],
+  "relations": [
+    [
+      "Terence Rattigan",
+      "is writer of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "has role",
+      "writer"
+    ],
+    [
+      "English Without Tears",
+      "has runtime",
+      "89 minutes"
+    ],
+    [
+      "Bernard Knowles",
+      "did cinematography for",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is producer of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "has release date",
+      "July 28th, 1944"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is writer of",
+      "English Without Tears"
+    ],
+    [
+      "Bernard Knowles",
+      "is associated with",
+      "cinematography"
+    ],
+    [
+      "Terence Rattigan",
+      "has role",
+      "writer"
+    ],
+    [
+      "Anatole de Grunwald",
+      "has role",
+      "producer"
+    ],
+    [
+      "cinematography",
+      "was done by",
+      "Bernard Knowles"
+    ]
+  ],
+  "edges": [
+    "has release date",
+    "was done by",
+    "has role",
+    "has runtime",
+    "did cinematography for",
+    "is writer of",
+    "is producer of",
+    "is associated with"
+  ]
+}

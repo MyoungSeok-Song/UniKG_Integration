@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "PBA",
+    "basketball tournament",
+    "1988",
+    "1988 PBA All-Filipino Conference Finals",
+    "Philippines",
+    "1988 PBA All-Filipino Conference",
+    "championship series"
+  ],
+  "relations": [
+    [
+      "1988 PBA All-Filipino Conference",
+      "was",
+      "basketball tournament"
+    ],
+    [
+      "1988 PBA All-Filipino Conference Finals",
+      "was",
+      "championship series"
+    ],
+    [
+      "basketball tournament",
+      "held in",
+      "Philippines"
+    ],
+    [
+      "championship series",
+      "of",
+      "1988 PBA All-Filipino Conference"
+    ]
+  ],
+  "edges": [
+    "held in",
+    "was",
+    "of"
+  ]
+}

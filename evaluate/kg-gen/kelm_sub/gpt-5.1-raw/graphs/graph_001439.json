@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Japan",
+    "fantasy",
+    "manga genre",
+    "manga series",
+    "Aoi Nanase",
+    "Angel/Dust Neo",
+    "harem"
+  ],
+  "relations": [
+    [
+      "manga genre",
+      "is",
+      "harem"
+    ],
+    [
+      "Angel/Dust Neo",
+      "written by",
+      "Aoi Nanase"
+    ],
+    [
+      "manga series",
+      "refers to",
+      "Angel/Dust Neo"
+    ],
+    [
+      "Angel/Dust Neo",
+      "has genre",
+      "fantasy"
+    ],
+    [
+      "Angel/Dust Neo",
+      "originates in",
+      "Japan"
+    ],
+    [
+      "Angel/Dust Neo",
+      "is",
+      "manga series"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "written by",
+    "originates in",
+    "refers to",
+    "is"
+  ]
+}

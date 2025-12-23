@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "coupe",
+    "Pontiac Rageous",
+    "car"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "was a",
+      "car"
+    ],
+    [
+      "Pontiac Rageous",
+      "had",
+      "coupe"
+    ],
+    [
+      "car",
+      "had",
+      "coupe"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "had"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Germany",
+    "Sassenberg",
+    "poker player",
+    "July 26, 1985",
+    "man",
+    "Christoph Vogelsang"
+  ],
+  "relations": [
+    [
+      "Christoph Vogelsang",
+      "was born on",
+      "Sassenberg"
+    ],
+    [
+      "Christoph Vogelsang",
+      "is a",
+      "poker player"
+    ],
+    [
+      "Christoph Vogelsang",
+      "was born on",
+      "Germany"
+    ],
+    [
+      "Christoph Vogelsang",
+      "is a",
+      "man"
+    ],
+    [
+      "Sassenberg",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Christoph Vogelsang",
+      "was born on",
+      "July 26, 1985"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is in",
+    "is a"
+  ]
+}

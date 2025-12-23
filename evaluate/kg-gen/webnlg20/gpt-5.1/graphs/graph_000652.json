@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Chief of the Astronaut Office",
+    "Alan Shepard",
+    "1963",
+    "United States Navy",
+    "New Hampshire",
+    "Distinguished Service Medal",
+    "United States",
+    "California",
+    "November 18, 1923"
+  ],
+  "relations": [
+    [
+      "New Hampshire",
+      "is in",
+      "United States"
+    ],
+    [
+      "Alan Shepard",
+      "served as",
+      "Chief of the Astronaut Office"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "was awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "November 18, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "served in year",
+      "1963"
+    ],
+    [
+      "Distinguished Service Medal",
+      "was awarded",
+      "United States Navy"
+    ]
+  ],
+  "edges": [
+    "was awarded",
+    "served as",
+    "served in year",
+    "died in",
+    "was born in",
+    "is in"
+  ]
+}

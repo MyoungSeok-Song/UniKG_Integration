@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "athletic director",
+    "University of Texas at Austin",
+    "man",
+    "human being",
+    "American",
+    "Bruce Van De Velde"
+  ],
+  "relations": [
+    [
+      "Bruce Van De Velde",
+      "is",
+      "man"
+    ],
+    [
+      "athletic director",
+      "position at",
+      "University of Texas at Austin"
+    ],
+    [
+      "Bruce Van De Velde",
+      "is an",
+      "athletic director"
+    ],
+    [
+      "Bruce Van De Velde",
+      "is athletic director at",
+      "University of Texas at Austin"
+    ],
+    [
+      "Bruce Van De Velde",
+      "is",
+      "human being"
+    ],
+    [
+      "Bruce Van De Velde",
+      "is",
+      "American"
+    ],
+    [
+      "man",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "position at",
+    "is",
+    "is an",
+    "is athletic director at"
+  ]
+}

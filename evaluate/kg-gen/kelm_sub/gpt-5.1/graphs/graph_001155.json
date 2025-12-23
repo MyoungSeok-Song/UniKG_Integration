@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "alternative rock band",
+    "UK",
+    "South",
+    "Kinetic Records"
+  ],
+  "relations": [
+    [
+      "South",
+      "is from",
+      "UK"
+    ],
+    [
+      "South",
+      "is signed to",
+      "Kinetic Records"
+    ],
+    [
+      "South",
+      "is",
+      "alternative rock band"
+    ]
+  ],
+  "edges": [
+    "is signed to",
+    "is",
+    "is from"
+  ]
+}

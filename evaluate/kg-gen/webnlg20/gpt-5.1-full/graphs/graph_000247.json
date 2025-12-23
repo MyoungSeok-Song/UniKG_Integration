@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "punk blues",
+    "instrument",
+    "drum kit"
+  ],
+  "relations": [
+    [
+      "drum kit",
+      "used in",
+      "punk blues"
+    ],
+    [
+      "instrument",
+      "used in",
+      "punk blues"
+    ],
+    [
+      "drum kit",
+      "is a",
+      "instrument"
+    ]
+  ],
+  "edges": [
+    "used in",
+    "is a"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "UTC offset of -6",
+    "city",
+    "Ciudad Ayala",
+    "Governator",
+    "Morelos",
+    "council-manager type of government"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "UTC offset of -6"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager type of government"
+    ],
+    [
+      "council-manager type of government",
+      "is led by",
+      "Governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has government type",
+    "has UTC offset",
+    "is led by",
+    "is part of"
+  ]
+}

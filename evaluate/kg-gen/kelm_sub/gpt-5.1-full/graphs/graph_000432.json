@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "music genre",
+    "album Wonky"
+  ],
+  "relations": [
+    [
+      "album Wonky",
+      "is a",
+      "music genre"
+    ],
+    [
+      "album Wonky",
+      "originates from",
+      "album Wonky"
+    ]
+  ],
+  "edges": [
+    "originates from",
+    "is a"
+  ]
+}

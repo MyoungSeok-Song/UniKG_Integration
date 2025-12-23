@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Jonas Anderson",
+    "Sweden",
+    "Värmland",
+    "27 August 1972",
+    "Fryksände"
+  ],
+  "relations": [
+    [
+      "Jonas Anderson",
+      "was born on",
+      "Fryksände"
+    ],
+    [
+      "Jonas Anderson",
+      "was born on",
+      "Värmland"
+    ],
+    [
+      "Jonas Anderson",
+      "was born on",
+      "Sweden"
+    ],
+    [
+      "Värmland",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Fryksände",
+      "is in",
+      "Värmland"
+    ],
+    [
+      "Jonas Anderson",
+      "was born on",
+      "27 August 1972"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is in"
+  ]
+}

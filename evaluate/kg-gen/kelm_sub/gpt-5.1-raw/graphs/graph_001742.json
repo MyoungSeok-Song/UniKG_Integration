@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "singer-songwriter",
+    "Philippe Brach",
+    "Cégep de Jonquière",
+    "human being",
+    "Chicoutimi",
+    "July 22, 1989"
+  ],
+  "relations": [
+    [
+      "Philippe Brach",
+      "was born in",
+      "Chicoutimi"
+    ],
+    [
+      "Philippe Brach",
+      "is a",
+      "human being"
+    ],
+    [
+      "Philippe Brach",
+      "is a",
+      "singer-songwriter"
+    ],
+    [
+      "Philippe Brach",
+      "was born on",
+      "July 22, 1989"
+    ],
+    [
+      "Philippe Brach",
+      "studied at",
+      "Cégep de Jonquière"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "studied at",
+    "is a"
+  ]
+}

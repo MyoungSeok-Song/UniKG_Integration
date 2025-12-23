@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "cinematography",
+    "Terence Rattigan",
+    "Bernard Knowles",
+    "English Without Tears",
+    "89 minutes",
+    "film"
+  ],
+  "relations": [
+    [
+      "film",
+      "has",
+      "cinematography"
+    ],
+    [
+      "English Without Tears",
+      "runs",
+      "89 minutes"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "cinematography",
+      "was done by",
+      "Bernard Knowles"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Terence Rattigan"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "is a",
+    "runs",
+    "has",
+    "was done by"
+  ]
+}

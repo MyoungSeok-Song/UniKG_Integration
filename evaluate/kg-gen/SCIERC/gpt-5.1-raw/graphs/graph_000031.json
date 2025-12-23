@@ -1,0 +1,171 @@
+{
+  "entities": [
+    "type of dialogue move",
+    "dialogue move being grounded",
+    "verbal means",
+    "design",
+    "nonverbal grounding acts",
+    "human-computer interaction",
+    "embodied conversational agents",
+    "negative feedback",
+    "distribution of nonverbal behaviors",
+    "common ground",
+    "head nods",
+    "ECA",
+    "verbal grounding acts",
+    "attentional focus",
+    "direction-giving task",
+    "signals",
+    "eye gaze",
+    "dialogue state",
+    "monitoring of lack of negative feedback",
+    "nonverbal means",
+    "grounding",
+    "overall pattern"
+  ],
+  "relations": [
+    [
+      "attentional focus",
+      "is analyzed in context of",
+      "direction-giving task"
+    ],
+    [
+      "head nods",
+      "is analyzed in context of",
+      "direction-giving task"
+    ],
+    [
+      "attentional focus",
+      "is a kind of",
+      "nonverbal means"
+    ],
+    [
+      "design",
+      "is for",
+      "embodied conversational agents"
+    ],
+    [
+      "distribution of nonverbal behaviors",
+      "depends on",
+      "type of dialogue move"
+    ],
+    [
+      "nonverbal means",
+      "are used for",
+      "grounding"
+    ],
+    [
+      "head nods",
+      "are a kind of",
+      "nonverbal means"
+    ],
+    [
+      "signals",
+      "are used to establish",
+      "common ground"
+    ],
+    [
+      "common ground",
+      "is established in",
+      "human-computer interaction"
+    ],
+    [
+      "design",
+      "relies on",
+      "signals"
+    ],
+    [
+      "ECA",
+      "uses",
+      "nonverbal grounding acts"
+    ],
+    [
+      "ECA",
+      "uses",
+      "verbal grounding acts"
+    ],
+    [
+      "eye gaze",
+      "is analyzed in context of",
+      "direction-giving task"
+    ],
+    [
+      "embodied conversational agents",
+      "rely on",
+      "signals"
+    ],
+    [
+      "ECA",
+      "updates",
+      "dialogue state"
+    ],
+    [
+      "ECA",
+      "is a",
+      "embodied conversational agents"
+    ],
+    [
+      "verbal means",
+      "are used for",
+      "grounding"
+    ],
+    [
+      "verbal grounding acts",
+      "are used to update",
+      "dialogue state"
+    ],
+    [
+      "nonverbal grounding acts",
+      "are used to update",
+      "dialogue state"
+    ],
+    [
+      "monitoring of lack of negative feedback",
+      "concerns",
+      "negative feedback"
+    ],
+    [
+      "overall pattern",
+      "reflects",
+      "monitoring of lack of negative feedback"
+    ],
+    [
+      "embodied conversational agents",
+      "are used to establish",
+      "common ground"
+    ],
+    [
+      "eye gaze",
+      "is a kind of",
+      "nonverbal means"
+    ],
+    [
+      "distribution of nonverbal behaviors",
+      "depends on",
+      "dialogue move being grounded"
+    ],
+    [
+      "dialogue move being grounded",
+      "is a",
+      "type of dialogue move"
+    ]
+  ],
+  "edges": [
+    "are used to establish",
+    "are used to update",
+    "updates",
+    "reflects",
+    "is established in",
+    "rely on",
+    "are a kind of",
+    "concerns",
+    "depends on",
+    "is for",
+    "is analyzed in context of",
+    "is a",
+    "relies on",
+    "are used for",
+    "is a kind of",
+    "uses"
+  ]
+}

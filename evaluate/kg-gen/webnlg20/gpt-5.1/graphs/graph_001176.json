@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Nord",
+    "06-09-2006",
+    "release date",
+    "Album",
+    "Year of No Light",
+    "Year of No Light Album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "has release date",
+      "06-09-2006"
+    ],
+    [
+      "Nord",
+      "is",
+      "Album"
+    ],
+    [
+      "Year of No Light Album",
+      "has release date",
+      "06-09-2006"
+    ],
+    [
+      "Nord",
+      "is",
+      "Year of No Light Album"
+    ],
+    [
+      "Year of No Light Album",
+      "is",
+      "Album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has release date"
+  ]
+}

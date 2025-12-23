@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "United States Army",
+    "1821",
+    "3rd Regiment of Artillery",
+    "3rd Air Defense Artillery Regiment"
+  ],
+  "relations": [
+    [
+      "3rd Air Defense Artillery Regiment",
+      "is a regiment of",
+      "United States Army"
+    ],
+    [
+      "3rd Air Defense Artillery Regiment",
+      "is an",
+      "3rd Air Defense Artillery Regiment"
+    ],
+    [
+      "3rd Air Defense Artillery Regiment",
+      "was first formed as",
+      "1821"
+    ],
+    [
+      "3rd Air Defense Artillery Regiment",
+      "was first formed as",
+      "3rd Regiment of Artillery"
+    ]
+  ],
+  "edges": [
+    "is a regiment of",
+    "was first formed as",
+    "is an"
+  ]
+}

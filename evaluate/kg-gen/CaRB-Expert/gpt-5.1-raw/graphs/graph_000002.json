@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "British version",
+    "this show",
+    "Gladiators: Train 2 Win"
+  ],
+  "relations": [
+    [
+      "British version",
+      "is version of",
+      "this show"
+    ],
+    [
+      "Gladiators: Train 2 Win",
+      "is title of",
+      "British version"
+    ],
+    [
+      "British version",
+      "is known as",
+      "Gladiators: Train 2 Win"
+    ]
+  ],
+  "edges": [
+    "is title of",
+    "is version of",
+    "is known as"
+  ]
+}

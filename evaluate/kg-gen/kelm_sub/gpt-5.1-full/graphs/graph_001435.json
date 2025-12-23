@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Ahmed Mustafa",
+    "Khairpur",
+    "Khairpur cricket team",
+    "Karachi first-class cricket team",
+    "first-class cricket team",
+    "human",
+    "cricket team",
+    "Karachi"
+  ],
+  "relations": [
+    [
+      "Ahmed Mustafa",
+      "is a",
+      "human"
+    ],
+    [
+      "Ahmed Mustafa",
+      "plays for",
+      "Khairpur cricket team"
+    ],
+    [
+      "Khairpur cricket team",
+      "is a",
+      "cricket team"
+    ],
+    [
+      "Ahmed Mustafa",
+      "plays for",
+      "Karachi first-class cricket team"
+    ],
+    [
+      "Karachi first-class cricket team",
+      "is a",
+      "first-class cricket team"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "plays for"
+  ]
+}

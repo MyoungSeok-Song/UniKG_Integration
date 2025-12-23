@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "village",
+    "Wilkasy, Olecko County",
+    "administrative district",
+    "Olecko County",
+    "Wilkasy",
+    "Poland",
+    "Gmina Wieliczki"
+  ],
+  "relations": [
+    [
+      "Wilkasy, Olecko County",
+      "is in the administrative district of",
+      "Gmina Wieliczki"
+    ],
+    [
+      "Wilkasy",
+      "is in",
+      "Olecko County"
+    ],
+    [
+      "Wilkasy, Olecko County",
+      "is a",
+      "village"
+    ],
+    [
+      "Gmina Wieliczki",
+      "is an",
+      "administrative district"
+    ],
+    [
+      "Wilkasy, Olecko County",
+      "is in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is in the administrative district of",
+    "is an"
+  ]
+}

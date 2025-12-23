@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "The Institute",
+    "Acharya Institute of Technology",
+    "Bangalore",
+    "Visvesvaraya Technological University",
+    "All India Council for Technical Education",
+    "Technical Campus status"
+  ],
+  "relations": [
+    [
+      "Technical Campus status",
+      "was given to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave",
+      "Technical Campus status"
+    ],
+    [
+      "The Institute",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ]
+  ],
+  "edges": [
+    "gave",
+    "is located in",
+    "was given to",
+    "is affiliated with"
+  ]
+}

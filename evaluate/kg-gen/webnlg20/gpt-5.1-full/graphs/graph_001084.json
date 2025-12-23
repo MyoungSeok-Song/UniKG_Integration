@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "94 minutes",
+    "Louis Levy",
+    "Cyril Frankel",
+    "It's Great to Be Young",
+    "directors",
+    "music composers",
+    "282,838 pounds",
+    "1956",
+    "movie"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "has music composers",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "cost to produce",
+      "282,838 pounds"
+    ],
+    [
+      "It's Great to Be Young",
+      "has directors",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "movie",
+      "is referred to as",
+      "movie"
+    ],
+    [
+      "It's Great to Be Young",
+      "has music composers",
+      "Louis Levy"
+    ],
+    [
+      "It's Great to Be Young",
+      "has directors",
+      "Louis Levy"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "is referred to as",
+    "cost to produce",
+    "has duration",
+    "has directors",
+    "has music composers",
+    "was released in",
+    "is a"
+  ]
+}

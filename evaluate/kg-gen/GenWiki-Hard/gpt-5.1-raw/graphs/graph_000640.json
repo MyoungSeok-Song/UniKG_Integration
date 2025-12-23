@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Sri Gowthami Degree and PG College",
+    "Prakasam district",
+    "South India",
+    "Under graduate and Post Graduate College",
+    "Andhra Pradesh",
+    "Darsi"
+  ],
+  "relations": [
+    [
+      "Andhra Pradesh",
+      "is in",
+      "South India"
+    ],
+    [
+      "Sri Gowthami Degree and PG College",
+      "is in",
+      "South India"
+    ],
+    [
+      "Sri Gowthami Degree and PG College",
+      "is at",
+      "Darsi"
+    ],
+    [
+      "Darsi",
+      "is in",
+      "Prakasam district"
+    ],
+    [
+      "Sri Gowthami Degree and PG College",
+      "is a",
+      "Under graduate and Post Graduate College"
+    ],
+    [
+      "Prakasam district",
+      "is in",
+      "Andhra Pradesh"
+    ],
+    [
+      "Sri Gowthami Degree and PG College",
+      "is in",
+      "Andhra Pradesh"
+    ],
+    [
+      "Sri Gowthami Degree and PG College",
+      "is in",
+      "Prakasam district"
+    ]
+  ],
+  "edges": [
+    "is at",
+    "is in",
+    "is a"
+  ]
+}

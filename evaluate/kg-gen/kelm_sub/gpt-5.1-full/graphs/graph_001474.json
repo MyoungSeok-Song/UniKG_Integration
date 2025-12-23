@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "rock",
+    "Arizona",
+    "Doom metal",
+    "rock and pop band",
+    "2001",
+    "Catacombs",
+    "United States",
+    "pop"
+  ],
+  "relations": [
+    [
+      "Catacombs",
+      "was formed in",
+      "2001"
+    ],
+    [
+      "Catacombs",
+      "has genre",
+      "pop"
+    ],
+    [
+      "Catacombs",
+      "has genre",
+      "Doom metal"
+    ],
+    [
+      "Catacombs",
+      "has genre",
+      "rock"
+    ],
+    [
+      "Arizona",
+      "is in",
+      "United States"
+    ],
+    [
+      "Catacombs",
+      "is a",
+      "rock and pop band"
+    ],
+    [
+      "Catacombs",
+      "is from",
+      "Arizona"
+    ],
+    [
+      "Catacombs",
+      "is from",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in",
+    "has genre",
+    "was formed in",
+    "is from"
+  ]
+}

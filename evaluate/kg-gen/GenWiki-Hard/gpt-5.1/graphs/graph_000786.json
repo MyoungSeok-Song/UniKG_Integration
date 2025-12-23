@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "Portuguese",
+    "Swedish writer",
+    "Sweden",
+    "2 March 1966",
+    "Helsingborg",
+    "Swedish",
+    "south coast of Sweden",
+    "Swedish father",
+    "Portuguese mother",
+    "Alexandra Coelho Ahndoril"
+  ],
+  "relations": [
+    [
+      "Alexandra Coelho Ahndoril",
+      "has mother",
+      "Portuguese mother"
+    ],
+    [
+      "Alexandra Coelho Ahndoril",
+      "has nationality",
+      "Swedish"
+    ],
+    [
+      "Alexandra Coelho Ahndoril",
+      "has father",
+      "Swedish father"
+    ],
+    [
+      "Alexandra Coelho Ahndoril",
+      "date of birth",
+      "2 March 1966"
+    ],
+    [
+      "Helsingborg",
+      "located in",
+      "south coast of Sweden"
+    ],
+    [
+      "south coast of Sweden",
+      "located in",
+      "Sweden"
+    ],
+    [
+      "Swedish father",
+      "has nationality",
+      "Swedish"
+    ],
+    [
+      "Alexandra Coelho Ahndoril",
+      "occupation",
+      "Swedish writer"
+    ],
+    [
+      "Alexandra Coelho Ahndoril",
+      "grew up in",
+      "Helsingborg"
+    ],
+    [
+      "Portuguese mother",
+      "has nationality",
+      "Portuguese"
+    ]
+  ],
+  "edges": [
+    "grew up in",
+    "has father",
+    "date of birth",
+    "has nationality",
+    "has mother",
+    "occupation",
+    "located in"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "book Nordisk familjebok",
+    "Henrik",
+    "Henrik Dedichen",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Henrik Dedichen",
+      "has name",
+      "Henrik"
+    ],
+    [
+      "Henrik Dedichen",
+      "was described in",
+      "book Nordisk familjebok"
+    ],
+    [
+      "book Nordisk familjebok",
+      "has title",
+      "book Nordisk familjebok"
+    ],
+    [
+      "Henrik Dedichen",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has name",
+    "was described in",
+    "has title"
+  ]
+}

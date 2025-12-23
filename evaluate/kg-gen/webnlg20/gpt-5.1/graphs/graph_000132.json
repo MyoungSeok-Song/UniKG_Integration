@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "movie",
+    "Cyril Frankel",
+    "94 minutes",
+    "It's Great to Be Young",
+    "1956",
+    "running time"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "starred",
+      "Cecil Parker"
+    ],
+    [
+      "running time",
+      "is a",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "has a running time of",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "has a running time of",
+    "is a",
+    "was released in",
+    "was directed by"
+  ]
+}

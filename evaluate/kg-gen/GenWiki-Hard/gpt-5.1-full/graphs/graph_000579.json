@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "15 September 1911",
+    "films",
+    "actress",
+    "television shows",
+    "Irena Malkiewicz",
+    "23 January 2004",
+    "1988",
+    "more than 30 films and television shows",
+    "Polish",
+    "1936"
+  ],
+  "relations": [
+    [
+      "Irena Malkiewicz",
+      "active from",
+      "1936"
+    ],
+    [
+      "more than 30 films and television shows",
+      "include",
+      "films"
+    ],
+    [
+      "Irena Malkiewicz",
+      "appeared in",
+      "more than 30 films and television shows"
+    ],
+    [
+      "Irena Malkiewicz",
+      "active until",
+      "1988"
+    ],
+    [
+      "more than 30 films and television shows",
+      "include",
+      "television shows"
+    ],
+    [
+      "Irena Malkiewicz",
+      "has occupation",
+      "actress"
+    ],
+    [
+      "Irena Malkiewicz",
+      "died on",
+      "23 January 2004"
+    ],
+    [
+      "Irena Malkiewicz",
+      "was born on",
+      "15 September 1911"
+    ],
+    [
+      "Irena Malkiewicz",
+      "has nationality",
+      "Polish"
+    ]
+  ],
+  "edges": [
+    "appeared in",
+    "has nationality",
+    "has occupation",
+    "active until",
+    "died on",
+    "include",
+    "active from",
+    "was born on"
+  ]
+}

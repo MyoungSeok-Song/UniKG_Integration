@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "men's doubles category",
+    "2012 Penza Cup",
+    "men's doubles",
+    "Penza Cup",
+    "2012 Penza Cup - Doubles",
+    "tennis event",
+    "Doubles"
+  ],
+  "relations": [
+    [
+      "2012 Penza Cup - Doubles",
+      "was in",
+      "men's doubles category"
+    ],
+    [
+      "2012 Penza Cup - Doubles",
+      "was in",
+      "tennis event"
+    ],
+    [
+      "tennis event",
+      "was in",
+      "men's doubles category"
+    ]
+  ],
+  "edges": [
+    "was in"
+  ]
+}

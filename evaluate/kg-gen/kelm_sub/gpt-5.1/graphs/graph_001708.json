@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Karditsa",
+    "man",
+    "Greek football player",
+    "Greek",
+    "Greek nationality",
+    "30 June 1959",
+    "manager",
+    "Sakis Tsiolis"
+  ],
+  "relations": [
+    [
+      "Sakis Tsiolis",
+      "is",
+      "man"
+    ],
+    [
+      "Greek nationality",
+      "is",
+      "Greek"
+    ],
+    [
+      "Sakis Tsiolis",
+      "was born on",
+      "30 June 1959"
+    ],
+    [
+      "Sakis Tsiolis",
+      "has nationality",
+      "Greek nationality"
+    ],
+    [
+      "Sakis Tsiolis",
+      "is",
+      "manager"
+    ],
+    [
+      "Sakis Tsiolis",
+      "is",
+      "Greek"
+    ],
+    [
+      "Sakis Tsiolis",
+      "was born on",
+      "Karditsa"
+    ],
+    [
+      "Sakis Tsiolis",
+      "is",
+      "Greek football player"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is",
+    "has nationality"
+  ]
+}

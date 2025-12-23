@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Germany",
+    "Donnersbergkreis",
+    "municipality",
+    "Biedesheim",
+    "Rhineland-Palatinate",
+    "Donnersbergkreis district"
+  ],
+  "relations": [
+    [
+      "Biedesheim",
+      "is in",
+      "Donnersbergkreis district"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Biedesheim",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Biedesheim",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Biedesheim",
+      "is in",
+      "Rhineland-Palatinate"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

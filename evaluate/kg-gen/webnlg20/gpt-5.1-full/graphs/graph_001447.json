@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "director",
+    "Ray Griggs",
+    "Super Capers",
+    "Justin Whalin"
+  ],
+  "relations": [
+    [
+      "Justin Whalin",
+      "stars in",
+      "Super Capers"
+    ],
+    [
+      "Ray Griggs",
+      "wrote",
+      "Super Capers"
+    ],
+    [
+      "Ray Griggs",
+      "is",
+      "director"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "is",
+    "stars in"
+  ]
+}

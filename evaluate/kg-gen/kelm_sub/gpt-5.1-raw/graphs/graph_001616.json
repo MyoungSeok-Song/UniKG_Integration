@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Tallinn Music High School",
+    "1956",
+    "male voice",
+    "Kalle Randalu",
+    "Estonia",
+    "pianist",
+    "Tallinn"
+  ],
+  "relations": [
+    [
+      "Kalle Randalu",
+      "performs in genre",
+      "male voice"
+    ],
+    [
+      "Kalle Randalu",
+      "was born in",
+      "Tallinn"
+    ],
+    [
+      "Kalle Randalu",
+      "is a",
+      "pianist"
+    ],
+    [
+      "Tallinn",
+      "is in",
+      "Estonia"
+    ],
+    [
+      "Kalle Randalu",
+      "was born in",
+      "1956"
+    ],
+    [
+      "Kalle Randalu",
+      "was born in",
+      "Estonia"
+    ],
+    [
+      "Kalle Randalu",
+      "graduated from",
+      "Tallinn Music High School"
+    ]
+  ],
+  "edges": [
+    "graduated from",
+    "was born in",
+    "is a",
+    "is in",
+    "performs in genre"
+  ]
+}

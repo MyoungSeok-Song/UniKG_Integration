@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "January 1st,1958",
+    "Darinka Dentcheva",
+    "US citizen",
+    "United States"
+  ],
+  "relations": [
+    [
+      "US citizen",
+      "denotes citizenship of",
+      "United States"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was born on",
+      "January 1st,1958"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is a",
+      "US citizen"
+    ]
+  ],
+  "edges": [
+    "denotes citizenship of",
+    "was born on",
+    "is a"
+  ]
+}

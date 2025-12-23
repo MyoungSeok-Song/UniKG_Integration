@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Kent",
+    "Smeeth",
+    "Ashford",
+    "agricultural land use village",
+    "England",
+    "Ashford Borough",
+    "civil parish"
+  ],
+  "relations": [
+    [
+      "Ashford",
+      "is in",
+      "Ashford Borough"
+    ],
+    [
+      "Ashford Borough",
+      "is in",
+      "Kent"
+    ],
+    [
+      "Smeeth",
+      "is in",
+      "Kent"
+    ],
+    [
+      "Smeeth",
+      "is",
+      "civil parish"
+    ],
+    [
+      "Smeeth",
+      "is in",
+      "Ashford Borough"
+    ],
+    [
+      "Smeeth",
+      "is east of",
+      "Ashford"
+    ],
+    [
+      "Ashford Borough",
+      "is in",
+      "England"
+    ],
+    [
+      "Smeeth",
+      "is",
+      "agricultural land use village"
+    ],
+    [
+      "Ashford",
+      "is in",
+      "Kent"
+    ],
+    [
+      "Kent",
+      "is in",
+      "England"
+    ],
+    [
+      "Smeeth",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is east of",
+    "is in"
+  ]
+}

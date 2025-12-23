@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "pop music",
+    "band’s cover of the John Lennon song Imagine",
+    "Imagine",
+    "original version of Imagine",
+    "pop music genre",
+    "song Mermaid",
+    "Happy Xmas (War is Over)",
+    "hit Happy Xmas (War is Over)",
+    "Lennon",
+    "War is Over",
+    "reggae music",
+    "Train",
+    "cover of the John Lennon song Imagine",
+    "song Imagine",
+    "reggae music genre",
+    "John Lennon",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "song Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "song Mermaid",
+      "is written in",
+      "reggae music genre"
+    ],
+    [
+      "original version of Imagine",
+      "was followed up by",
+      "hit Happy Xmas (War is Over)"
+    ],
+    [
+      "song Mermaid",
+      "was followed by",
+      "cover of the John Lennon song Imagine"
+    ],
+    [
+      "song Mermaid",
+      "was followed by",
+      "band’s cover of the John Lennon song Imagine"
+    ],
+    [
+      "original version of Imagine",
+      "is in",
+      "pop music genre"
+    ],
+    [
+      "original version of Imagine",
+      "is",
+      "song Imagine"
+    ],
+    [
+      "cover of the John Lennon song Imagine",
+      "is a cover of",
+      "Imagine"
+    ],
+    [
+      "cover of the John Lennon song Imagine",
+      "is a cover of",
+      "song Imagine"
+    ],
+    [
+      "original version of Imagine",
+      "is",
+      "Imagine"
+    ],
+    [
+      "original version of Imagine",
+      "was followed up by",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "band’s cover of the John Lennon song Imagine",
+      "is a cover of",
+      "Imagine"
+    ],
+    [
+      "band’s cover of the John Lennon song Imagine",
+      "is a cover of",
+      "song Imagine"
+    ],
+    [
+      "hit Happy Xmas (War is Over)",
+      "is",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "Lennon",
+      "is",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "was followed up by",
+    "was followed by",
+    "is in",
+    "is a cover of",
+    "is by",
+    "is",
+    "is written in"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Cyprus",
+    "Greek",
+    "village",
+    "Ανθούπολη",
+    "Nicosia"
+  ],
+  "relations": [
+    [
+      "Ανθούπολη",
+      "is south of",
+      "Nicosia"
+    ],
+    [
+      "Ανθούπολη",
+      "is a",
+      "village"
+    ],
+    [
+      "Ανθούπολη",
+      "is in language",
+      "Greek"
+    ],
+    [
+      "Ανθούπολη",
+      "is in",
+      "Cyprus"
+    ],
+    [
+      "Ανθούπολη",
+      "is Greek for",
+      "Ανθούπολη"
+    ],
+    [
+      "Ανθούπολη",
+      "has Greek name",
+      "Ανθούπολη"
+    ],
+    [
+      "Nicosia",
+      "is in",
+      "Cyprus"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is south of",
+    "is in language",
+    "is in",
+    "has Greek name"
+  ]
+}

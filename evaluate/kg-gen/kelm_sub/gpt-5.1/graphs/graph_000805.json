@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Krishna district",
+    "Elaprolu",
+    "Krishna",
+    "Ibrahimpatnam",
+    "Ibrahimpatnam mandal"
+  ],
+  "relations": [
+    [
+      "Elaprolu",
+      "is in",
+      "Ibrahimpatnam mandal"
+    ],
+    [
+      "Ibrahimpatnam mandal",
+      "is in",
+      "Krishna district"
+    ],
+    [
+      "Elaprolu",
+      "is a",
+      "village"
+    ],
+    [
+      "Krishna district",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

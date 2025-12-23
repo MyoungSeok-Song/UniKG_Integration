@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "education hub",
+    "Akathumuri",
+    "Cheruniyoor panchayat",
+    "scenic lakeside village",
+    "India",
+    "Kerala",
+    "Thiruvananthapuram district",
+    "Varkala Taluk"
+  ],
+  "relations": [
+    [
+      "Cheruniyoor panchayat",
+      "is in",
+      "Varkala Taluk"
+    ],
+    [
+      "Akathumuri",
+      "is in",
+      "Thiruvananthapuram district"
+    ],
+    [
+      "Akathumuri",
+      "is in",
+      "Varkala Taluk"
+    ],
+    [
+      "Akathumuri",
+      "is in",
+      "Cheruniyoor panchayat"
+    ],
+    [
+      "Varkala Taluk",
+      "is in",
+      "Thiruvananthapuram district"
+    ],
+    [
+      "Thiruvananthapuram district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Akathumuri",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Akathumuri",
+      "is a",
+      "scenic lakeside village"
+    ],
+    [
+      "Akathumuri",
+      "is a",
+      "education hub"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Akathumuri",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

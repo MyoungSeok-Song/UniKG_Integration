@@ -1,0 +1,129 @@
+{
+  "entities": [
+    "lexical features",
+    "conditional loglinear models",
+    "unknown word features",
+    "priors",
+    "preceding tag contexts",
+    "97.24 % accuracy",
+    "error reduction of 4.4 %",
+    "following tag contexts",
+    "multiple consecutive words",
+    "dependency network representation",
+    "part-of-speech tagger",
+    "best previous single automatically learned tagging result",
+    "fine-grained modeling",
+    "Penn Treebank WSJ"
+  ],
+  "relations": [
+    [
+      "part-of-speech tagger",
+      "uses",
+      "preceding tag contexts"
+    ],
+    [
+      "following tag contexts",
+      "are represented via",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "following tag contexts"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "priors"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "is evaluated on",
+      "Penn Treebank WSJ"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "conditional loglinear models"
+    ],
+    [
+      "part-of-speech tagger",
+      "achieves",
+      "97.24 % accuracy"
+    ],
+    [
+      "preceding tag contexts",
+      "are represented via",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "models",
+      "unknown word features"
+    ],
+    [
+      "lexical features",
+      "include",
+      "multiple consecutive words"
+    ],
+    [
+      "fine-grained modeling",
+      "is applied to",
+      "unknown word features"
+    ],
+    [
+      "priors",
+      "are used in",
+      "conditional loglinear models"
+    ],
+    [
+      "part-of-speech tagger",
+      "jointly conditions on",
+      "multiple consecutive words"
+    ],
+    [
+      "error reduction of 4.4 %",
+      "is relative to",
+      "best previous single automatically learned tagging result"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "fine-grained modeling"
+    ],
+    [
+      "part-of-speech tagger",
+      "yields",
+      "error reduction of 4.4 %"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "lexical features"
+    ],
+    [
+      "97.24 % accuracy",
+      "is measured on",
+      "Penn Treebank WSJ"
+    ]
+  ],
+  "edges": [
+    "are used in",
+    "yields",
+    "is applied to",
+    "include",
+    "is measured on",
+    "achieves",
+    "is relative to",
+    "is evaluated on",
+    "are represented via",
+    "jointly conditions on",
+    "models",
+    "uses"
+  ]
+}

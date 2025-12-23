@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Enaire",
+    "Madrid",
+    "Alcobendas",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "Spain",
+    "Spanish city of Madrid",
+    "610 metres above sea level"
+  ],
+  "relations": [
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "Enaire",
+      "operates",
+      "Adolfo Suarez Madrid-Barajas airport"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is operated by",
+      "Enaire"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located in",
+      "Spanish city of Madrid"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is based in",
+      "Alcobendas"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is situated",
+      "610 metres above sea level"
+    ],
+    [
+      "Spanish city of Madrid",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Spanish city of Madrid",
+      "is also known as",
+      "Madrid"
+    ],
+    [
+      "Alcobendas",
+      "is an area of",
+      "Spanish city of Madrid"
+    ]
+  ],
+  "edges": [
+    "operates",
+    "is in",
+    "is based in",
+    "is operated by",
+    "is located in",
+    "is an area of",
+    "is also known as",
+    "is situated"
+  ]
+}

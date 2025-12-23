@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Canterbury",
+    "Whitstable",
+    "District of Canterbury Credit Union",
+    "Herne Bay",
+    "2005"
+  ],
+  "relations": [
+    [
+      "District of Canterbury Credit Union",
+      "had branch in",
+      "Canterbury"
+    ],
+    [
+      "District of Canterbury Credit Union",
+      "was founded in",
+      "2005"
+    ],
+    [
+      "District of Canterbury Credit Union",
+      "had branch in",
+      "Herne Bay"
+    ],
+    [
+      "District of Canterbury Credit Union",
+      "had branch in",
+      "Whitstable"
+    ]
+  ],
+  "edges": [
+    "had branch in",
+    "was founded in"
+  ]
+}

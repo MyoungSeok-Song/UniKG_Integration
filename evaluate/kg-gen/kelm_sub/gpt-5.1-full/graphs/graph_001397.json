@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Dolgy Island",
+    "Pechora Sea",
+    "Barents Sea",
+    "Nenets Autonomous Okrug",
+    "Russia"
+  ],
+  "relations": [
+    [
+      "Dolgy Island",
+      "is located in",
+      "Russia"
+    ],
+    [
+      "Nenets Autonomous Okrug",
+      "is located in",
+      "Russia"
+    ],
+    [
+      "Dolgy Island",
+      "is located in",
+      "Barents Sea"
+    ],
+    [
+      "Dolgy Island",
+      "is located in",
+      "Nenets Autonomous Okrug"
+    ],
+    [
+      "Dolgy Island",
+      "is located in",
+      "Pechora Sea"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

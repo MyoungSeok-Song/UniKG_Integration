@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Year of No Light",
+    "September 6th, 2006",
+    "Roadburn 2008",
+    "Live at Roadburn 2008",
+    "Nord",
+    "the band",
+    "sludge-metal album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is",
+      "sludge-metal album"
+    ],
+    [
+      "Year of No Light",
+      "released",
+      "September 6th, 2006"
+    ],
+    [
+      "Year of No Light",
+      "self-produced",
+      "sludge-metal album"
+    ],
+    [
+      "the band",
+      "next album was",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Year of No Light",
+      "released",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "self-produced",
+      "Nord"
+    ]
+  ],
+  "edges": [
+    "self-produced",
+    "is",
+    "released",
+    "next album was"
+  ]
+}

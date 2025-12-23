@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "French Republic",
+    "long name of France",
+    "France"
+  ],
+  "relations": [
+    [
+      "France",
+      "has long name",
+      "long name of France"
+    ],
+    [
+      "long name of France",
+      "is",
+      "French Republic"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has long name"
+  ]
+}

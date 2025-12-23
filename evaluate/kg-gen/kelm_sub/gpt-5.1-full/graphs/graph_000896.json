@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "species",
+    "taxon",
+    "Acalolepta novaguineae",
+    "Acalolepta"
+  ],
+  "relations": [
+    [
+      "Acalolepta novaguineae",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Acalolepta novaguineae",
+      "is a species of",
+      "Acalolepta"
+    ],
+    [
+      "Acalolepta novaguineae",
+      "is a",
+      "species"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a species of"
+  ]
+}

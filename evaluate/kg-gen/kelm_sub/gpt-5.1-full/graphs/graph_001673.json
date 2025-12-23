@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Darkfever",
+    "2007",
+    "Dell Publishing",
+    "Karen Marie Moning",
+    "speculative fiction novel",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Darkfever",
+      "country of origin",
+      "United States"
+    ],
+    [
+      "Darkfever",
+      "author",
+      "Karen Marie Moning"
+    ],
+    [
+      "Darkfever",
+      "instance of",
+      "speculative fiction novel"
+    ],
+    [
+      "Darkfever",
+      "publication year",
+      "2007"
+    ],
+    [
+      "Darkfever",
+      "publisher",
+      "Dell Publishing"
+    ]
+  ],
+  "edges": [
+    "author",
+    "publication year",
+    "publisher",
+    "instance of",
+    "country of origin"
+  ]
+}

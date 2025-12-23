@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "Imagine",
+    "Train",
+    "Espionage",
+    "California 37",
+    "song",
+    "production team Espionage",
+    "Mermaid",
+    "album California 37"
+  ],
+  "relations": [
+    [
+      "production team Espionage",
+      "is a",
+      "Espionage"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "production team Espionage"
+    ],
+    [
+      "Mermaid",
+      "was on",
+      "California 37"
+    ],
+    [
+      "album California 37",
+      "belongs to",
+      "Train"
+    ],
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "California 37",
+      "is a",
+      "album California 37"
+    ],
+    [
+      "Mermaid",
+      "was on",
+      "album California 37"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage"
+    ],
+    [
+      "Imagine",
+      "is a",
+      "song"
+    ],
+    [
+      "California 37",
+      "belongs to",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was on",
+    "followed Mermaid with",
+    "belongs to",
+    "was produced by"
+  ]
+}

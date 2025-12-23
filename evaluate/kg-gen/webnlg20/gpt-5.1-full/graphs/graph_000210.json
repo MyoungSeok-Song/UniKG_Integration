@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "sister stations",
+    "Cinemax",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Cinemax",
+      "is sister station of",
+      "HBO"
+    ],
+    [
+      "HBO",
+      "is sister station of",
+      "Cinemax"
+    ]
+  ],
+  "edges": [
+    "is sister station of"
+  ]
+}

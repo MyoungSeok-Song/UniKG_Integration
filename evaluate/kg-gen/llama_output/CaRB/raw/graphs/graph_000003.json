@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Smith",
+    "Waterman",
+    "Smith-Waterman algorithm"
+  ],
+  "relations": [
+    [
+      "Smith-Waterman algorithm",
+      "use",
+      "results"
+    ],
+    [
+      "Smith-Waterman algorithm",
+      "be",
+      "alternative"
+    ]
+  ],
+  "edges": [
+    "be",
+    "use"
+  ]
+}

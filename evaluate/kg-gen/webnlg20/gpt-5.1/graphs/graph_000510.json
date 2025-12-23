@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "175.26 cm",
+    "Gdynia",
+    "Poland",
+    "Piotr Hallmann"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "has height",
+      "175.26 cm"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Gdynia"
+    ],
+    [
+      "Gdynia",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "has height",
+    "is in",
+    "was born in"
+  ]
+}

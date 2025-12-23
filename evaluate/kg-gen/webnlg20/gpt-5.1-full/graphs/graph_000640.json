@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Cuernavaca",
+    "Ciudad Ayala",
+    "City Manager",
+    "leaders of Ciudad Ayala",
+    "Morelos"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "Cuernavaca",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "City Manager",
+      "is part of",
+      "leaders of Ciudad Ayala"
+    ]
+  ],
+  "edges": [
+    "is part of"
+  ]
+}

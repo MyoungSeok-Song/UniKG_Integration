@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "football players",
+    "All-time roster of Westchester Flames",
+    "American association football team",
+    "Westchester Flames"
+  ],
+  "relations": [
+    [
+      "All-time roster of Westchester Flames",
+      "is list of",
+      "football players"
+    ],
+    [
+      "Westchester Flames",
+      "is",
+      "American association football team"
+    ],
+    [
+      "All-time roster of Westchester Flames",
+      "is roster of",
+      "Westchester Flames"
+    ]
+  ],
+  "edges": [
+    "is list of",
+    "is roster of",
+    "is"
+  ]
+}

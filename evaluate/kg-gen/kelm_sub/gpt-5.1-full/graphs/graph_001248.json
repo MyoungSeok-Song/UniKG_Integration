@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Eastern Region",
+    "Uganda",
+    "Kween District",
+    "Binyiny"
+  ],
+  "relations": [
+    [
+      "Kween District",
+      "is in",
+      "Eastern Region"
+    ],
+    [
+      "Kween District",
+      "has capital",
+      "Binyiny"
+    ],
+    [
+      "Kween District",
+      "is in",
+      "Uganda"
+    ],
+    [
+      "Eastern Region",
+      "is in",
+      "Uganda"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has capital"
+  ]
+}

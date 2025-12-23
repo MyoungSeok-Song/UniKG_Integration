@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "noise rock",
+    "noise rock genre",
+    "punk blues song",
+    "fusion of genre of noise pop",
+    "Turn Me On album",
+    "Turn Me On song",
+    "noise pop",
+    "genre"
+  ],
+  "relations": [
+    [
+      "noise rock genre",
+      "is a fusion of",
+      "fusion of genre of noise pop"
+    ],
+    [
+      "noise rock genre",
+      "is a",
+      "genre"
+    ],
+    [
+      "Turn Me On album",
+      "is of genre",
+      "noise rock genre"
+    ],
+    [
+      "fusion of genre of noise pop",
+      "is of",
+      "noise pop"
+    ],
+    [
+      "Turn Me On song",
+      "is a",
+      "punk blues song"
+    ],
+    [
+      "noise rock genre",
+      "is also called",
+      "noise rock"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is a",
+    "is a fusion of",
+    "is also called",
+    "is of genre"
+  ]
+}

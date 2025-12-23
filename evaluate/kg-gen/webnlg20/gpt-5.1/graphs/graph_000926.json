@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "film editor",
+    "movie",
+    "Tom Sizemore",
+    "Lionsgate",
+    "Super Capers",
+    "Roadside Attractions",
+    "Stacy Katzman",
+    "English",
+    "Michael Rooker",
+    "98 minutes"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is in language",
+      "English"
+    ],
+    [
+      "Super Capers",
+      "has runtime",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Stacy Katzman",
+      "is a",
+      "film editor"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "has film editor",
+      "Stacy Katzman"
+    ],
+    [
+      "Super Capers",
+      "is distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "is distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "has",
+      "film editor"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is distributed by",
+    "has film editor",
+    "has runtime",
+    "is in language",
+    "stars",
+    "has"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Istanbul",
+    "Nurhan Atasoy",
+    "Mayor"
+  ],
+  "relations": [
+    [
+      "Istanbul",
+      "has leader titled",
+      "Mayor"
+    ],
+    [
+      "Nurhan Atasoy",
+      "lives in",
+      "Istanbul"
+    ]
+  ],
+  "edges": [
+    "lives in",
+    "has leader titled"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "surname",
+    "human beings",
+    "given name",
+    "footballer",
+    "Tom Craig",
+    "Craig",
+    "Tom"
+  ],
+  "relations": [
+    [
+      "surname",
+      "is of",
+      "human beings"
+    ],
+    [
+      "Craig",
+      "is surname of",
+      "human beings"
+    ],
+    [
+      "Tom Craig",
+      "has given name",
+      "Tom"
+    ],
+    [
+      "Tom Craig",
+      "is a",
+      "footballer"
+    ],
+    [
+      "Craig",
+      "is a",
+      "surname"
+    ],
+    [
+      "Tom",
+      "is a",
+      "given name"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a",
+    "is of",
+    "is surname of"
+  ]
+}

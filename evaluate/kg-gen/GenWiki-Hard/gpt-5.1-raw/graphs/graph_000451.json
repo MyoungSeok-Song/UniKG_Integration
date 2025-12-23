@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "French",
+    "27 September 2010",
+    "22 April 1926",
+    "Pierre Guffroy",
+    "production designer",
+    "art director"
+  ],
+  "relations": [
+    [
+      "Pierre Guffroy",
+      "date of birth",
+      "22 April 1926"
+    ],
+    [
+      "Pierre Guffroy",
+      "occupation",
+      "production designer"
+    ],
+    [
+      "Pierre Guffroy",
+      "occupation",
+      "art director"
+    ],
+    [
+      "Pierre Guffroy",
+      "date of death",
+      "27 September 2010"
+    ],
+    [
+      "Pierre Guffroy",
+      "nationality",
+      "French"
+    ]
+  ],
+  "edges": [
+    "occupation",
+    "date of death",
+    "nationality",
+    "date of birth"
+  ]
+}

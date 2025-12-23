@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "time zone",
+    "Ciudad Ayala",
+    "1604.0",
+    "type of government",
+    "UTC-6 time zone",
+    "city",
+    "population density of 1604.0",
+    "council-manager government",
+    "UTC offset -6"
+  ],
+  "relations": [
+    [
+      "UTC offset -6",
+      "corresponds to",
+      "UTC-6 time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "UTC offset -6"
+    ],
+    [
+      "population density of 1604.0",
+      "has value",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "UTC-6 time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "UTC-6 time zone",
+      "is a",
+      "time zone"
+    ],
+    [
+      "type of government",
+      "called",
+      "council-manager government"
+    ],
+    [
+      "Ciudad Ayala",
+      "has type of government",
+      "type of government"
+    ],
+    [
+      "Ciudad Ayala",
+      "uses",
+      "council-manager government"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604.0"
+    ]
+  ],
+  "edges": [
+    "has type of government",
+    "corresponds to",
+    "is in",
+    "is a",
+    "has",
+    "called",
+    "has population density",
+    "has value",
+    "has UTC offset",
+    "uses"
+  ]
+}

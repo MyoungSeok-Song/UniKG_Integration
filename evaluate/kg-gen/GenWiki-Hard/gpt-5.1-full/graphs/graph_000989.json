@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Dublin",
+    "winners",
+    "Gaelic football",
+    "premier Gaelic football knock-out competition",
+    "35th staging",
+    "1921 All-Ireland Senior Football Championship",
+    "Ireland"
+  ],
+  "relations": [
+    [
+      "Dublin",
+      "was",
+      "winners"
+    ],
+    [
+      "1921 All-Ireland Senior Football Championship",
+      "was staging of",
+      "premier Gaelic football knock-out competition"
+    ],
+    [
+      "1921 All-Ireland Senior Football Championship",
+      "was",
+      "35th staging"
+    ],
+    [
+      "premier Gaelic football knock-out competition",
+      "is of",
+      "Ireland"
+    ],
+    [
+      "premier Gaelic football knock-out competition",
+      "is competition of",
+      "Gaelic football"
+    ]
+  ],
+  "edges": [
+    "was",
+    "is competition of",
+    "is of",
+    "was staging of"
+  ]
+}

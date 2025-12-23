@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Zaoyang",
+    "UTC +8",
+    "time zone"
+  ],
+  "relations": [
+    [
+      "Zaoyang",
+      "time zone is",
+      "UTC +8"
+    ],
+    [
+      "Zaoyang",
+      "has",
+      "time zone"
+    ],
+    [
+      "time zone",
+      "is",
+      "UTC +8"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is",
+    "time zone is"
+  ]
+}

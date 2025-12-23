@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Skinlingyong",
+    "Ladakh",
+    "village",
+    "India",
+    "Leh district",
+    "Khalsi tehsil"
+  ],
+  "relations": [
+    [
+      "Skinlingyong",
+      "is a",
+      "village"
+    ],
+    [
+      "Skinlingyong",
+      "is located in",
+      "Leh district"
+    ],
+    [
+      "Ladakh",
+      "is located in",
+      "India"
+    ],
+    [
+      "Skinlingyong",
+      "is located in",
+      "Khalsi tehsil"
+    ],
+    [
+      "Leh district",
+      "is located in",
+      "Ladakh"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

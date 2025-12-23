@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "the movie Super Capers",
+    "English",
+    "the language of the movie Super Capers",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "the movie Super Capers",
+      "is",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has language",
+      "English"
+    ],
+    [
+      "the language of the movie Super Capers",
+      "is",
+      "English"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has language"
+  ]
+}

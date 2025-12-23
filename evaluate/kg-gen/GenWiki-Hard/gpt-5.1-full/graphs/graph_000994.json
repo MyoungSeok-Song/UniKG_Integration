@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Andapura",
+    "Karnataka"
+  ],
+  "relations": [
+    [
+      "Andapura",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is a",
+      "Karnataka"
+    ],
+    [
+      "Andapura",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Andapura",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

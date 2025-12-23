@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "human settlement",
+    "Ranrahirca District",
+    "Yungay Province",
+    "Ranrahirca",
+    "Department of Ancash",
+    "Peru",
+    "capital"
+  ],
+  "relations": [
+    [
+      "Ranrahirca",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Ranrahirca",
+      "is in",
+      "Peru"
+    ],
+    [
+      "Ranrahirca District",
+      "has capital",
+      "Ranrahirca"
+    ],
+    [
+      "Ranrahirca",
+      "has capital",
+      "Ranrahirca District"
+    ],
+    [
+      "Yungay Province",
+      "is in",
+      "Department of Ancash"
+    ],
+    [
+      "Ranrahirca",
+      "is in",
+      "Yungay Province"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "has capital"
+  ]
+}

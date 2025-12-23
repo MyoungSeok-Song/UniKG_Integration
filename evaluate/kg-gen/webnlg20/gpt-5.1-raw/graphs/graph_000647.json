@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "The Two Towers",
+    "July 29th, 1954",
+    "fantasy",
+    "George Allen & Unwin",
+    "The Hobbit",
+    "The Fellowship of the Ring"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "is preceded by",
+      "The Hobbit"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was published on",
+      "July 29th, 1954"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "is followed by",
+      "The Two Towers"
+    ],
+    [
+      "George Allen & Unwin",
+      "published",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "has genre",
+      "fantasy"
+    ],
+    [
+      "fantasy",
+      "is genre of",
+      "The Fellowship of the Ring"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "has genre",
+    "was published on",
+    "published",
+    "is genre of",
+    "is preceded by"
+  ]
+}

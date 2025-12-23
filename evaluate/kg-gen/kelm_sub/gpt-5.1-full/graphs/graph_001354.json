@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "second album",
+    "Fleeting Days",
+    "My Country II",
+    "Dan Bern",
+    "2004",
+    "Messenger Records"
+  ],
+  "relations": [
+    [
+      "My Country II",
+      "is sequel to",
+      "Fleeting Days"
+    ],
+    [
+      "My Country II",
+      "is an album by",
+      "Dan Bern"
+    ],
+    [
+      "My Country II",
+      "is the",
+      "second album"
+    ],
+    [
+      "My Country II",
+      "was released on",
+      "2004"
+    ],
+    [
+      "My Country II",
+      "was released on",
+      "Messenger Records"
+    ]
+  ],
+  "edges": [
+    "is an album by",
+    "was released on",
+    "is sequel to",
+    "is the"
+  ]
+}

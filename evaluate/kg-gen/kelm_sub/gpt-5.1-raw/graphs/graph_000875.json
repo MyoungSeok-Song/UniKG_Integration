@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "The Colonnades",
+    "United States",
+    "building",
+    "1918"
+  ],
+  "relations": [
+    [
+      "The Colonnades",
+      "is located in",
+      "United States"
+    ],
+    [
+      "building",
+      "was constructed in",
+      "1918"
+    ],
+    [
+      "building",
+      "is located in",
+      "United States"
+    ],
+    [
+      "The Colonnades",
+      "is a",
+      "building"
+    ],
+    [
+      "The Colonnades",
+      "was constructed in",
+      "1918"
+    ]
+  ],
+  "edges": [
+    "was constructed in",
+    "is a",
+    "is located in"
+  ]
+}

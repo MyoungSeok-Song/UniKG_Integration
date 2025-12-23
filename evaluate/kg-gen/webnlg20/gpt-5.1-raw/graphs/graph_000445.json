@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Train",
+    "Train's song",
+    "the group's record label",
+    "Mermaid",
+    "Columbia Records",
+    "Warner Music Group"
+  ],
+  "relations": [
+    [
+      "Warner Music Group",
+      "is",
+      "the group's record label"
+    ],
+    [
+      "Columbia Records",
+      "released",
+      "Mermaid"
+    ],
+    [
+      "Train",
+      "has record label",
+      "Warner Music Group"
+    ],
+    [
+      "Warner Music Group",
+      "did not release",
+      "Mermaid"
+    ],
+    [
+      "Columbia Records",
+      "released",
+      "Train's song"
+    ],
+    [
+      "Train's song",
+      "is by",
+      "Train"
+    ],
+    [
+      "Warner Music Group",
+      "did not release",
+      "Train's song"
+    ],
+    [
+      "Train's song",
+      "is titled",
+      "Mermaid"
+    ]
+  ],
+  "edges": [
+    "did not release",
+    "is by",
+    "is",
+    "released",
+    "has record label",
+    "is titled"
+  ]
+}

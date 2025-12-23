@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "association football player",
+    "21 July 1995",
+    "Södertälje",
+    "Sweden",
+    "men's tournament",
+    "Kevin Bisse"
+  ],
+  "relations": [
+    [
+      "Kevin Bisse",
+      "was born on",
+      "21 July 1995"
+    ],
+    [
+      "Kevin Bisse",
+      "was born on",
+      "Södertälje"
+    ],
+    [
+      "Kevin Bisse",
+      "competed in",
+      "men's tournament"
+    ],
+    [
+      "Kevin Bisse",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Kevin Bisse",
+      "was born on",
+      "Sweden"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "competed in"
+  ]
+}

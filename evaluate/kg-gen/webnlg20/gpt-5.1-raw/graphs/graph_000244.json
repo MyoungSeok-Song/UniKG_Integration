@@ -1,0 +1,110 @@
+{
+  "entities": [
+    "14R/32L",
+    "Madrid",
+    "Adolfo Suárez Madrid–Barajas Airport",
+    "ENAIRE",
+    "Alcobendas",
+    "4,349",
+    "sea level",
+    "runway length of 4,349",
+    "610.0 metres",
+    "runway named 14R/32L",
+    "Adolfo Suárez Madrid-Barajas Airport",
+    "elevation of 610.0 metres above sea level"
+  ],
+  "relations": [
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is in",
+      "Alcobendas"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "has runway",
+      "runway named 14R/32L"
+    ],
+    [
+      "runway named 14R/32L",
+      "refers to",
+      "14R/32L"
+    ],
+    [
+      "Adolfo Suárez Madrid-Barajas Airport",
+      "has elevation",
+      "610.0 metres"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "has runway length",
+      "4,349"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Adolfo Suárez Madrid-Barajas Airport",
+      "has runway length",
+      "4,349"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "has runway",
+      "14R/32L"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "has runway length",
+      "runway length of 4,349"
+    ],
+    [
+      "runway length of 4,349",
+      "has value",
+      "4,349"
+    ],
+    [
+      "Adolfo Suárez Madrid-Barajas Airport",
+      "has elevation",
+      "elevation of 610.0 metres above sea level"
+    ],
+    [
+      "elevation of 610.0 metres above sea level",
+      "has value",
+      "610.0 metres"
+    ],
+    [
+      "ENAIRE",
+      "is in",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is also known as",
+      "Adolfo Suárez Madrid-Barajas Airport"
+    ],
+    [
+      "runway length of 4,349",
+      "is of",
+      "Adolfo Suárez Madrid–Barajas Airport"
+    ],
+    [
+      "elevation of 610.0 metres above sea level",
+      "is above",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "is above",
+    "has runway",
+    "is of",
+    "has elevation",
+    "is in",
+    "is operated by",
+    "has runway length",
+    "has value",
+    "refers to",
+    "is also known as"
+  ]
+}

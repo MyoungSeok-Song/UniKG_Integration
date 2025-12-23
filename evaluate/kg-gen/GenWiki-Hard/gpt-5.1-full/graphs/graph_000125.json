@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "American",
+    "1999",
+    "anthropologist",
+    "1913",
+    "Rosamond Spicer",
+    "writer"
+  ],
+  "relations": [
+    [
+      "Rosamond Spicer",
+      "has nationality",
+      "American"
+    ],
+    [
+      "Rosamond Spicer",
+      "was born in",
+      "1913"
+    ],
+    [
+      "Rosamond Spicer",
+      "is an",
+      "anthropologist"
+    ],
+    [
+      "Rosamond Spicer",
+      "is a",
+      "writer"
+    ],
+    [
+      "Rosamond Spicer",
+      "died in",
+      "1999"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "died in",
+    "is an",
+    "has nationality",
+    "was born in"
+  ]
+}

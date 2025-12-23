@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "C Richard Tracy",
+    "professor",
+    "University of California at Berkeley",
+    "books",
+    "The Man Who Knew Nothing",
+    "May 24, 1943",
+    "biologist",
+    "USA",
+    "Glendale",
+    "California"
+  ],
+  "relations": [
+    [
+      "C Richard Tracy",
+      "was born in",
+      "USA"
+    ],
+    [
+      "C Richard Tracy",
+      "was born on",
+      "May 24, 1943"
+    ],
+    [
+      "C Richard Tracy",
+      "has written",
+      "books"
+    ],
+    [
+      "C Richard Tracy",
+      "has written",
+      "The Man Who Knew Nothing"
+    ],
+    [
+      "C Richard Tracy",
+      "is a",
+      "biologist"
+    ],
+    [
+      "The Man Who Knew Nothing",
+      "is a type of",
+      "books"
+    ],
+    [
+      "C Richard Tracy",
+      "was born in",
+      "Glendale"
+    ],
+    [
+      "C Richard Tracy",
+      "was born in",
+      "California"
+    ],
+    [
+      "C Richard Tracy",
+      "is a professor at",
+      "University of California at Berkeley"
+    ],
+    [
+      "C Richard Tracy",
+      "is a",
+      "professor"
+    ]
+  ],
+  "edges": [
+    "is a professor at",
+    "was born in",
+    "is a",
+    "has written",
+    "was born on",
+    "is a type of"
+  ]
+}

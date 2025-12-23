@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "taxon",
+    "species of fish",
+    "Hyposmocoma abjecta",
+    "Hyposmocoma"
+  ],
+  "relations": [
+    [
+      "Hyposmocoma abjecta",
+      "is the taxon of",
+      "Hyposmocoma"
+    ],
+    [
+      "Hyposmocoma abjecta",
+      "is a",
+      "species of fish"
+    ],
+    [
+      "Hyposmocoma abjecta",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is the taxon of"
+  ]
+}

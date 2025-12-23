@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "absolute magnitude",
+    "June 11, 1929",
+    "1147 Stavropolis",
+    "Grigory Neujmin",
+    "asteroid",
+    "11.5"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "is",
+      "asteroid"
+    ],
+    [
+      "absolute magnitude",
+      "of",
+      "1147 Stavropolis"
+    ],
+    [
+      "1147 Stavropolis",
+      "has absolute magnitude",
+      "11.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "Grigory Neujmin"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has absolute magnitude",
+    "of",
+    "was discovered on"
+  ]
+}

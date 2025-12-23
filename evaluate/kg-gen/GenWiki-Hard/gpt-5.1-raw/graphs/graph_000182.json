@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "1 September 1985",
+    "actor",
+    "Jon Avila",
+    "Irish",
+    "Filipino - Irish",
+    "former housemate",
+    "model",
+    "Jonathan Mullally",
+    "Filipino"
+  ],
+  "relations": [
+    [
+      "Jon Avila",
+      "birth name",
+      "Jonathan Mullally"
+    ],
+    [
+      "Jon Avila",
+      "born on",
+      "1 September 1985"
+    ],
+    [
+      "Jon Avila",
+      "occupation",
+      "model"
+    ],
+    [
+      "Jon Avila",
+      "is",
+      "Filipino - Irish"
+    ],
+    [
+      "Jon Avila",
+      "occupation",
+      "actor"
+    ],
+    [
+      "Jonathan Mullally",
+      "is birth name of",
+      "Jon Avila"
+    ],
+    [
+      "Jon Avila",
+      "occupation",
+      "former housemate"
+    ]
+  ],
+  "edges": [
+    "is",
+    "born on",
+    "birth name",
+    "occupation",
+    "is birth name of"
+  ]
+}

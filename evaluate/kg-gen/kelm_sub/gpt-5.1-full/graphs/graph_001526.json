@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "California",
+    "Fullerton, California",
+    "Dave Halili",
+    "man of many talents",
+    "American",
+    "painter",
+    "1968",
+    "graphic designer"
+  ],
+  "relations": [
+    [
+      "Dave Halili",
+      "is",
+      "American"
+    ],
+    [
+      "Dave Halili",
+      "is",
+      "man of many talents"
+    ],
+    [
+      "Dave Halili",
+      "is",
+      "graphic designer"
+    ],
+    [
+      "Dave Halili",
+      "is",
+      "painter"
+    ],
+    [
+      "Dave Halili",
+      "was born in",
+      "1968"
+    ],
+    [
+      "Dave Halili",
+      "was born in",
+      "Fullerton, California"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born in"
+  ]
+}

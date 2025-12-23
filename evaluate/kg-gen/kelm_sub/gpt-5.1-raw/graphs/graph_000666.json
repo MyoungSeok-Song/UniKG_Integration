@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Glyphipterix rhinoceropa",
+    "frog",
+    "Glyphiptericidae",
+    "family Glyphiptericidae",
+    "species"
+  ],
+  "relations": [
+    [
+      "Glyphipterix rhinoceropa",
+      "is a",
+      "species"
+    ],
+    [
+      "Glyphiptericidae",
+      "is the family of",
+      "Glyphipterix rhinoceropa"
+    ],
+    [
+      "family Glyphiptericidae",
+      "refers to",
+      "Glyphiptericidae"
+    ],
+    [
+      "Glyphipterix rhinoceropa",
+      "is in family",
+      "Glyphiptericidae"
+    ],
+    [
+      "Glyphipterix rhinoceropa",
+      "is a species of",
+      "frog"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is in family",
+    "is the family of",
+    "is a",
+    "is a species of"
+  ]
+}

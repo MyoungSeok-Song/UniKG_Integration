@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "village",
+    "southern India",
+    "Kaniyambetta",
+    "Pachilakkad",
+    "Kerala state",
+    "Wayanad district",
+    "Kaniambetta office"
+  ],
+  "relations": [
+    [
+      "Kaniyambetta",
+      "is mainly known as",
+      "Kaniambetta office"
+    ],
+    [
+      "Wayanad district",
+      "is in",
+      "Kerala state"
+    ],
+    [
+      "Kaniyambetta",
+      "is",
+      "village"
+    ],
+    [
+      "Kerala state",
+      "is in",
+      "southern India"
+    ],
+    [
+      "Pachilakkad",
+      "is",
+      "village"
+    ],
+    [
+      "village",
+      "is in",
+      "Wayanad district"
+    ],
+    [
+      "Pachilakkad",
+      "is mainly known as",
+      "Kaniambetta office"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is mainly known as"
+  ]
+}

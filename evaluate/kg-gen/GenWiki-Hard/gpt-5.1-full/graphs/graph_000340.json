@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "ICAO: DAUK",
+    "Ouargla Province",
+    "eastern Algeria",
+    "Sidi Mahdi Airport",
+    "IATA: TGR",
+    "Algeria",
+    "Touggourt"
+  ],
+  "relations": [
+    [
+      "Touggourt",
+      "is in",
+      "Ouargla Province"
+    ],
+    [
+      "Sidi Mahdi Airport",
+      "has IATA code",
+      "IATA: TGR"
+    ],
+    [
+      "Sidi Mahdi Airport",
+      "has ICAO code",
+      "ICAO: DAUK"
+    ],
+    [
+      "eastern Algeria",
+      "is part of",
+      "Algeria"
+    ],
+    [
+      "Ouargla Province",
+      "is in",
+      "eastern Algeria"
+    ],
+    [
+      "Sidi Mahdi Airport",
+      "serves",
+      "Touggourt"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "has IATA code",
+    "has ICAO code",
+    "is part of",
+    "is in"
+  ]
+}

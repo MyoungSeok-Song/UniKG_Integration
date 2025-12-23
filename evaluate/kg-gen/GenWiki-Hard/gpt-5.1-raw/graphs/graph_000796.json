@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Douglas Head",
+    "England",
+    "lighthouse",
+    "Douglas Head Lighthouse",
+    "Ireland",
+    "Isle of Man"
+  ],
+  "relations": [
+    [
+      "Isle of Man",
+      "is located between",
+      "England"
+    ],
+    [
+      "Douglas Head Lighthouse",
+      "is at",
+      "Douglas Head"
+    ],
+    [
+      "Douglas Head Lighthouse",
+      "is on",
+      "Isle of Man"
+    ],
+    [
+      "Douglas Head",
+      "is on",
+      "Isle of Man"
+    ],
+    [
+      "Isle of Man",
+      "is located between",
+      "Ireland"
+    ],
+    [
+      "Douglas Head Lighthouse",
+      "is a",
+      "lighthouse"
+    ]
+  ],
+  "edges": [
+    "is at",
+    "is on",
+    "is located between",
+    "is a"
+  ]
+}

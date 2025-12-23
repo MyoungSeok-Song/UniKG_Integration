@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "runway length of 1095",
+    "EGBF",
+    "MotorSport Vision",
+    "runway name 08/26",
+    "elevation of 83.2104 meters above sea level",
+    "Bedford Autodrome"
+  ],
+  "relations": [
+    [
+      "runway name 08/26",
+      "has value",
+      "runway name 08/26"
+    ],
+    [
+      "Bedford Autodrome",
+      "has",
+      "elevation of 83.2104 meters above sea level"
+    ],
+    [
+      "Bedford Autodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "Bedford Autodrome",
+      "is located in",
+      "Bedford Autodrome"
+    ],
+    [
+      "EGBF",
+      "has value",
+      "EGBF"
+    ],
+    [
+      "Bedford Autodrome",
+      "has runway name",
+      "runway name 08/26"
+    ],
+    [
+      "MotorSport Vision",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Autodrome",
+      "has",
+      "runway length of 1095"
+    ],
+    [
+      "MotorSport Vision",
+      "operates",
+      "Bedford Autodrome"
+    ]
+  ],
+  "edges": [
+    "has ICAO location identifier",
+    "operates",
+    "serves",
+    "has",
+    "has value",
+    "is located in",
+    "has runway name"
+  ]
+}

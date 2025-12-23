@@ -1,0 +1,186 @@
+{
+  "entities": [
+    "3--D surface mesh",
+    "reconstruction results",
+    "3--D stereo reconstruction scheme",
+    "object shape",
+    "strong description and modeling properties",
+    "3--D reconstruction",
+    "a priori knowledge",
+    "image information",
+    "a priori geometric constraints",
+    "iterative deformation",
+    "structural constraints",
+    "3--D shape",
+    "non-quadratic approach to regularization",
+    "constraints for 3--D reconstruction",
+    "anisotropic meshing",
+    "triangulations with few vertices",
+    "constrained optimization scheme",
+    "differential features",
+    "numerical constraints",
+    "triangulations",
+    "regularization",
+    "reconstruction process",
+    "a priori knowledge about object shape",
+    "vertices",
+    "objective function"
+  ],
+  "relations": [
+    [
+      "3--D stereo reconstruction scheme",
+      "aims to recover",
+      "3--D shape"
+    ],
+    [
+      "iterative deformation",
+      "is applied to",
+      "3--D surface mesh"
+    ],
+    [
+      "3--D surface mesh",
+      "is deformed by",
+      "iterative deformation"
+    ],
+    [
+      "structural constraints",
+      "enforce consistency with",
+      "a priori knowledge about object shape"
+    ],
+    [
+      "a priori geometric constraints",
+      "are incorporated in",
+      "3--D stereo reconstruction scheme"
+    ],
+    [
+      "structural constraints",
+      "are added through",
+      "constrained optimization scheme"
+    ],
+    [
+      "constraints for 3--D reconstruction",
+      "are used as",
+      "3--D reconstruction"
+    ],
+    [
+      "strong description and modeling properties",
+      "belong to",
+      "differential features"
+    ],
+    [
+      "numerical constraints",
+      "enforce consistency with",
+      "a priori knowledge about object shape"
+    ],
+    [
+      "differential features",
+      "are used as",
+      "constraints for 3--D reconstruction"
+    ],
+    [
+      "numerical constraints",
+      "are added through",
+      "constrained optimization scheme"
+    ],
+    [
+      "non-quadratic approach to regularization",
+      "enables",
+      "reconstruction results"
+    ],
+    [
+      "constrained optimization scheme",
+      "is applied to",
+      "reconstruction process"
+    ],
+    [
+      "image information",
+      "is not sufficient to accurately recover",
+      "3--D shape"
+    ],
+    [
+      "iterative deformation",
+      "minimizes",
+      "objective function"
+    ],
+    [
+      "anisotropic meshing",
+      "enables",
+      "reconstruction results"
+    ],
+    [
+      "structural constraints",
+      "improve",
+      "reconstruction results"
+    ],
+    [
+      "triangulations with few vertices",
+      "have",
+      "vertices"
+    ],
+    [
+      "a priori knowledge about object shape",
+      "are a type of",
+      "a priori knowledge"
+    ],
+    [
+      "a priori knowledge about object shape",
+      "is about",
+      "object shape"
+    ],
+    [
+      "anisotropic meshing",
+      "is combined with",
+      "non-quadratic approach to regularization"
+    ],
+    [
+      "non-quadratic approach to regularization",
+      "are a type of",
+      "regularization"
+    ],
+    [
+      "numerical constraints",
+      "improve",
+      "reconstruction results"
+    ],
+    [
+      "structural constraints",
+      "are added to",
+      "reconstruction process"
+    ],
+    [
+      "triangulations with few vertices",
+      "are a type of",
+      "triangulations"
+    ],
+    [
+      "numerical constraints",
+      "are added to",
+      "reconstruction process"
+    ],
+    [
+      "triangulations with few vertices",
+      "are used to obtain",
+      "reconstruction results"
+    ]
+  ],
+  "edges": [
+    "is applied to",
+    "minimizes",
+    "aims to recover",
+    "are used to obtain",
+    "is not sufficient to accurately recover",
+    "is about",
+    "enforce consistency with",
+    "are incorporated in",
+    "are added through",
+    "are a type of",
+    "enables",
+    "are added to",
+    "belong to",
+    "are used as",
+    "have",
+    "is deformed by",
+    "is combined with",
+    "improve"
+  ]
+}

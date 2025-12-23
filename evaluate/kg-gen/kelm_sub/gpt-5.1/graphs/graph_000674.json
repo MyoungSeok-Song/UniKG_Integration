@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "species",
+    "Lycianthes hypochrysea",
+    "Lycianthes",
+    "flowering plant",
+    "family Lycianthes",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Lycianthes hypochrysea",
+      "is a",
+      "species"
+    ],
+    [
+      "Lycianthes hypochrysea",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "Lycianthes hypochrysea",
+      "is in family",
+      "family Lycianthes"
+    ],
+    [
+      "Lycianthes hypochrysea",
+      "is a taxon of",
+      "Lycianthes"
+    ],
+    [
+      "Lycianthes hypochrysea",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "is a taxon of",
+    "is a"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "surname",
+    "Nigel Paterson",
+    "human being",
+    "musician",
+    "name",
+    "Paterson",
+    "man"
+  ],
+  "relations": [
+    [
+      "surname",
+      "is",
+      "Paterson"
+    ],
+    [
+      "Nigel Paterson",
+      "is",
+      "human being"
+    ],
+    [
+      "surname",
+      "of",
+      "Nigel Paterson"
+    ],
+    [
+      "name",
+      "of",
+      "man"
+    ],
+    [
+      "Nigel Paterson",
+      "is",
+      "man"
+    ],
+    [
+      "Nigel Paterson",
+      "is name of",
+      "man"
+    ],
+    [
+      "name",
+      "is",
+      "Nigel Paterson"
+    ],
+    [
+      "Nigel Paterson",
+      "is",
+      "name"
+    ],
+    [
+      "Nigel Paterson",
+      "is",
+      "musician"
+    ],
+    [
+      "Nigel Paterson",
+      "has surname",
+      "Paterson"
+    ],
+    [
+      "Paterson",
+      "is surname of",
+      "Nigel Paterson"
+    ],
+    [
+      "name",
+      "of",
+      "Nigel Paterson"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of",
+    "is name of",
+    "has surname",
+    "is surname of"
+  ]
+}

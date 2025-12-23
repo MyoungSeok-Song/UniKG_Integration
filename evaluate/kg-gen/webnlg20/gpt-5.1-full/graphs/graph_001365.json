@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "God",
+    "In God We Trust",
+    "United States"
+  ],
+  "relations": [
+    [
+      "United States",
+      "has motto",
+      "In God We Trust"
+    ],
+    [
+      "In God We Trust",
+      "has motto",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "has motto"
+  ]
+}

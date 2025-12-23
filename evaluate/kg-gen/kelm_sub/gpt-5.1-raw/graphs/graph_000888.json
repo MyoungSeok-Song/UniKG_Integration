@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "town",
+    "United Kingdom",
+    "Northumberland",
+    "Bedlington"
+  ],
+  "relations": [
+    [
+      "Northumberland",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Bedlington",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "town",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Bedlington",
+      "is in",
+      "Northumberland"
+    ],
+    [
+      "town",
+      "is in",
+      "Northumberland"
+    ],
+    [
+      "Bedlington",
+      "is a",
+      "town"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

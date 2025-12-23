@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "1957",
+    "M.A.",
+    "NWC",
+    "Alan Shepard",
+    "New Hampshire"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "received degree in year",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "received",
+      "M.A."
+    ],
+    [
+      "M.A.",
+      "received degree in year",
+      "1957"
+    ],
+    [
+      "M.A.",
+      "received degree from",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "received degree from",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "is from",
+      "New Hampshire"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "received degree from",
+    "received degree in year",
+    "received"
+  ]
+}

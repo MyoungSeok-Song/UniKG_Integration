@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Huntingdonshire",
+    "Hamerton",
+    "Cambridgeshire",
+    "historic county",
+    "England",
+    "non-metropolitan district"
+  ],
+  "relations": [
+    [
+      "Huntingdonshire",
+      "is a",
+      "non-metropolitan district"
+    ],
+    [
+      "Huntingdonshire",
+      "is a",
+      "historic county"
+    ],
+    [
+      "Huntingdonshire",
+      "is a historic county of",
+      "England"
+    ],
+    [
+      "Hamerton",
+      "is situated within",
+      "Huntingdonshire"
+    ],
+    [
+      "Huntingdonshire",
+      "is a non-metropolitan district of",
+      "Cambridgeshire"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a non-metropolitan district of",
+    "is a historic county of",
+    "is situated within"
+  ]
+}

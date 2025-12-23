@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "fossils",
+    "geologic formation",
+    "Garden City Formation",
+    "Idaho",
+    "Ordovician period"
+  ],
+  "relations": [
+    [
+      "Garden City Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Ordovician period"
+    ],
+    [
+      "Garden City Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Garden City Formation",
+      "has fossils from",
+      "Ordovician period"
+    ],
+    [
+      "Garden City Formation",
+      "is in",
+      "Idaho"
+    ]
+  ],
+  "edges": [
+    "has fossils from",
+    "is in",
+    "date back to",
+    "is a",
+    "preserves"
+  ]
+}

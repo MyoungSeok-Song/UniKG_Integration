@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "John Lennon’s song Imagine",
+    "Imagine",
+    "Phil Spector",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "John Lennon’s song Imagine",
+      "has title",
+      "Imagine"
+    ],
+    [
+      "John Lennon’s song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Phil Spector",
+      "produced",
+      "John Lennon’s song Imagine"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "has title",
+    "is by"
+  ]
+}

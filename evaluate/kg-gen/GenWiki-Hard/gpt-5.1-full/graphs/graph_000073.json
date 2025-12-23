@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Indian artist",
+    "Mumbai",
+    "India",
+    "Hema Upadhyay",
+    "1972",
+    "December 11, 2015"
+  ],
+  "relations": [
+    [
+      "Hema Upadhyay",
+      "based in",
+      "Mumbai"
+    ],
+    [
+      "Hema Upadhyay",
+      "occupation",
+      "Indian artist"
+    ],
+    [
+      "Hema Upadhyay",
+      "birth name",
+      "Hema Upadhyay"
+    ],
+    [
+      "Hema Upadhyay",
+      "born in year",
+      "1972"
+    ],
+    [
+      "Hema Upadhyay",
+      "died on",
+      "December 11, 2015"
+    ]
+  ],
+  "edges": [
+    "born in year",
+    "birth name",
+    "based in",
+    "died on",
+    "occupation"
+  ]
+}

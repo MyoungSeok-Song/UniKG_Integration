@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "timezone",
+    "San Francisco",
+    "UTC-7"
+  ],
+  "relations": [
+    [
+      "San Francisco",
+      "is in timezone",
+      "UTC-7"
+    ],
+    [
+      "UTC-7",
+      "is in timezone",
+      "San Francisco"
+    ]
+  ],
+  "edges": [
+    "is in timezone"
+  ]
+}

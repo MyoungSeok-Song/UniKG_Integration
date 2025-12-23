@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Mexico",
+    "Pacific Standard Time Zone",
+    "Ciudad Ayala"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Pacific Standard Time Zone"
+    ],
+    [
+      "Pacific Standard Time Zone",
+      "is in",
+      "Pacific Standard Time Zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

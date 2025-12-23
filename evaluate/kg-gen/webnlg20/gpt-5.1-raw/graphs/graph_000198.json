@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "American",
+    "Abraham A. Ribicoff",
+    "United States",
+    "John F. Kennedy presidency",
+    "Ruth Ribicoff",
+    "Democratic Party",
+    "Connecticut",
+    "Democratic Party in the United States",
+    "John F. Kennedy"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "spouse",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "member of",
+      "Democratic Party in the United States"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "nationality",
+      "American"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "place of birth",
+      "Connecticut"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was in office during",
+      "John F. Kennedy presidency"
+    ]
+  ],
+  "edges": [
+    "nationality",
+    "place of birth",
+    "spouse",
+    "was in office during",
+    "member of"
+  ]
+}

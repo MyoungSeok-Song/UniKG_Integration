@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "German Empire",
+    "South German Gulden",
+    "units of currency"
+  ],
+  "relations": [
+    [
+      "German Empire",
+      "used",
+      "South German Gulden"
+    ],
+    [
+      "South German Gulden",
+      "was one of",
+      "units of currency"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "German Empire"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was one of",
+    "used"
+  ]
+}

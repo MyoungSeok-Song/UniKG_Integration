@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Aaron Turner",
+    "1995",
+    "post-metal music",
+    "Lotus Eaters",
+    "singer"
+  ],
+  "relations": [
+    [
+      "Lotus Eaters",
+      "refers to",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "is singer in",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "singer"
+    ],
+    [
+      "Lotus Eaters",
+      "plays",
+      "post-metal music"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "started performing in",
+    "plays",
+    "refers to",
+    "is singer in",
+    "is a"
+  ]
+}

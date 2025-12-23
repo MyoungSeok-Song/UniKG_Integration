@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "the movie",
+    "timeshift services",
+    "HBO East",
+    "Death on a Factory Farm",
+    "HBO",
+    "Jamie Lawrence",
+    "Ashford Town, F.C.",
+    "the channel",
+    "HBO west",
+    "music"
+  ],
+  "relations": [
+    [
+      "HBO East",
+      "is one of",
+      "timeshift services"
+    ],
+    [
+      "HBO west",
+      "is one of",
+      "timeshift services"
+    ],
+    [
+      "music",
+      "was written by",
+      "Jamie Lawrence"
+    ],
+    [
+      "the movie",
+      "was broadcast on",
+      "HBO"
+    ],
+    [
+      "Jamie Lawrence",
+      "played for",
+      "Ashford Town, F.C."
+    ],
+    [
+      "Death on a Factory Farm",
+      "introduces",
+      "music"
+    ],
+    [
+      "the channel",
+      "has",
+      "timeshift services"
+    ]
+  ],
+  "edges": [
+    "is one of",
+    "was written by",
+    "has",
+    "introduces",
+    "played for",
+    "was broadcast on"
+  ]
+}

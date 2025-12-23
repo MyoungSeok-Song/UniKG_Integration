@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Germany",
+    "Frankfurt, Germany",
+    "woman",
+    "18 June 1957",
+    "university teacher",
+    "jurist",
+    "Juliane Kokott",
+    "Frankfurt"
+  ],
+  "relations": [
+    [
+      "Juliane Kokott",
+      "is a",
+      "woman"
+    ],
+    [
+      "Juliane Kokott",
+      "is a",
+      "university teacher"
+    ],
+    [
+      "Juliane Kokott",
+      "was born on",
+      "18 June 1957"
+    ],
+    [
+      "Juliane Kokott",
+      "was born on",
+      "Frankfurt, Germany"
+    ],
+    [
+      "Juliane Kokott",
+      "is a",
+      "jurist"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

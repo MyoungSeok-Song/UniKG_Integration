@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Shenzhou 10",
+    "Shenzhou 6",
+    "Shenzhou 6 mission",
+    "October 13, 1964",
+    "mission Shenzhou 10",
+    "Hubei",
+    "Zaoyang",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Hubei"
+    ],
+    [
+      "Shenzhou 10",
+      "is",
+      "mission Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "mission Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13, 1964"
+    ],
+    [
+      "Shenzhou 6",
+      "is",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is",
+    "was part of",
+    "took part in"
+  ]
+}

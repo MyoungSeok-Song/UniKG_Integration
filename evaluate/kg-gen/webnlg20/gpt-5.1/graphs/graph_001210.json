@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Live at Roadburn 2008",
+    "Nord",
+    "Year of No Light"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "has album",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "has album",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Live at Roadburn 2008",
+      "follows",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "precedes",
+      "Live at Roadburn 2008"
+    ]
+  ],
+  "edges": [
+    "precedes",
+    "follows",
+    "has album"
+  ]
+}

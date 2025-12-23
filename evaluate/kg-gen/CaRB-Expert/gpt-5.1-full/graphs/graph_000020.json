@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "he",
+    "Emma Frost's Academy of Tomorrow",
+    "school",
+    "gifted beings",
+    "Emma Frost"
+  ],
+  "relations": [
+    [
+      "school",
+      "is for",
+      "gifted beings"
+    ],
+    [
+      "he",
+      "has joined",
+      "Emma Frost's Academy of Tomorrow"
+    ],
+    [
+      "Emma Frost's Academy of Tomorrow",
+      "is a",
+      "school"
+    ],
+    [
+      "Emma Frost's Academy of Tomorrow",
+      "also known as",
+      "Emma Frost's Academy of Tomorrow"
+    ],
+    [
+      "Emma Frost",
+      "is associated with",
+      "Emma Frost's Academy of Tomorrow"
+    ]
+  ],
+  "edges": [
+    "has joined",
+    "also known as",
+    "is for",
+    "is a",
+    "is associated with"
+  ]
+}

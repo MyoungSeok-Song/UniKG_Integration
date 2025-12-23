@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "Johan Cruyff Institute",
+    "2003",
+    "Stockholm",
+    "Barcelona",
+    "2013",
+    "Johan Cruyff Institute Barcelona",
+    "2011",
+    "Peru",
+    "Mexico",
+    "2006",
+    "2002",
+    "international headquarters",
+    "Amsterdam"
+  ],
+  "relations": [
+    [
+      "Johan Cruyff Institute",
+      "expanded to",
+      "Stockholm"
+    ],
+    [
+      "Johan Cruyff Institute Barcelona",
+      "is international headquarters of",
+      "Johan Cruyff Institute"
+    ],
+    [
+      "Johan Cruyff Institute",
+      "expanded to",
+      "Peru"
+    ],
+    [
+      "Amsterdam",
+      "expansion year",
+      "2006"
+    ],
+    [
+      "Mexico",
+      "expansion year",
+      "2003"
+    ],
+    [
+      "Stockholm",
+      "expansion year",
+      "2011"
+    ],
+    [
+      "Johan Cruyff Institute",
+      "expanded to",
+      "Mexico"
+    ],
+    [
+      "Peru",
+      "expansion year",
+      "2013"
+    ],
+    [
+      "Johan Cruyff Institute",
+      "expanded to",
+      "Amsterdam"
+    ],
+    [
+      "Johan Cruyff Institute Barcelona",
+      "was established as",
+      "international headquarters"
+    ],
+    [
+      "Johan Cruyff Institute Barcelona",
+      "was opened in",
+      "2002"
+    ]
+  ],
+  "edges": [
+    "is international headquarters of",
+    "expansion year",
+    "was established as",
+    "expanded to",
+    "was opened in"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "movie",
+    "Cyril Frankel",
+    "94 minutes",
+    "It's Great to Be Young",
+    "1956",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "has length",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "was composed by",
+      "Louis Levy"
+    ],
+    [
+      "It's Great to Be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "has length",
+    "was directed by",
+    "was composed by"
+  ]
+}

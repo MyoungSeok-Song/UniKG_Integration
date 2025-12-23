@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Indiana Association of Spiritualists",
+    "Chesterfield",
+    "Camp Chesterfield",
+    "Indiana"
+  ],
+  "relations": [
+    [
+      "Chesterfield",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Camp Chesterfield",
+      "is home of",
+      "Indiana Association of Spiritualists"
+    ],
+    [
+      "Camp Chesterfield",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Camp Chesterfield",
+      "is located in",
+      "Chesterfield"
+    ]
+  ],
+  "edges": [
+    "is home of",
+    "is located in"
+  ]
+}

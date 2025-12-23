@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "antiquarian seller",
+    "U.K.",
+    "1901",
+    "St. Edmund's School Canterbury",
+    "Jon Baddeley",
+    "television presenter",
+    "man of many talents"
+  ],
+  "relations": [
+    [
+      "Jon Baddeley",
+      "was",
+      "man of many talents"
+    ],
+    [
+      "Jon Baddeley",
+      "was educated at",
+      "St. Edmund's School Canterbury"
+    ],
+    [
+      "Jon Baddeley",
+      "was born in",
+      "1901"
+    ],
+    [
+      "Jon Baddeley",
+      "was born in",
+      "U.K."
+    ],
+    [
+      "Jon Baddeley",
+      "worked as",
+      "antiquarian seller"
+    ],
+    [
+      "Jon Baddeley",
+      "became",
+      "television presenter"
+    ]
+  ],
+  "edges": [
+    "became",
+    "was born in",
+    "was",
+    "worked as",
+    "was educated at"
+  ]
+}

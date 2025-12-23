@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "traditional order of succession",
+    "26th Emperor of Japan",
+    "Japan",
+    "Emperor Keitai"
+  ],
+  "relations": [
+    [
+      "26th Emperor of Japan",
+      "of",
+      "Japan"
+    ],
+    [
+      "26th Emperor of Japan",
+      "according to",
+      "traditional order of succession"
+    ],
+    [
+      "Emperor Keitai",
+      "was",
+      "26th Emperor of Japan"
+    ]
+  ],
+  "edges": [
+    "was",
+    "according to",
+    "of"
+  ]
+}

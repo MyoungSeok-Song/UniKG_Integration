@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "English Without Tears",
+    "Harold French",
+    "film"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "film",
+      "directed by",
+      "Harold French"
+    ],
+    [
+      "English Without Tears",
+      "directed by",
+      "Harold French"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "directed by"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "commune",
+    "France",
+    "Antully",
+    "Saône-et-Loire department",
+    "Bourgogne-Franche-Comté region",
+    "eastern France"
+  ],
+  "relations": [
+    [
+      "Antully",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Saône-et-Loire department",
+      "is in",
+      "Bourgogne-Franche-Comté region"
+    ],
+    [
+      "Bourgogne-Franche-Comté region",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Antully",
+      "is in",
+      "France"
+    ],
+    [
+      "Antully",
+      "is in",
+      "Saône-et-Loire department"
+    ],
+    [
+      "Antully",
+      "is a",
+      "commune"
+    ],
+    [
+      "eastern France",
+      "is in",
+      "France"
+    ],
+    [
+      "Antully",
+      "is in",
+      "Bourgogne-Franche-Comté region"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

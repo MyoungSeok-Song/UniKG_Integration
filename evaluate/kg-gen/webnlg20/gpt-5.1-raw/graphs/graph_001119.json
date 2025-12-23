@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Kingdom of England",
+    "Lady Anne Monson",
+    "nationality"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "has",
+      "nationality"
+    ],
+    [
+      "nationality",
+      "is with",
+      "Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality with",
+      "Kingdom of England"
+    ]
+  ],
+  "edges": [
+    "is with",
+    "has nationality with",
+    "has"
+  ]
+}

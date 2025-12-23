@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Alison Butler",
+    "researcher",
+    "2000",
+    "chemist",
+    "University of California, Santa Barbara",
+    "position",
+    "University of California, San Diego",
+    "first woman"
+  ],
+  "relations": [
+    [
+      "Alison Butler",
+      "is the",
+      "researcher"
+    ],
+    [
+      "Alison Butler",
+      "is the",
+      "first woman"
+    ],
+    [
+      "Alison Butler",
+      "was appointed to",
+      "position"
+    ],
+    [
+      "first woman",
+      "to be appointed to",
+      "position"
+    ],
+    [
+      "Alison Butler",
+      "is the",
+      "chemist"
+    ],
+    [
+      "Alison Butler",
+      "is chemist at",
+      "University of California, Santa Barbara"
+    ],
+    [
+      "Alison Butler",
+      "was born in",
+      "2000"
+    ],
+    [
+      "Alison Butler",
+      "graduated from",
+      "University of California, San Diego"
+    ]
+  ],
+  "edges": [
+    "was appointed to",
+    "to be appointed to",
+    "is chemist at",
+    "was born in",
+    "is the",
+    "graduated from"
+  ]
+}

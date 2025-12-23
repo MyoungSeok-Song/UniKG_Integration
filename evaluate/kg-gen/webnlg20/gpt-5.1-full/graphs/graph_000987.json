@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "city",
+    "Petah Tikva",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "Petah Tikva",
+      "is a",
+      "city"
+    ],
+    [
+      "Petah Tikva",
+      "is in",
+      "Israel"
+    ],
+    [
+      "city",
+      "is in",
+      "Israel"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

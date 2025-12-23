@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Train",
+    "Sony Music Entertainment",
+    "Mermaid",
+    "Espen Lind"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is titled",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was put out by",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Mermaid",
+      "is a hit by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is titled",
+    "was put out by",
+    "was written by",
+    "is a hit by"
+  ]
+}

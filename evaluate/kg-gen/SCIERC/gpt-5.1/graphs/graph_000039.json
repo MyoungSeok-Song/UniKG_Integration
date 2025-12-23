@@ -1,0 +1,110 @@
+{
+  "entities": [
+    "addressee identification",
+    "classifiers",
+    "Naive Bayes classifiers",
+    "results",
+    "meeting context",
+    "classifiers' performances",
+    "gaze",
+    "Bayesian Network classifiers",
+    "speaker's gaze information",
+    "utterance",
+    "conversational context features",
+    "dialogue act",
+    "four-participants face-to-face meetings",
+    "utterance features",
+    "conversational context",
+    "addressee",
+    "information about meeting context"
+  ],
+  "relations": [
+    [
+      "addressee",
+      "is predicted based on",
+      "gaze"
+    ],
+    [
+      "Naive Bayes classifiers",
+      "are used for",
+      "addressee identification"
+    ],
+    [
+      "classifiers",
+      "perform best with",
+      "utterance features"
+    ],
+    [
+      "addressee",
+      "is predicted based on",
+      "conversational context features"
+    ],
+    [
+      "information about meeting context",
+      "can aid",
+      "classifiers' performances"
+    ],
+    [
+      "classifiers",
+      "show little gain from",
+      "information about meeting context"
+    ],
+    [
+      "addressee",
+      "is of",
+      "dialogue act"
+    ],
+    [
+      "classifiers' performances",
+      "are of",
+      "classifiers"
+    ],
+    [
+      "information about meeting context",
+      "is about",
+      "meeting context"
+    ],
+    [
+      "results",
+      "are on",
+      "addressee identification"
+    ],
+    [
+      "addressee identification",
+      "occurs in",
+      "four-participants face-to-face meetings"
+    ],
+    [
+      "addressee",
+      "is predicted based on",
+      "utterance"
+    ],
+    [
+      "classifiers",
+      "perform best with",
+      "speaker's gaze information"
+    ],
+    [
+      "classifiers",
+      "perform best with",
+      "conversational context"
+    ],
+    [
+      "Bayesian Network classifiers",
+      "are used for",
+      "addressee identification"
+    ]
+  ],
+  "edges": [
+    "is predicted based on",
+    "perform best with",
+    "is of",
+    "are of",
+    "is about",
+    "can aid",
+    "occurs in",
+    "are used for",
+    "show little gain from",
+    "are on"
+  ]
+}

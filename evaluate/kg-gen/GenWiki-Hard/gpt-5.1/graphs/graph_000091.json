@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Norway",
+    "southern Norway",
+    "Oppland",
+    "Øyre",
+    "Ørnenosi",
+    "mountain"
+  ],
+  "relations": [
+    [
+      "Oppland",
+      "is in",
+      "southern Norway"
+    ],
+    [
+      "Øyre",
+      "is close to",
+      "Ørnenosi"
+    ],
+    [
+      "Øyre",
+      "is in",
+      "Oppland"
+    ],
+    [
+      "Øyre",
+      "is a",
+      "mountain"
+    ],
+    [
+      "southern Norway",
+      "is part of",
+      "Norway"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is close to",
+    "is in"
+  ]
+}

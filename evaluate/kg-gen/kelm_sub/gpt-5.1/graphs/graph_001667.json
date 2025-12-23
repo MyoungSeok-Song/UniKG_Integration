@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "men's tournament",
+    "Casey Borer",
+    "US",
+    "Minneapolis",
+    "ice hockey player",
+    "July 28, 1985"
+  ],
+  "relations": [
+    [
+      "Casey Borer",
+      "was born on",
+      "July 28, 1985"
+    ],
+    [
+      "Casey Borer",
+      "was born on",
+      "US"
+    ],
+    [
+      "Casey Borer",
+      "is",
+      "ice hockey player"
+    ],
+    [
+      "Casey Borer",
+      "was born on",
+      "Minneapolis"
+    ],
+    [
+      "Casey Borer",
+      "competed in",
+      "men's tournament"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is",
+    "competed in"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "John F. Kennedy",
+    "American",
+    "office",
+    "president",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "nationality",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "office"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was in office while",
+      "John F. Kennedy"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "is married to",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "died in",
+      "United States"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "has nationality",
+      "American"
+    ],
+    [
+      "nationality",
+      "of",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "John F. Kennedy",
+      "was",
+      "president"
+    ]
+  ],
+  "edges": [
+    "of",
+    "has nationality",
+    "was",
+    "died in",
+    "was born in",
+    "is married to",
+    "was in office while"
+  ]
+}

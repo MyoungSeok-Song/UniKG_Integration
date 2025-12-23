@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Chinabank's founding place",
+    "Chinabank",
+    "City Council",
+    "Manila"
+  ],
+  "relations": [
+    [
+      "Manila",
+      "is",
+      "Chinabank's founding place"
+    ],
+    [
+      "Chinabank's founding place",
+      "is",
+      "Manila"
+    ],
+    [
+      "Manila",
+      "is founding place of",
+      "Chinabank"
+    ],
+    [
+      "Manila",
+      "is led by",
+      "City Council"
+    ],
+    [
+      "City Council",
+      "leads",
+      "Manila"
+    ],
+    [
+      "Chinabank",
+      "has founding place",
+      "Manila"
+    ]
+  ],
+  "edges": [
+    "is",
+    "leads",
+    "is founding place of",
+    "is led by",
+    "has founding place"
+  ]
+}

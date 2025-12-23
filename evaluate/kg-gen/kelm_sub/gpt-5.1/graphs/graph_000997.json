@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Bravo",
+    "United Kingdom",
+    "British TV series",
+    "IMG",
+    "Playr"
+  ],
+  "relations": [
+    [
+      "Playr",
+      "was first broadcast on",
+      "Bravo"
+    ],
+    [
+      "Playr",
+      "is a",
+      "British TV series"
+    ],
+    [
+      "British TV series",
+      "originates from",
+      "United Kingdom"
+    ],
+    [
+      "Playr",
+      "is distributed by",
+      "IMG"
+    ],
+    [
+      "Playr",
+      "originates from",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "was first broadcast on",
+    "originates from",
+    "is a",
+    "is distributed by"
+  ]
+}

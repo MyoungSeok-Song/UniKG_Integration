@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "professional ice hockey goaltender",
+    "Ässät",
+    "Sami Aittokallio",
+    "6 August 1992",
+    "Liiga",
+    "Finnish"
+  ],
+  "relations": [
+    [
+      "Ässät",
+      "plays in",
+      "Liiga"
+    ],
+    [
+      "Sami Aittokallio",
+      "plays in",
+      "Ässät"
+    ],
+    [
+      "Sami Aittokallio",
+      "is a",
+      "professional ice hockey goaltender"
+    ],
+    [
+      "Sami Aittokallio",
+      "was born on",
+      "6 August 1992"
+    ],
+    [
+      "Sami Aittokallio",
+      "has nationality",
+      "Finnish"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "was born on",
+    "is a",
+    "plays in"
+  ]
+}

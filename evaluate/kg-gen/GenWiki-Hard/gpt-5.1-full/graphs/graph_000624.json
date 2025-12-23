@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "head coach",
+    "Wally Corse",
+    "Edmonton",
+    "Capital Junior Hockey League",
+    "the Derry",
+    "North Edmonton Red Wings",
+    "Alberta",
+    "Canadian Junior B ice hockey team"
+  ],
+  "relations": [
+    [
+      "Wally Corse",
+      "is",
+      "head coach"
+    ],
+    [
+      "North Edmonton Red Wings",
+      "located in",
+      "Edmonton"
+    ],
+    [
+      "North Edmonton Red Wings",
+      "plays in",
+      "Capital Junior Hockey League"
+    ],
+    [
+      "North Edmonton Red Wings",
+      "is",
+      "Canadian Junior B ice hockey team"
+    ],
+    [
+      "North Edmonton Red Wings",
+      "has head coach",
+      "Wally Corse"
+    ],
+    [
+      "head coach",
+      "is",
+      "Wally Corse"
+    ],
+    [
+      "Edmonton",
+      "located in",
+      "Alberta"
+    ],
+    [
+      "North Edmonton Red Wings",
+      "located in",
+      "Alberta"
+    ],
+    [
+      "North Edmonton Red Wings",
+      "plays in",
+      "the Derry"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has head coach",
+    "plays in",
+    "located in"
+  ]
+}

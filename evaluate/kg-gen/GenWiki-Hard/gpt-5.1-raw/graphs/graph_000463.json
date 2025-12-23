@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "public use airport",
+    "lakeside village",
+    "ICAO",
+    "Tolhuin",
+    "Argentina",
+    "SAWL",
+    "Spanish",
+    "2 kilometres (1 mi) northeast",
+    "Tierra del Fuego Province",
+    "Tolhuin Lago Fagnano Airport"
+  ],
+  "relations": [
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "has ICAO code",
+      "SAWL"
+    ],
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "is located in",
+      "Argentina"
+    ],
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "is located in",
+      "Tierra del Fuego Province"
+    ],
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "is a",
+      "public use airport"
+    ],
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "is located",
+      "2 kilometres (1 mi) northeast"
+    ],
+    [
+      "Tolhuin",
+      "is a",
+      "lakeside village"
+    ],
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "is northeast of",
+      "Tolhuin"
+    ],
+    [
+      "SAWL",
+      "is an",
+      "ICAO"
+    ],
+    [
+      "Tolhuin",
+      "is located in",
+      "Tierra del Fuego Province"
+    ],
+    [
+      "Tolhuin Lago Fagnano Airport",
+      "has language name in",
+      "Spanish"
+    ],
+    [
+      "Tierra del Fuego Province",
+      "is located in",
+      "Argentina"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is located",
+    "has language name in",
+    "is an",
+    "is a",
+    "is northeast of",
+    "is located in"
+  ]
+}

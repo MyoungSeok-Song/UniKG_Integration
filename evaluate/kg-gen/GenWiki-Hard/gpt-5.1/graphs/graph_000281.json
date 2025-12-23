@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Ansongo Airport",
+    "Mali",
+    "airport",
+    "ICAO",
+    "GAAO",
+    "Ansongo"
+  ],
+  "relations": [
+    [
+      "Ansongo Airport",
+      "is in",
+      "Mali"
+    ],
+    [
+      "Ansongo Airport",
+      "serves",
+      "Ansongo"
+    ],
+    [
+      "GAAO",
+      "is ICAO code of",
+      "Ansongo Airport"
+    ],
+    [
+      "Ansongo Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Ansongo Airport",
+      "has ICAO code",
+      "GAAO"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is ICAO code of",
+    "serves",
+    "is a",
+    "is in"
+  ]
+}

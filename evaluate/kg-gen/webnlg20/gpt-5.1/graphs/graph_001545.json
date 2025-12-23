@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "New Jersey",
+    "Joe Biden",
+    "Darinka Dentcheva",
+    "leader",
+    "John Roberts",
+    "United States"
+  ],
+  "relations": [
+    [
+      "John Roberts",
+      "is a",
+      "leader"
+    ],
+    [
+      "Joe Biden",
+      "is one of the",
+      "leader"
+    ],
+    [
+      "Darinka Dentcheva",
+      "resides in",
+      "New Jersey"
+    ],
+    [
+      "leader",
+      "in",
+      "United States"
+    ],
+    [
+      "John Roberts",
+      "is a leader in",
+      "United States"
+    ],
+    [
+      "Darinka Dentcheva",
+      "resides in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a leader in",
+    "in",
+    "is one of the",
+    "resides in"
+  ]
+}

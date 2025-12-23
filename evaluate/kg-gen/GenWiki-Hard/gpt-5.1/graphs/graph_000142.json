@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Pakistan",
+    "Union Council",
+    "Punjab province",
+    "Punjab",
+    "Chathian Wala",
+    "Kasur District",
+    "town"
+  ],
+  "relations": [
+    [
+      "Chathian Wala",
+      "is in",
+      "Kasur District"
+    ],
+    [
+      "Punjab province",
+      "is in",
+      "Pakistan"
+    ],
+    [
+      "Chathian Wala",
+      "is a",
+      "Union Council"
+    ],
+    [
+      "Chathian Wala",
+      "is a",
+      "town"
+    ],
+    [
+      "Kasur District",
+      "is in",
+      "Punjab province"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

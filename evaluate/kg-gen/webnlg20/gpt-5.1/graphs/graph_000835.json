@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "1,777,539",
+    "Ciudad Ayala",
+    "City Manager",
+    "1604.0",
+    "population",
+    "population density",
+    "Morelos",
+    "Morelos metropolitan city",
+    "council-manager government"
+  ],
+  "relations": [
+    [
+      "Morelos metropolitan city",
+      "is in",
+      "Morelos"
+    ],
+    [
+      "population",
+      "of",
+      "Morelos metropolitan city"
+    ],
+    [
+      "Morelos metropolitan city",
+      "is metropolitan city of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Morelos metropolitan city",
+      "has government type",
+      "council-manager government"
+    ],
+    [
+      "population",
+      "value",
+      "1,777,539"
+    ],
+    [
+      "Morelos metropolitan city",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "population density",
+      "value",
+      "1604.0"
+    ],
+    [
+      "Morelos metropolitan city",
+      "has population",
+      "1,777,539"
+    ],
+    [
+      "population density",
+      "of",
+      "Morelos metropolitan city"
+    ],
+    [
+      "Morelos metropolitan city",
+      "has leader",
+      "City Manager"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "of",
+    "value",
+    "has population density",
+    "has government type",
+    "is metropolitan city of",
+    "has leader",
+    "is in"
+  ]
+}

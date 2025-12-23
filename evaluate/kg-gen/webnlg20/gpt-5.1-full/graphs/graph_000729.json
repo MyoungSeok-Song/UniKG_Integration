@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "water",
+    "Turkey",
+    "1.3 percent",
+    "percentage",
+    "Turkey's area"
+  ],
+  "relations": [
+    [
+      "Turkey's area",
+      "has water percentage of",
+      "1.3 percent"
+    ],
+    [
+      "Turkey's area",
+      "is the area of",
+      "Turkey"
+    ],
+    [
+      "percentage",
+      "has water percentage of",
+      "1.3 percent"
+    ]
+  ],
+  "edges": [
+    "has water percentage of",
+    "is the area of"
+  ]
+}

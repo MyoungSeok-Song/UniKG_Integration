@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "northern France",
+    "commune",
+    "France",
+    "Hauts-de-France",
+    "Somme department",
+    "Cardonnette"
+  ],
+  "relations": [
+    [
+      "northern France",
+      "is in",
+      "France"
+    ],
+    [
+      "Cardonnette",
+      "is in",
+      "Hauts-de-France"
+    ],
+    [
+      "Cardonnette",
+      "is in",
+      "France"
+    ],
+    [
+      "Cardonnette",
+      "is in",
+      "northern France"
+    ],
+    [
+      "Somme department",
+      "is in",
+      "Hauts-de-France"
+    ],
+    [
+      "Cardonnette",
+      "is in",
+      "Somme department"
+    ],
+    [
+      "Somme department",
+      "is in",
+      "northern France"
+    ],
+    [
+      "Hauts-de-France",
+      "is in",
+      "northern France"
+    ],
+    [
+      "Cardonnette",
+      "is a",
+      "commune"
+    ],
+    [
+      "Somme department",
+      "is in",
+      "France"
+    ],
+    [
+      "Hauts-de-France",
+      "is in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

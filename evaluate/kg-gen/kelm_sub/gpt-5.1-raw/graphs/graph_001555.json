@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "film",
+    "Snowy Baker",
+    "The Man from Kangaroo",
+    "Wilfred Lucas",
+    "silent film",
+    "1920",
+    "E. J. Carroll"
+  ],
+  "relations": [
+    [
+      "The Man from Kangaroo",
+      "produced by",
+      "E. J. Carroll"
+    ],
+    [
+      "The Man from Kangaroo",
+      "is a",
+      "film"
+    ],
+    [
+      "silent film",
+      "is a type of",
+      "film"
+    ],
+    [
+      "film",
+      "produced by",
+      "E. J. Carroll"
+    ],
+    [
+      "The Man from Kangaroo",
+      "is a",
+      "silent film"
+    ],
+    [
+      "The Man from Kangaroo",
+      "has release year",
+      "1920"
+    ],
+    [
+      "The Man from Kangaroo",
+      "stars",
+      "Snowy Baker"
+    ],
+    [
+      "The Man from Kangaroo",
+      "directed by",
+      "Wilfred Lucas"
+    ]
+  ],
+  "edges": [
+    "directed by",
+    "produced by",
+    "is a",
+    "stars",
+    "has release year",
+    "is a type of"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "March 4, 1944",
+    "Greg Weld",
+    "August 4, 2008",
+    "American",
+    "racecar driver"
+  ],
+  "relations": [
+    [
+      "Greg Weld",
+      "date of birth",
+      "March 4, 1944"
+    ],
+    [
+      "American",
+      "modifies",
+      "racecar driver"
+    ],
+    [
+      "Greg Weld",
+      "was an",
+      "racecar driver"
+    ],
+    [
+      "Greg Weld",
+      "was an",
+      "American"
+    ],
+    [
+      "Greg Weld",
+      "date of death",
+      "August 4, 2008"
+    ]
+  ],
+  "edges": [
+    "modifies",
+    "date of birth",
+    "was an",
+    "date of death"
+  ]
+}

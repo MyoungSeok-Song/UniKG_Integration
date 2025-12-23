@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "female skier",
+    "Regina Sackl",
+    "alpine skier",
+    "Hartberg",
+    "Austria",
+    "1976 Winter Olympics",
+    "August 22, 1959"
+  ],
+  "relations": [
+    [
+      "Regina Sackl",
+      "is a",
+      "female skier"
+    ],
+    [
+      "Regina Sackl",
+      "was born on",
+      "Austria"
+    ],
+    [
+      "Regina Sackl",
+      "is a",
+      "alpine skier"
+    ],
+    [
+      "Regina Sackl",
+      "competed in",
+      "1976 Winter Olympics"
+    ],
+    [
+      "Regina Sackl",
+      "was born on",
+      "August 22, 1959"
+    ],
+    [
+      "Regina Sackl",
+      "was born on",
+      "Hartberg"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "competed in",
+    "is a"
+  ]
+}

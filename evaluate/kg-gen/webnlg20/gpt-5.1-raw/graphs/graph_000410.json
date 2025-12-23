@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "The Two Towers",
+    "George Allen & Unwin",
+    "The Hobbit",
+    "The Fellowship of the Ring",
+    "fantasy genre"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "belongs to",
+      "fantasy genre"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released after",
+      "The Hobbit"
+    ],
+    [
+      "George Allen & Unwin",
+      "published",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released before",
+      "The Two Towers"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "was released after",
+    "published",
+    "was released before"
+  ]
+}

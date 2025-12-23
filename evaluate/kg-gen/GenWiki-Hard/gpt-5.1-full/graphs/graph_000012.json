@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "10 July 1945",
+    "politician",
+    "Gabonese",
+    "Daniel Ona Ondo",
+    "Prime Minister of Gabon",
+    "September 2016",
+    "Gabon",
+    "January 2014"
+  ],
+  "relations": [
+    [
+      "Daniel Ona Ondo",
+      "occupation",
+      "politician"
+    ],
+    [
+      "Daniel Ona Ondo",
+      "position held",
+      "Prime Minister of Gabon"
+    ],
+    [
+      "Prime Minister of Gabon",
+      "country",
+      "Gabon"
+    ],
+    [
+      "Daniel Ona Ondo",
+      "term start",
+      "January 2014"
+    ],
+    [
+      "Daniel Ona Ondo",
+      "nationality",
+      "Gabonese"
+    ],
+    [
+      "Daniel Ona Ondo",
+      "date of birth",
+      "10 July 1945"
+    ],
+    [
+      "Daniel Ona Ondo",
+      "term end",
+      "September 2016"
+    ]
+  ],
+  "edges": [
+    "term start",
+    "country",
+    "nationality",
+    "position held",
+    "term end",
+    "occupation",
+    "date of birth"
+  ]
+}

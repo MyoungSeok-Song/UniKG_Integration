@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Devon",
+    "Grimspound",
+    "Dartmoor",
+    "England",
+    "late Bronze Age settlement"
+  ],
+  "relations": [
+    [
+      "Grimspound",
+      "is in",
+      "Devon"
+    ],
+    [
+      "Grimspound",
+      "is a",
+      "late Bronze Age settlement"
+    ],
+    [
+      "Dartmoor",
+      "is in",
+      "Devon"
+    ],
+    [
+      "Grimspound",
+      "is situated on",
+      "Dartmoor"
+    ],
+    [
+      "Grimspound",
+      "is in",
+      "England"
+    ],
+    [
+      "Devon",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is situated on",
+    "is a"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "producer",
+    "Wharton Tiers",
+    "Take it Off"
+  ],
+  "relations": [
+    [
+      "Wharton Tiers",
+      "is producer of",
+      "Take it Off"
+    ],
+    [
+      "Wharton Tiers",
+      "is",
+      "producer"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is producer of"
+  ]
+}

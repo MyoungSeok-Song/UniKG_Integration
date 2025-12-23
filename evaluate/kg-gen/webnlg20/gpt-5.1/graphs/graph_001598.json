@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "successor",
+    "Pontiac",
+    "Buick"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "was manufactured by",
+      "Pontiac"
+    ],
+    [
+      "Pontiac",
+      "is successor of",
+      "Buick"
+    ]
+  ],
+  "edges": [
+    "is successor of",
+    "was manufactured by"
+  ]
+}

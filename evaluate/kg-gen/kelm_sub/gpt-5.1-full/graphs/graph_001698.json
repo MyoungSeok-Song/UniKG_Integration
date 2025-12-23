@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "journalist",
+    "Dan Haifley",
+    "columnist",
+    "2000",
+    "United States",
+    "man"
+  ],
+  "relations": [
+    [
+      "Dan Haifley",
+      "is a",
+      "man"
+    ],
+    [
+      "Dan Haifley",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Dan Haifley",
+      "is a",
+      "journalist"
+    ],
+    [
+      "Dan Haifley",
+      "was born in",
+      "2000"
+    ],
+    [
+      "Dan Haifley",
+      "is a",
+      "columnist"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in"
+  ]
+}

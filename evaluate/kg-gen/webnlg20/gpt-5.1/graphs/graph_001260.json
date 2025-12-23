@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "S.A. corporation",
+    "Brazil",
+    "pharmaceutical drugs",
+    "Hypermarcas",
+    "CEO"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "produces",
+      "pharmaceutical drugs"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "S.A. corporation"
+    ],
+    [
+      "Hypermarcas",
+      "is headed by",
+      "CEO"
+    ]
+  ],
+  "edges": [
+    "produces",
+    "is located in",
+    "is a",
+    "is headed by"
+  ]
+}

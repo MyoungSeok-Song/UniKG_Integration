@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "radio station",
+    "KNCK AM",
+    "The station",
+    "Barbara M. White",
+    "Kansas",
+    "1954",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Kansas",
+      "is located in",
+      "United States"
+    ],
+    [
+      "KNCK AM",
+      "was established in",
+      "1954"
+    ],
+    [
+      "KNCK AM",
+      "is a",
+      "radio station"
+    ],
+    [
+      "The station",
+      "is owned by",
+      "Barbara M. White"
+    ],
+    [
+      "KNCK AM",
+      "is located in",
+      "Kansas"
+    ],
+    [
+      "The station",
+      "refers to",
+      "KNCK AM"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is owned by",
+    "refers to",
+    "is a",
+    "was established in"
+  ]
+}

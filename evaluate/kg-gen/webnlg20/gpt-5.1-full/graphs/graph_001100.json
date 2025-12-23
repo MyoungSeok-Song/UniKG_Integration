@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "Mexicans",
+    "dessert",
+    "Silvano Aureoles Conejo",
+    "raisins",
+    "dishes",
+    "Bionico",
+    "currency",
+    "Mexico",
+    "country",
+    "Guadalajara region",
+    "Mexican peso"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Mexicans",
+      "is from",
+      "Mexico"
+    ],
+    [
+      "dishes",
+      "contains",
+      "Bionico"
+    ],
+    [
+      "Mexico",
+      "is from",
+      "Guadalajara region"
+    ],
+    [
+      "Mexico",
+      "is a",
+      "country"
+    ],
+    [
+      "Mexican peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "Mexican peso",
+      "is used to buy",
+      "dishes"
+    ],
+    [
+      "Guadalajara region",
+      "is led by",
+      "Silvano Aureoles Conejo"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "raisins"
+    ]
+  ],
+  "edges": [
+    "is used to buy",
+    "is from",
+    "contains",
+    "is led by",
+    "is found in",
+    "is a"
+  ]
+}

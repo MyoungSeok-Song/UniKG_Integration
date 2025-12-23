@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Lionsgate",
+    "Super Capers",
+    "98-minute",
+    "English-language",
+    "Stacy Katzman",
+    "Roadside Attractions",
+    "movie"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "has language",
+      "English-language"
+    ],
+    [
+      "Stacy Katzman",
+      "edited",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has duration",
+      "98-minute"
+    ],
+    [
+      "Lionsgate",
+      "wrote",
+      "Super Capers"
+    ],
+    [
+      "Roadside Attractions",
+      "wrote",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "has language",
+    "has duration",
+    "edited",
+    "is a"
+  ]
+}

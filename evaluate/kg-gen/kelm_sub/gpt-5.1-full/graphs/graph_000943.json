@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Durham",
+    "Maine",
+    "Androscoggin County",
+    "town",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Durham",
+      "is in",
+      "Androscoggin County"
+    ],
+    [
+      "Durham",
+      "is a",
+      "town"
+    ],
+    [
+      "Durham",
+      "is in",
+      "United States"
+    ],
+    [
+      "Androscoggin County",
+      "is in",
+      "Maine"
+    ],
+    [
+      "Maine",
+      "is in",
+      "United States"
+    ],
+    [
+      "Durham",
+      "is in",
+      "Maine"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

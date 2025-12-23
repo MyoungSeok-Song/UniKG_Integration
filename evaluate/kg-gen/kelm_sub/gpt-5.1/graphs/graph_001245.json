@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "passenger train",
+    "1969",
+    "train",
+    "1947",
+    "The Silver Comet",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The Silver Comet",
+      "ran in",
+      "United States"
+    ],
+    [
+      "The Silver Comet",
+      "ran between start year",
+      "1947"
+    ],
+    [
+      "The Silver Comet",
+      "was a",
+      "train"
+    ],
+    [
+      "The Silver Comet",
+      "was a",
+      "passenger train"
+    ],
+    [
+      "The Silver Comet",
+      "ran between end year",
+      "1969"
+    ]
+  ],
+  "edges": [
+    "ran between start year",
+    "ran between end year",
+    "ran in",
+    "was a"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "entities": [
+    "EGBF",
+    "ICAO identifier",
+    "Bedford Aerodrome",
+    "MotorSport Vision",
+    "sea level",
+    "runway",
+    "83.2104 above sea level",
+    "concrete",
+    "08/26",
+    "operating organisation",
+    "International Civil Aviation Organization",
+    "runway surface"
+  ],
+  "relations": [
+    [
+      "MotorSport Vision",
+      "is",
+      "operating organisation"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has",
+      "runway"
+    ],
+    [
+      "ICAO identifier",
+      "is",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has",
+      "runway surface"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organisation for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "83.2104 above sea level",
+      "is above",
+      "sea level"
+    ],
+    [
+      "runway surface",
+      "is made out of",
+      "concrete"
+    ],
+    [
+      "runway",
+      "is called",
+      "08/26"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has",
+      "ICAO identifier"
+    ],
+    [
+      "ICAO identifier",
+      "is defined by",
+      "International Civil Aviation Organization"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway called",
+      "08/26"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2104 above sea level"
+    ]
+  ],
+  "edges": [
+    "is operating organisation for",
+    "is defined by",
+    "has runway called",
+    "is",
+    "has",
+    "has elevation",
+    "is called",
+    "is made out of",
+    "is above"
+  ]
+}

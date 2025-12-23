@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "UTC01:00 time zone",
+    "Ordona",
+    "time zone",
+    "UTC01:00"
+  ],
+  "relations": [
+    [
+      "Ordona",
+      "is located in",
+      "UTC01:00 time zone"
+    ],
+    [
+      "UTC01:00 time zone",
+      "is a",
+      "time zone"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

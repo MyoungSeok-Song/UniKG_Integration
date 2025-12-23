@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "genus",
+    "family Calostemmateae",
+    "Calostemma",
+    "family",
+    "flowering plants"
+  ],
+  "relations": [
+    [
+      "Calostemma",
+      "is a genus of",
+      "flowering plants"
+    ],
+    [
+      "family Calostemmateae",
+      "is a",
+      "family"
+    ],
+    [
+      "Calostemma",
+      "is in the family",
+      "family Calostemmateae"
+    ],
+    [
+      "Calostemma",
+      "is a",
+      "genus"
+    ]
+  ],
+  "edges": [
+    "is in the family",
+    "is a genus of",
+    "is a"
+  ]
+}

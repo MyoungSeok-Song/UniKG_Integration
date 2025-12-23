@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "runway surface",
+    "EGBF",
+    "concrete",
+    "aerodrome",
+    "Bedford Aerodrome",
+    "ICAO location identifier"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "is an",
+      "aerodrome"
+    ],
+    [
+      "aerodrome",
+      "has",
+      "runway surface"
+    ],
+    [
+      "aerodrome",
+      "has runway surface made of",
+      "concrete"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "EGBF",
+      "is ICAO location identifier for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "runway surface",
+      "is made of",
+      "concrete"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is made of",
+    "has",
+    "has runway surface made of",
+    "is ICAO location identifier for",
+    "has ICAO location identifier"
+  ]
+}

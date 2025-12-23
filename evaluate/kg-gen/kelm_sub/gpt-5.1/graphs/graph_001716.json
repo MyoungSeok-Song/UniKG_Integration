@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "sports commentator",
+    "US",
+    "18 September 1946",
+    "Philadelphia",
+    "Ray Didinger",
+    "man",
+    "sports writer",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Ray Didinger",
+      "worked as",
+      "sports commentator"
+    ],
+    [
+      "Ray Didinger",
+      "worked as",
+      "United States"
+    ],
+    [
+      "Ray Didinger",
+      "was born on",
+      "Philadelphia"
+    ],
+    [
+      "Ray Didinger",
+      "worked as",
+      "man"
+    ],
+    [
+      "Ray Didinger",
+      "was born on",
+      "18 September 1946"
+    ],
+    [
+      "Ray Didinger",
+      "was born on",
+      "US"
+    ],
+    [
+      "Ray Didinger",
+      "worked as",
+      "sports writer"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "worked as"
+  ]
+}

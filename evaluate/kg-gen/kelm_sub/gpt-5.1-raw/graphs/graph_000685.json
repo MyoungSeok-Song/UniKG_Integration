@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "2000",
+    "United States",
+    "annual event",
+    "National Adoption Day"
+  ],
+  "relations": [
+    [
+      "United States",
+      "is the location of",
+      "National Adoption Day"
+    ],
+    [
+      "National Adoption Day",
+      "was established in",
+      "2000"
+    ],
+    [
+      "National Adoption Day",
+      "is an",
+      "annual event"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is the location of",
+    "is an"
+  ]
+}

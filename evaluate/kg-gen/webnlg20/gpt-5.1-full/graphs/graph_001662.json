@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "leader title",
+    "Ciudad Ayala",
+    "City Manager"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has leader title",
+      "City Manager"
+    ],
+    [
+      "leader title",
+      "for",
+      "Ciudad Ayala"
+    ]
+  ],
+  "edges": [
+    "has leader title",
+    "for"
+  ]
+}

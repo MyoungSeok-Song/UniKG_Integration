@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "dish",
+    "Gafa",
+    "disambiguation page"
+  ],
+  "relations": [
+    [
+      "Gafa",
+      "is the name of",
+      "disambiguation page"
+    ],
+    [
+      "Gafa",
+      "is the name of",
+      "dish"
+    ],
+    [
+      "Gafa",
+      "is a",
+      "dish"
+    ],
+    [
+      "dish",
+      "can be served as",
+      "dish"
+    ]
+  ],
+  "edges": [
+    "can be served as",
+    "is the name of",
+    "is a"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "Russian Biographical Dictionary",
+    "Vladimir Dal"
+  ],
+  "relations": [
+    [
+      "Russian Biographical Dictionary",
+      "describes",
+      "Vladimir Dal"
+    ],
+    [
+      "Vladimir Dal",
+      "is described in",
+      "Russian Biographical Dictionary"
+    ]
+  ],
+  "edges": [
+    "describes",
+    "is described in"
+  ]
+}

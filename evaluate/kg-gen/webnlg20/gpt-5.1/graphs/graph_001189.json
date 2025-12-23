@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "movie",
+    "Super Capers",
+    "Lionsgate",
+    "Roadside Attractions",
+    "Adam West"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Roadside Attractions",
+      "distributed",
+      "Super Capers"
+    ],
+    [
+      "Adam West",
+      "had main role in",
+      "Super Capers"
+    ],
+    [
+      "Lionsgate",
+      "distributed",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "had main role in",
+    "is a",
+    "distributed",
+    "was distributed by"
+  ]
+}

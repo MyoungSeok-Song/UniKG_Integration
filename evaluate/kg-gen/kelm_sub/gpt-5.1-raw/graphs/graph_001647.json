@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Iwan",
+    "Lebanon",
+    "man of many talents",
+    "name of the singer",
+    "singer",
+    "August 16th 1980",
+    "Sidon"
+  ],
+  "relations": [
+    [
+      "singer",
+      "is from",
+      "Lebanon"
+    ],
+    [
+      "Iwan",
+      "is from",
+      "Lebanon"
+    ],
+    [
+      "Iwan",
+      "is a",
+      "man of many talents"
+    ],
+    [
+      "Iwan",
+      "was born on",
+      "August 16th 1980"
+    ],
+    [
+      "Iwan",
+      "is",
+      "name of the singer"
+    ],
+    [
+      "Iwan",
+      "is",
+      "singer"
+    ],
+    [
+      "Iwan",
+      "was born in",
+      "Sidon"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was born in",
+    "is a",
+    "was born on",
+    "is"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "book Obalky knih.cz",
+    "Yellow Kid award",
+    "Eduardo Risso",
+    "human being"
+  ],
+  "relations": [
+    [
+      "book Obalky knih.cz",
+      "is",
+      "book Obalky knih.cz"
+    ],
+    [
+      "Eduardo Risso",
+      "won",
+      "Yellow Kid award"
+    ],
+    [
+      "Eduardo Risso",
+      "is",
+      "human being"
+    ],
+    [
+      "book Obalky knih.cz",
+      "is known as",
+      "human being"
+    ],
+    [
+      "Eduardo Risso",
+      "is known as",
+      "Eduardo Risso"
+    ],
+    [
+      "Eduardo Risso",
+      "is",
+      "Eduardo Risso"
+    ]
+  ],
+  "edges": [
+    "won",
+    "is",
+    "is known as"
+  ]
+}

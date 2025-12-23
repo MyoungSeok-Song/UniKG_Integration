@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "population",
+    "2830",
+    "Wolpertswende"
+  ],
+  "relations": [
+    [
+      "Wolpertswende",
+      "has population",
+      "2830"
+    ],
+    [
+      "population",
+      "has value",
+      "2830"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has population"
+  ]
+}

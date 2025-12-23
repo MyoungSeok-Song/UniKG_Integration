@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "episodes",
+    "list of episodes",
+    "television series Knights of Sidonia",
+    "Knights of Sidonia",
+    "television series"
+  ],
+  "relations": [
+    [
+      "Knights of Sidonia",
+      "is a",
+      "television series"
+    ],
+    [
+      "television series Knights of Sidonia",
+      "is a",
+      "television series"
+    ],
+    [
+      "television series Knights of Sidonia",
+      "refers to",
+      "Knights of Sidonia"
+    ],
+    [
+      "list of episodes",
+      "is a list of",
+      "episodes"
+    ],
+    [
+      "list of episodes",
+      "is a",
+      "list of episodes"
+    ],
+    [
+      "list of episodes",
+      "is for",
+      "television series Knights of Sidonia"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "is a",
+    "refers to",
+    "is a list of"
+  ]
+}

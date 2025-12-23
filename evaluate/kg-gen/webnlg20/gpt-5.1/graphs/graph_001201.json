@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "New Jersey",
+    "leaders of the country",
+    "US state of New Jersey",
+    "Darinka Dentcheva",
+    "Vice President",
+    "country",
+    "United States",
+    "US"
+  ],
+  "relations": [
+    [
+      "US state of New Jersey",
+      "is a",
+      "New Jersey"
+    ],
+    [
+      "Vice President",
+      "is one of",
+      "leaders of the country"
+    ],
+    [
+      "US state of New Jersey",
+      "is in",
+      "US"
+    ],
+    [
+      "US",
+      "is a",
+      "country"
+    ],
+    [
+      "country",
+      "has leaders",
+      "leaders of the country"
+    ],
+    [
+      "Darinka Dentcheva",
+      "resides in",
+      "US state of New Jersey"
+    ]
+  ],
+  "edges": [
+    "has leaders",
+    "is a",
+    "is one of",
+    "resides in",
+    "is in"
+  ]
+}

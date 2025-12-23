@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "businesswoman",
+    "Angela Bennett",
+    "mining heiress",
+    "1945",
+    "Australian"
+  ],
+  "relations": [
+    [
+      "Angela Bennett",
+      "has nationality",
+      "Australian"
+    ],
+    [
+      "Angela Bennett",
+      "is a",
+      "mining heiress"
+    ],
+    [
+      "Angela Bennett",
+      "is a",
+      "businesswoman"
+    ],
+    [
+      "Angela Bennett",
+      "born in",
+      "1945"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "is a",
+    "born in"
+  ]
+}

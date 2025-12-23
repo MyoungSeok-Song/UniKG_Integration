@@ -1,0 +1,121 @@
+{
+  "entities": [
+    "language pairs",
+    "parallel data",
+    "extracted data",
+    "parallel sentences",
+    "pair of sentences",
+    "performance of a state-of-the-art statistical machine translation system",
+    "large Chinese non-parallel newspaper corpora",
+    "small parallel corpus",
+    "quality of the extracted data",
+    "state-of-the-art statistical machine translation system",
+    "good-quality MT system",
+    "maximum entropy classifier",
+    "scarce resources",
+    "large Arabic non-parallel newspaper corpora",
+    "comparable corpora",
+    "large non-parallel corpus",
+    "large English non-parallel newspaper corpora",
+    "novel method",
+    "non-parallel corpora",
+    "translations of each other",
+    "100,000 words"
+  ],
+  "relations": [
+    [
+      "novel method",
+      "discovers",
+      "parallel sentences"
+    ],
+    [
+      "small parallel corpus",
+      "has size",
+      "100,000 words"
+    ],
+    [
+      "performance of a state-of-the-art statistical machine translation system",
+      "is a property of",
+      "state-of-the-art statistical machine translation system"
+    ],
+    [
+      "maximum entropy classifier",
+      "determines whether they are",
+      "translations of each other"
+    ],
+    [
+      "quality of the extracted data",
+      "is a property of",
+      "extracted data"
+    ],
+    [
+      "good-quality MT system",
+      "is built from",
+      "small parallel corpus"
+    ],
+    [
+      "maximum entropy classifier",
+      "is given",
+      "pair of sentences"
+    ],
+    [
+      "extracted data",
+      "improves",
+      "performance of a state-of-the-art statistical machine translation system"
+    ],
+    [
+      "novel method",
+      "is applied to",
+      "comparable corpora"
+    ],
+    [
+      "parallel data",
+      "is extracted from",
+      "large English non-parallel newspaper corpora"
+    ],
+    [
+      "language pairs",
+      "have",
+      "scarce resources"
+    ],
+    [
+      "good-quality MT system",
+      "exploits",
+      "large non-parallel corpus"
+    ],
+    [
+      "novel method",
+      "is applied to",
+      "non-parallel corpora"
+    ],
+    [
+      "parallel data",
+      "is extracted from",
+      "large Chinese non-parallel newspaper corpora"
+    ],
+    [
+      "novel method",
+      "can be applied to",
+      "language pairs"
+    ],
+    [
+      "parallel data",
+      "is extracted from",
+      "large Arabic non-parallel newspaper corpora"
+    ]
+  ],
+  "edges": [
+    "is applied to",
+    "is a property of",
+    "is built from",
+    "is extracted from",
+    "can be applied to",
+    "is given",
+    "has size",
+    "exploits",
+    "have",
+    "determines whether they are",
+    "improves",
+    "discovers"
+  ]
+}

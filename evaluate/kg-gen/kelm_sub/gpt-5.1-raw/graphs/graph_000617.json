@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "spiders",
+    "Tinus",
+    "genus",
+    "nursery web spiders",
+    "family of nursery web spiders"
+  ],
+  "relations": [
+    [
+      "Tinus",
+      "is",
+      "genus"
+    ],
+    [
+      "family of nursery web spiders",
+      "is a family of",
+      "nursery web spiders"
+    ],
+    [
+      "spiders",
+      "are in",
+      "family of nursery web spiders"
+    ],
+    [
+      "Tinus",
+      "is a genus of",
+      "spiders"
+    ]
+  ],
+  "edges": [
+    "is a genus of",
+    "is",
+    "are in",
+    "is a family of"
+  ]
+}

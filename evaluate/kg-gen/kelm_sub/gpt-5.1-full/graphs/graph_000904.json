@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "United Kingdom",
+    "Cotford St Luke",
+    "Taunton Deane",
+    "civil parish",
+    "village"
+  ],
+  "relations": [
+    [
+      "Cotford St Luke",
+      "is a",
+      "civil parish"
+    ],
+    [
+      "Taunton Deane",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Cotford St Luke",
+      "is a",
+      "village"
+    ],
+    [
+      "Cotford St Luke",
+      "is in",
+      "Taunton Deane"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

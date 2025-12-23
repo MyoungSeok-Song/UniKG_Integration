@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "radio station",
+    "WWVU-FM",
+    "West Virginia University",
+    "West Virginia",
+    "United States"
+  ],
+  "relations": [
+    [
+      "WWVU-FM",
+      "is a",
+      "radio station"
+    ],
+    [
+      "West Virginia University",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WWVU-FM",
+      "is owned by",
+      "West Virginia University"
+    ],
+    [
+      "West Virginia University",
+      "is located in",
+      "West Virginia"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is a",
+    "is located in"
+  ]
+}

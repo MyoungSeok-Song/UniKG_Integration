@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "German Empire",
+    "school of Applied Arts in Stuttgart",
+    "Israeli",
+    "Applied Arts",
+    "Stuttgart",
+    "school of Applied Arts"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "attended",
+      "school of Applied Arts in Stuttgart"
+    ],
+    [
+      "school of Applied Arts",
+      "is related to",
+      "Applied Arts"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "German Empire"
+    ],
+    [
+      "school of Applied Arts in Stuttgart",
+      "is a",
+      "school of Applied Arts"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli"
+    ],
+    [
+      "school of Applied Arts in Stuttgart",
+      "is located in",
+      "Stuttgart"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has nationality",
+    "is related to",
+    "is located in",
+    "attended",
+    "is a"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "The Silmarillion",
+    "J.R.R. Tolkien",
+    "works"
+  ],
+  "relations": [
+    [
+      "The Silmarillion",
+      "is among",
+      "works"
+    ],
+    [
+      "The Silmarillion",
+      "is one of works by",
+      "J.R.R. Tolkien"
+    ]
+  ],
+  "edges": [
+    "is one of works by",
+    "is among"
+  ]
+}

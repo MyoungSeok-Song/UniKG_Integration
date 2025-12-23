@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Haiti",
+    "Port-au-Prince",
+    "inn",
+    "central Port-au-Prince, Haiti",
+    "central Port-au-Prince",
+    "Hotel Oloffson"
+  ],
+  "relations": [
+    [
+      "central Port-au-Prince",
+      "is in",
+      "Port-au-Prince"
+    ],
+    [
+      "Port-au-Prince",
+      "is in",
+      "Haiti"
+    ],
+    [
+      "Hotel Oloffson",
+      "is a",
+      "Hotel Oloffson"
+    ],
+    [
+      "central Port-au-Prince, Haiti",
+      "includes",
+      "Haiti"
+    ],
+    [
+      "Hotel Oloffson",
+      "is in",
+      "central Port-au-Prince, Haiti"
+    ],
+    [
+      "central Port-au-Prince, Haiti",
+      "includes",
+      "central Port-au-Prince"
+    ],
+    [
+      "Hotel Oloffson",
+      "is a",
+      "inn"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "is a",
+    "is in"
+  ]
+}

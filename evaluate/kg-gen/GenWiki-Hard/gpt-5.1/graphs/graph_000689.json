@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Styria",
+    "district of Hartberg-Fürstenfeld",
+    "Sankt Johann bei Herberstein",
+    "municipality",
+    "former municipality",
+    "Austria"
+  ],
+  "relations": [
+    [
+      "Sankt Johann bei Herberstein",
+      "is located in",
+      "district of Hartberg-Fürstenfeld"
+    ],
+    [
+      "Sankt Johann bei Herberstein",
+      "is located in",
+      "Austria"
+    ],
+    [
+      "Styria",
+      "is located in",
+      "Austria"
+    ],
+    [
+      "district of Hartberg-Fürstenfeld",
+      "is a",
+      "district of Hartberg-Fürstenfeld"
+    ],
+    [
+      "former municipality",
+      "is a kind of",
+      "municipality"
+    ],
+    [
+      "district of Hartberg-Fürstenfeld",
+      "is located in",
+      "Styria"
+    ],
+    [
+      "Sankt Johann bei Herberstein",
+      "is a",
+      "former municipality"
+    ],
+    [
+      "Sankt Johann bei Herberstein",
+      "is located in",
+      "Styria"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "is a kind of"
+  ]
+}

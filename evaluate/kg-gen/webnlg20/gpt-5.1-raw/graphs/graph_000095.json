@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "Graco Ramirez",
+    "Morelos"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Morelos"
+    ],
+    [
+      "Graco Ramirez",
+      "leads",
+      "Ciudad Ayala"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "leads"
+  ]
+}

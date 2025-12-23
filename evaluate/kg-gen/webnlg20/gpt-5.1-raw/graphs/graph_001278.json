@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "post metal genre band",
+    "first E-Vinyl",
+    "Nord",
+    "September 6, 2006",
+    "record label Crucial Blast",
+    "Year of No Light",
+    "The music",
+    "Crucial Blast"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is a",
+      "post metal genre band"
+    ],
+    [
+      "Nord",
+      "is owned by",
+      "record label Crucial Blast"
+    ],
+    [
+      "The music",
+      "was released on",
+      "September 6, 2006"
+    ],
+    [
+      "first E-Vinyl",
+      "was",
+      "Year of No Light"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was",
+    "was released on",
+    "is owned by"
+  ]
+}

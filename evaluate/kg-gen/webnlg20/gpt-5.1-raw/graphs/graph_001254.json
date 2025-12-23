@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "15,100,000,000",
+    "Chinabank",
+    "customers",
+    "August 16,1920",
+    "295 centers"
+  ],
+  "relations": [
+    [
+      "Chinabank",
+      "was founded on",
+      "August 16,1920"
+    ],
+    [
+      "Chinabank",
+      "has",
+      "295 centers"
+    ],
+    [
+      "Chinabank",
+      "provides services to",
+      "customers"
+    ],
+    [
+      "Chinabank",
+      "has net income of",
+      "15,100,000,000"
+    ]
+  ],
+  "edges": [
+    "was founded on",
+    "provides services to",
+    "has net income of",
+    "has"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "United Kingdom",
+    "motorcycle speedway",
+    "Wembley Lions",
+    "sports club",
+    "1929"
+  ],
+  "relations": [
+    [
+      "Wembley Lions",
+      "is a",
+      "motorcycle speedway"
+    ],
+    [
+      "Wembley Lions",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "sports club",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "Wembley Lions",
+      "is a",
+      "sports club"
+    ],
+    [
+      "Wembley Lions",
+      "was established in",
+      "1929"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "was established in"
+  ]
+}

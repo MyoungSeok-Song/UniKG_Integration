@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "city of Andover, New Jersey",
+    "Trinca Airport",
+    "Andover, New Jersey",
+    "New Jersey",
+    "Andover",
+    "10 January 1941",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Trinca Airport",
+      "was established on",
+      "10 January 1941"
+    ],
+    [
+      "Trinca Airport",
+      "is located in",
+      "New Jersey"
+    ],
+    [
+      "Trinca Airport",
+      "serves",
+      "city of Andover, New Jersey"
+    ],
+    [
+      "Trinca Airport",
+      "is located in",
+      "United States"
+    ],
+    [
+      "city of Andover, New Jersey",
+      "refers to",
+      "Andover, New Jersey"
+    ]
+  ],
+  "edges": [
+    "was established on",
+    "is located in",
+    "serves",
+    "refers to"
+  ]
+}

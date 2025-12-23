@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "power metal",
+    "Circus Black",
+    "album",
+    "End of Eden"
+  ],
+  "relations": [
+    [
+      "End of Eden",
+      "was followed by",
+      "Circus Black"
+    ],
+    [
+      "End of Eden",
+      "is a",
+      "album"
+    ],
+    [
+      "End of Eden",
+      "has genre",
+      "power metal"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "was followed by",
+    "is a"
+  ]
+}

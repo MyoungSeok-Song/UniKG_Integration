@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "101 Ukrop Way",
+    "owner",
+    "Virginia",
+    "building",
+    "Robert A.M. Stern",
+    "hall",
+    "1st of June 2009",
+    "tenants",
+    "30th of March 2007",
+    "The Mason School of Business",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "hall",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "owner",
+      "role of",
+      "The College of William and Mary"
+    ],
+    [
+      "building",
+      "started on",
+      "30th of March 2007"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction completed on",
+      "1st of June 2009"
+    ],
+    [
+      "The College of William and Mary",
+      "is owner of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "The Mason School of Business",
+      "are tenants of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction started on",
+      "30th of March 2007"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has tenants",
+      "The Mason School of Business"
+    ],
+    [
+      "building",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "101 Ukrop Way"
+    ],
+    [
+      "building",
+      "was completed on",
+      "1st of June 2009"
+    ],
+    [
+      "tenants",
+      "role of",
+      "The Mason School of Business"
+    ]
+  ],
+  "edges": [
+    "has tenants",
+    "is owner of",
+    "are tenants of",
+    "refers to",
+    "role of",
+    "is located in",
+    "construction completed on",
+    "was completed on",
+    "construction started on",
+    "was designed by",
+    "is owned by",
+    "started on"
+  ]
+}

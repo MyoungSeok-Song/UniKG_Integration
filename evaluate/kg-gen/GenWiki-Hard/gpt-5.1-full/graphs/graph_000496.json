@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Ontario",
+    "station",
+    "CBC Music",
+    "CBE-FM",
+    "Canada",
+    "call sign",
+    "Windsor"
+  ],
+  "relations": [
+    [
+      "CBE-FM",
+      "is",
+      "call sign"
+    ],
+    [
+      "CBC Music",
+      "is",
+      "station"
+    ],
+    [
+      "Windsor",
+      "located in",
+      "Ontario"
+    ],
+    [
+      "station",
+      "located in",
+      "Windsor"
+    ],
+    [
+      "CBE-FM",
+      "is call sign of",
+      "CBC Music"
+    ],
+    [
+      "Ontario",
+      "located in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is",
+    "located in",
+    "is call sign of"
+  ]
+}

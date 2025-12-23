@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Recep Tayyip Erdoğan",
+    "Istanbul",
+    "Turkey",
+    "Leaders",
+    "Binali Yıldırım",
+    "Nurhan Atasoy"
+  ],
+  "relations": [
+    [
+      "Binali Yıldırım",
+      "is from",
+      "Turkey"
+    ],
+    [
+      "Leaders",
+      "include",
+      "Recep Tayyip Erdoğan"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is from",
+      "Turkey"
+    ],
+    [
+      "Binali Yıldırım",
+      "is a",
+      "Leaders"
+    ],
+    [
+      "Recep Tayyip Erdoğan",
+      "is a",
+      "Leaders"
+    ],
+    [
+      "Recep Tayyip Erdoğan",
+      "is from",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is from",
+      "Istanbul"
+    ],
+    [
+      "Istanbul",
+      "is from",
+      "Turkey"
+    ],
+    [
+      "Leaders",
+      "include",
+      "Binali Yıldırım"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "include",
+    "is a"
+  ]
+}

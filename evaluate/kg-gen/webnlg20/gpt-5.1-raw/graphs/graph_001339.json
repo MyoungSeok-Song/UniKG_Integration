@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Petah Tikva",
+    "Liselotte Grschebina",
+    "387.63 people per square kilometre of land area",
+    "population density",
+    "Israeli national",
+    "Israel",
+    "State of Israel"
+  ],
+  "relations": [
+    [
+      "population density",
+      "equals",
+      "387.63 people per square kilometre of land area"
+    ],
+    [
+      "Liselotte Grschebina",
+      "is",
+      "Israeli national"
+    ],
+    [
+      "Israel",
+      "has",
+      "population density"
+    ],
+    [
+      "Israel",
+      "is formally known as",
+      "State of Israel"
+    ],
+    [
+      "Petah Tikva",
+      "is in",
+      "Israel"
+    ],
+    [
+      "Israel",
+      "has population density of",
+      "387.63 people per square kilometre of land area"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Petah Tikva"
+    ]
+  ],
+  "edges": [
+    "is formally known as",
+    "died in",
+    "is in",
+    "has",
+    "has population density of",
+    "equals",
+    "is"
+  ]
+}

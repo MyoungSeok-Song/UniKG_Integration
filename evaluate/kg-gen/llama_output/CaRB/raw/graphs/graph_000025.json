@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "The Art Center College of Design",
+    "Pasadena",
+    "Newton",
+    "California"
+  ],
+  "relations": [
+    [
+      "The Art Center College of Design",
+      "located in",
+      "Pasadena"
+    ],
+    [
+      "All three",
+      "went on to",
+      "independent careers"
+    ],
+    [
+      "Newton",
+      "had assistants",
+      "All three"
+    ],
+    [
+      "The Art Center College of Design",
+      "located in",
+      "California"
+    ],
+    [
+      "The Art Center College of Design",
+      "had students",
+      "Newton"
+    ]
+  ],
+  "edges": [
+    "went on to",
+    "had students",
+    "had assistants",
+    "located in"
+  ]
+}

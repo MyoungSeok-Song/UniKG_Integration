@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "province of Valladolid",
+    "Alvaro Casares Casado",
+    "Spain",
+    "Valladolid",
+    "Berceruelo",
+    "Mayor"
+  ],
+  "relations": [
+    [
+      "Mayor",
+      "of",
+      "Berceruelo"
+    ],
+    [
+      "Berceruelo",
+      "is in",
+      "province of Valladolid"
+    ],
+    [
+      "Mayor",
+      "in",
+      "Berceruelo"
+    ],
+    [
+      "Mayor",
+      "is",
+      "Mayor"
+    ],
+    [
+      "Berceruelo",
+      "is in",
+      "Spain"
+    ],
+    [
+      "province of Valladolid",
+      "of",
+      "Valladolid"
+    ],
+    [
+      "Alvaro Casares Casado",
+      "is",
+      "Mayor"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is in",
+    "is",
+    "in"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Table Rock Lake",
+    "Arkansas",
+    "northwestern Arkansas",
+    "artificial lake",
+    "southwestern Missouri",
+    "Missouri",
+    "Ozarks"
+  ],
+  "relations": [
+    [
+      "northwestern Arkansas",
+      "is in",
+      "Arkansas"
+    ],
+    [
+      "Ozarks",
+      "is in",
+      "northwestern Arkansas"
+    ],
+    [
+      "southwestern Missouri",
+      "is in",
+      "Missouri"
+    ],
+    [
+      "Table Rock Lake",
+      "is in",
+      "southwestern Missouri"
+    ],
+    [
+      "Table Rock Lake",
+      "is in",
+      "Ozarks"
+    ],
+    [
+      "Ozarks",
+      "is in",
+      "southwestern Missouri"
+    ],
+    [
+      "Table Rock Lake",
+      "is",
+      "artificial lake"
+    ],
+    [
+      "Table Rock Lake",
+      "is in",
+      "northwestern Arkansas"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

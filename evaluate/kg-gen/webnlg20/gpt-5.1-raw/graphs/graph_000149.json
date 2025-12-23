@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "USSR",
+    "Leningrad",
+    "Saint Petersburg",
+    "Olga Bondareva"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "died in",
+      "Saint Petersburg"
+    ],
+    [
+      "Leningrad",
+      "is located in",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Leningrad"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "died in",
+    "is located in"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "UK",
+    "1956",
+    "It's Great to Be Young",
+    "United Kingdom",
+    "Cyril Frankel",
+    "film"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "Cyril Frankel",
+      "was born in",
+      "UK"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "was directed by",
+    "is a",
+    "was released in",
+    "was born in"
+  ]
+}

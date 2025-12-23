@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Lamar",
+    "time zone",
+    "Wisconsin",
+    "Central time zone",
+    "Lamar, Wisconsin"
+  ],
+  "relations": [
+    [
+      "Central time zone",
+      "is a",
+      "time zone"
+    ],
+    [
+      "Lamar, Wisconsin",
+      "is in",
+      "Central time zone"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

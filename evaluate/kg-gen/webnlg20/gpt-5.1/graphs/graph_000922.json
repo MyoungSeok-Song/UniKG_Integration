@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "city",
+    "1,777,539",
+    "Ciudad Ayala",
+    "City Manager",
+    "1604.0",
+    "population density",
+    "population of the metropolitan area",
+    "leaders of Ciudad Ayala"
+  ],
+  "relations": [
+    [
+      "leaders of Ciudad Ayala",
+      "includes",
+      "City Manager"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "leaders of Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population of the metropolitan area"
+    ],
+    [
+      "population of the metropolitan area",
+      "has value",
+      "1,777,539"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604.0"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is a",
+    "has value",
+    "includes"
+  ]
+}

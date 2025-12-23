@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "main category",
+    "Nowe Skalmierzyce",
+    "main topic"
+  ],
+  "relations": [
+    [
+      "Nowe Skalmierzyce",
+      "is",
+      "main topic"
+    ],
+    [
+      "Nowe Skalmierzyce",
+      "is main topic of",
+      "main category"
+    ]
+  ],
+  "edges": [
+    "is main topic of",
+    "is"
+  ]
+}

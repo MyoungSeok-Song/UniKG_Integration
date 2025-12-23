@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Bedford Aerodrome",
+    "Thurleigh",
+    "runway",
+    "length",
+    "1095"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has location",
+      "Thurleigh"
+    ],
+    [
+      "runway",
+      "has length",
+      "1095"
+    ],
+    [
+      "length",
+      "is",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has",
+      "runway"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has",
+    "has location",
+    "has length"
+  ]
+}

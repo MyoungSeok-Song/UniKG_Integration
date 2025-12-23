@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Christian Burns",
+    "Andrew Rayel",
+    "trance music"
+  ],
+  "relations": [
+    [
+      "Andrew Rayel",
+      "is associated with",
+      "Christian Burns"
+    ],
+    [
+      "Andrew Rayel",
+      "has performed in",
+      "trance music"
+    ],
+    [
+      "trance music",
+      "is",
+      "trance music"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has performed in",
+    "is associated with"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "The Hobbit",
+    "literary genre",
+    "juvenile fantasy"
+  ],
+  "relations": [
+    [
+      "The Hobbit",
+      "has literary genre",
+      "juvenile fantasy"
+    ],
+    [
+      "literary genre",
+      "of",
+      "The Hobbit"
+    ],
+    [
+      "juvenile fantasy",
+      "is literary genre of",
+      "The Hobbit"
+    ]
+  ],
+  "edges": [
+    "has literary genre",
+    "is literary genre of",
+    "of"
+  ]
+}

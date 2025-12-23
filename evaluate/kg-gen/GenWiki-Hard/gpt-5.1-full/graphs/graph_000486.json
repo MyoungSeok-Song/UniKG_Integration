@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Oder-Spree",
+    "Brandenburg",
+    "Germany",
+    "Rietz-Neuendorf",
+    "municipality"
+  ],
+  "relations": [
+    [
+      "Rietz-Neuendorf",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Rietz-Neuendorf",
+      "is located in",
+      "Oder-Spree"
+    ],
+    [
+      "Brandenburg",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Oder-Spree",
+      "is located in",
+      "Brandenburg"
+    ],
+    [
+      "Oder-Spree",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Rietz-Neuendorf",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Rietz-Neuendorf",
+      "is located in",
+      "Brandenburg"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

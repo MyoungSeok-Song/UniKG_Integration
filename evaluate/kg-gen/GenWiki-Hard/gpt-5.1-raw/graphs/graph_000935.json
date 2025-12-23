@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "London, Chatham and Dover Railway",
+    "William Kirtley",
+    "0-4-4T steam locomotives",
+    "LCDR A class",
+    "1884"
+  ],
+  "relations": [
+    [
+      "0-4-4T steam locomotives",
+      "are of",
+      "London, Chatham and Dover Railway"
+    ],
+    [
+      "LCDR A class",
+      "is of",
+      "London, Chatham and Dover Railway"
+    ],
+    [
+      "LCDR A class",
+      "was designed by",
+      "William Kirtley"
+    ],
+    [
+      "LCDR A class",
+      "was introduced in",
+      "1884"
+    ],
+    [
+      "LCDR A class",
+      "is a class of",
+      "0-4-4T steam locomotives"
+    ]
+  ],
+  "edges": [
+    "is a class of",
+    "are of",
+    "was designed by",
+    "is of",
+    "was introduced in"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Rick Franklin",
+    "human",
+    "voice"
+  ],
+  "relations": [
+    [
+      "human",
+      "has",
+      "voice"
+    ],
+    [
+      "Rick Franklin",
+      "has",
+      "voice"
+    ],
+    [
+      "Rick Franklin",
+      "is a",
+      "human"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is a"
+  ]
+}

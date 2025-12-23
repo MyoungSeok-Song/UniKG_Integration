@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Turn Me On",
+    "American band",
+    "Take it Off",
+    "the Honeymoon Killers",
+    "Take It Off!",
+    "album",
+    "The extended play song",
+    "'Til Death Do Us Part"
+  ],
+  "relations": [
+    [
+      "'Til Death Do Us Part",
+      "is",
+      "The extended play song"
+    ],
+    [
+      "'Til Death Do Us Part",
+      "came after",
+      "Take It Off!"
+    ],
+    [
+      "the Honeymoon Killers",
+      "self-produced",
+      "Turn Me On"
+    ],
+    [
+      "Take it Off",
+      "is",
+      "album"
+    ],
+    [
+      "the Honeymoon Killers",
+      "is",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "was followed by",
+      "Take it Off"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "came after",
+    "self-produced",
+    "was followed by"
+  ]
+}

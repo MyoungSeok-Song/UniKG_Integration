@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "species of vine",
+    "Asparagus",
+    "vine",
+    "taxon",
+    "Asparagus setaceus"
+  ],
+  "relations": [
+    [
+      "Asparagus setaceus",
+      "member of",
+      "Asparagus"
+    ],
+    [
+      "Asparagus setaceus",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Asparagus setaceus",
+      "is a",
+      "species of vine"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "member of"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "Western Province",
+    "city",
+    "Sabaragamuwa Province",
+    "border",
+    "ඉංගිරිය",
+    "Kalutara District",
+    "Ingiriya",
+    "Sri Lanka",
+    "இங்கிரிய"
+  ],
+  "relations": [
+    [
+      "Western Province",
+      "is in",
+      "Sri Lanka"
+    ],
+    [
+      "Ingiriya",
+      "is in",
+      "Western Province"
+    ],
+    [
+      "Ingiriya",
+      "has Tamil name",
+      "இங்கிரிய"
+    ],
+    [
+      "Ingiriya",
+      "has Sinhala name",
+      "ඉංගිරිය"
+    ],
+    [
+      "Ingiriya",
+      "is in",
+      "Kalutara District"
+    ],
+    [
+      "Ingiriya",
+      "is in",
+      "Sri Lanka"
+    ],
+    [
+      "border",
+      "is with",
+      "Sabaragamuwa Province"
+    ],
+    [
+      "Kalutara District",
+      "is in",
+      "Western Province"
+    ],
+    [
+      "Ingiriya",
+      "is near",
+      "border"
+    ],
+    [
+      "Ingiriya",
+      "is near",
+      "Sabaragamuwa Province"
+    ],
+    [
+      "Ingiriya",
+      "is a",
+      "city"
+    ]
+  ],
+  "edges": [
+    "has Sinhala name",
+    "has Tamil name",
+    "is in",
+    "is with",
+    "is a",
+    "is near"
+  ]
+}

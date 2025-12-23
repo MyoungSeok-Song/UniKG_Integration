@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Republica",
+    "Martin Garcia",
+    "Montevideo",
+    "first gym",
+    "streets of Martin Garcia",
+    "Montevideo Basket Ball Club",
+    "city of Montevideo",
+    "group of basketball fans",
+    "1933"
+  ],
+  "relations": [
+    [
+      "group of basketball fans",
+      "formed",
+      "Montevideo Basket Ball Club"
+    ],
+    [
+      "first gym",
+      "was located in",
+      "Montevideo"
+    ],
+    [
+      "Montevideo Basket Ball Club",
+      "was formed in",
+      "1933"
+    ],
+    [
+      "first gym",
+      "was located between",
+      "streets of Martin Garcia"
+    ],
+    [
+      "Montevideo Basket Ball Club",
+      "was named in honor of",
+      "city of Montevideo"
+    ]
+  ],
+  "edges": [
+    "was located in",
+    "was located between",
+    "formed",
+    "was formed in",
+    "was named in honor of"
+  ]
+}

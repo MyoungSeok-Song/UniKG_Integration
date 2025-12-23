@@ -1,0 +1,89 @@
+{
+  "entities": [
+    "Bangalore - 560090",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "All India Council for Technical Education",
+    "B. M. Reddy",
+    "Technical Campus status",
+    "Bangalore",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "president",
+    "560090",
+    "Mumbai",
+    "Hessarghatta Main Road"
+  ],
+  "relations": [
+    [
+      "B. M. Reddy",
+      "holds position",
+      "president"
+    ],
+    [
+      "Bangalore - 560090",
+      "is in city",
+      "Bangalore"
+    ],
+    [
+      "Technical Campus status",
+      "was given to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore - 560090"
+    ],
+    [
+      "Bangalore - 560090",
+      "has postal code",
+      "560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has president",
+      "B. M. Reddy"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave",
+      "Technical Campus status"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Hessarghatta Main Road"
+    ]
+  ],
+  "edges": [
+    "gave",
+    "has president",
+    "holds position",
+    "is in city",
+    "has postal code",
+    "is located in",
+    "is affiliated with",
+    "was given to"
+  ]
+}

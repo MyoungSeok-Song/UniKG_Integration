@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Brentford F.C.",
+    "composer",
+    "music",
+    "person",
+    "Death on a Factory Farm",
+    "member",
+    "someone",
+    "Jamie Lawrence"
+  ],
+  "relations": [
+    [
+      "someone",
+      "has name",
+      "Jamie Lawrence"
+    ],
+    [
+      "Jamie Lawrence",
+      "is a",
+      "person"
+    ],
+    [
+      "composer",
+      "for",
+      "music"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "music"
+    ],
+    [
+      "Jamie Lawrence",
+      "is member of",
+      "Brentford F.C."
+    ],
+    [
+      "someone",
+      "was composer for",
+      "Death on a Factory Farm"
+    ],
+    [
+      "someone",
+      "is a",
+      "person"
+    ],
+    [
+      "someone",
+      "is a",
+      "composer"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is member of",
+    "for",
+    "was composer for",
+    "has name"
+  ]
+}

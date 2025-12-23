@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "U.K.",
+    "United Kingdom",
+    "surgeon",
+    "student",
+    "Angus Wallace",
+    "University of St Andrews",
+    "October 31, 1948",
+    "man of letters",
+    "University of Nottingham"
+  ],
+  "relations": [
+    [
+      "Angus Wallace",
+      "was a",
+      "student"
+    ],
+    [
+      "Angus Wallace",
+      "was a",
+      "surgeon"
+    ],
+    [
+      "Angus Wallace",
+      "was a",
+      "man of letters"
+    ],
+    [
+      "Angus Wallace",
+      "was a student at",
+      "University of St Andrews"
+    ],
+    [
+      "Angus Wallace",
+      "was born on",
+      "October 31, 1948"
+    ],
+    [
+      "Angus Wallace",
+      "was born on",
+      "U.K."
+    ],
+    [
+      "Angus Wallace",
+      "worked as a surgeon at",
+      "University of Nottingham"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was a student at",
+    "worked as a surgeon at",
+    "was a"
+  ]
+}

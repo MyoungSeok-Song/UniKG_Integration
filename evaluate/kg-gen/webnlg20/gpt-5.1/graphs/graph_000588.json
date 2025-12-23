@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Nie Haisheng",
+    "Shenzhou 10",
+    "Xiangyang",
+    "Zaoyang",
+    "Hubei Province",
+    "Shenzhou 10 mission"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "was a crew member on",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Hubei Province"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 10 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Xiangyang"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ]
+  ],
+  "edges": [
+    "was a crew member on",
+    "took part in",
+    "was born in"
+  ]
+}

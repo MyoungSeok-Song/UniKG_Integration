@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "human being",
+    "Stephen Simon",
+    "Yale School of Music",
+    "Yale Boys Club"
+  ],
+  "relations": [
+    [
+      "Stephen Simon",
+      "is a",
+      "human being"
+    ],
+    [
+      "Stephen Simon",
+      "graduated from",
+      "Yale School of Music"
+    ],
+    [
+      "Stephen Simon",
+      "was a member of",
+      "Yale Boys Club"
+    ]
+  ],
+  "edges": [
+    "was a member of",
+    "graduated from",
+    "is a"
+  ]
+}

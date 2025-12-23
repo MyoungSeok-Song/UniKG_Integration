@@ -1,0 +1,100 @@
+{
+  "entities": [
+    "written",
+    "duration of 98 minutes",
+    "Super Capers",
+    "2000000.0",
+    "grossed $30.995",
+    "Stacy Katzman",
+    "a move",
+    "directed",
+    "$30.995",
+    "Ray Griggs",
+    "budget",
+    "2000000.0 budget",
+    "98 minutes"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "has budget",
+      "2000000.0"
+    ],
+    [
+      "Super Capers",
+      "has budget",
+      "2000000.0 budget"
+    ],
+    [
+      "Super Capers",
+      "has duration",
+      "duration of 98 minutes"
+    ],
+    [
+      "Super Capers",
+      "was written by",
+      "Ray Griggs"
+    ],
+    [
+      "Stacy Katzman",
+      "edited",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has duration",
+      "98 minutes"
+    ],
+    [
+      "duration of 98 minutes",
+      "refers to",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "grossed",
+      "$30.995"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "a move"
+    ],
+    [
+      "2000000.0 budget",
+      "has amount",
+      "2000000.0"
+    ],
+    [
+      "Super Capers",
+      "grossed",
+      "grossed $30.995"
+    ],
+    [
+      "Super Capers",
+      "was directed by",
+      "Ray Griggs"
+    ],
+    [
+      "2000000.0 budget",
+      "is a",
+      "budget"
+    ],
+    [
+      "grossed $30.995",
+      "has amount",
+      "$30.995"
+    ]
+  ],
+  "edges": [
+    "has duration",
+    "is a",
+    "grossed",
+    "was directed by",
+    "has amount",
+    "refers to",
+    "has budget",
+    "edited",
+    "was written by"
+  ]
+}

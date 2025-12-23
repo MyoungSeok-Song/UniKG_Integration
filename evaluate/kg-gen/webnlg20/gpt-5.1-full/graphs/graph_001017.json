@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Mermaid",
+    "Train",
+    "Johnny Colt",
+    "band",
+    "Charlie Colin"
+  ],
+  "relations": [
+    [
+      "Charlie Colin",
+      "is former band member of",
+      "Train"
+    ],
+    [
+      "Johnny Colt",
+      "is former band member of",
+      "Train"
+    ],
+    [
+      "Train",
+      "is",
+      "band"
+    ],
+    [
+      "Train",
+      "sings",
+      "Mermaid"
+    ]
+  ],
+  "edges": [
+    "is former band member of",
+    "is",
+    "sings"
+  ]
+}

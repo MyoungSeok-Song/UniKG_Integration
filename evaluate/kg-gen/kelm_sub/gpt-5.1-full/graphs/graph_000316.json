@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Russia",
+    "Kamardan",
+    "posyolok"
+  ],
+  "relations": [
+    [
+      "Kamardan",
+      "is found in",
+      "Russia"
+    ],
+    [
+      "Kamardan",
+      "is a",
+      "posyolok"
+    ],
+    [
+      "posyolok",
+      "is found in",
+      "Russia"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is found in"
+  ]
+}

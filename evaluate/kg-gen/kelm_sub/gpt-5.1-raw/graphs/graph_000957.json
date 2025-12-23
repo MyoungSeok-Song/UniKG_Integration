@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "San Pedro Martir Island",
+    "Mexico",
+    "UNESCO",
+    "Gulf of California",
+    "Islands and Protected Areas of the Gulf of California",
+    "UNESCO World Heritage Site"
+  ],
+  "relations": [
+    [
+      "San Pedro Martir Island",
+      "is located in",
+      "Gulf of California"
+    ],
+    [
+      "San Pedro Martir Island",
+      "is",
+      "UNESCO World Heritage Site"
+    ],
+    [
+      "San Pedro Martir Island",
+      "is located in",
+      "Islands and Protected Areas of the Gulf of California"
+    ],
+    [
+      "San Pedro Martir Island",
+      "is located in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located in"
+  ]
+}

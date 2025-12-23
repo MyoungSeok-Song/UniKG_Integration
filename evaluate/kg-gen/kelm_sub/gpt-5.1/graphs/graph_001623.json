@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Spanish writer",
+    "Luis Magrinya",
+    "translator",
+    "Mr. Magrinya",
+    "1960",
+    "man of letters",
+    "Palma de Mallorca"
+  ],
+  "relations": [
+    [
+      "Luis Magrinya",
+      "was born in",
+      "1960"
+    ],
+    [
+      "Luis Magrinya",
+      "is referred to as",
+      "Mr. Magrinya"
+    ],
+    [
+      "Luis Magrinya",
+      "is a",
+      "Spanish writer"
+    ],
+    [
+      "Luis Magrinya",
+      "was born in",
+      "Palma de Mallorca"
+    ],
+    [
+      "Luis Magrinya",
+      "is a",
+      "translator"
+    ],
+    [
+      "Mr. Magrinya",
+      "refers to",
+      "Luis Magrinya"
+    ],
+    [
+      "Mr. Magrinya",
+      "is a",
+      "man of letters"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "was born in",
+    "is referred to as"
+  ]
+}

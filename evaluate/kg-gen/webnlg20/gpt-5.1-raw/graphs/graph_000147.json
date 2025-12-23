@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Vice President",
+    "Darinka Dentcheva",
+    "United States",
+    "title",
+    "leaders"
+  ],
+  "relations": [
+    [
+      "Vice President",
+      "is a",
+      "title"
+    ],
+    [
+      "Vice President",
+      "is a title of",
+      "leaders"
+    ],
+    [
+      "United States",
+      "is home to",
+      "Darinka Dentcheva"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is home to",
+    "is a title of"
+  ]
+}

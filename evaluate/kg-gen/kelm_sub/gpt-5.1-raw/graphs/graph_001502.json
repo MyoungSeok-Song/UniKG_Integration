@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Cambridge",
+    "writer",
+    "David Morphet",
+    "St John's College, Cambridge",
+    "man",
+    "human beings",
+    "24 January 1940",
+    "St John's College"
+  ],
+  "relations": [
+    [
+      "David Morphet",
+      "was born on",
+      "24 January 1940"
+    ],
+    [
+      "David Morphet",
+      "is a",
+      "writer"
+    ],
+    [
+      "David Morphet",
+      "is a",
+      "man"
+    ],
+    [
+      "David Morphet",
+      "was educated at",
+      "St John's College, Cambridge"
+    ],
+    [
+      "David Morphet",
+      "is interested in",
+      "human beings"
+    ],
+    [
+      "man",
+      "is interested in",
+      "human beings"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was educated at",
+    "is a",
+    "is interested in"
+  ]
+}

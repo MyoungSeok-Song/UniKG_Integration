@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Association Football",
+    "football player",
+    "Malaysia",
+    "great talent",
+    "Johor",
+    "Che Rashid",
+    "17 December 1994",
+    "man"
+  ],
+  "relations": [
+    [
+      "Che Rashid",
+      "was born in",
+      "17 December 1994"
+    ],
+    [
+      "Che Rashid",
+      "is a",
+      "man"
+    ],
+    [
+      "Che Rashid",
+      "is a",
+      "football player"
+    ],
+    [
+      "Che Rashid",
+      "has",
+      "great talent"
+    ],
+    [
+      "Che Rashid",
+      "plays",
+      "Association Football"
+    ],
+    [
+      "Johor",
+      "is in",
+      "Malaysia"
+    ],
+    [
+      "Che Rashid",
+      "was born in",
+      "Johor"
+    ],
+    [
+      "Che Rashid",
+      "was born in",
+      "Malaysia"
+    ],
+    [
+      "man",
+      "has",
+      "great talent"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "plays",
+    "is in",
+    "has"
+  ]
+}

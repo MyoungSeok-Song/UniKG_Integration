@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "human race",
+    "water polo",
+    "March 28, 1977",
+    "water polo player",
+    "female athlete",
+    "Athens",
+    "Maria Kanellopoulou"
+  ],
+  "relations": [
+    [
+      "Maria Kanellopoulou",
+      "was born on",
+      "March 28, 1977"
+    ],
+    [
+      "Maria Kanellopoulou",
+      "is a",
+      "water polo player"
+    ],
+    [
+      "Maria Kanellopoulou",
+      "is a",
+      "female athlete"
+    ],
+    [
+      "Maria Kanellopoulou",
+      "is part of",
+      "human race"
+    ],
+    [
+      "Maria Kanellopoulou",
+      "was born on",
+      "Athens"
+    ],
+    [
+      "Maria Kanellopoulou",
+      "plays",
+      "water polo"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is part of",
+    "is a",
+    "plays"
+  ]
+}

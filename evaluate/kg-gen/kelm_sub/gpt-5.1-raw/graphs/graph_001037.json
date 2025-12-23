@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "village",
+    "Low Coniscliffe",
+    "United Kingdom",
+    "border",
+    "Merrybent"
+  ],
+  "relations": [
+    [
+      "Low Coniscliffe",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Low Coniscliffe",
+      "is a",
+      "village"
+    ],
+    [
+      "Low Coniscliffe",
+      "has border with",
+      "Merrybent"
+    ],
+    [
+      "Merrybent",
+      "borders",
+      "Low Coniscliffe"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "borders",
+    "has border with",
+    "is a"
+  ]
+}

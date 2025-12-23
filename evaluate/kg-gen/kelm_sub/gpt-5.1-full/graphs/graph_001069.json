@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Jayson Durocher",
+    "Milwaukee Brewers",
+    "human being",
+    "pitcher"
+  ],
+  "relations": [
+    [
+      "Jayson Durocher",
+      "is a",
+      "human being"
+    ],
+    [
+      "pitcher",
+      "played for",
+      "Milwaukee Brewers"
+    ],
+    [
+      "Jayson Durocher",
+      "played for",
+      "Milwaukee Brewers"
+    ],
+    [
+      "Jayson Durocher",
+      "is a",
+      "pitcher"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is a"
+  ]
+}

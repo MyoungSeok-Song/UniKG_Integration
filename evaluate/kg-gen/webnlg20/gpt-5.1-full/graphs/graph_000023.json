@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Mermaid",
+    "California 37",
+    "Imagine",
+    "Train",
+    "Espionage",
+    "song"
+  ],
+  "relations": [
+    [
+      "Imagine",
+      "is a",
+      "song"
+    ],
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "California 37",
+      "is a",
+      "California 37"
+    ],
+    [
+      "Mermaid",
+      "was on",
+      "California 37"
+    ],
+    [
+      "Espionage",
+      "is a",
+      "Espionage"
+    ],
+    [
+      "California 37",
+      "belongs to",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage"
+    ]
+  ],
+  "edges": [
+    "followed Mermaid with",
+    "was on",
+    "was produced by",
+    "belongs to",
+    "is a"
+  ]
+}

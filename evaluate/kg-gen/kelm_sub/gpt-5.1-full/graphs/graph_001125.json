@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "canoe",
+    "folding kayak",
+    "folding boat",
+    "Alfred Heurich"
+  ],
+  "relations": [
+    [
+      "folding kayak",
+      "is a",
+      "folding boat"
+    ],
+    [
+      "folding kayak",
+      "was invented by",
+      "Alfred Heurich"
+    ],
+    [
+      "folding kayak",
+      "is a",
+      "canoe"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was invented by"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "the team",
+    "Romema Arena",
+    "the city",
+    "Israeli Basketball Cup Final",
+    "this past summer",
+    "Maccabi Haifa B.C ."
+  ],
+  "relations": [
+    [
+      "Romema Arena",
+      "hosted",
+      "Israeli Basketball Cup Final"
+    ],
+    [
+      "Israeli Basketball Cup Final",
+      "took place in",
+      "this past summer"
+    ],
+    [
+      "Maccabi Haifa B.C .",
+      "participated in",
+      "Israeli Basketball Cup Final"
+    ],
+    [
+      "Romema Arena",
+      "brought new life to",
+      "the team"
+    ],
+    [
+      "Romema Arena",
+      "brought new life to",
+      "the city"
+    ]
+  ],
+  "edges": [
+    "hosted",
+    "took place in",
+    "participated in",
+    "brought new life to"
+  ]
+}

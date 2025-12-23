@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Chief Secretary",
+    "official residence",
+    "Singapore",
+    "Sri Temasek"
+  ],
+  "relations": [
+    [
+      "official residence",
+      "is of",
+      "Chief Secretary"
+    ],
+    [
+      "Sri Temasek",
+      "is official residence of",
+      "Chief Secretary"
+    ],
+    [
+      "Sri Temasek",
+      "is in",
+      "Singapore"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is official residence of",
+    "is of"
+  ]
+}

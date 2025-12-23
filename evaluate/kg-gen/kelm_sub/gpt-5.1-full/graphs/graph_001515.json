@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Tunisia",
+    "Italian",
+    "14 November 1935",
+    "L'Alba",
+    "newspaper",
+    "Lambretta",
+    "5 September 1935"
+  ],
+  "relations": [
+    [
+      "newspaper",
+      "was published from",
+      "Tunisia"
+    ],
+    [
+      "L'Alba",
+      "was published from",
+      "5 September 1935"
+    ],
+    [
+      "L'Alba",
+      "was a",
+      "newspaper"
+    ],
+    [
+      "newspaper",
+      "was published until",
+      "14 November 1935"
+    ],
+    [
+      "L'Alba",
+      "was published from",
+      "Tunisia"
+    ],
+    [
+      "L'Alba",
+      "is Italian for",
+      "Lambretta"
+    ],
+    [
+      "L'Alba",
+      "was published until",
+      "14 November 1935"
+    ],
+    [
+      "newspaper",
+      "was published from",
+      "5 September 1935"
+    ]
+  ],
+  "edges": [
+    "was published from",
+    "was a",
+    "was published until",
+    "is Italian for"
+  ]
+}

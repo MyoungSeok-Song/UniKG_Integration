@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "NVSG",
+    "IATA",
+    "airport",
+    "Vanuatu",
+    "ICAO",
+    "Longana",
+    "LOD",
+    "Longana Airport"
+  ],
+  "relations": [
+    [
+      "IATA",
+      "code",
+      "LOD"
+    ],
+    [
+      "Longana Airport",
+      "has IATA code",
+      "LOD"
+    ],
+    [
+      "Longana Airport",
+      "located in",
+      "Vanuatu"
+    ],
+    [
+      "Longana",
+      "located in",
+      "Vanuatu"
+    ],
+    [
+      "Longana Airport",
+      "has ICAO code",
+      "NVSG"
+    ],
+    [
+      "ICAO",
+      "code",
+      "NVSG"
+    ],
+    [
+      "Longana Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Longana Airport",
+      "located in",
+      "Longana"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "has IATA code",
+    "is a",
+    "code",
+    "located in"
+  ]
+}

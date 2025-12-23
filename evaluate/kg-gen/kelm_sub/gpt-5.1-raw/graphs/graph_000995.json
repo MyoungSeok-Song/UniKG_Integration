@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "name",
+    "Serena Gordon",
+    "Royal Academy of Dramatic Art",
+    "human being",
+    "surname"
+  ],
+  "relations": [
+    [
+      "Serena Gordon",
+      "is a",
+      "name"
+    ],
+    [
+      "Serena Gordon",
+      "was educated at",
+      "Royal Academy of Dramatic Art"
+    ],
+    [
+      "Serena Gordon",
+      "is a",
+      "surname"
+    ],
+    [
+      "Serena Gordon",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was educated at"
+  ]
+}

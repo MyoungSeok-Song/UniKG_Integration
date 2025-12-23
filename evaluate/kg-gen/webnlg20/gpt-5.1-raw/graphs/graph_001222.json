@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "England",
+    "University of Cambridge",
+    "General Relativity",
+    "profession",
+    "Dennis William Sciama",
+    "doctoral advisor",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "has profession in",
+      "General Relativity"
+    ],
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ],
+    [
+      "Brandon Carter",
+      "has doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "graduated from",
+      "University of Cambridge"
+    ]
+  ],
+  "edges": [
+    "has doctoral advisor",
+    "graduated from",
+    "was born in",
+    "has profession in"
+  ]
+}

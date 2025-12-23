@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "USSR",
+    "Olga Bondareva",
+    "December 9, 1991",
+    "Leningrad State University",
+    "Leningrad",
+    "Bondareva-Shapley theorem"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "died on",
+      "December 9, 1991"
+    ],
+    [
+      "Olga Bondareva",
+      "attended",
+      "Leningrad State University"
+    ],
+    [
+      "Olga Bondareva",
+      "was known for",
+      "Bondareva-Shapley theorem"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Leningrad"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "attended",
+    "died on",
+    "was known for"
+  ]
+}

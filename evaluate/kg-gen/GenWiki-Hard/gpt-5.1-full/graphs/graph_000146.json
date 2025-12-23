@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Samalonibavi",
+    "village",
+    "India",
+    "Telangana",
+    "Gurrampode mandal",
+    "Nalgonda district"
+  ],
+  "relations": [
+    [
+      "Telangana",
+      "is part of",
+      "India"
+    ],
+    [
+      "Telangana",
+      "is in",
+      "India"
+    ],
+    [
+      "Nalgonda district",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Samalonibavi",
+      "is 30 km from",
+      "Nalgonda district"
+    ],
+    [
+      "Samalonibavi",
+      "is in",
+      "Gurrampode mandal"
+    ],
+    [
+      "Samalonibavi",
+      "is a",
+      "village"
+    ],
+    [
+      "Gurrampode mandal",
+      "is in",
+      "Nalgonda district"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is part of",
+    "is 30 km from",
+    "is in"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "2010",
+    "corregimiento",
+    "Calobre District",
+    "Panama",
+    "2000",
+    "El Cocla",
+    "population of 608",
+    "Veraguas Province",
+    "1990",
+    "population of 597"
+  ],
+  "relations": [
+    [
+      "population of 608",
+      "is as of",
+      "1990"
+    ],
+    [
+      "Calobre District",
+      "is in",
+      "Veraguas Province"
+    ],
+    [
+      "population of 597",
+      "is as of",
+      "2000"
+    ],
+    [
+      "population of 608",
+      "is as of",
+      "2010"
+    ],
+    [
+      "El Cocla",
+      "has",
+      "population of 597"
+    ],
+    [
+      "Veraguas Province",
+      "is in",
+      "Panama"
+    ],
+    [
+      "El Cocla",
+      "is in",
+      "Calobre District"
+    ],
+    [
+      "El Cocla",
+      "has",
+      "population of 608"
+    ],
+    [
+      "El Cocla",
+      "is a",
+      "corregimiento"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is as of",
+    "is in",
+    "has"
+  ]
+}

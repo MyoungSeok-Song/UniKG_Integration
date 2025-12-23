@@ -1,0 +1,718 @@
+{
+    "entities": [],
+    "edges": [],
+    "relations": [
+        [
+            "PAN truncation",
+            "limits PAN digits on",
+            "receipts"
+        ],
+        [
+            "Format-preserving encryption",
+            "replaces",
+            "account number"
+        ],
+        [
+            "card number",
+            "contains",
+            "Luhn check digit"
+        ],
+        [
+            "card number",
+            "is on",
+            "payment cards"
+        ],
+        [
+            "EMV Certification",
+            "requires acceptance of",
+            "Discover Card"
+        ],
+        [
+            "Switch",
+            "was re-branded as",
+            "Maestro"
+        ],
+        [
+            "bank identification number",
+            "may not be licensed directly from",
+            "issuing network"
+        ],
+        [
+            "cardholder",
+            "is the",
+            "customer"
+        ],
+        [
+            "UK domestic Maestro",
+            "is aligned with",
+            "Maestro"
+        ],
+        [
+            "Diners Club",
+            "issues",
+            "Diners Club cards"
+        ],
+        [
+            "BIN sponsor",
+            "sub-licenses",
+            "bank identification number"
+        ],
+        [
+            "issuing entity",
+            "links",
+            "bank account number"
+        ],
+        [
+            "payment card number",
+            "is also called",
+            "primary account number"
+        ],
+        [
+            "PCI DSS standard",
+            "dictates printing of",
+            "first six digits"
+        ],
+        [
+            "Universal Payment Identification Code",
+            "is an identifier for",
+            "bank account"
+        ],
+        [
+            "PCI DSS standard",
+            "governs",
+            "PAN truncation"
+        ],
+        [
+            "UK domestic Maestro",
+            "was formerly",
+            "Switch"
+        ],
+        [
+            "issuing entity",
+            "associates",
+            "customer's designated bank accounts"
+        ],
+        [
+            "issuer identification number",
+            "is the first digit of",
+            "major industry identifier"
+        ],
+        [
+            "payment card number",
+            "is allocated in accordance with",
+            "ISO/IEC 7812"
+        ],
+        [
+            "PAN truncation",
+            "involves",
+            "PAN"
+        ],
+        [
+            "International cards",
+            "are treated as Mastercards in",
+            "United States"
+        ],
+        [
+            "bank identification number",
+            "is part of",
+            "card number"
+        ],
+        [
+            "issuer of the card",
+            "prints",
+            "issuer identification number"
+        ],
+        [
+            "American Bankers Association",
+            "is the",
+            "Registration Authority"
+        ],
+        [
+            "joint stock company National System of Payment Cards",
+            "is also called",
+            "NSPK"
+        ],
+        [
+            "NSPK",
+            "issues",
+            "national payment card"
+        ],
+        [
+            "Visa's VPay brand",
+            "is a brand of",
+            "Visa"
+        ],
+        [
+            "credit card fraud",
+            "is mitigated by",
+            "PAN truncation"
+        ],
+        [
+            "Business Identifier Code",
+            "is also called",
+            "BIC"
+        ],
+        [
+            "issuer of the card",
+            "prints",
+            "account number"
+        ],
+        [
+            "PCI DSS standard",
+            "dictates printing of",
+            "last four digits"
+        ],
+        [
+            "payment card number",
+            "is also called",
+            "card number"
+        ],
+        [
+            "National System of Payment Cards",
+            "is also called",
+            "NSPK"
+        ],
+        [
+            "JSC NSPK",
+            "is the",
+            "joint stock company National System of Payment Cards"
+        ],
+        [
+            "credit card fraud",
+            "is mitigated by",
+            "tokenization"
+        ],
+        [
+            "payment card number",
+            "is the",
+            "card identifier"
+        ],
+        [
+            "issuer identification number",
+            "is the primary routing mechanism for",
+            "NCPDP pharmacy claims"
+        ],
+        [
+            "BIN sponsor",
+            "is used by",
+            "financial institutions"
+        ],
+        [
+            "major industry identifier",
+            "is the first digit of",
+            "issuer identification number"
+        ],
+        [
+            "artificial account number",
+            "is also called",
+            "token"
+        ],
+        [
+            "Visa's VPay brand",
+            "is also called",
+            "VPay"
+        ],
+        [
+            "issuer identification number",
+            "identifies",
+            "card issuing institution"
+        ],
+        [
+            "ISO Register of Issuer Identification Numbers",
+            "is managed by",
+            "American Bankers Association"
+        ],
+        [
+            "China UnionPay",
+            "cards are treated as",
+            "Discover Card"
+        ],
+        [
+            "card number prefix",
+            "identifies",
+            "issuer of the card"
+        ],
+        [
+            "card number",
+            "is primarily a",
+            "card identifier"
+        ],
+        [
+            "IIN lookups",
+            "uses",
+            "issuer identification number"
+        ],
+        [
+            "issuer identification number",
+            "is abbreviated as",
+            "IIN"
+        ],
+        [
+            "issuer identification number",
+            "identifies",
+            "processors"
+        ],
+        [
+            "payment card number",
+            "is found on",
+            "debit cards"
+        ],
+        [
+            "Mastercards",
+            "formed an alliance with",
+            "Diners Club"
+        ],
+        [
+            "payment card number",
+            "is found on",
+            "stored-value cards"
+        ],
+        [
+            "International cards",
+            "are treated as Mastercards in",
+            "Canada"
+        ],
+        [
+            "Point of Sale",
+            "is also called",
+            "POS"
+        ],
+        [
+            "Format-preserving encryption",
+            "protects",
+            "card data"
+        ],
+        [
+            "AES-FF1 Format-Preserving Encryption",
+            "is defined in",
+            "NIST Specification SP800-38G"
+        ],
+        [
+            "payment card number",
+            "is found on",
+            "payment cards"
+        ],
+        [
+            "issuing network",
+            "includes",
+            "Visa"
+        ],
+        [
+            "Mir",
+            "is the",
+            "national payment card"
+        ],
+        [
+            "card issuing institution",
+            "issues",
+            "card holder"
+        ],
+        [
+            "Diners Club cards",
+            "are issued in",
+            "United States"
+        ],
+        [
+            "payment card number",
+            "differs from",
+            "Business Identifier Code"
+        ],
+        [
+            "payment card number",
+            "is found on",
+            "gift cards"
+        ],
+        [
+            "Format-preserving encryption",
+            "operates from",
+            "payment processing host"
+        ],
+        [
+            "credit card fraud",
+            "is mitigated by",
+            "Format-preserving encryption"
+        ],
+        [
+            "last four digits",
+            "is part of",
+            "PAN"
+        ],
+        [
+            "payment card number",
+            "differs from",
+            "Universal Payment Identification Code"
+        ],
+        [
+            "NSPK",
+            "is the operator of",
+            "Mir National Payment System"
+        ],
+        [
+            "US federal law",
+            "is also called",
+            "FACTA"
+        ],
+        [
+            "Format-preserving encryption",
+            "operates from",
+            "secure reader"
+        ],
+        [
+            "Format-preserving encryption",
+            "retains the format of",
+            "card data"
+        ],
+        [
+            "Diners Club International",
+            "is associated with",
+            "Diners Club cards"
+        ],
+        [
+            "Test Case 06",
+            "is associated with",
+            "Discover Card"
+        ],
+        [
+            "China UnionPay",
+            "is accepted on",
+            "Discover Card"
+        ],
+        [
+            "Format-preserving encryption",
+            "mitigates risk in",
+            "Point of Sale"
+        ],
+        [
+            "card number",
+            "is referred to as",
+            "bank card number"
+        ],
+        [
+            "online merchants",
+            "uses",
+            "IIN lookups"
+        ],
+        [
+            "American Bankers Association",
+            "is also called",
+            "ABA"
+        ],
+        [
+            "card number",
+            "is encoded on",
+            "chip"
+        ],
+        [
+            "national payment card",
+            "is called",
+            "Mir"
+        ],
+        [
+            "issuing entity",
+            "links",
+            "card number"
+        ],
+        [
+            "bank account",
+            "is in",
+            "United States"
+        ],
+        [
+            "first six digits",
+            "is part of",
+            "PAN"
+        ],
+        [
+            "issuer of the card",
+            "allocates",
+            "card number"
+        ],
+        [
+            "issuer identification number",
+            "is printed on",
+            "pharmacy insurance cards"
+        ],
+        [
+            "Registration Authority",
+            "allocates",
+            "issuer identification number"
+        ],
+        [
+            "card number",
+            "contains",
+            "issuer identification number"
+        ],
+        [
+            "International cards",
+            "are treated as",
+            "Mastercards"
+        ],
+        [
+            "card number",
+            "is the",
+            "card identifier"
+        ],
+        [
+            "JSC NSPK",
+            "was established in",
+            "Russian Federation"
+        ],
+        [
+            "issuing entity",
+            "links",
+            "customer's designated bank accounts"
+        ],
+        [
+            "card number",
+            "is imprinted on",
+            "back of the card"
+        ],
+        [
+            "bank identification number",
+            "is abbreviated as",
+            "BIN"
+        ],
+        [
+            "Diners Club cards",
+            "are issued in",
+            "Canada"
+        ],
+        [
+            "tokenization",
+            "uses",
+            "artificial account number"
+        ],
+        [
+            "American Bankers Association",
+            "allocates",
+            "issuer identification number"
+        ],
+        [
+            "Canadian bank card numbering",
+            "is used by",
+            "Canadian banks"
+        ],
+        [
+            "Visa's account ranges",
+            "are dedicated to",
+            "PAN"
+        ],
+        [
+            "Visa's account ranges",
+            "describe",
+            "card number"
+        ],
+        [
+            "International cards",
+            "are treated as",
+            "Diners Club cards"
+        ],
+        [
+            "PAN",
+            "numbering scheme is set by",
+            "ISO/IEC 7812"
+        ],
+        [
+            "ADVT 6.1.1 Test Case 2",
+            "is associated with",
+            "Visa card"
+        ],
+        [
+            "US federal law",
+            "applies to",
+            "receipts"
+        ],
+        [
+            "issuing entity",
+            "associates",
+            "cardholder"
+        ],
+        [
+            "ISO Register of Issuer Identification Numbers",
+            "contains",
+            "issuer identification number"
+        ],
+        [
+            "payment card number",
+            "is found on",
+            "credit cards"
+        ],
+        [
+            "Business Identifier Code",
+            "is also called",
+            "SWIFT code"
+        ],
+        [
+            "primary account number",
+            "is abbreviated as",
+            "PAN"
+        ],
+        [
+            "Luhn check digit",
+            "is calculated using",
+            "Luhn algorithm"
+        ],
+        [
+            "card number",
+            "may not directly identify",
+            "bank account number"
+        ],
+        [
+            "card number",
+            "is allocated in accordance with",
+            "ISO/IEC 7812"
+        ],
+        [
+            "PAN truncation",
+            "typically shows only",
+            "last four digits"
+        ],
+        [
+            "Format-preserving encryption",
+            "preserves",
+            "first six digits"
+        ],
+        [
+            "card number",
+            "contains",
+            "individual account identification number"
+        ],
+        [
+            "Visa's VPay brand",
+            "can specify lengths of",
+            "PAN"
+        ],
+        [
+            "AES-FF1 Format-Preserving Encryption",
+            "is a type of",
+            "Format-preserving encryption"
+        ],
+        [
+            "PCI DSS standard",
+            "applies to",
+            "receipts"
+        ],
+        [
+            "issuing network",
+            "includes",
+            "Mastercards"
+        ],
+        [
+            "issuer identification number",
+            "shares a common numbering scheme with",
+            "PAN"
+        ],
+        [
+            "Business Identifier Code",
+            "is also called",
+            "Bank International Code"
+        ],
+        [
+            "tokenization",
+            "replaces",
+            "account number"
+        ],
+        [
+            "payment card number",
+            "differs from",
+            "bank account"
+        ],
+        [
+            "FACTA",
+            "is the",
+            "US federal law"
+        ],
+        [
+            "BIN sponsor",
+            "involves",
+            "BIN sponsor"
+        ],
+        [
+            "Format-preserving encryption",
+            "preserves",
+            "last four digits"
+        ],
+        [
+            "payment card number",
+            "is also called",
+            "PAN"
+        ],
+        [
+            "issuer identification number",
+            "may not be licensed directly from",
+            "issuing network"
+        ],
+        [
+            "Business Identifier Code",
+            "is the",
+            "normalized code"
+        ],
+        [
+            "issuer identification number",
+            "numbering scheme is set by",
+            "ISO/IEC 7812"
+        ],
+        [
+            "Mir National Payment System",
+            "uses",
+            "national payment card"
+        ],
+        [
+            "tokenization",
+            "prints or stores",
+            "token"
+        ],
+        [
+            "E2E Test Plan v1.3",
+            "includes",
+            "Test Case 06"
+        ],
+        [
+            "EMV Certification",
+            "requires acceptance of",
+            "Visa card"
+        ],
+        [
+            "Business Identifier Code",
+            "is defined in",
+            "ISO 9362"
+        ],
+        [
+            "BIN sponsor",
+            "sub-licenses",
+            "issuer identification number"
+        ],
+        [
+            "Diners Club cards",
+            "are treated as",
+            "Mastercards"
+        ],
+        [
+            "Visa's VPay brand",
+            "allows long",
+            "card number"
+        ],
+        [
+            "Diners Club cards",
+            "are processed by",
+            "Discover Card"
+        ],
+        [
+            "issuer identification number",
+            "is part of",
+            "card number"
+        ],
+        [
+            "card number",
+            "is encoded on",
+            "magnetic stripe"
+        ],
+        [
+            "issuer identification number",
+            "is used by",
+            "NCPDP pharmacy claims"
+        ]
+    ],
+    "entity_clusters": {},
+    "edge_clusters": {}
+}

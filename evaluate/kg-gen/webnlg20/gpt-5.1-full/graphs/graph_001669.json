@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "John Mills",
+    "Denham",
+    "It’s Great to Be Young",
+    "Cecil Parker",
+    "Buckinghamshire",
+    "1956",
+    "Cecil Schwabe"
+  ],
+  "relations": [
+    [
+      "Cecil Parker",
+      "starred in",
+      "It’s Great to Be Young"
+    ],
+    [
+      "John Mills",
+      "died in",
+      "Buckinghamshire"
+    ],
+    [
+      "John Mills",
+      "died in",
+      "Denham"
+    ],
+    [
+      "Cecil Parker",
+      "starred alongside",
+      "John Mills"
+    ],
+    [
+      "It’s Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "Cecil Parker",
+      "is also known as",
+      "Cecil Schwabe"
+    ],
+    [
+      "Cecil Schwabe",
+      "is also known as",
+      "Cecil Parker"
+    ],
+    [
+      "Denham",
+      "is located in",
+      "Buckinghamshire"
+    ],
+    [
+      "John Mills",
+      "starred in",
+      "It’s Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "was released in",
+    "starred alongside",
+    "starred in",
+    "died in",
+    "is located in"
+  ]
+}

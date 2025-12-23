@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "mathematician",
+    "writer",
+    "man",
+    "Byzantine empire",
+    "human being",
+    "The Hero of Byzantium",
+    "citizen"
+  ],
+  "relations": [
+    [
+      "The Hero of Byzantium",
+      "was a",
+      "man"
+    ],
+    [
+      "citizen",
+      "of",
+      "Byzantine empire"
+    ],
+    [
+      "The Hero of Byzantium",
+      "was a",
+      "writer"
+    ],
+    [
+      "The Hero of Byzantium",
+      "was a",
+      "citizen"
+    ],
+    [
+      "The Hero of Byzantium",
+      "was a",
+      "human being"
+    ],
+    [
+      "The Hero of Byzantium",
+      "was a citizen of",
+      "Byzantine empire"
+    ],
+    [
+      "The Hero of Byzantium",
+      "was a",
+      "mathematician"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "of",
+    "was a citizen of"
+  ]
+}

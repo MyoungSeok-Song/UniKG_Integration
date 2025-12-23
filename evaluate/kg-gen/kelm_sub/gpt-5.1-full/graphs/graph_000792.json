@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "USA",
+    "unincorporated community",
+    "New Jersey",
+    "Warren County",
+    "Great Meadows-Vienna"
+  ],
+  "relations": [
+    [
+      "Great Meadows-Vienna",
+      "is",
+      "unincorporated community"
+    ],
+    [
+      "New Jersey",
+      "is located in",
+      "USA"
+    ],
+    [
+      "Great Meadows-Vienna",
+      "is located in",
+      "New Jersey"
+    ],
+    [
+      "Great Meadows-Vienna",
+      "is located in",
+      "USA"
+    ],
+    [
+      "Great Meadows-Vienna",
+      "is located in",
+      "Warren County"
+    ],
+    [
+      "Warren County",
+      "is located in",
+      "New Jersey"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located in"
+  ]
+}

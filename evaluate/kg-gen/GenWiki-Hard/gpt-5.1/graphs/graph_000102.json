@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Mistik Creek",
+    "Northern Region of Manitoba",
+    "Neso Lake",
+    "Hudson Bay drainage basin",
+    "Manitoba",
+    "Hudson Bay",
+    "Northern Region",
+    "glacial lake",
+    "Canada",
+    "Mistik Creek chain"
+  ],
+  "relations": [
+    [
+      "Hudson Bay drainage basin",
+      "is drainage basin of",
+      "Hudson Bay"
+    ],
+    [
+      "Neso Lake",
+      "is in",
+      "Northern Region of Manitoba"
+    ],
+    [
+      "Manitoba",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Northern Region",
+      "is region of",
+      "Manitoba"
+    ],
+    [
+      "Neso Lake",
+      "is on",
+      "Mistik Creek chain"
+    ],
+    [
+      "Northern Region of Manitoba",
+      "is in",
+      "Manitoba"
+    ],
+    [
+      "Neso Lake",
+      "is in",
+      "Hudson Bay drainage basin"
+    ],
+    [
+      "Neso Lake",
+      "is a",
+      "glacial lake"
+    ]
+  ],
+  "edges": [
+    "is drainage basin of",
+    "is a",
+    "is region of",
+    "is on",
+    "is in"
+  ]
+}

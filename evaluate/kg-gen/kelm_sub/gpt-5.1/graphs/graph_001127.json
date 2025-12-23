@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "mountain range",
+    "Antarctica",
+    "Antarctic Treaty area",
+    "Explorers Range",
+    "Bowers Mountains"
+  ],
+  "relations": [
+    [
+      "Explorers Range",
+      "is a",
+      "mountain range"
+    ],
+    [
+      "Explorers Range",
+      "is in",
+      "Bowers Mountains"
+    ],
+    [
+      "Bowers Mountains",
+      "is in",
+      "Antarctica"
+    ],
+    [
+      "Explorers Range",
+      "is located within",
+      "Antarctic Treaty area"
+    ]
+  ],
+  "edges": [
+    "is located within",
+    "is in",
+    "is a"
+  ]
+}

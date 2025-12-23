@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "business of making t-shirts",
+    "company",
+    "Mitie",
+    "Bristol",
+    "London Stock Exchange",
+    "t-shirts",
+    "1987"
+  ],
+  "relations": [
+    [
+      "business of making t-shirts",
+      "involves",
+      "t-shirts"
+    ],
+    [
+      "Mitie",
+      "is in the",
+      "business of making t-shirts"
+    ],
+    [
+      "Mitie",
+      "is a",
+      "company"
+    ],
+    [
+      "Mitie",
+      "is listed on",
+      "London Stock Exchange"
+    ],
+    [
+      "Mitie",
+      "was founded in",
+      "1987"
+    ],
+    [
+      "Mitie",
+      "was founded in",
+      "Bristol"
+    ]
+  ],
+  "edges": [
+    "involves",
+    "is in the",
+    "was founded in",
+    "is listed on",
+    "is a"
+  ]
+}

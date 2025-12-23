@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "street artist",
+    "Eduardo Kobra",
+    "12 years old",
+    "hometown of São Paulo",
+    "1987",
+    "January 1, 1976",
+    "Brazil",
+    "São Paulo"
+  ],
+  "relations": [
+    [
+      "Eduardo Kobra",
+      "has",
+      "hometown of São Paulo"
+    ],
+    [
+      "Eduardo Kobra",
+      "born in",
+      "São Paulo"
+    ],
+    [
+      "Eduardo Kobra",
+      "career began at age",
+      "12 years old"
+    ],
+    [
+      "Eduardo Kobra",
+      "career began in",
+      "1987"
+    ],
+    [
+      "Eduardo Kobra",
+      "hometown",
+      "São Paulo"
+    ],
+    [
+      "hometown of São Paulo",
+      "refers to",
+      "São Paulo"
+    ],
+    [
+      "Eduardo Kobra",
+      "born in",
+      "January 1, 1976"
+    ],
+    [
+      "Eduardo Kobra",
+      "also known as",
+      "Eduardo Kobra"
+    ],
+    [
+      "Eduardo Kobra",
+      "is a",
+      "street artist"
+    ],
+    [
+      "São Paulo",
+      "located in",
+      "Brazil"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "career began in",
+    "refers to",
+    "also known as",
+    "located in",
+    "born in",
+    "career began at age",
+    "has",
+    "hometown"
+  ]
+}

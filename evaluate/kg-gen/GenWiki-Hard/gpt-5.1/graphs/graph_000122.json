@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "presenter",
+    "novelist",
+    "journalist",
+    "7 August 1982",
+    "award-winning novelist",
+    "Imran Garda",
+    "South African"
+  ],
+  "relations": [
+    [
+      "Imran Garda",
+      "is an",
+      "award-winning novelist"
+    ],
+    [
+      "Imran Garda",
+      "is a",
+      "novelist"
+    ],
+    [
+      "Imran Garda",
+      "is a",
+      "South African"
+    ],
+    [
+      "Imran Garda",
+      "is a",
+      "presenter"
+    ],
+    [
+      "Imran Garda",
+      "was born on",
+      "7 August 1982"
+    ],
+    [
+      "Imran Garda",
+      "is a",
+      "journalist"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was born on",
+    "is a"
+  ]
+}

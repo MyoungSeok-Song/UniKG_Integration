@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "1604.0",
+    "Mexico",
+    "population density",
+    "Ciudad Ayala",
+    "Governator",
+    "Morelos"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader called",
+      "Governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has population density",
+    "has leader called",
+    "is part of"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Stackpole Estate",
+    "Ystangbwll",
+    "Bosherston",
+    "Pembrokeshire",
+    "Pembrokeshire Coast National Park",
+    "Stackpole",
+    "Wales"
+  ],
+  "relations": [
+    [
+      "Stackpole Estate",
+      "is located in",
+      "Wales"
+    ],
+    [
+      "Stackpole Estate",
+      "is located between",
+      "Stackpole"
+    ],
+    [
+      "Pembrokeshire",
+      "is located in",
+      "Wales"
+    ],
+    [
+      "Stackpole Estate",
+      "is located between",
+      "Bosherston"
+    ],
+    [
+      "Stackpole Estate",
+      "is located in",
+      "Pembrokeshire"
+    ],
+    [
+      "Stackpole",
+      "has alternative name",
+      "Ystangbwll"
+    ],
+    [
+      "Stackpole Estate",
+      "is within",
+      "Pembrokeshire Coast National Park"
+    ]
+  ],
+  "edges": [
+    "is within",
+    "is located in",
+    "is located between",
+    "has alternative name"
+  ]
+}

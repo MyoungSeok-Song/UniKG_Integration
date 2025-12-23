@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "students",
+    "Dijon",
+    "its campus in Dijon, France",
+    "France",
+    "campus",
+    "27400 students",
+    "The University of Burgundy",
+    "state government",
+    "University of Burgundy",
+    "unitary state government",
+    "government"
+  ],
+  "relations": [
+    [
+      "The University of Burgundy",
+      "hosts",
+      "27400 students"
+    ],
+    [
+      "France",
+      "has",
+      "unitary state government"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "its campus in Dijon, France"
+    ],
+    [
+      "its campus in Dijon, France",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "Dijon",
+      "is located in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "has",
+    "hosts",
+    "is located in"
+  ]
+}

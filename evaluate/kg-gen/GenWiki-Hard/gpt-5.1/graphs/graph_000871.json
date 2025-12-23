@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Greenland",
+    "Permian",
+    "Ravnefjeld Formation",
+    "geologic formation",
+    "fossils",
+    "Permian period"
+  ],
+  "relations": [
+    [
+      "Ravnefjeld Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Permian period"
+    ],
+    [
+      "Ravnefjeld Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Ravnefjeld Formation",
+      "is in",
+      "Greenland"
+    ]
+  ],
+  "edges": [
+    "date back to",
+    "is a",
+    "preserves",
+    "is in"
+  ]
+}

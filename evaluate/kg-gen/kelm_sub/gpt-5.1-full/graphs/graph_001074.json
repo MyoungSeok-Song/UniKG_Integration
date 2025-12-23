@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "tributary",
+    "Crisul Negru",
+    "river",
+    "Romania",
+    "Valea Noua",
+    "Valea Noua (Crisul Negru)",
+    "mouth",
+    "Rovine River",
+    "Fonau River"
+  ],
+  "relations": [
+    [
+      "Fonau River",
+      "has mouth at",
+      "Valea Noua (Crisul Negru)"
+    ],
+    [
+      "Fonau River",
+      "is in",
+      "Romania"
+    ],
+    [
+      "Fonau River",
+      "is a",
+      "river"
+    ],
+    [
+      "Rovine River",
+      "is tributary of",
+      "Fonau River"
+    ],
+    [
+      "Rovine River",
+      "is a",
+      "tributary"
+    ]
+  ],
+  "edges": [
+    "is tributary of",
+    "is in",
+    "is a",
+    "has mouth at"
+  ]
+}

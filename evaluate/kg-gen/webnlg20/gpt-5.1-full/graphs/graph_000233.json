@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "1983",
+    "Rochdale",
+    "BBC",
+    "Bananaman",
+    "Bill Oddie",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "Bill Oddie",
+      "was born in",
+      "Rochdale"
+    ],
+    [
+      "Bananaman",
+      "aired in",
+      "1983"
+    ],
+    [
+      "Bananaman",
+      "is produced by",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "is based at",
+      "Broadcasting House"
+    ],
+    [
+      "Bill Oddie",
+      "starred in",
+      "Bananaman"
+    ],
+    [
+      "Bananaman",
+      "is called",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "is based at",
+    "is produced by",
+    "aired in",
+    "was born in",
+    "starred in",
+    "is called"
+  ]
+}

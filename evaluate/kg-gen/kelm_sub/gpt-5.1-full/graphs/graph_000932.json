@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "New Haven Rowing Club",
+    "United States",
+    "Connecticut"
+  ],
+  "relations": [
+    [
+      "New Haven Rowing Club",
+      "is located in",
+      "Connecticut"
+    ],
+    [
+      "New Haven Rowing Club",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Connecticut",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

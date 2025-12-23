@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "other things",
+    "Noise pop",
+    "elements",
+    "noise rock",
+    "fusion genre"
+  ],
+  "relations": [
+    [
+      "Noise pop",
+      "is a",
+      "fusion genre"
+    ],
+    [
+      "elements",
+      "are from",
+      "noise rock"
+    ],
+    [
+      "Noise pop",
+      "are from",
+      "noise rock"
+    ],
+    [
+      "elements",
+      "are from",
+      "other things"
+    ],
+    [
+      "Noise pop",
+      "are from",
+      "other things"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "are from"
+  ]
+}

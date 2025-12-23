@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "movie",
+    "Ray Griggs",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "was directed by",
+      "Ray Griggs"
+    ]
+  ],
+  "edges": [
+    "was directed by",
+    "is a"
+  ]
+}

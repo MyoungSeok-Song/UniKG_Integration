@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "four-stroke engine",
+    "17068.8 (millimetres)",
+    "August 1956",
+    "ALCO RS-3",
+    "May 1950"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "production start date",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "has engine type",
+      "four-stroke engine"
+    ],
+    [
+      "ALCO RS-3",
+      "production end date",
+      "August 1956"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 (millimetres)"
+    ]
+  ],
+  "edges": [
+    "has length",
+    "production start date",
+    "has engine type",
+    "production end date"
+  ]
+}

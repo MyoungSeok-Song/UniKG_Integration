@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "Uganda",
+    "Murchison Falls National Park",
+    "airfield",
+    "Nwoya District",
+    "IATA",
+    "ICAO",
+    "HUPA",
+    "Pakuba",
+    "northern Uganda",
+    "PAF",
+    "Pakuba Airfield"
+  ],
+  "relations": [
+    [
+      "northern Uganda",
+      "is in",
+      "Uganda"
+    ],
+    [
+      "Pakuba Airfield",
+      "has IATA code",
+      "PAF"
+    ],
+    [
+      "Pakuba Airfield",
+      "has ICAO code",
+      "HUPA"
+    ],
+    [
+      "Nwoya District",
+      "is in",
+      "northern Uganda"
+    ],
+    [
+      "Murchison Falls National Park",
+      "is in",
+      "Nwoya District"
+    ],
+    [
+      "Pakuba Airfield",
+      "serves",
+      "Murchison Falls National Park"
+    ],
+    [
+      "HUPA",
+      "is ICAO code for",
+      "Pakuba Airfield"
+    ],
+    [
+      "PAF",
+      "is IATA code for",
+      "Pakuba Airfield"
+    ],
+    [
+      "Pakuba Airfield",
+      "serves",
+      "Pakuba"
+    ],
+    [
+      "Pakuba Airfield",
+      "is a",
+      "airfield"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is ICAO code for",
+    "serves",
+    "has IATA code",
+    "is a",
+    "is IATA code for",
+    "is in"
+  ]
+}

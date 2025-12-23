@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "noise rock",
+    "Punk blues",
+    "Turn Me On",
+    "album"
+  ],
+  "relations": [
+    [
+      "noise rock",
+      "is genre of",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "is an",
+      "album"
+    ],
+    [
+      "Punk blues",
+      "is genre of",
+      "Turn Me On"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is genre of"
+  ]
+}

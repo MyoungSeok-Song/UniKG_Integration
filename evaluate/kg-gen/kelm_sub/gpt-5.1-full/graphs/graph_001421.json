@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "baseball",
+    "Joannes Stadium",
+    "1929",
+    "sports venue",
+    "United States",
+    "Green Bay Booyah"
+  ],
+  "relations": [
+    [
+      "Joannes Stadium",
+      "is a",
+      "sports venue"
+    ],
+    [
+      "Joannes Stadium",
+      "is used for",
+      "baseball"
+    ],
+    [
+      "Joannes Stadium",
+      "is occupied by",
+      "Green Bay Booyah"
+    ],
+    [
+      "sports venue",
+      "was opened in",
+      "1929"
+    ],
+    [
+      "Joannes Stadium",
+      "was opened in",
+      "1929"
+    ],
+    [
+      "Joannes Stadium",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was opened in",
+    "is located in",
+    "is used for",
+    "is occupied by"
+  ]
+}

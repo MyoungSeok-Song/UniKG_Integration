@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Jurassic period",
+    "Utah",
+    "geologic formation",
+    "Nugget Formation",
+    "fossils"
+  ],
+  "relations": [
+    [
+      "Nugget Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Nugget Formation",
+      "is located in",
+      "Utah"
+    ],
+    [
+      "Nugget Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Jurassic period"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "preserves",
+    "date back to",
+    "is located in"
+  ]
+}

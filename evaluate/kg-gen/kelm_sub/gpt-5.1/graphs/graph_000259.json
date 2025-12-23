@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "line",
+    "vehicle type",
+    "Toronto subway",
+    "S series",
+    "Line 3 Scarborough"
+  ],
+  "relations": [
+    [
+      "S series",
+      "is vehicle type used on",
+      "Line 3 Scarborough"
+    ],
+    [
+      "S series",
+      "is a",
+      "vehicle type"
+    ],
+    [
+      "Line 3 Scarborough",
+      "is on",
+      "Toronto subway"
+    ],
+    [
+      "Line 3 Scarborough",
+      "is a",
+      "line"
+    ]
+  ],
+  "edges": [
+    "is on",
+    "is vehicle type used on",
+    "is a"
+  ]
+}

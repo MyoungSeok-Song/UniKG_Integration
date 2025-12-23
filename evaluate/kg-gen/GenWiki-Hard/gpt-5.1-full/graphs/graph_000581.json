@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "river",
+    "hills",
+    "western India",
+    "India",
+    "Khalkhalio River",
+    "Gujarat",
+    "Bhabhat hills"
+  ],
+  "relations": [
+    [
+      "Khalkhalio River",
+      "is located in",
+      "Gujarat"
+    ],
+    [
+      "Khalkhalio River",
+      "has origin in",
+      "Bhabhat hills"
+    ],
+    [
+      "Khalkhalio River",
+      "is located in",
+      "western India"
+    ],
+    [
+      "western India",
+      "is part of",
+      "India"
+    ],
+    [
+      "Bhabhat hills",
+      "is a",
+      "hills"
+    ],
+    [
+      "Khalkhalio River",
+      "is located in",
+      "India"
+    ],
+    [
+      "Khalkhalio River",
+      "is a",
+      "river"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has origin in",
+    "is part of",
+    "is located in"
+  ]
+}

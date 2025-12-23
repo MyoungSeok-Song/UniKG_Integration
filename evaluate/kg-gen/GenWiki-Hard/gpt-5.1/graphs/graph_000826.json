@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Jurassic period",
+    "geologic formation",
+    "fossils",
+    "Lias Formation",
+    "France"
+  ],
+  "relations": [
+    [
+      "Lias Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Lias Formation",
+      "located in",
+      "France"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Jurassic period"
+    ],
+    [
+      "Lias Formation",
+      "is a",
+      "geologic formation"
+    ]
+  ],
+  "edges": [
+    "date back to",
+    "is a",
+    "preserves",
+    "located in"
+  ]
+}

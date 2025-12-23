@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Ritten",
+    "111.36 square kilometres",
+    "area"
+  ],
+  "relations": [
+    [
+      "Ritten",
+      "has",
+      "area"
+    ],
+    [
+      "area",
+      "equals",
+      "111.36 square kilometres"
+    ],
+    [
+      "Ritten",
+      "has area of",
+      "111.36 square kilometres"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has area of",
+    "equals"
+  ]
+}

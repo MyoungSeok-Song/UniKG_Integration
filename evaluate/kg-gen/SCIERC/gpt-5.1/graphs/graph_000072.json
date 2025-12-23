@@ -1,0 +1,365 @@
+{
+  "entities": [
+    "result",
+    "modified graph",
+    "prototype",
+    "new versions",
+    "errors",
+    "tags",
+    "tree",
+    "LO-English dictionary",
+    "L0-UNL dictionary",
+    "languages",
+    "attributes",
+    "pivot MT",
+    "deconverters in other languages",
+    "sharing scenario",
+    "associated graph",
+    "improvement sharing",
+    "L0",
+    "cooperative working on a document",
+    "UNL-tree + L0",
+    "best correspondence",
+    "text in their language",
+    "interactive MT",
+    "deconverter",
+    "original multilingual document",
+    "multilingual text authoring",
+    "MS-L0 structure",
+    "naive users",
+    "morphosyntactic parser of L0",
+    "elements of the graph",
+    "elements of the text",
+    "text revision",
+    "research",
+    "liaisons",
+    "crossing liaisons",
+    "UNL graphs",
+    "canonical graph2tree transformation",
+    "dictionary",
+    "UNL-L0 deconverter",
+    "selected trajectory",
+    "lattice",
+    "user",
+    "natural language text",
+    "interlingual form",
+    "versions in some other languages"
+  ],
+  "relations": [
+    [
+      "canonical graph2tree transformation",
+      "produces",
+      "tree"
+    ],
+    [
+      "versions in some other languages",
+      "are in",
+      "languages"
+    ],
+    [
+      "liaisons",
+      "are created using",
+      "morphosyntactic parser of L0"
+    ],
+    [
+      "liaisons",
+      "are created using",
+      "L0-UNL dictionary"
+    ],
+    [
+      "versions in some other languages",
+      "make visible",
+      "improvement sharing"
+    ],
+    [
+      "improvement sharing",
+      "is encouraging for",
+      "user"
+    ],
+    [
+      "L0-UNL dictionary",
+      "is a type of",
+      "dictionary"
+    ],
+    [
+      "research",
+      "aims to merge",
+      "pivot MT"
+    ],
+    [
+      "natural language text",
+      "has representation in",
+      "interlingual form"
+    ],
+    [
+      "modified graph",
+      "is version of",
+      "associated graph"
+    ],
+    [
+      "new versions",
+      "are annotated with",
+      "attributes"
+    ],
+    [
+      "attributes",
+      "belong to",
+      "original multilingual document"
+    ],
+    [
+      "UNL-L0 deconverter",
+      "produces",
+      "result"
+    ],
+    [
+      "morphosyntactic parser of L0",
+      "analyzes",
+      "L0"
+    ],
+    [
+      "dictionary",
+      "is used to align",
+      "tree"
+    ],
+    [
+      "crossing liaisons",
+      "are a kind of",
+      "liaisons"
+    ],
+    [
+      "original multilingual document",
+      "enables",
+      "cooperative working on a document"
+    ],
+    [
+      "text in their language",
+      "is instance of",
+      "L0"
+    ],
+    [
+      "liaisons",
+      "are established between",
+      "elements of the graph"
+    ],
+    [
+      "versions in some other languages",
+      "are known by",
+      "user"
+    ],
+    [
+      "new versions",
+      "are added in",
+      "original multilingual document"
+    ],
+    [
+      "liaisons",
+      "are established between",
+      "elements of the text"
+    ],
+    [
+      "liaisons",
+      "are created using",
+      "canonical graph2tree transformation"
+    ],
+    [
+      "research",
+      "aims to merge",
+      "interactive MT"
+    ],
+    [
+      "naive users",
+      "interact directly with",
+      "text in their language"
+    ],
+    [
+      "multilingual text authoring",
+      "is an approach in",
+      "research"
+    ],
+    [
+      "errors",
+      "are not due to",
+      "deconverter"
+    ],
+    [
+      "errors",
+      "are due to",
+      "modified graph"
+    ],
+    [
+      "best correspondence",
+      "is computed using",
+      "dictionary"
+    ],
+    [
+      "modified graph",
+      "is sent to",
+      "deconverters in other languages"
+    ],
+    [
+      "cooperative working on a document",
+      "occurs in",
+      "original multilingual document"
+    ],
+    [
+      "prototype",
+      "implements",
+      "sharing scenario"
+    ],
+    [
+      "deconverters in other languages",
+      "generate",
+      "versions in some other languages"
+    ],
+    [
+      "modified graph",
+      "is sent to",
+      "UNL-L0 deconverter"
+    ],
+    [
+      "associated graph",
+      "is associated with",
+      "text in their language"
+    ],
+    [
+      "natural language text",
+      "participates in",
+      "text revision"
+    ],
+    [
+      "new versions",
+      "are annotated with",
+      "tags"
+    ],
+    [
+      "tags",
+      "belong to",
+      "original multilingual document"
+    ],
+    [
+      "tree",
+      "is aligned with",
+      "selected trajectory"
+    ],
+    [
+      "UNL graphs",
+      "are candidates for representing",
+      "interlingual form"
+    ],
+    [
+      "best correspondence",
+      "is between",
+      "MS-L0 structure"
+    ],
+    [
+      "pivot MT",
+      "is an approach in",
+      "research"
+    ],
+    [
+      "selected trajectory",
+      "has",
+      "crossing liaisons"
+    ],
+    [
+      "liaisons",
+      "are created using",
+      "LO-English dictionary"
+    ],
+    [
+      "research",
+      "aims to merge",
+      "multilingual text authoring"
+    ],
+    [
+      "interactive MT",
+      "is an approach in",
+      "research"
+    ],
+    [
+      "dictionary",
+      "is used to align",
+      "selected trajectory"
+    ],
+    [
+      "interlingual form",
+      "participates in",
+      "text revision"
+    ],
+    [
+      "sharing scenario",
+      "involves",
+      "naive users"
+    ],
+    [
+      "LO-English dictionary",
+      "is a type of",
+      "dictionary"
+    ],
+    [
+      "tree",
+      "has",
+      "crossing liaisons"
+    ],
+    [
+      "best correspondence",
+      "is between",
+      "UNL-tree + L0"
+    ],
+    [
+      "MS-L0 structure",
+      "is a",
+      "lattice"
+    ],
+    [
+      "text revision",
+      "is shared across",
+      "languages"
+    ],
+    [
+      "naive users",
+      "interact indirectly with",
+      "associated graph"
+    ]
+  ],
+  "edges": [
+    "is version of",
+    "is a",
+    "make visible",
+    "has",
+    "enables",
+    "is shared across",
+    "analyzes",
+    "is between",
+    "has representation in",
+    "are due to",
+    "aims to merge",
+    "is instance of",
+    "is aligned with",
+    "are a kind of",
+    "generate",
+    "are known by",
+    "interact indirectly with",
+    "belong to",
+    "are not due to",
+    "interact directly with",
+    "is a type of",
+    "is used to align",
+    "are created using",
+    "is encouraging for",
+    "are in",
+    "is associated with",
+    "is an approach in",
+    "is sent to",
+    "implements",
+    "are annotated with",
+    "are added in",
+    "are candidates for representing",
+    "involves",
+    "occurs in",
+    "are established between",
+    "is computed using",
+    "produces",
+    "participates in"
+  ]
+}

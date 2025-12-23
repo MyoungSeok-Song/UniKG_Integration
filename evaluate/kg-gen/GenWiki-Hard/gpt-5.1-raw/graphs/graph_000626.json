@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Bobenthal",
+    "Südwestpfalz district",
+    "Germany",
+    "municipality",
+    "Südwestpfalz",
+    "western Germany",
+    "Rhineland-Palatinate"
+  ],
+  "relations": [
+    [
+      "Bobenthal",
+      "is in",
+      "Südwestpfalz district"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "western Germany"
+    ],
+    [
+      "Bobenthal",
+      "is a",
+      "municipality"
+    ],
+    [
+      "western Germany",
+      "is part of",
+      "Germany"
+    ],
+    [
+      "Südwestpfalz district",
+      "is in",
+      "Rhineland-Palatinate"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

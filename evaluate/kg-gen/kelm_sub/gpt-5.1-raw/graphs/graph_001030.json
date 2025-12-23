@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Playing for Peanuts",
+    "United States",
+    "reality TV film",
+    "baseball",
+    "story of baseball"
+  ],
+  "relations": [
+    [
+      "Playing for Peanuts",
+      "is a",
+      "reality TV film"
+    ],
+    [
+      "story of baseball",
+      "is about",
+      "baseball"
+    ],
+    [
+      "Playing for Peanuts",
+      "is from",
+      "United States"
+    ],
+    [
+      "Playing for Peanuts",
+      "tells the",
+      "story of baseball"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "is a",
+    "is about",
+    "tells the"
+  ]
+}

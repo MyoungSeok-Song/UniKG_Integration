@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Prime Minister",
+    "Turkey",
+    "Nurhan Atasoy",
+    "leader"
+  ],
+  "relations": [
+    [
+      "Turkey",
+      "has",
+      "leader"
+    ],
+    [
+      "Turkey",
+      "has leader called",
+      "Prime Minister"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Turkey"
+    ],
+    [
+      "leader",
+      "is called",
+      "Prime Minister"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has",
+    "has leader called",
+    "is called"
+  ]
+}

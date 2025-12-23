@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Tree Adjoining Grammars",
+    "discussion",
+    "Head Grammars",
+    "two grammatical formalisms",
+    "weak equivalence",
+    "formalisms",
+    "relationship",
+    "linguistic expressiveness"
+  ],
+  "relations": [
+    [
+      "two grammatical formalisms",
+      "include",
+      "Head Grammars"
+    ],
+    [
+      "discussion",
+      "is about",
+      "two grammatical formalisms"
+    ],
+    [
+      "linguistic expressiveness",
+      "is property of",
+      "formalisms"
+    ],
+    [
+      "two grammatical formalisms",
+      "include",
+      "Tree Adjoining Grammars"
+    ],
+    [
+      "discussion",
+      "compares",
+      "linguistic expressiveness"
+    ],
+    [
+      "weak equivalence",
+      "relates",
+      "formalisms"
+    ],
+    [
+      "weak equivalence",
+      "relates",
+      "two grammatical formalisms"
+    ],
+    [
+      "relationship",
+      "is between",
+      "two grammatical formalisms"
+    ]
+  ],
+  "edges": [
+    "include",
+    "compares",
+    "is between",
+    "is about",
+    "is property of",
+    "relates"
+  ]
+}

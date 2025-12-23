@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "armament of the Grumman F-14 Tomcat",
+    "AIM-120 AMRAAM",
+    "Grumman F-14 Tomcat"
+  ],
+  "relations": [
+    [
+      "Grumman F-14 Tomcat",
+      "has armament",
+      "AIM-120 AMRAAM"
+    ],
+    [
+      "armament of the Grumman F-14 Tomcat",
+      "is",
+      "AIM-120 AMRAAM"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has armament"
+  ]
+}

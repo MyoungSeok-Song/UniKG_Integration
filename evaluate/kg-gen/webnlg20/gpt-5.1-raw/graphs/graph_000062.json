@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "George Monson",
+    "Lady Anne Monson",
+    "spouse"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "spouse",
+      "George Monson"
+    ],
+    [
+      "George Monson",
+      "spouse",
+      "Lady Anne Monson"
+    ]
+  ],
+  "edges": [
+    "spouse"
+  ]
+}

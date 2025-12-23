@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Rodney Bennett",
+    "profession",
+    "BBC",
+    "Bennett",
+    "human"
+  ],
+  "relations": [
+    [
+      "Rodney Bennett",
+      "has profession",
+      "human"
+    ],
+    [
+      "Rodney Bennett",
+      "has",
+      "Bennett"
+    ],
+    [
+      "Bennett",
+      "is",
+      "Bennett"
+    ],
+    [
+      "Rodney Bennett",
+      "worked for",
+      "BBC"
+    ],
+    [
+      "Rodney Bennett",
+      "is",
+      "human"
+    ]
+  ],
+  "edges": [
+    "has profession",
+    "is",
+    "has",
+    "worked for"
+  ]
+}

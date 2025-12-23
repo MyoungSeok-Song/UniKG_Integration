@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "The Walters Art Museum",
+    "oil paint",
+    "Manet",
+    "Cafe-chantant",
+    "The Cafe-Concert"
+  ],
+  "relations": [
+    [
+      "The Walters Art Museum",
+      "is location of",
+      "The Cafe-Concert"
+    ],
+    [
+      "The Cafe-Concert",
+      "depicts",
+      "Cafe-chantant"
+    ],
+    [
+      "The Cafe-Concert",
+      "is created by",
+      "Manet"
+    ],
+    [
+      "The Cafe-Concert",
+      "is made of",
+      "oil paint"
+    ]
+  ],
+  "edges": [
+    "depicts",
+    "is created by",
+    "is made of",
+    "is location of"
+  ]
+}

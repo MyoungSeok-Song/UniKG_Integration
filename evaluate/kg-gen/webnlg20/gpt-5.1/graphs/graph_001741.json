@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "J.R.R. Tolkien",
+    "The Two Towers",
+    "The Fellowship of the Ring",
+    "The Hobbit",
+    "July 29, 1954"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "was released after",
+      "The Hobbit"
+    ],
+    [
+      "The Hobbit",
+      "was released before",
+      "The Two Towers"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released on",
+      "July 29, 1954"
+    ],
+    [
+      "The Two Towers",
+      "was released after",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released before",
+      "The Two Towers"
+    ],
+    [
+      "The Two Towers",
+      "was released after",
+      "The Hobbit"
+    ],
+    [
+      "J.R.R. Tolkien",
+      "wrote",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Hobbit",
+      "was released before",
+      "The Fellowship of the Ring"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "was released after",
+    "was released before",
+    "was released on"
+  ]
+}

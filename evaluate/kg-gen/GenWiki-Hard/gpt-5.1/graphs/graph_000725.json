@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "music",
+    "BBC",
+    "BBC Music"
+  ],
+  "relations": [
+    [
+      "BBC Music",
+      "is responsible for",
+      "music"
+    ],
+    [
+      "BBC Music",
+      "is responsible for music played across",
+      "BBC"
+    ],
+    [
+      "music",
+      "is played across",
+      "BBC"
+    ]
+  ],
+  "edges": [
+    "is played across",
+    "is responsible for music played across",
+    "is responsible for"
+  ]
+}

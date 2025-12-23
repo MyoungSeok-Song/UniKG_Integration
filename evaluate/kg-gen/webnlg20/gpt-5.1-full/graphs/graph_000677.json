@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "leader's title",
+    "President",
+    "India"
+  ],
+  "relations": [
+    [
+      "leader's title",
+      "in country",
+      "India"
+    ],
+    [
+      "President",
+      "is leader's title in",
+      "India"
+    ],
+    [
+      "leader's title",
+      "is",
+      "President"
+    ]
+  ],
+  "edges": [
+    "is",
+    "in country",
+    "is leader's title in"
+  ]
+}

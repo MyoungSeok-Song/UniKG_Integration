@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "novel",
+    "The 800XP",
+    "TV series",
+    "book",
+    "film",
+    "800XP"
+  ],
+  "relations": [
+    [
+      "The 800XP",
+      "is a",
+      "TV series"
+    ],
+    [
+      "800XP",
+      "is a character in",
+      "The 800XP"
+    ],
+    [
+      "800XP",
+      "is a character in",
+      "film"
+    ],
+    [
+      "800XP",
+      "is a character in",
+      "novel"
+    ],
+    [
+      "800XP",
+      "is a character in",
+      "book"
+    ],
+    [
+      "The 800XP",
+      "is a",
+      "film"
+    ],
+    [
+      "800XP",
+      "is a character in",
+      "TV series"
+    ],
+    [
+      "The 800XP",
+      "is a",
+      "novel"
+    ],
+    [
+      "The 800XP",
+      "is a",
+      "book"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a character in"
+  ]
+}

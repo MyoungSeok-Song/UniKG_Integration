@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Buckinghamshire",
+    "Denham",
+    "John Mills",
+    "deathplace"
+  ],
+  "relations": [
+    [
+      "John Mills",
+      "has deathplace in",
+      "Denham"
+    ],
+    [
+      "deathplace",
+      "is in",
+      "Buckinghamshire"
+    ],
+    [
+      "deathplace",
+      "is in",
+      "Denham"
+    ],
+    [
+      "deathplace",
+      "of",
+      "John Mills"
+    ],
+    [
+      "John Mills",
+      "has deathplace in",
+      "Buckinghamshire"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has deathplace in",
+    "of"
+  ]
+}

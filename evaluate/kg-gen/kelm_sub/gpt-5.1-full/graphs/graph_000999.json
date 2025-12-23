@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "human settlement",
+    "Canada",
+    "St. Peter's",
+    "1650",
+    "Nova Scotia"
+  ],
+  "relations": [
+    [
+      "Nova Scotia",
+      "is in",
+      "Canada"
+    ],
+    [
+      "St. Peter's",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "St. Peter's",
+      "was founded in",
+      "1650"
+    ],
+    [
+      "St. Peter's",
+      "is in",
+      "Nova Scotia"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded in",
+    "is in"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "entities": [
+    "granola",
+    "Mexico",
+    "sour cream",
+    "main ingredients",
+    "condensed milk",
+    "Mexicans",
+    "Silvano Aureoles Conejo",
+    "Bionico",
+    "shredded coconut",
+    "chopped fruits",
+    "Guadalajara",
+    "currency",
+    "raisins",
+    "dessert",
+    "leaders",
+    "peso"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has",
+      "leaders"
+    ],
+    [
+      "shredded coconut",
+      "is among",
+      "main ingredients"
+    ],
+    [
+      "Silvano Aureoles Conejo",
+      "is one of",
+      "leaders"
+    ],
+    [
+      "sour cream",
+      "is among",
+      "main ingredients"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "condensed milk",
+      "is among",
+      "main ingredients"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "chopped fruits"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "condensed milk"
+    ],
+    [
+      "peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "sour cream"
+    ],
+    [
+      "Mexicans",
+      "inhabit",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "has",
+      "main ingredients"
+    ],
+    [
+      "granola",
+      "is among",
+      "main ingredients"
+    ],
+    [
+      "chopped fruits",
+      "are among",
+      "main ingredients"
+    ],
+    [
+      "Bionico",
+      "is served as",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "granola"
+    ],
+    [
+      "raisins",
+      "are among",
+      "main ingredients"
+    ],
+    [
+      "Bionico",
+      "comes from",
+      "Guadalajara"
+    ],
+    [
+      "peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "shredded coconut"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "raisins"
+    ],
+    [
+      "Mexico",
+      "has leader",
+      "Silvano Aureoles Conejo"
+    ]
+  ],
+  "edges": [
+    "inhabit",
+    "is one of",
+    "are among",
+    "has leader",
+    "is a",
+    "has",
+    "is among",
+    "has main ingredient",
+    "is inhabited by",
+    "is served as",
+    "has currency",
+    "comes from",
+    "is served in",
+    "is currency of"
+  ]
+}

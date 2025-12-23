@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "sound",
+    "forms of sensation",
+    "sensation",
+    "psychology",
+    "dissonance",
+    "literary consonance",
+    "Consonance",
+    "aspects of sound"
+  ],
+  "relations": [
+    [
+      "aspects of sound",
+      "are aspects of",
+      "sound"
+    ],
+    [
+      "dissonance",
+      "is",
+      "aspects of sound"
+    ],
+    [
+      "dissonance",
+      "is different from",
+      "literary consonance"
+    ],
+    [
+      "Consonance",
+      "is different from",
+      "literary consonance"
+    ],
+    [
+      "Consonance",
+      "is",
+      "aspects of sound"
+    ],
+    [
+      "dissonance",
+      "is",
+      "forms of sensation"
+    ],
+    [
+      "Consonance",
+      "is",
+      "forms of sensation"
+    ],
+    [
+      "forms of sensation",
+      "are forms of",
+      "sensation"
+    ],
+    [
+      "forms of sensation",
+      "are in",
+      "psychology"
+    ]
+  ],
+  "edges": [
+    "is",
+    "are forms of",
+    "are aspects of",
+    "is different from",
+    "are in"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "population density",
+    "1604",
+    "Morelos"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has value",
+      "population density"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Morelos"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has value"
+  ]
+}

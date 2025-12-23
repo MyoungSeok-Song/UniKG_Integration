@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Buckinghamshire",
+    "United Kingdom",
+    "hamlet",
+    "county of Buckinghamshire",
+    "World's End"
+  ],
+  "relations": [
+    [
+      "Buckinghamshire",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "World's End",
+      "is in",
+      "county of Buckinghamshire"
+    ],
+    [
+      "World's End",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "county of Buckinghamshire",
+      "is in",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "Dijon",
+    "France",
+    "campus",
+    "University of Burgundy",
+    "Dijon, France",
+    "unitary state",
+    "unitary state France"
+  ],
+  "relations": [
+    [
+      "unitary state France",
+      "is home to",
+      "University of Burgundy"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Dijon, France"
+    ],
+    [
+      "France",
+      "is a",
+      "unitary state"
+    ]
+  ],
+  "edges": [
+    "is home to",
+    "is located in",
+    "is a"
+  ]
+}

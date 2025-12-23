@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "taxon",
+    "Ugia serrilinea",
+    "Ugia"
+  ],
+  "relations": [
+    [
+      "Ugia serrilinea",
+      "is species of",
+      "Ugia"
+    ],
+    [
+      "Ugia serrilinea",
+      "is parent of",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is species of",
+    "is parent of"
+  ]
+}

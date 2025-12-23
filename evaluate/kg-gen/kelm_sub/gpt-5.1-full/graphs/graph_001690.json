@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Italian",
+    "31st of July 2014",
+    "2014",
+    "Italy",
+    "film",
+    "Arachnicide",
+    "language",
+    "Brain Damage Films",
+    "horror film"
+  ],
+  "relations": [
+    [
+      "Arachnicide",
+      "was distributed by",
+      "Brain Damage Films"
+    ],
+    [
+      "Arachnicide",
+      "was released on",
+      "31st of July 2014"
+    ],
+    [
+      "Arachnicide",
+      "is a",
+      "film"
+    ],
+    [
+      "Arachnicide",
+      "was released on",
+      "Italy"
+    ],
+    [
+      "Arachnicide",
+      "is a",
+      "horror film"
+    ],
+    [
+      "Italian",
+      "is a",
+      "language"
+    ],
+    [
+      "Italian",
+      "is the language of",
+      "Arachnicide"
+    ]
+  ],
+  "edges": [
+    "is the language of",
+    "is a",
+    "was released on",
+    "was distributed by"
+  ]
+}

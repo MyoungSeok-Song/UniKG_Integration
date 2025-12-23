@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Flanders",
+    "Walloon Region",
+    "Flemish Region",
+    "Flemish Community",
+    "its powers",
+    "French Community"
+  ],
+  "relations": [
+    [
+      "its powers",
+      "were assigned to",
+      "Flemish Community"
+    ],
+    [
+      "Walloon Region",
+      "is distinct from",
+      "French Community"
+    ],
+    [
+      "French Community",
+      "is distinct from",
+      "Walloon Region"
+    ],
+    [
+      "Walloon Region",
+      "is independent from",
+      "French Community"
+    ],
+    [
+      "its powers",
+      "belong to",
+      "Flemish Region"
+    ],
+    [
+      "Flemish Region",
+      "assigned",
+      "its powers"
+    ],
+    [
+      "French Community",
+      "is independent from",
+      "Walloon Region"
+    ],
+    [
+      "Flemish Region",
+      "is in",
+      "Flanders"
+    ]
+  ],
+  "edges": [
+    "were assigned to",
+    "is distinct from",
+    "belong to",
+    "assigned",
+    "is in",
+    "is independent from"
+  ]
+}

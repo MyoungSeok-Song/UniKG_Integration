@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "taxon",
+    "Crambidae family",
+    "taxon type",
+    "Cilaus longinasus",
+    "Cilaus",
+    "Crambidae"
+  ],
+  "relations": [
+    [
+      "Cilaus",
+      "has taxon type",
+      "Cilaus longinasus"
+    ],
+    [
+      "Cilaus",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Cilaus",
+      "is a member of",
+      "Crambidae family"
+    ],
+    [
+      "Cilaus longinasus",
+      "is a",
+      "taxon type"
+    ]
+  ],
+  "edges": [
+    "is a member of",
+    "has taxon type",
+    "is a"
+  ]
+}

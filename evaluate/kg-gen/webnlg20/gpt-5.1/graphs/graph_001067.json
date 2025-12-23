@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Tom Simon",
+    "Sarah Teale",
+    "Geof Bartz",
+    "Death on a Factory Farm",
+    "Jamie Lawrence",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "was produced by",
+      "Tom Simon"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was broadcast by",
+      "HBO"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was edited by",
+      "Geof Bartz"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was directed by",
+      "Tom Simon"
+    ],
+    [
+      "Death on a Factory Farm",
+      "had co-producer",
+      "Sarah Teale"
+    ],
+    [
+      "Death on a Factory Farm",
+      "had music composed by",
+      "Jamie Lawrence"
+    ]
+  ],
+  "edges": [
+    "was broadcast by",
+    "was directed by",
+    "was edited by",
+    "had co-producer",
+    "had music composed by",
+    "was produced by"
+  ]
+}

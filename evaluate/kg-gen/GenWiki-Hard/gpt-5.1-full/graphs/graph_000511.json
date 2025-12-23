@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "German",
+    "Jeannie Moviestar",
+    "music group",
+    "Systems in Blue",
+    "Synthpop",
+    "Mark Ashley"
+  ],
+  "relations": [
+    [
+      "Systems in Blue",
+      "is a",
+      "music group"
+    ],
+    [
+      "Jeannie Moviestar",
+      "was performed by",
+      "Systems in Blue"
+    ],
+    [
+      "Systems in Blue",
+      "has nationality",
+      "German"
+    ],
+    [
+      "Systems in Blue",
+      "features",
+      "Mark Ashley"
+    ],
+    [
+      "Jeannie Moviestar",
+      "was performed by",
+      "Mark Ashley"
+    ],
+    [
+      "Jeannie Moviestar",
+      "is a",
+      "Synthpop"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has nationality",
+    "was performed by",
+    "features"
+  ]
+}

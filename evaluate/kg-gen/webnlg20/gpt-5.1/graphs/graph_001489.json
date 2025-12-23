@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "1947",
+    "career",
+    "Max Benedict"
+  ],
+  "relations": [
+    [
+      "career",
+      "began",
+      "1947"
+    ],
+    [
+      "Max Benedict",
+      "began",
+      "career"
+    ],
+    [
+      "Max Benedict",
+      "began career in",
+      "1947"
+    ]
+  ],
+  "edges": [
+    "began career in",
+    "began"
+  ]
+}

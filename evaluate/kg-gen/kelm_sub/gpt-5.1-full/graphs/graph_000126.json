@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "area",
+    "Schmallenberg",
+    "303.00 square kilometres",
+    "square kilometres"
+  ],
+  "relations": [
+    [
+      "Schmallenberg",
+      "has area",
+      "303.00 square kilometres"
+    ],
+    [
+      "303.00 square kilometres",
+      "measured in",
+      "square kilometres"
+    ]
+  ],
+  "edges": [
+    "measured in",
+    "has area"
+  ]
+}

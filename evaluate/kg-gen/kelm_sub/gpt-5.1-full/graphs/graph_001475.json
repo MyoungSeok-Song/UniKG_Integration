@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "English",
+    "Naval Research Logistics",
+    "Mathematics",
+    "Wiley-Blackwell",
+    "1954",
+    "journal"
+  ],
+  "relations": [
+    [
+      "Naval Research Logistics",
+      "has main subject",
+      "Mathematics"
+    ],
+    [
+      "Naval Research Logistics",
+      "is published by",
+      "Wiley-Blackwell"
+    ],
+    [
+      "Naval Research Logistics",
+      "is published in language",
+      "English"
+    ],
+    [
+      "Naval Research Logistics",
+      "is a",
+      "journal"
+    ],
+    [
+      "Naval Research Logistics",
+      "was established in",
+      "1954"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is published in language",
+    "is published by",
+    "was established in",
+    "has main subject"
+  ]
+}

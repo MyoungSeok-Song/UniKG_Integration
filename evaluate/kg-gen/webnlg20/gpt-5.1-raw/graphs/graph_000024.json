@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "The Two Towers",
+    "fantasy",
+    "July 29, 1954",
+    "J.R.R. Tolkien",
+    "George Allen & Unwin",
+    "The Fellowship of the Ring"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "has sequel",
+      "The Two Towers"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released on",
+      "July 29, 1954"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "is considered",
+      "fantasy"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "was released on",
+    "has sequel",
+    "was published by",
+    "is considered"
+  ]
+}

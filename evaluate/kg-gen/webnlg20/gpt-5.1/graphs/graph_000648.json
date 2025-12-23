@@ -1,0 +1,100 @@
+{
+  "entities": [
+    "ground",
+    "Estadio Municipal Coaracy da Mata Fonseca",
+    "Arapiraca",
+    "Brazil",
+    "club",
+    "league",
+    "champions",
+    "Vila Nova Futebol Clube",
+    "Campeonato Brasileiro Série C",
+    "Vica",
+    "17000 members",
+    "Agremiação Sportiva Arapiraquense"
+  ],
+  "relations": [
+    [
+      "ground",
+      "is located in",
+      "Arapiraca"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "are",
+      "champions"
+    ],
+    [
+      "ground",
+      "refers to",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "is a",
+      "ground"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "played in",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "are champions",
+      "champions"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has ground",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ],
+    [
+      "league",
+      "is based in",
+      "Brazil"
+    ],
+    [
+      "club",
+      "is managed by",
+      "Vica"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is a",
+      "club"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is a",
+      "league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is managed by",
+      "Vica"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "is located in",
+      "Arapiraca"
+    ]
+  ],
+  "edges": [
+    "played in",
+    "is a",
+    "is managed by",
+    "are",
+    "refers to",
+    "is located in",
+    "are champions",
+    "has",
+    "has ground",
+    "is based in"
+  ]
+}

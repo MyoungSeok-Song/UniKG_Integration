@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "eastern Burkina Faso",
+    "population of 895",
+    "Tambidi",
+    "895",
+    "Burkina Faso",
+    "Manni Department",
+    "Gnagna Province",
+    "village"
+  ],
+  "relations": [
+    [
+      "population of 895",
+      "has",
+      "895"
+    ],
+    [
+      "Tambidi",
+      "has",
+      "population of 895"
+    ],
+    [
+      "Tambidi",
+      "is located in",
+      "Burkina Faso"
+    ],
+    [
+      "Tambidi",
+      "is a",
+      "village"
+    ],
+    [
+      "Tambidi",
+      "is located in",
+      "Manni Department"
+    ],
+    [
+      "Tambidi",
+      "is located in",
+      "Gnagna Province"
+    ],
+    [
+      "Gnagna Province",
+      "is located in",
+      "eastern Burkina Faso"
+    ],
+    [
+      "Tambidi",
+      "is located in",
+      "eastern Burkina Faso"
+    ],
+    [
+      "eastern Burkina Faso",
+      "is part of",
+      "Burkina Faso"
+    ],
+    [
+      "Manni Department",
+      "is located in",
+      "Gnagna Province"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is part of",
+    "is located in",
+    "has"
+  ]
+}

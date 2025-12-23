@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Sony",
+    "digital camera",
+    "digital camera model",
+    "Sony Cyber-shot DSC-HX50"
+  ],
+  "relations": [
+    [
+      "Sony",
+      "manufactures",
+      "Sony Cyber-shot DSC-HX50"
+    ],
+    [
+      "Sony Cyber-shot DSC-HX50",
+      "is a",
+      "digital camera model"
+    ],
+    [
+      "Sony Cyber-shot DSC-HX50",
+      "is a",
+      "digital camera"
+    ]
+  ],
+  "edges": [
+    "manufactures",
+    "is a"
+  ]
+}

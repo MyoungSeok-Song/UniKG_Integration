@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "human being",
+    "book Hamburg Biographies",
+    "August Abendroth",
+    "Hamburg Biographies"
+  ],
+  "relations": [
+    [
+      "book Hamburg Biographies",
+      "has title",
+      "Hamburg Biographies"
+    ],
+    [
+      "August Abendroth",
+      "is described in",
+      "book Hamburg Biographies"
+    ],
+    [
+      "August Abendroth",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is described in",
+    "has title",
+    "is a"
+  ]
+}

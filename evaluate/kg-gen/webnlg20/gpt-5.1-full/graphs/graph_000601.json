@@ -1,0 +1,86 @@
+{
+  "entities": [
+    "98.0 minute long",
+    "Super Capers",
+    "Tom Sizemore",
+    "English-language film",
+    "Stacy Katzman",
+    "Roadside Attractions",
+    "film",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was edited by",
+      "Stacy Katzman"
+    ],
+    [
+      "film",
+      "was edited by",
+      "Stacy Katzman"
+    ],
+    [
+      "English-language film",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "English-language film",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "film",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "English-language film"
+    ],
+    [
+      "film",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "film",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "has duration",
+      "98.0 minute long"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "has duration",
+    "was edited by",
+    "was distributed by",
+    "is a"
+  ]
+}

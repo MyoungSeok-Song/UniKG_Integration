@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Tokyo",
+    "Ogawamachi Station (Tokyo)",
+    "Shin-Ochanomizu Station",
+    "interchange station",
+    "Ogawamachi Station"
+  ],
+  "relations": [
+    [
+      "Ogawamachi Station (Tokyo)",
+      "is interchange station with",
+      "Shin-Ochanomizu Station"
+    ],
+    [
+      "Ogawamachi Station (Tokyo)",
+      "is",
+      "interchange station"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is interchange station with"
+  ]
+}

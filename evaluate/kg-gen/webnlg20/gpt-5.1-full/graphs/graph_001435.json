@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "George Allen & Unwin",
+    "Fantasy novel",
+    "J.R.R. Tolkien"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "is a",
+      "Fantasy novel"
+    ],
+    [
+      "George Allen & Unwin",
+      "published",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "J.R.R. Tolkien",
+      "wrote",
+      "The Fellowship of the Ring"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "published",
+    "is a"
+  ]
+}

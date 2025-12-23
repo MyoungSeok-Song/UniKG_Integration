@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "taxon",
+    "species of lizard",
+    "parent taxon",
+    "Palaeoloxodon",
+    "Palaeoloxodon chaniensis"
+  ],
+  "relations": [
+    [
+      "Palaeoloxodon chaniensis",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Palaeoloxodon chaniensis",
+      "is a",
+      "species of lizard"
+    ],
+    [
+      "Palaeoloxodon chaniensis",
+      "is parent taxon of",
+      "Palaeoloxodon"
+    ]
+  ],
+  "edges": [
+    "is parent taxon of",
+    "is a"
+  ]
+}

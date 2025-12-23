@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "orbital period",
+    "Stavropolis",
+    "1249.6 days",
+    "asteroid 1147 Stavropolis",
+    "1147 Stavropolis"
+  ],
+  "relations": [
+    [
+      "orbital period",
+      "is",
+      "1249.6 days"
+    ],
+    [
+      "asteroid 1147 Stavropolis",
+      "has",
+      "orbital period"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is"
+  ]
+}

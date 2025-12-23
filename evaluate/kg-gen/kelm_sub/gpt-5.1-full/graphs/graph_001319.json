@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Pace University",
+    "surname",
+    "Dior Vargas",
+    "degree in Human Resources",
+    "woman",
+    "Smith College",
+    "Human Resources"
+  ],
+  "relations": [
+    [
+      "Dior Vargas",
+      "graduated from",
+      "Pace University"
+    ],
+    [
+      "surname",
+      "of",
+      "Dior Vargas"
+    ],
+    [
+      "Dior Vargas",
+      "has",
+      "degree in Human Resources"
+    ],
+    [
+      "degree in Human Resources",
+      "is in field of",
+      "Human Resources"
+    ],
+    [
+      "Dior Vargas",
+      "is the surname of",
+      "Dior Vargas"
+    ],
+    [
+      "Dior Vargas",
+      "graduated from",
+      "Smith College"
+    ],
+    [
+      "Dior Vargas",
+      "is a",
+      "woman"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "graduated from",
+    "has",
+    "is the surname of",
+    "of",
+    "is in field of"
+  ]
+}

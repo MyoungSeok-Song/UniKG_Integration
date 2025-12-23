@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "California",
+    "road tunnel",
+    "MacArthur Tunnel",
+    "San Francisco",
+    "Douglas MacArthur",
+    "United States",
+    "Presidio of San Francisco"
+  ],
+  "relations": [
+    [
+      "MacArthur Tunnel",
+      "named after",
+      "Douglas MacArthur"
+    ],
+    [
+      "MacArthur Tunnel",
+      "crosses",
+      "Presidio of San Francisco"
+    ],
+    [
+      "MacArthur Tunnel",
+      "is a",
+      "road tunnel"
+    ],
+    [
+      "MacArthur Tunnel",
+      "located in",
+      "United States"
+    ],
+    [
+      "California",
+      "located in",
+      "United States"
+    ],
+    [
+      "MacArthur Tunnel",
+      "located in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "crosses",
+    "is a",
+    "named after"
+  ]
+}

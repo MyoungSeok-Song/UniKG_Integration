@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "human being",
+    "Mark Roberts",
+    "TV producer"
+  ],
+  "relations": [
+    [
+      "Mark Roberts",
+      "is a",
+      "human being"
+    ],
+    [
+      "Mark Roberts",
+      "is a",
+      "TV producer"
+    ],
+    [
+      "TV producer",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a"
+  ]
+}

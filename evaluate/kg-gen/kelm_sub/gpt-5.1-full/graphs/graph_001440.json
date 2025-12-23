@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "1952",
+    "Australian rules football",
+    "Australia",
+    "player",
+    "Brownlow Medal"
+  ],
+  "relations": [
+    [
+      "Brownlow Medal",
+      "is awarded to",
+      "player"
+    ],
+    [
+      "player",
+      "performs best in",
+      "Australian rules football"
+    ],
+    [
+      "Brownlow Medal",
+      "comes from",
+      "Australia"
+    ],
+    [
+      "Brownlow Medal",
+      "was awarded in",
+      "1952"
+    ]
+  ],
+  "edges": [
+    "is awarded to",
+    "performs best in",
+    "comes from",
+    "was awarded in"
+  ]
+}

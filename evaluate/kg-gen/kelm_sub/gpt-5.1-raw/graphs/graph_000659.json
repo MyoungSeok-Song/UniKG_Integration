@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "village",
+    "Warmian-Masurian Voivodeship",
+    "administrative district",
+    "Gmina Milejewo",
+    "Poland",
+    "Piastowo"
+  ],
+  "relations": [
+    [
+      "Piastowo",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Piastowo",
+      "is in",
+      "administrative district"
+    ],
+    [
+      "Piastowo",
+      "is in",
+      "Warmian-Masurian Voivodeship"
+    ],
+    [
+      "administrative district",
+      "of",
+      "Gmina Milejewo"
+    ],
+    [
+      "Piastowo",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "of"
+  ]
+}

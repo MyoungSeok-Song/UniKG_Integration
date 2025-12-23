@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "CAF",
+    "SWCA",
+    "Carauari Airport",
+    "ICAO",
+    "airport",
+    "Carauari",
+    "Brazil",
+    "IATA"
+  ],
+  "relations": [
+    [
+      "Carauari Airport",
+      "has IATA code",
+      "CAF"
+    ],
+    [
+      "Carauari Airport",
+      "serves",
+      "Carauari"
+    ],
+    [
+      "Carauari",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Carauari Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Carauari Airport",
+      "has ICAO code",
+      "SWCA"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is in",
+    "is a",
+    "serves",
+    "has IATA code"
+  ]
+}

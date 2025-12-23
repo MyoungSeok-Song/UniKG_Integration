@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Coast Province",
+    "Malka Jara",
+    "Kenya",
+    "settlement"
+  ],
+  "relations": [
+    [
+      "Malka Jara",
+      "is located in",
+      "Kenya"
+    ],
+    [
+      "Coast Province",
+      "is located in",
+      "Kenya"
+    ],
+    [
+      "Malka Jara",
+      "is a",
+      "settlement"
+    ],
+    [
+      "Malka Jara",
+      "is located in",
+      "Coast Province"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

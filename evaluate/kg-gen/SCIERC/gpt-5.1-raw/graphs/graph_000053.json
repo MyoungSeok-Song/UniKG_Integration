@@ -1,0 +1,126 @@
+{
+  "entities": [
+    "particular scenario",
+    "paper",
+    "FERRET",
+    "information",
+    "answers",
+    "predictive questioning",
+    "Q/A system",
+    "user",
+    "real-world environments",
+    "challenges",
+    "interactive question-answering system",
+    "system",
+    "users",
+    "questions",
+    "automatic Q/A applications"
+  ],
+  "relations": [
+    [
+      "paper",
+      "describes",
+      "FERRET"
+    ],
+    [
+      "FERRET",
+      "addresses",
+      "challenges"
+    ],
+    [
+      "user",
+      "interacts with",
+      "system"
+    ],
+    [
+      "interactive question-answering system",
+      "is a",
+      "Q/A system"
+    ],
+    [
+      "FERRET",
+      "utilizes",
+      "predictive questioning"
+    ],
+    [
+      "predictive questioning",
+      "identifies",
+      "answers"
+    ],
+    [
+      "challenges",
+      "relate to",
+      "real-world environments"
+    ],
+    [
+      "predictive questioning",
+      "analyzes how",
+      "user"
+    ],
+    [
+      "information",
+      "relates to",
+      "particular scenario"
+    ],
+    [
+      "FERRET",
+      "is",
+      "interactive question-answering system"
+    ],
+    [
+      "paper",
+      "describes",
+      "interactive question-answering system"
+    ],
+    [
+      "automatic Q/A applications",
+      "are integrated into",
+      "real-world environments"
+    ],
+    [
+      "user",
+      "gathers",
+      "information"
+    ],
+    [
+      "users",
+      "need",
+      "questions"
+    ],
+    [
+      "challenges",
+      "relate to",
+      "automatic Q/A applications"
+    ],
+    [
+      "FERRET",
+      "is",
+      "Q/A system"
+    ],
+    [
+      "users",
+      "need",
+      "answers"
+    ],
+    [
+      "predictive questioning",
+      "identifies",
+      "questions"
+    ]
+  ],
+  "edges": [
+    "analyzes how",
+    "utilizes",
+    "is",
+    "describes",
+    "relate to",
+    "is a",
+    "identifies",
+    "need",
+    "gathers",
+    "interacts with",
+    "relates to",
+    "are integrated into",
+    "addresses"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Bangalore",
+    "campus",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "560090",
+    "Hessarghatta Main Road"
+  ],
+  "relations": [
+    [
+      "campus",
+      "is located at",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Bangalore"
+    ],
+    [
+      "campus",
+      "has postal code",
+      "560090"
+    ],
+    [
+      "campus",
+      "belongs to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Soldevanahalli"
+    ]
+  ],
+  "edges": [
+    "has postal code",
+    "belongs to",
+    "is located at"
+  ]
+}

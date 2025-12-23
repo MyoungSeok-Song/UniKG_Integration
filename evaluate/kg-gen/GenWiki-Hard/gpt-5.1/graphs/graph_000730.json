@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "La Tessoualle",
+    "Maine-et-Loire department",
+    "commune",
+    "western France",
+    "France"
+  ],
+  "relations": [
+    [
+      "Maine-et-Loire department",
+      "is in",
+      "western France"
+    ],
+    [
+      "La Tessoualle",
+      "is in",
+      "western France"
+    ],
+    [
+      "La Tessoualle",
+      "is in",
+      "Maine-et-Loire department"
+    ],
+    [
+      "Maine-et-Loire department",
+      "is in",
+      "France"
+    ],
+    [
+      "La Tessoualle",
+      "is a",
+      "commune"
+    ],
+    [
+      "La Tessoualle",
+      "is in",
+      "France"
+    ],
+    [
+      "western France",
+      "is part of",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Estadio Municipal Coaracy da Mata Fonseca",
+    "Arapiraca",
+    "Brazil",
+    "17000-member group",
+    "Campeonato Brasileiro Série C league",
+    "Agremiação Sportiva Arapiraquense"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has stadium",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Campeonato Brasileiro Série C league",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is",
+      "17000-member group"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "is in",
+      "Arapiraca"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Série C league"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "is",
+    "is in",
+    "has stadium"
+  ]
+}

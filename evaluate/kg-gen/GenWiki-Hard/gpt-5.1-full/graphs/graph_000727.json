@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "central-eastern Benin",
+    "Benin",
+    "village",
+    "Borgou Department",
+    "Parakou",
+    "Bakounourou"
+  ],
+  "relations": [
+    [
+      "Bakounourou",
+      "is a",
+      "village"
+    ],
+    [
+      "Borgou Department",
+      "is in",
+      "central-eastern Benin"
+    ],
+    [
+      "central-eastern Benin",
+      "is in",
+      "Benin"
+    ],
+    [
+      "Bakounourou",
+      "is in",
+      "Parakou"
+    ],
+    [
+      "Parakou",
+      "is in",
+      "Borgou Department"
+    ],
+    [
+      "Parakou",
+      "is commune of",
+      "Parakou"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is commune of",
+    "is in"
+  ]
+}

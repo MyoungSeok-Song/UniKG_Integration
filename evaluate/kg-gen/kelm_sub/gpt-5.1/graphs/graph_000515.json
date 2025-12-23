@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Loiret",
+    "Auxy, Loiret",
+    "Saone-et-Loire",
+    "border",
+    "Saint-Émiland",
+    "Auxy, Saone-et-Loire",
+    "Auxy"
+  ],
+  "relations": [
+    [
+      "Auxy, Saone-et-Loire",
+      "is located on border with",
+      "Saint-Émiland"
+    ],
+    [
+      "Auxy, Saone-et-Loire",
+      "is also known as",
+      "Auxy, Loiret"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is located on border with"
+  ]
+}

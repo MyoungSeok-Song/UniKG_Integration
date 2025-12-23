@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "USA",
+    "May 20, 1975",
+    "boxer",
+    "men's boxing event",
+    "Brooklyn",
+    "Taurus Sykes"
+  ],
+  "relations": [
+    [
+      "Taurus Sykes",
+      "is a",
+      "boxer"
+    ],
+    [
+      "Brooklyn",
+      "is in",
+      "USA"
+    ],
+    [
+      "Taurus Sykes",
+      "was born in",
+      "May 20, 1975"
+    ],
+    [
+      "Taurus Sykes",
+      "competed in",
+      "men's boxing event"
+    ],
+    [
+      "Taurus Sykes",
+      "was born in",
+      "Brooklyn"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was born in",
+    "competed in"
+  ]
+}

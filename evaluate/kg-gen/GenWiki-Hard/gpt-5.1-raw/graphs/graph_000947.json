@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "2009",
+    "Poland",
+    "DHL Wroclaw Open",
+    "Challenge Tour",
+    "Toya Golf & Country Club",
+    "Wrocław",
+    "2008",
+    "golf tournament"
+  ],
+  "relations": [
+    [
+      "DHL Wroclaw Open",
+      "was played in",
+      "Poland"
+    ],
+    [
+      "DHL Wroclaw Open",
+      "was held in",
+      "2009"
+    ],
+    [
+      "Toya Golf & Country Club",
+      "is in",
+      "Wrocław"
+    ],
+    [
+      "DHL Wroclaw Open",
+      "was a",
+      "golf tournament"
+    ],
+    [
+      "DHL Wroclaw Open",
+      "was held at",
+      "Toya Golf & Country Club"
+    ],
+    [
+      "DHL Wroclaw Open",
+      "was on",
+      "Challenge Tour"
+    ],
+    [
+      "DHL Wroclaw Open",
+      "was held in",
+      "2008"
+    ]
+  ],
+  "edges": [
+    "was played in",
+    "was a",
+    "was held in",
+    "was on",
+    "is in",
+    "was held at"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "15 May 1990",
+    "science fiction television series",
+    "director",
+    "8 June 1942",
+    "British television writer",
+    "British",
+    "BBC",
+    "Peter Grimwade"
+  ],
+  "relations": [
+    [
+      "Peter Grimwade",
+      "nationality",
+      "British"
+    ],
+    [
+      "Peter Grimwade",
+      "date of death",
+      "15 May 1990"
+    ],
+    [
+      "Peter Grimwade",
+      "known for work on",
+      "science fiction television series"
+    ],
+    [
+      "Peter Grimwade",
+      "occupation",
+      "director"
+    ],
+    [
+      "Peter Grimwade",
+      "date of birth",
+      "8 June 1942"
+    ],
+    [
+      "Peter Grimwade",
+      "worked with",
+      "BBC"
+    ],
+    [
+      "Peter Grimwade",
+      "occupation",
+      "British television writer"
+    ]
+  ],
+  "edges": [
+    "date of death",
+    "nationality",
+    "known for work on",
+    "occupation",
+    "worked with",
+    "date of birth"
+  ]
+}

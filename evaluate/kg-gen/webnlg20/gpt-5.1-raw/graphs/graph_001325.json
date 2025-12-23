@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "Anatole de Grunwald",
+    "Bernard Knowles",
+    "movie",
+    "89 minute movie English Without Tears",
+    "editor",
+    "Alan Jaggs",
+    "English Without Tears",
+    "cinematographer"
+  ],
+  "relations": [
+    [
+      "Alan Jaggs",
+      "has occupation",
+      "editor"
+    ],
+    [
+      "Anatole de Grunwald",
+      "wrote",
+      "89 minute movie English Without Tears"
+    ],
+    [
+      "Bernard Knowles",
+      "has occupation",
+      "cinematographer"
+    ],
+    [
+      "Alan Jaggs",
+      "edited",
+      "English Without Tears"
+    ],
+    [
+      "89 minute movie English Without Tears",
+      "is a",
+      "movie"
+    ],
+    [
+      "Anatole de Grunwald",
+      "produced",
+      "89 minute movie English Without Tears"
+    ],
+    [
+      "89 minute movie English Without Tears",
+      "has title",
+      "English Without Tears"
+    ],
+    [
+      "Bernard Knowles",
+      "was cinematographer of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "refers to",
+      "89 minute movie English Without Tears"
+    ]
+  ],
+  "edges": [
+    "edited",
+    "is a",
+    "produced",
+    "has occupation",
+    "was cinematographer of",
+    "refers to",
+    "wrote",
+    "has title"
+  ]
+}

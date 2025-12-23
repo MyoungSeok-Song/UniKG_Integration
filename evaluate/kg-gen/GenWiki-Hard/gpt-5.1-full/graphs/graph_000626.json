@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Germany",
+    "Bobenthal",
+    "Südwestpfalz",
+    "municipality",
+    "Rhineland-Palatinate",
+    "western Germany"
+  ],
+  "relations": [
+    [
+      "Südwestpfalz",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Bobenthal",
+      "is a",
+      "municipality"
+    ],
+    [
+      "western Germany",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Bobenthal",
+      "is in",
+      "Südwestpfalz"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "western Germany"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

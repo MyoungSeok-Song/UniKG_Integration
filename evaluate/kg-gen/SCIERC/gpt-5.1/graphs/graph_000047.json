@@ -1,0 +1,209 @@
+{
+  "entities": [
+    "move selector",
+    "local pattern context",
+    "board position",
+    "prediction performance",
+    "training tool for Go players",
+    "181,000 expert games",
+    "computer Go",
+    "system",
+    "distribution over the values of a move",
+    "game records of expert players",
+    "moves made by professional Go players",
+    "move sorter",
+    "values of a move",
+    "Go players",
+    "game tree search",
+    "legal moves",
+    "professional Go players",
+    "test positions",
+    "expert players",
+    "stand-alone Go player",
+    "probability distribution over legal moves",
+    "professional play",
+    "Go",
+    "given position",
+    "two variants",
+    "pattern extraction scheme",
+    "expert game records",
+    "board game of Go",
+    "34 % of test positions",
+    "Bayesian learning algorithm",
+    "patterns of given size and shape"
+  ],
+  "relations": [
+    [
+      "probability distribution over legal moves",
+      "serves as",
+      "stand-alone Go player"
+    ],
+    [
+      "moves made by professional Go players",
+      "occur in",
+      "test positions"
+    ],
+    [
+      "probability distribution over legal moves",
+      "has applications in",
+      "computer Go"
+    ],
+    [
+      "system",
+      "shows",
+      "prediction performance"
+    ],
+    [
+      "prediction performance",
+      "is on",
+      "test positions"
+    ],
+    [
+      "Bayesian learning algorithm",
+      "learns",
+      "distribution over the values of a move"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is for",
+      "professional play"
+    ],
+    [
+      "system",
+      "is trained on",
+      "181,000 expert games"
+    ],
+    [
+      "board game of Go",
+      "is also called",
+      "Go"
+    ],
+    [
+      "computer Go",
+      "is about",
+      "Go"
+    ],
+    [
+      "34 % of test positions",
+      "are subset of",
+      "test positions"
+    ],
+    [
+      "probability distribution over legal moves",
+      "serves as",
+      "move sorter"
+    ],
+    [
+      "expert game records",
+      "are from",
+      "expert players"
+    ],
+    [
+      "training tool for Go players",
+      "is for",
+      "Go players"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is in",
+      "given position"
+    ],
+    [
+      "pattern extraction scheme",
+      "harvests",
+      "expert game records"
+    ],
+    [
+      "distribution over the values of a move",
+      "is based on",
+      "local pattern context"
+    ],
+    [
+      "probability distribution over legal moves",
+      "serves as",
+      "training tool for Go players"
+    ],
+    [
+      "game records of expert players",
+      "are from",
+      "expert players"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is over",
+      "legal moves"
+    ],
+    [
+      "prediction performance",
+      "achieves perfect prediction in",
+      "34 % of test positions"
+    ],
+    [
+      "Bayesian learning algorithm",
+      "has",
+      "two variants"
+    ],
+    [
+      "local pattern context",
+      "is in",
+      "board position"
+    ],
+    [
+      "move sorter",
+      "is for",
+      "game tree search"
+    ],
+    [
+      "probability distribution over legal moves",
+      "serves as",
+      "move selector"
+    ],
+    [
+      "distribution over the values of a move",
+      "is over",
+      "values of a move"
+    ],
+    [
+      "moves made by professional Go players",
+      "are made by",
+      "professional Go players"
+    ],
+    [
+      "move selector",
+      "is for",
+      "game tree search"
+    ],
+    [
+      "pattern extraction scheme",
+      "harvests",
+      "patterns of given size and shape"
+    ],
+    [
+      "distribution over the values of a move",
+      "is given",
+      "board position"
+    ]
+  ],
+  "edges": [
+    "shows",
+    "has applications in",
+    "harvests",
+    "are made by",
+    "is in",
+    "is about",
+    "is given",
+    "occur in",
+    "is also called",
+    "is based on",
+    "serves as",
+    "is trained on",
+    "is on",
+    "achieves perfect prediction in",
+    "learns",
+    "are from",
+    "is for",
+    "are subset of",
+    "has",
+    "is over"
+  ]
+}

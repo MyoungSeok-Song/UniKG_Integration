@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Chuck Spano",
+    "human music",
+    "United States",
+    "percussionist",
+    "man"
+  ],
+  "relations": [
+    [
+      "Chuck Spano",
+      "is a",
+      "percussionist"
+    ],
+    [
+      "Chuck Spano",
+      "is a",
+      "man"
+    ],
+    [
+      "Chuck Spano",
+      "is from",
+      "United States"
+    ],
+    [
+      "Chuck Spano",
+      "performs",
+      "human music"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "performs",
+    "is a"
+  ]
+}

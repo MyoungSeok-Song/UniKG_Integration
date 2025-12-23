@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Novosibirsk",
+    "open joint-stock company",
+    "company",
+    "1941",
+    "Elektrosignal Plant"
+  ],
+  "relations": [
+    [
+      "company",
+      "was founded in",
+      "1941"
+    ],
+    [
+      "company",
+      "is located in",
+      "Novosibirsk"
+    ],
+    [
+      "Elektrosignal Plant",
+      "was founded in",
+      "1941"
+    ],
+    [
+      "Elektrosignal Plant",
+      "is located in",
+      "Novosibirsk"
+    ],
+    [
+      "Elektrosignal Plant",
+      "is a",
+      "company"
+    ],
+    [
+      "company",
+      "is an",
+      "open joint-stock company"
+    ],
+    [
+      "Elektrosignal Plant",
+      "is an",
+      "open joint-stock company"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is a",
+    "is an",
+    "is located in"
+  ]
+}

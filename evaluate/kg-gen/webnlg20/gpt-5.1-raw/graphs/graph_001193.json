@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "$1,800,000,000",
+    "revenue",
+    "employees",
+    "Hypermarcas",
+    "10,252 employees"
+  ],
+  "relations": [
+    [
+      "10,252 employees",
+      "are",
+      "employees"
+    ],
+    [
+      "Hypermarcas",
+      "earns a revenue of",
+      "$1,800,000,000"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "10,252 employees"
+    ]
+  ],
+  "edges": [
+    "has",
+    "are",
+    "earns a revenue of"
+  ]
+}

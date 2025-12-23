@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Germany",
+    "municipality",
+    "Hartenfels",
+    "Westerwaldkreis"
+  ],
+  "relations": [
+    [
+      "Hartenfels",
+      "is municipality of",
+      "Westerwaldkreis"
+    ],
+    [
+      "Westerwaldkreis",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Hartenfels",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is municipality of"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "The album Let It Breed",
+    "Let It Breed",
+    "the album Love American Style",
+    "Love American Style",
+    "the release of the album Love American Style"
+  ],
+  "relations": [
+    [
+      "The album Let It Breed",
+      "is preceded by",
+      "the release of the album Love American Style"
+    ],
+    [
+      "the album Love American Style",
+      "refers to",
+      "Love American Style"
+    ],
+    [
+      "the release of the album Love American Style",
+      "involves",
+      "the album Love American Style"
+    ],
+    [
+      "The album Let It Breed",
+      "refers to",
+      "Let It Breed"
+    ]
+  ],
+  "edges": [
+    "is preceded by",
+    "involves",
+    "refers to"
+  ]
+}

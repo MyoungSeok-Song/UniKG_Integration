@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "season",
+    "championship",
+    "1990 World Men's Handball Championship",
+    "Swedish national team",
+    "Sweden",
+    "IHF World Men's Handball Championship"
+  ],
+  "relations": [
+    [
+      "Sweden",
+      "won",
+      "1990 World Men's Handball Championship"
+    ],
+    [
+      "Swedish national team",
+      "won",
+      "championship"
+    ],
+    [
+      "championship",
+      "refers to",
+      "1990 World Men's Handball Championship"
+    ],
+    [
+      "season",
+      "in which was held",
+      "IHF World Men's Handball Championship"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "won",
+    "in which was held"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "radio station",
+    "Mexico",
+    "National Institute of Indigenous Peoples",
+    "XEETCH-AM"
+  ],
+  "relations": [
+    [
+      "XEETCH-AM",
+      "is a",
+      "radio station"
+    ],
+    [
+      "National Institute of Indigenous Peoples",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "XEETCH-AM",
+      "is owned by",
+      "National Institute of Indigenous Peoples"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is in",
+    "is a"
+  ]
+}

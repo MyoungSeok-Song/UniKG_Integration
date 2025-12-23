@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "The chain",
+    "Mexican cuisine",
+    "1918",
+    "restaurant chain",
+    "El Fenix",
+    "United States"
+  ],
+  "relations": [
+    [
+      "El Fenix",
+      "offers",
+      "Mexican cuisine"
+    ],
+    [
+      "El Fenix",
+      "is in",
+      "United States"
+    ],
+    [
+      "The chain",
+      "refers to",
+      "El Fenix"
+    ],
+    [
+      "The chain",
+      "was founded in",
+      "1918"
+    ],
+    [
+      "El Fenix",
+      "is a",
+      "restaurant chain"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "refers to",
+    "offers",
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "village",
+    "Hampshire",
+    "England",
+    "Abshot"
+  ],
+  "relations": [
+    [
+      "Abshot",
+      "is in",
+      "Hampshire"
+    ],
+    [
+      "Hampshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Abshot",
+      "is in",
+      "England"
+    ],
+    [
+      "Abshot",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

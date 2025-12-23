@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Hoylake Railway",
+    "Birkenhead",
+    "Birkenhead Dock railway station",
+    "England",
+    "Wirral",
+    "1866"
+  ],
+  "relations": [
+    [
+      "Birkenhead Dock railway station",
+      "opened in",
+      "1866"
+    ],
+    [
+      "Hoylake Railway",
+      "had eastern terminus",
+      "Birkenhead Dock railway station"
+    ],
+    [
+      "Birkenhead Dock railway station",
+      "was eastern terminus of",
+      "Hoylake Railway"
+    ],
+    [
+      "Birkenhead Dock railway station",
+      "was situated in",
+      "England"
+    ],
+    [
+      "Birkenhead Dock railway station",
+      "was situated in",
+      "Wirral"
+    ],
+    [
+      "Birkenhead Dock railway station",
+      "was situated in",
+      "Birkenhead"
+    ]
+  ],
+  "edges": [
+    "was eastern terminus of",
+    "had eastern terminus",
+    "was situated in",
+    "opened in"
+  ]
+}

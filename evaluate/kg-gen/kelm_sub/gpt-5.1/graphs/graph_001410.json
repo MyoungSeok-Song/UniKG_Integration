@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "11 June 1959",
+    "surname",
+    "human being",
+    "Julian",
+    "Julian Henry",
+    "the man"
+  ],
+  "relations": [
+    [
+      "the man",
+      "is",
+      "human being"
+    ],
+    [
+      "surname",
+      "is",
+      "Julian"
+    ],
+    [
+      "Julian Henry",
+      "is the name of",
+      "the man"
+    ],
+    [
+      "the man",
+      "was born on",
+      "11 June 1959"
+    ],
+    [
+      "the man",
+      "has surname",
+      "Julian"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is",
+    "is the name of",
+    "has surname"
+  ]
+}

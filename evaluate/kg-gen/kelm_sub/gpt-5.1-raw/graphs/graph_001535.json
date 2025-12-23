@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "City University of New York",
+    "philosopher",
+    "academic",
+    "United States",
+    "psychologist",
+    "September 6, 1942",
+    "US-born",
+    "Steven M. Rosen"
+  ],
+  "relations": [
+    [
+      "Steven M. Rosen",
+      "is a",
+      "philosopher"
+    ],
+    [
+      "Steven M. Rosen",
+      "is",
+      "US-born"
+    ],
+    [
+      "US-born",
+      "indicates nationality of",
+      "United States"
+    ],
+    [
+      "Steven M. Rosen",
+      "is an academic at",
+      "City University of New York"
+    ],
+    [
+      "Steven M. Rosen",
+      "was born on",
+      "September 6, 1942"
+    ],
+    [
+      "Steven M. Rosen",
+      "is an",
+      "academic"
+    ],
+    [
+      "Steven M. Rosen",
+      "is a",
+      "psychologist"
+    ]
+  ],
+  "edges": [
+    "indicates nationality of",
+    "is an",
+    "is a",
+    "is an academic at",
+    "was born on",
+    "is"
+  ]
+}

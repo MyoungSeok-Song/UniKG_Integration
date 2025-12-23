@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "administrative centre",
+    "Ranemsletta",
+    "Trøndelag county",
+    "Norway",
+    "Overhalla"
+  ],
+  "relations": [
+    [
+      "Overhalla",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Overhalla",
+      "is in",
+      "Trøndelag county"
+    ],
+    [
+      "Trøndelag county",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Overhalla",
+      "is",
+      "Overhalla"
+    ],
+    [
+      "Ranemsletta",
+      "is administrative centre of",
+      "Overhalla"
+    ],
+    [
+      "Ranemsletta",
+      "is",
+      "administrative centre"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is administrative centre of",
+    "is in"
+  ]
+}

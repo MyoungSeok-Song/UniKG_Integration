@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "men's national ice hockey team",
+    "ice hockey",
+    "Burnaby",
+    "British Columbia",
+    "Tyler Morley",
+    "Canada",
+    "December 19, 1991"
+  ],
+  "relations": [
+    [
+      "Burnaby",
+      "is located in",
+      "British Columbia"
+    ],
+    [
+      "Tyler Morley",
+      "was a member of",
+      "men's national ice hockey team"
+    ],
+    [
+      "Tyler Morley",
+      "was born on",
+      "Burnaby"
+    ],
+    [
+      "Tyler Morley",
+      "was born on",
+      "December 19, 1991"
+    ],
+    [
+      "British Columbia",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Tyler Morley",
+      "was born on",
+      "Canada"
+    ],
+    [
+      "Tyler Morley",
+      "was born on",
+      "British Columbia"
+    ],
+    [
+      "Tyler Morley",
+      "has sport",
+      "ice hockey"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is located in",
+    "was a member of",
+    "has sport"
+  ]
+}

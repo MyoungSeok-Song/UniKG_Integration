@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Vila Nova Futebol Clube",
+    "that tournament",
+    "Campeonato Brasileiro Serie C",
+    "2015",
+    "Agremiação Sportiva Arapiraquense"
+  ],
+  "relations": [
+    [
+      "Vila Nova Futebol Clube",
+      "were champions in",
+      "that tournament"
+    ],
+    [
+      "Campeonato Brasileiro Serie C",
+      "occurred in",
+      "2015"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "were champions in",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "competed in",
+      "that tournament"
+    ],
+    [
+      "that tournament",
+      "occurred in",
+      "2015"
+    ],
+    [
+      "that tournament",
+      "refers to",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "competed in",
+      "Campeonato Brasileiro Serie C"
+    ]
+  ],
+  "edges": [
+    "were champions in",
+    "competed in",
+    "refers to",
+    "occurred in"
+  ]
+}

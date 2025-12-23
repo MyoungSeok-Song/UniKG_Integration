@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "ground beetles",
+    "Mystroceridius",
+    "taxon",
+    "genus"
+  ],
+  "relations": [
+    [
+      "Mystroceridius",
+      "is a",
+      "genus"
+    ],
+    [
+      "Mystroceridius",
+      "is a genus of",
+      "ground beetles"
+    ],
+    [
+      "taxon",
+      "of",
+      "genus"
+    ],
+    [
+      "ground beetles",
+      "is the taxon of",
+      "genus"
+    ],
+    [
+      "genus",
+      "of",
+      "ground beetles"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a genus of",
+    "is a",
+    "is the taxon of"
+  ]
+}

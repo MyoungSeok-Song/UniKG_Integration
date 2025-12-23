@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Ratnagiri",
+    "ruins",
+    "India",
+    "place",
+    "Odisha"
+  ],
+  "relations": [
+    [
+      "Ratnagiri",
+      "is located in",
+      "India"
+    ],
+    [
+      "Odisha",
+      "is located in",
+      "India"
+    ],
+    [
+      "Ratnagiri",
+      "is located in",
+      "Odisha"
+    ],
+    [
+      "ruins",
+      "is located in",
+      "Ratnagiri"
+    ],
+    [
+      "Ratnagiri",
+      "is a",
+      "place"
+    ],
+    [
+      "ruins",
+      "is located in",
+      "place"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

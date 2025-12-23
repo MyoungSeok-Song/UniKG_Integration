@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "September 2, 1836",
+    "NGC 7057",
+    "constellation Microscopium",
+    "John Herschel",
+    "star-forming galaxy",
+    "Microscopium"
+  ],
+  "relations": [
+    [
+      "NGC 7057",
+      "is in",
+      "constellation Microscopium"
+    ],
+    [
+      "constellation Microscopium",
+      "is",
+      "Microscopium"
+    ],
+    [
+      "NGC 7057",
+      "is in",
+      "Microscopium"
+    ],
+    [
+      "NGC 7057",
+      "is a",
+      "star-forming galaxy"
+    ],
+    [
+      "John Herschel",
+      "discovered on",
+      "September 2, 1836"
+    ],
+    [
+      "John Herschel",
+      "discovered",
+      "NGC 7057"
+    ]
+  ],
+  "edges": [
+    "discovered",
+    "is a",
+    "is in",
+    "discovered on",
+    "is"
+  ]
+}

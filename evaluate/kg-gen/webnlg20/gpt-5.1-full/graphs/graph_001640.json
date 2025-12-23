@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Vice President",
+    "citizen",
+    "leaders",
+    "Darinka Dentcheva",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "was never",
+      "Vice President"
+    ],
+    [
+      "Vice President",
+      "is one of the",
+      "leaders"
+    ],
+    [
+      "Vice President",
+      "of",
+      "United States"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was a",
+      "citizen"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was citizen of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "was never",
+    "is one of the",
+    "was citizen of",
+    "of"
+  ]
+}

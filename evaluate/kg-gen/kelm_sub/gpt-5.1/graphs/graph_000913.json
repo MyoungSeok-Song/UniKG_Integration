@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "West Virginia",
+    "plantation",
+    "Charles Town",
+    "Cedar Lawn",
+    "National Register of Historic Places",
+    "United States"
+  ],
+  "relations": [
+    [
+      "plantation",
+      "is located in",
+      "Charles Town"
+    ],
+    [
+      "plantation",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Cedar Lawn",
+      "is located in",
+      "Charles Town"
+    ],
+    [
+      "Cedar Lawn",
+      "is a",
+      "plantation"
+    ],
+    [
+      "Cedar Lawn",
+      "is located in",
+      "United States"
+    ],
+    [
+      "plantation",
+      "is listed on",
+      "National Register of Historic Places"
+    ],
+    [
+      "plantation",
+      "is located in",
+      "West Virginia"
+    ],
+    [
+      "Charles Town",
+      "is located in",
+      "West Virginia"
+    ],
+    [
+      "West Virginia",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Cedar Lawn",
+      "is listed on",
+      "National Register of Historic Places"
+    ],
+    [
+      "Cedar Lawn",
+      "is located in",
+      "West Virginia"
+    ]
+  ],
+  "edges": [
+    "is listed on",
+    "is located in",
+    "is a"
+  ]
+}

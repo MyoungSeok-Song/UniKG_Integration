@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "TurboGrafx-16",
+    "Sega Genesis",
+    "It Came from the Desert",
+    "David Riordan",
+    "Cinemaware",
+    "Amiga"
+  ],
+  "relations": [
+    [
+      "David Riordan",
+      "designed",
+      "It Came from the Desert"
+    ],
+    [
+      "It Came from the Desert",
+      "was released for",
+      "Amiga"
+    ],
+    [
+      "It Came from the Desert",
+      "was published by",
+      "Cinemaware"
+    ],
+    [
+      "It Came from the Desert",
+      "was released for",
+      "Sega Genesis"
+    ],
+    [
+      "It Came from the Desert",
+      "was released for",
+      "TurboGrafx-16"
+    ]
+  ],
+  "edges": [
+    "designed",
+    "was published by",
+    "was released for"
+  ]
+}

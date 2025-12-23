@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Canada",
+    "Edmonton",
+    "1912",
+    "Parkdale School"
+  ],
+  "relations": [
+    [
+      "Edmonton",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Parkdale School",
+      "was founded in",
+      "1912"
+    ],
+    [
+      "Parkdale School",
+      "is located in",
+      "Edmonton"
+    ],
+    [
+      "Parkdale School",
+      "is located in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is located in"
+  ]
+}

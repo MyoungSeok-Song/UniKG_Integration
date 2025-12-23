@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "largest city",
+    "Kenya Commercial Bank Plaza",
+    "Nairobi",
+    "capital",
+    "Kenya"
+  ],
+  "relations": [
+    [
+      "Kenya Commercial Bank Plaza",
+      "also known as",
+      "Kenya Commercial Bank Plaza"
+    ],
+    [
+      "Nairobi",
+      "is in",
+      "Kenya"
+    ],
+    [
+      "Nairobi",
+      "is",
+      "capital"
+    ],
+    [
+      "Kenya Commercial Bank Plaza",
+      "is in",
+      "Nairobi"
+    ],
+    [
+      "Nairobi",
+      "is",
+      "largest city"
+    ]
+  ],
+  "edges": [
+    "is",
+    "also known as",
+    "is in"
+  ]
+}

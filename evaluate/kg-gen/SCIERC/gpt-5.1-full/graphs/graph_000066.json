@@ -1,0 +1,120 @@
+{
+  "entities": [
+    "large Arabic non-parallel newspaper corpora",
+    "parallel sentences",
+    "comparable corpora",
+    "large non-parallel corpus",
+    "scarce resources",
+    "non-parallel corpora",
+    "language pairs",
+    "maximum entropy classifier",
+    "parallel data",
+    "translations of each other",
+    "novel method",
+    "quality of the extracted data",
+    "large Chinese non-parallel newspaper corpora",
+    "pair of sentences",
+    "performance of a state-of-the-art statistical machine translation system",
+    "large English non-parallel newspaper corpora",
+    "100,000 words",
+    "extracted data",
+    "state-of-the-art statistical machine translation system",
+    "good-quality MT system"
+  ],
+  "relations": [
+    [
+      "maximum entropy classifier",
+      "determines whether they are",
+      "translations of each other"
+    ],
+    [
+      "good-quality MT system",
+      "is built from",
+      "parallel data"
+    ],
+    [
+      "parallel data",
+      "is extracted from",
+      "large English non-parallel newspaper corpora"
+    ],
+    [
+      "parallel data",
+      "is extracted from",
+      "large Arabic non-parallel newspaper corpora"
+    ],
+    [
+      "performance of a state-of-the-art statistical machine translation system",
+      "is a property of",
+      "state-of-the-art statistical machine translation system"
+    ],
+    [
+      "language pairs",
+      "have",
+      "scarce resources"
+    ],
+    [
+      "parallel data",
+      "is extracted from",
+      "large Chinese non-parallel newspaper corpora"
+    ],
+    [
+      "maximum entropy classifier",
+      "is given",
+      "pair of sentences"
+    ],
+    [
+      "novel method",
+      "is applied to",
+      "non-parallel corpora"
+    ],
+    [
+      "good-quality MT system",
+      "exploits",
+      "large non-parallel corpus"
+    ],
+    [
+      "novel method",
+      "is applied to",
+      "comparable corpora"
+    ],
+    [
+      "novel method",
+      "can be applied to",
+      "language pairs"
+    ],
+    [
+      "parallel data",
+      "has size",
+      "100,000 words"
+    ],
+    [
+      "novel method",
+      "discovers",
+      "parallel sentences"
+    ],
+    [
+      "quality of the extracted data",
+      "is a property of",
+      "extracted data"
+    ],
+    [
+      "extracted data",
+      "improves",
+      "performance of a state-of-the-art statistical machine translation system"
+    ]
+  ],
+  "edges": [
+    "is built from",
+    "is given",
+    "is extracted from",
+    "can be applied to",
+    "is applied to",
+    "has size",
+    "is a property of",
+    "exploits",
+    "improves",
+    "discovers",
+    "have",
+    "determines whether they are"
+  ]
+}

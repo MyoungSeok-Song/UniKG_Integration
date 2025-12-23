@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Lindmania",
+    "flowering plant",
+    "Arecaceae",
+    "Lindmania argentea",
+    "parent taxon",
+    "family Arecaceae",
+    "species"
+  ],
+  "relations": [
+    [
+      "Lindmania argentea",
+      "is in family",
+      "family Arecaceae"
+    ],
+    [
+      "Lindmania argentea",
+      "is a",
+      "species"
+    ],
+    [
+      "Lindmania argentea",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "Arecaceae",
+      "is a",
+      "family Arecaceae"
+    ],
+    [
+      "Lindmania argentea",
+      "is in family",
+      "Arecaceae"
+    ],
+    [
+      "Lindmania",
+      "is parent taxon of",
+      "Lindmania argentea"
+    ],
+    [
+      "Lindmania argentea",
+      "has parent taxon",
+      "Lindmania"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "has parent taxon",
+    "is parent taxon of",
+    "is a"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "journalist",
+    "1966",
+    "Burak Bekdil",
+    "human",
+    "Burak",
+    "Ankara",
+    "man"
+  ],
+  "relations": [
+    [
+      "Burak Bekdil",
+      "is",
+      "man"
+    ],
+    [
+      "man",
+      "is",
+      "human"
+    ],
+    [
+      "Burak Bekdil",
+      "was born in",
+      "Ankara"
+    ],
+    [
+      "Burak Bekdil",
+      "is",
+      "journalist"
+    ],
+    [
+      "Burak Bekdil",
+      "is",
+      "human"
+    ],
+    [
+      "Burak Bekdil",
+      "was born in",
+      "1966"
+    ],
+    [
+      "Burak Bekdil",
+      "has name",
+      "Burak"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has name",
+    "was born in"
+  ]
+}

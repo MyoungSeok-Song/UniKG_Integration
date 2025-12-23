@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "University of Minnesota Duluth",
+    "Michela Cava",
+    "ice hockey player",
+    "Minnesota Vikings women's ice hockey team",
+    "Modo Hockey",
+    "1994"
+  ],
+  "relations": [
+    [
+      "Michela Cava",
+      "is",
+      "ice hockey player"
+    ],
+    [
+      "Michela Cava",
+      "plays for",
+      "Modo Hockey"
+    ],
+    [
+      "Michela Cava",
+      "attended",
+      "University of Minnesota Duluth"
+    ],
+    [
+      "Michela Cava",
+      "plays for",
+      "Minnesota Vikings women's ice hockey team"
+    ],
+    [
+      "Michela Cava",
+      "was born in",
+      "1994"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born in",
+    "attended",
+    "plays for"
+  ]
+}

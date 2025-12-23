@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Barril de bomba",
+    "Salsa music",
+    "surname",
+    "human being",
+    "performer",
+    "Giovanni Hidalgo"
+  ],
+  "relations": [
+    [
+      "performer",
+      "performs",
+      "Salsa music"
+    ],
+    [
+      "human being",
+      "is",
+      "performer"
+    ],
+    [
+      "Giovanni Hidalgo",
+      "is surname of",
+      "human being"
+    ],
+    [
+      "Giovanni Hidalgo",
+      "is",
+      "surname"
+    ],
+    [
+      "human being",
+      "performs",
+      "Barril de bomba"
+    ]
+  ],
+  "edges": [
+    "performs",
+    "is",
+    "is surname of"
+  ]
+}

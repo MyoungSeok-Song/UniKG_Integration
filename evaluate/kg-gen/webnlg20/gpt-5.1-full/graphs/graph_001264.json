@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Guadalajara",
+    "dessert",
+    "Bionico",
+    "Mexico",
+    "Guadalajara region",
+    "region of Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Guadalajara region",
+      "is a",
+      "region of Mexico"
+    ],
+    [
+      "Bionico",
+      "comes from",
+      "Guadalajara region"
+    ]
+  ],
+  "edges": [
+    "comes from",
+    "is a"
+  ]
+}

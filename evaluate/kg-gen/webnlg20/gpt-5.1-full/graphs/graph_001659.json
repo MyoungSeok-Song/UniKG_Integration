@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Mumbai",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Technical Campus status",
+    "Soldevanahalli",
+    "Technical Education",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "Bangalore",
+    "Bangalore - 560090",
+    "Technical Campus",
+    "Hessarghatta Main Road",
+    "All India Council for Technical Education"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located at",
+      "Mumbai"
+    ],
+    [
+      "Visvesvaraya Technological University",
+      "is located at",
+      "Bangalore - 560090"
+    ],
+    [
+      "Visvesvaraya Technological University",
+      "is located at",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Technical Campus status",
+      "gave",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave",
+      "Technical Campus status"
+    ],
+    [
+      "Visvesvaraya Technological University",
+      "is located at",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "Visvesvaraya Technological University",
+      "is located at",
+      "Soldevanahalli"
+    ]
+  ],
+  "edges": [
+    "gave",
+    "is affiliated with",
+    "is located at"
+  ]
+}

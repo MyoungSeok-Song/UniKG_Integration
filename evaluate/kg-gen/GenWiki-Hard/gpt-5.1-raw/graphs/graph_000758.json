@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "oldest schools",
+    "1877",
+    "Ellerslie School",
+    "New Zealand",
+    "Auckland"
+  ],
+  "relations": [
+    [
+      "Ellerslie School",
+      "is in",
+      "Auckland"
+    ],
+    [
+      "Auckland",
+      "is in",
+      "New Zealand"
+    ],
+    [
+      "Ellerslie School",
+      "is in",
+      "New Zealand"
+    ],
+    [
+      "Ellerslie School",
+      "is one of the",
+      "oldest schools"
+    ],
+    [
+      "Ellerslie School",
+      "was founded in",
+      "1877"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was founded in",
+    "is one of the"
+  ]
+}

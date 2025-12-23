@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Japan",
+    "human being",
+    "Takushoku University",
+    "Ai",
+    "Women's Association of Japan",
+    "Ai Nagano"
+  ],
+  "relations": [
+    [
+      "Ai Nagano",
+      "is a",
+      "human being"
+    ],
+    [
+      "Ai",
+      "is given name of",
+      "Ai Nagano"
+    ],
+    [
+      "Ai Nagano",
+      "is a member of",
+      "Women's Association of Japan"
+    ],
+    [
+      "Ai Nagano",
+      "graduated from",
+      "Takushoku University"
+    ],
+    [
+      "Ai Nagano",
+      "is from",
+      "Japan"
+    ],
+    [
+      "Ai Nagano",
+      "has given name",
+      "Ai"
+    ]
+  ],
+  "edges": [
+    "is a member of",
+    "is from",
+    "is given name of",
+    "has given name",
+    "is a",
+    "graduated from"
+  ]
+}

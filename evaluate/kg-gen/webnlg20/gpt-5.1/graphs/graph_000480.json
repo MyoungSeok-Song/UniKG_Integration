@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "John F. Kennedy",
+    "Connecticut",
+    "American citizen",
+    "office",
+    "president",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "office"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "Connecticut"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was in office while",
+      "John F. Kennedy"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "wife was called",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "American citizen"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "died in",
+      "United States"
+    ],
+    [
+      "John F. Kennedy",
+      "was",
+      "president"
+    ]
+  ],
+  "edges": [
+    "wife was called",
+    "was",
+    "died in",
+    "was born in",
+    "was in office while"
+  ]
+}

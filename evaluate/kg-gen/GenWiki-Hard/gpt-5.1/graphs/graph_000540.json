@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "English fishing hamlet",
+    "England",
+    "East Suffolk district",
+    "civil parish of Leiston",
+    "Leiston",
+    "Suffolk",
+    "Sizewell",
+    "East Suffolk"
+  ],
+  "relations": [
+    [
+      "civil parish of Leiston",
+      "is of",
+      "Leiston"
+    ],
+    [
+      "Suffolk",
+      "is in",
+      "England"
+    ],
+    [
+      "Sizewell",
+      "is in",
+      "civil parish of Leiston"
+    ],
+    [
+      "Sizewell",
+      "is in",
+      "Suffolk"
+    ],
+    [
+      "Sizewell",
+      "is in",
+      "East Suffolk district"
+    ],
+    [
+      "East Suffolk district",
+      "is district of",
+      "Suffolk"
+    ],
+    [
+      "East Suffolk district",
+      "is also known as",
+      "East Suffolk"
+    ],
+    [
+      "Sizewell",
+      "is",
+      "English fishing hamlet"
+    ],
+    [
+      "Sizewell",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is district of",
+    "is of",
+    "is also known as",
+    "is",
+    "is in"
+  ]
+}

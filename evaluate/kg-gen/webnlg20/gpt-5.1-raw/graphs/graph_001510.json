@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "state of Morelos",
+    "Morelos",
+    "leaders",
+    "Governor"
+  ],
+  "relations": [
+    [
+      "Governor",
+      "is one of",
+      "leaders"
+    ],
+    [
+      "Governor",
+      "is a leader of",
+      "state of Morelos"
+    ],
+    [
+      "leaders",
+      "of",
+      "state of Morelos"
+    ]
+  ],
+  "edges": [
+    "is a leader of",
+    "is one of",
+    "of"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "Montreal",
+    "The Montreal Museum of Fine Arts",
+    "art museum",
+    "MBAM",
+    "MMFA",
+    "Canada",
+    "Quebec"
+  ],
+  "relations": [
+    [
+      "The Montreal Museum of Fine Arts",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Montreal",
+      "is in",
+      "Canada"
+    ],
+    [
+      "The Montreal Museum of Fine Arts",
+      "is a",
+      "art museum"
+    ],
+    [
+      "MBAM",
+      "is French abbreviation of",
+      "The Montreal Museum of Fine Arts"
+    ],
+    [
+      "Quebec",
+      "is in",
+      "Canada"
+    ],
+    [
+      "The Montreal Museum of Fine Arts",
+      "is in",
+      "Quebec"
+    ],
+    [
+      "The Montreal Museum of Fine Arts",
+      "is in",
+      "Montreal"
+    ],
+    [
+      "MBAM",
+      "is in",
+      "Montreal"
+    ],
+    [
+      "Montreal",
+      "is in",
+      "Quebec"
+    ],
+    [
+      "MMFA",
+      "is abbreviation of",
+      "The Montreal Museum of Fine Arts"
+    ],
+    [
+      "MMFA",
+      "is in",
+      "Montreal"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is abbreviation of",
+    "is a",
+    "is French abbreviation of"
+  ]
+}

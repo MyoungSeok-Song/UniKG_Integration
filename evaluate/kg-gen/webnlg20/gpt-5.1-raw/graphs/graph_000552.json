@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Wayne County",
+    "Michigan",
+    "city of Detroit",
+    "Detroit"
+  ],
+  "relations": [
+    [
+      "city of Detroit",
+      "is in",
+      "Wayne County"
+    ],
+    [
+      "city of Detroit",
+      "is in",
+      "Michigan"
+    ],
+    [
+      "Detroit",
+      "is in",
+      "Wayne County"
+    ],
+    [
+      "Wayne County",
+      "is in",
+      "Michigan"
+    ],
+    [
+      "Detroit",
+      "is in",
+      "Michigan"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

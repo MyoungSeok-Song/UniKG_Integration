@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Darinka Dentcheva",
+    "New Jersey",
+    "English",
+    "United States"
+  ],
+  "relations": [
+    [
+      "New Jersey",
+      "has most commonly spoken language",
+      "English"
+    ],
+    [
+      "Darinka Dentcheva",
+      "has current residence in",
+      "New Jersey"
+    ],
+    [
+      "United States",
+      "has most commonly spoken language",
+      "English"
+    ],
+    [
+      "New Jersey",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has current residence in",
+    "has most commonly spoken language"
+  ]
+}

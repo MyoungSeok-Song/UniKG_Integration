@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "star",
+    "equatorial constellation of Lacerta",
+    "Lacerta",
+    "equatorial constellation",
+    "11 Lacertae"
+  ],
+  "relations": [
+    [
+      "equatorial constellation of Lacerta",
+      "is",
+      "equatorial constellation"
+    ],
+    [
+      "star",
+      "is in",
+      "equatorial constellation of Lacerta"
+    ],
+    [
+      "equatorial constellation of Lacerta",
+      "of",
+      "Lacerta"
+    ],
+    [
+      "11 Lacertae",
+      "is in",
+      "equatorial constellation of Lacerta"
+    ],
+    [
+      "11 Lacertae",
+      "is",
+      "star"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "of"
+  ]
+}

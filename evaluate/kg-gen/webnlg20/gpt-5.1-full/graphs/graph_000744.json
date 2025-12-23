@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Aaron Turner",
+    "Lotus Eaters band",
+    "1995",
+    "Lotus Eaters",
+    "Black metal musician"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "is a",
+      "Black metal musician"
+    ],
+    [
+      "Aaron Turner",
+      "is in",
+      "Lotus Eaters band"
+    ],
+    [
+      "Lotus Eaters band",
+      "also known as",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "started performing in",
+    "also known as",
+    "is a"
+  ]
+}

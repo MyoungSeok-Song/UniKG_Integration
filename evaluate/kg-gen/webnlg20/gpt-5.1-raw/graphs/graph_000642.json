@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Feb 24, 1989",
+    "185 cm",
+    "FC Amkar Perm",
+    "manager",
+    "Gadzhi Gadzhiyev",
+    "Aleksandr Prudnikov",
+    "club"
+  ],
+  "relations": [
+    [
+      "Gadzhi Gadzhiyev",
+      "is",
+      "manager"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "Feb 24, 1989"
+    ],
+    [
+      "Gadzhi Gadzhiyev",
+      "is manager of",
+      "FC Amkar Perm"
+    ],
+    [
+      "manager",
+      "of",
+      "club"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "has height",
+      "185 cm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "has height",
+    "was born on",
+    "is",
+    "of",
+    "is manager of"
+  ]
+}

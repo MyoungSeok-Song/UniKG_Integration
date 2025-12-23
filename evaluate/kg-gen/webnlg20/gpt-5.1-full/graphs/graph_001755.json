@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "total area",
+    "India",
+    "3287590000000.0"
+  ],
+  "relations": [
+    [
+      "total area",
+      "has value",
+      "3287590000000.0"
+    ],
+    [
+      "India",
+      "has total area of",
+      "3287590000000.0"
+    ],
+    [
+      "total area",
+      "of",
+      "India"
+    ]
+  ],
+  "edges": [
+    "of",
+    "has total area of",
+    "has value"
+  ]
+}

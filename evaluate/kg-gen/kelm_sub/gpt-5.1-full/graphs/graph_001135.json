@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Blind Willie Johnson",
+    "song",
+    "Gospel Blues",
+    "Sweeter as the Years Go By",
+    "Columbia Records"
+  ],
+  "relations": [
+    [
+      "Blind Willie Johnson",
+      "is a singer of genre",
+      "Gospel Blues"
+    ],
+    [
+      "Blind Willie Johnson",
+      "recorded",
+      "Sweeter as the Years Go By"
+    ],
+    [
+      "Sweeter as the Years Go By",
+      "is a",
+      "song"
+    ],
+    [
+      "Blind Willie Johnson",
+      "is signed to",
+      "Columbia Records"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "recorded",
+    "is signed to",
+    "is a singer of genre"
+  ]
+}

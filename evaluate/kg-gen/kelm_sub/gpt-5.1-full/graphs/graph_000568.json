@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "alternative rock music",
+    "rock music",
+    "Weesp",
+    "musical ensemble"
+  ],
+  "relations": [
+    [
+      "Weesp",
+      "performs",
+      "alternative rock music"
+    ],
+    [
+      "Weesp",
+      "is",
+      "Weesp"
+    ],
+    [
+      "Weesp",
+      "is",
+      "musical ensemble"
+    ]
+  ],
+  "edges": [
+    "performs",
+    "is"
+  ]
+}

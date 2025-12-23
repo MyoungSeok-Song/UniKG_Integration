@@ -1,0 +1,21 @@
+{
+  "entities": [
+    "Castel di Tora",
+    "Rocca Sinibalda"
+  ],
+  "relations": [
+    [
+      "Rocca Sinibalda",
+      "is neighbour of",
+      "Castel di Tora"
+    ],
+    [
+      "Castel di Tora",
+      "is neighbour of",
+      "Rocca Sinibalda"
+    ]
+  ],
+  "edges": [
+    "is neighbour of"
+  ]
+}

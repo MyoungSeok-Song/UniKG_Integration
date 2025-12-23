@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "The Quine Tapes",
+    "Bootleg Series Volume 1",
+    "album"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is a",
+      "album"
+    ],
+    [
+      "The Velvet Underground",
+      "produced",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has subtitle",
+      "The Quine Tapes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has main title",
+      "Bootleg Series Volume 1"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has main title",
+    "produced",
+    "has subtitle"
+  ]
+}

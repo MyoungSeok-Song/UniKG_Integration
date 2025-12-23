@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "the Hobbit",
+    "J.R.R. Tolkien",
+    "fantasy novel",
+    "July 29, 1954"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "is a",
+      "fantasy novel"
+    ],
+    [
+      "the Hobbit",
+      "came before",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released on",
+      "July 29, 1954"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was created by",
+      "J.R.R. Tolkien"
+    ]
+  ],
+  "edges": [
+    "was created by",
+    "was released on",
+    "came before",
+    "is a"
+  ]
+}

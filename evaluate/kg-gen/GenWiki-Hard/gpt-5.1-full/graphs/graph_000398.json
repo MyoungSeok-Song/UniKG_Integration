@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "Mendoza Province",
+    "Punta de Vacas",
+    "hamlet",
+    "SAML",
+    "ICAO",
+    "Punta de Vacas Heliport",
+    "high elevation heliport",
+    "Argentina"
+  ],
+  "relations": [
+    [
+      "SAML",
+      "has ICAO code",
+      "Punta de Vacas Heliport"
+    ],
+    [
+      "Punta de Vacas",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Punta de Vacas Heliport",
+      "is a",
+      "high elevation heliport"
+    ],
+    [
+      "Punta de Vacas Heliport",
+      "is at",
+      "Punta de Vacas"
+    ],
+    [
+      "Mendoza Province",
+      "is in",
+      "Argentina"
+    ],
+    [
+      "Punta de Vacas Heliport",
+      "has ICAO code",
+      "SAML"
+    ],
+    [
+      "Punta de Vacas Heliport",
+      "is in",
+      "Mendoza Province"
+    ],
+    [
+      "ICAO",
+      "has ICAO code",
+      "Punta de Vacas Heliport"
+    ],
+    [
+      "Punta de Vacas",
+      "is in",
+      "Mendoza Province"
+    ],
+    [
+      "Punta de Vacas Heliport",
+      "has ICAO code",
+      "ICAO"
+    ],
+    [
+      "Punta de Vacas Heliport",
+      "is in",
+      "Argentina"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is a",
+    "is in"
+  ]
+}

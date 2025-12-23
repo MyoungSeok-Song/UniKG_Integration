@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "American",
+    "manager",
+    "November 8, 1926",
+    "September 6, 1869",
+    "actor",
+    "James Keteltas Hackett"
+  ],
+  "relations": [
+    [
+      "James Keteltas Hackett",
+      "was an",
+      "manager"
+    ],
+    [
+      "James Keteltas Hackett",
+      "was born on",
+      "September 6, 1869"
+    ],
+    [
+      "James Keteltas Hackett",
+      "died on",
+      "November 8, 1926"
+    ],
+    [
+      "James Keteltas Hackett",
+      "was an",
+      "actor"
+    ],
+    [
+      "James Keteltas Hackett",
+      "has nationality",
+      "American"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "died on",
+    "was born on",
+    "was an"
+  ]
+}

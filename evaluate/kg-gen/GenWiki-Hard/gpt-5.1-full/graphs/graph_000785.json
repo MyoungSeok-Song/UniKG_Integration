@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "River Dee",
+    "Cheshire",
+    "Walmoor Hill",
+    "elevated position",
+    "Chester",
+    "large house",
+    "Dee Banks",
+    "west side",
+    "England"
+  ],
+  "relations": [
+    [
+      "Walmoor Hill",
+      "is in",
+      "Dee Banks"
+    ],
+    [
+      "Walmoor Hill",
+      "is in",
+      "England"
+    ],
+    [
+      "Cheshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Dee Banks",
+      "is in",
+      "Chester"
+    ],
+    [
+      "Chester",
+      "is in",
+      "Cheshire"
+    ],
+    [
+      "Walmoor Hill",
+      "is in",
+      "Chester"
+    ],
+    [
+      "Walmoor Hill",
+      "is in",
+      "elevated position"
+    ],
+    [
+      "Walmoor Hill",
+      "overlooks",
+      "River Dee"
+    ],
+    [
+      "west side",
+      "of",
+      "Dee Banks"
+    ],
+    [
+      "Walmoor Hill",
+      "is",
+      "large house"
+    ],
+    [
+      "Walmoor Hill",
+      "is in",
+      "Cheshire"
+    ],
+    [
+      "Walmoor Hill",
+      "is on",
+      "west side"
+    ]
+  ],
+  "edges": [
+    "is on",
+    "is",
+    "is in",
+    "of",
+    "overlooks"
+  ]
+}

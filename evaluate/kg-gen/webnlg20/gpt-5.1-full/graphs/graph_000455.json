@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Southern sludge",
+    "Year of No Light",
+    "sludge metal",
+    "post metal",
+    "Stoner sludge",
+    "Nord",
+    "subgenres of sludge metal"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is by",
+      "Year of No Light"
+    ],
+    [
+      "Stoner sludge",
+      "is one of",
+      "subgenres of sludge metal"
+    ],
+    [
+      "Nord",
+      "is",
+      "sludge metal"
+    ],
+    [
+      "Nord",
+      "is",
+      "Nord"
+    ],
+    [
+      "Southern sludge",
+      "is one of",
+      "subgenres of sludge metal"
+    ],
+    [
+      "Southern sludge",
+      "is subgenre of",
+      "sludge metal"
+    ],
+    [
+      "Nord",
+      "is",
+      "post metal"
+    ],
+    [
+      "Stoner sludge",
+      "is subgenre of",
+      "sludge metal"
+    ]
+  ],
+  "edges": [
+    "is subgenre of",
+    "is",
+    "is one of",
+    "is by"
+  ]
+}

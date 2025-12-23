@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Alcobendas",
+    "610 meters above sea level",
+    "airport",
+    "sea level",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "operating organisation",
+    "ENAIRE"
+  ],
+  "relations": [
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is situated at",
+      "610 meters above sea level"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "ENAIRE",
+      "is a",
+      "operating organisation"
+    ],
+    [
+      "610 meters above sea level",
+      "is above",
+      "sea level"
+    ],
+    [
+      "ENAIRE",
+      "is operating organisation for",
+      "Adolfo Suarez Madrid-Barajas airport"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is situated at",
+      "Alcobendas"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is operating organisation for",
+    "is situated at",
+    "is above"
+  ]
+}

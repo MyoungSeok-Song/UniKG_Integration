@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "music genre",
+    "album",
+    "easy instrumental Listening",
+    "Expect a miracle"
+  ],
+  "relations": [
+    [
+      "Expect a miracle",
+      "is of",
+      "easy instrumental Listening"
+    ],
+    [
+      "easy instrumental Listening",
+      "is a",
+      "music genre"
+    ],
+    [
+      "Expect a miracle",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is a"
+  ]
+}

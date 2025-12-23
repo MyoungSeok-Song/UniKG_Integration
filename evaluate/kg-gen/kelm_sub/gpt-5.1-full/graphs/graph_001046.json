@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Italianate architecture",
+    "United States",
+    "National Register of Historic Places",
+    "Clover Bottom Mansion"
+  ],
+  "relations": [
+    [
+      "Clover Bottom Mansion",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Clover Bottom Mansion",
+      "is listed on",
+      "National Register of Historic Places"
+    ],
+    [
+      "Clover Bottom Mansion",
+      "has architectural style",
+      "Italianate architecture"
+    ]
+  ],
+  "edges": [
+    "has architectural style",
+    "is listed on",
+    "is located in"
+  ]
+}

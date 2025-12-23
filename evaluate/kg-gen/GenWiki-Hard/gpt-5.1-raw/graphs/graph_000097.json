@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "multi-purpose stadium",
+    "Halchowk Stadium",
+    "Bagmati Pradesh",
+    "Nepal",
+    "APF Stadium",
+    "Kathmandu"
+  ],
+  "relations": [
+    [
+      "Bagmati Pradesh",
+      "located in",
+      "Nepal"
+    ],
+    [
+      "Kathmandu",
+      "located in",
+      "Bagmati Pradesh"
+    ],
+    [
+      "Halchowk Stadium",
+      "located in",
+      "Bagmati Pradesh"
+    ],
+    [
+      "Halchowk Stadium",
+      "located in",
+      "Nepal"
+    ],
+    [
+      "Halchowk Stadium",
+      "also known as",
+      "APF Stadium"
+    ],
+    [
+      "Halchowk Stadium",
+      "is a",
+      "multi-purpose stadium"
+    ],
+    [
+      "Halchowk Stadium",
+      "located in",
+      "Kathmandu"
+    ]
+  ],
+  "edges": [
+    "also known as",
+    "is a",
+    "located in"
+  ]
+}

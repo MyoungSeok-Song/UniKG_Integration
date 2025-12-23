@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "2001",
+    "Japan",
+    "Kansai International Academy",
+    "Kobe"
+  ],
+  "relations": [
+    [
+      "Kansai International Academy",
+      "is located in",
+      "Kobe"
+    ],
+    [
+      "Kansai International Academy",
+      "was established in",
+      "2001"
+    ],
+    [
+      "Kansai International Academy",
+      "is located in",
+      "Japan"
+    ],
+    [
+      "Kobe",
+      "is located in",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is located in"
+  ]
+}

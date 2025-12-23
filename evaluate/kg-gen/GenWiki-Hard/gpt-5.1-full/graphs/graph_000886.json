@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Cotabato City",
+    "Mindanao",
+    "Philippines",
+    "educational institution",
+    "San Vicente Academy",
+    "1990"
+  ],
+  "relations": [
+    [
+      "San Vicente Academy",
+      "is also known as",
+      "San Vicente Academy"
+    ],
+    [
+      "Cotabato City",
+      "is located in",
+      "Mindanao"
+    ],
+    [
+      "Mindanao",
+      "is located in",
+      "Philippines"
+    ],
+    [
+      "San Vicente Academy",
+      "is an",
+      "educational institution"
+    ],
+    [
+      "San Vicente Academy",
+      "is located in",
+      "Cotabato City"
+    ],
+    [
+      "San Vicente Academy",
+      "was founded in",
+      "1990"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was founded in",
+    "is also known as",
+    "is an"
+  ]
+}

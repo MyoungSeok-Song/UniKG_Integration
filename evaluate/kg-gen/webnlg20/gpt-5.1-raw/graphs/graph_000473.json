@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Super Capers",
+    "98.0 minutes",
+    "movie",
+    "Roadside Attractions",
+    "Tom Sizemore"
+  ],
+  "relations": [
+    [
+      "Tom Sizemore",
+      "starred in",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has runtime",
+      "98.0 minutes"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has runtime",
+    "starred in",
+    "was distributed by"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "nurse",
+    "Nicky Cullum",
+    "researcher",
+    "June 5th 1962",
+    "United Kingdom",
+    "woman",
+    "Leeds"
+  ],
+  "relations": [
+    [
+      "Nicky Cullum",
+      "was born in",
+      "United Kingdom"
+    ],
+    [
+      "Nicky Cullum",
+      "is a",
+      "researcher"
+    ],
+    [
+      "Nicky Cullum",
+      "is a",
+      "nurse"
+    ],
+    [
+      "Nicky Cullum",
+      "was born on",
+      "June 5th 1962"
+    ],
+    [
+      "Nicky Cullum",
+      "was born in",
+      "Leeds"
+    ],
+    [
+      "Leeds",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Nicky Cullum",
+      "is a",
+      "woman"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

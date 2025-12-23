@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Zaoyang",
+    "Shenzhou 10 mission",
+    "Nie Haisheng",
+    "Hubei",
+    "People's Republic of China",
+    "October 13th, 1964"
+  ],
+  "relations": [
+    [
+      "Zaoyang",
+      "is in",
+      "Hubei"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 10 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "Zaoyang"
+    ],
+    [
+      "Hubei",
+      "is in",
+      "People's Republic of China"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13th, 1964"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was part of",
+    "was born on"
+  ]
+}

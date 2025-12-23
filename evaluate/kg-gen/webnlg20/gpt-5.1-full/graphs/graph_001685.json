@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Brandon Carter",
+    "University of Cambridge",
+    "David Sainsbury",
+    "Dennis William Sciama",
+    "1942",
+    "chancellor",
+    "advisor",
+    "January 1"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "is also known as",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "graduated from",
+      "University of Cambridge"
+    ],
+    [
+      "Brandon Carter",
+      "has advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "David Sainsbury",
+      "is chancellor of",
+      "University of Cambridge"
+    ],
+    [
+      "David Sainsbury",
+      "is also known as",
+      "David Sainsbury"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "1942"
+    ],
+    [
+      "Dennis William Sciama",
+      "was advisor of",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1"
+    ],
+    [
+      "David Sainsbury",
+      "is a",
+      "chancellor"
+    ]
+  ],
+  "edges": [
+    "was advisor of",
+    "has advisor",
+    "was born on",
+    "is also known as",
+    "graduated from",
+    "is chancellor of",
+    "is a"
+  ]
+}

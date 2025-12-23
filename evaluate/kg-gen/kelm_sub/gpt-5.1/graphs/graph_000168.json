@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "doubles player",
+    "Santi Wibowo",
+    "1998",
+    "Swiss Badminton Championships",
+    "1998 Swiss Badminton Championships"
+  ],
+  "relations": [
+    [
+      "Santi Wibowo",
+      "was",
+      "doubles player"
+    ],
+    [
+      "Santi Wibowo",
+      "played at",
+      "1998 Swiss Badminton Championships"
+    ],
+    [
+      "1998 Swiss Badminton Championships",
+      "is edition of",
+      "Swiss Badminton Championships"
+    ],
+    [
+      "1998 Swiss Badminton Championships",
+      "has year",
+      "1998"
+    ]
+  ],
+  "edges": [
+    "has year",
+    "was",
+    "is edition of",
+    "played at"
+  ]
+}

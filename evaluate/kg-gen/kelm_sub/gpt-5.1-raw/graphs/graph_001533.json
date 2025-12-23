@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Japan",
+    "men's boxing team",
+    "1988 Summer Olympics",
+    "Mamoru Kuroiwa",
+    "boxer",
+    "1962"
+  ],
+  "relations": [
+    [
+      "Mamoru Kuroiwa",
+      "was born in country",
+      "Japan"
+    ],
+    [
+      "Mamoru Kuroiwa",
+      "competed in",
+      "1988 Summer Olympics"
+    ],
+    [
+      "Mamoru Kuroiwa",
+      "was born in year",
+      "1962"
+    ],
+    [
+      "Mamoru Kuroiwa",
+      "is a",
+      "boxer"
+    ],
+    [
+      "Mamoru Kuroiwa",
+      "was a member of",
+      "men's boxing team"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was born in year",
+    "was a member of",
+    "was born in country",
+    "is a"
+  ]
+}

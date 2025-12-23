@@ -1,0 +1,92 @@
+{
+  "entities": [
+    "E-Vinyl",
+    "Nord",
+    "record label",
+    "September 6, 2006",
+    "album",
+    "Year of No Light",
+    "58 minutes and 41 seconds",
+    "runtime",
+    "Crucial Blast"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "is an",
+      "album"
+    ],
+    [
+      "Year of No Light",
+      "created",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "September 6, 2006"
+    ],
+    [
+      "Nord",
+      "has runtime",
+      "58 minutes and 41 seconds"
+    ],
+    [
+      "Nord",
+      "has",
+      "runtime"
+    ],
+    [
+      "E-Vinyl",
+      "is a",
+      "record label"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "E-Vinyl"
+    ],
+    [
+      "runtime",
+      "is",
+      "58 minutes and 41 seconds"
+    ],
+    [
+      "Crucial Blast",
+      "is record label of",
+      "Year of No Light"
+    ],
+    [
+      "Year of No Light",
+      "has record label",
+      "Crucial Blast"
+    ],
+    [
+      "E-Vinyl",
+      "is record label of",
+      "Nord"
+    ],
+    [
+      "Crucial Blast",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is record label of",
+    "has runtime",
+    "has",
+    "was released on",
+    "created",
+    "is a",
+    "is by",
+    "is",
+    "has record label"
+  ]
+}

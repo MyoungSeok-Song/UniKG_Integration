@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "doctoral advice",
+    "01-01-1942",
+    "Dennis William Sciama",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born on",
+      "01-01-1942"
+    ],
+    [
+      "Brandon Carter",
+      "goes to",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "seeks",
+      "doctoral advice"
+    ],
+    [
+      "Dennis William Sciama",
+      "provides",
+      "doctoral advice"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "seeks",
+    "provides",
+    "goes to"
+  ]
+}

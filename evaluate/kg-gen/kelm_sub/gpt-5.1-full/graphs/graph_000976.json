@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Italy",
+    "Basilica Sempronia",
+    "archaeological site",
+    "civil basilica",
+    "Roman Forum"
+  ],
+  "relations": [
+    [
+      "Roman Forum",
+      "is located in",
+      "Italy"
+    ],
+    [
+      "Basilica Sempronia",
+      "is",
+      "civil basilica"
+    ],
+    [
+      "Basilica Sempronia",
+      "is located in",
+      "Roman Forum"
+    ],
+    [
+      "Basilica Sempronia",
+      "is located in",
+      "Italy"
+    ],
+    [
+      "Basilica Sempronia",
+      "is",
+      "archaeological site"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located in"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Steve Bright",
+    "Broadcasting House",
+    "BBC Headquarters",
+    "BBC tv series",
+    "BBC",
+    "Rochdale",
+    "Bananaman",
+    "Bill Oddie"
+  ],
+  "relations": [
+    [
+      "Bill Oddie",
+      "was born in",
+      "Rochdale"
+    ],
+    [
+      "BBC Headquarters",
+      "is referred to as",
+      "Broadcasting House"
+    ],
+    [
+      "BBC Headquarters",
+      "is headquarters of",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "was created by",
+      "Steve Bright"
+    ],
+    [
+      "Bananaman",
+      "starred",
+      "Bill Oddie"
+    ],
+    [
+      "BBC tv series",
+      "was created by",
+      "Steve Bright"
+    ],
+    [
+      "Bananaman",
+      "is",
+      "BBC tv series"
+    ],
+    [
+      "BBC tv series",
+      "starred",
+      "Bill Oddie"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "is",
+    "was created by",
+    "is headquarters of",
+    "was born in",
+    "is referred to as"
+  ]
+}

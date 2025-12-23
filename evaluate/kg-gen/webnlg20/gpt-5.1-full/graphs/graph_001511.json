@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Gdynia",
+    "Piotr Hallmann",
+    "Poland",
+    "mayor"
+  ],
+  "relations": [
+    [
+      "Gdynia",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Gdynia"
+    ],
+    [
+      "Gdynia",
+      "is led by",
+      "mayor"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born in",
+    "is led by"
+  ]
+}

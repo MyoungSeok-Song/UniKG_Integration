@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "album",
+    "2004",
+    "Push Up",
+    "Freestylers",
+    "single",
+    "Raw as F**k",
+    "July 26, 2004"
+  ],
+  "relations": [
+    [
+      "Push Up",
+      "is part of",
+      "Raw as F**k"
+    ],
+    [
+      "Push Up",
+      "is a single from",
+      "Freestylers"
+    ],
+    [
+      "Push Up",
+      "was released on",
+      "July 26, 2004"
+    ],
+    [
+      "Raw as F**k",
+      "is also called",
+      "Raw as F**k"
+    ],
+    [
+      "Push Up",
+      "is a",
+      "single"
+    ],
+    [
+      "July 26, 2004",
+      "is in year",
+      "2004"
+    ],
+    [
+      "Freestylers",
+      "is also called",
+      "Freestylers"
+    ]
+  ],
+  "edges": [
+    "is a single from",
+    "is a",
+    "is also called",
+    "was released on",
+    "is part of",
+    "is in year"
+  ]
+}

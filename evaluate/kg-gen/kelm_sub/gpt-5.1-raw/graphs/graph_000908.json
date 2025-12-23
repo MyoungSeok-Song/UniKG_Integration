@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "man",
+    "Patrick",
+    "businessman",
+    "Patrick Scaglia",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Patrick Scaglia",
+      "is",
+      "man"
+    ],
+    [
+      "Patrick",
+      "is",
+      "businessman"
+    ],
+    [
+      "Patrick",
+      "is",
+      "human being"
+    ],
+    [
+      "Patrick Scaglia",
+      "is",
+      "businessman"
+    ],
+    [
+      "Patrick Scaglia",
+      "is",
+      "human being"
+    ],
+    [
+      "Patrick Scaglia",
+      "is also known as",
+      "Patrick"
+    ],
+    [
+      "Patrick Scaglia",
+      "has given name",
+      "Patrick"
+    ],
+    [
+      "Patrick",
+      "is",
+      "man"
+    ],
+    [
+      "Patrick",
+      "is also known as",
+      "Patrick Scaglia"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is",
+    "is also known as"
+  ]
+}

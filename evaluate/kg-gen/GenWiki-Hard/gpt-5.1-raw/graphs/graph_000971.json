@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "flat horse race",
+    "Prix du Cadran",
+    "France",
+    "four years or older",
+    "Group 1",
+    "thoroughbreds"
+  ],
+  "relations": [
+    [
+      "Prix du Cadran",
+      "is in",
+      "France"
+    ],
+    [
+      "Prix du Cadran",
+      "is a",
+      "flat horse race"
+    ],
+    [
+      "Prix du Cadran",
+      "is open to",
+      "thoroughbreds"
+    ],
+    [
+      "Prix du Cadran",
+      "is for horses aged",
+      "four years or older"
+    ],
+    [
+      "Prix du Cadran",
+      "is",
+      "Group 1"
+    ],
+    [
+      "thoroughbreds",
+      "are aged",
+      "four years or older"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "is open to",
+    "are aged",
+    "is a",
+    "is for horses aged"
+  ]
+}

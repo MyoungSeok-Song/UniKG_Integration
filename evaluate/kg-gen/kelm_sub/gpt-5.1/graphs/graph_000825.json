@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "human being",
+    "child",
+    "Vestre gravlund",
+    "Tron Gerhardsen",
+    "Rolf Gerhardsen"
+  ],
+  "relations": [
+    [
+      "child",
+      "was called",
+      "Tron Gerhardsen"
+    ],
+    [
+      "Rolf Gerhardsen",
+      "had child",
+      "Tron Gerhardsen"
+    ],
+    [
+      "Rolf Gerhardsen",
+      "had a",
+      "child"
+    ],
+    [
+      "Rolf Gerhardsen",
+      "was buried in",
+      "Vestre gravlund"
+    ],
+    [
+      "Rolf Gerhardsen",
+      "was a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "was called",
+    "had a",
+    "was a",
+    "was buried in",
+    "had child"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "types of communication",
+    "Input",
+    "part of system analysis",
+    "system analysis",
+    "communication",
+    "computer science",
+    "output"
+  ],
+  "relations": [
+    [
+      "types of communication",
+      "are in",
+      "computer science"
+    ],
+    [
+      "Input",
+      "is a type of",
+      "types of communication"
+    ],
+    [
+      "output",
+      "is a type of",
+      "types of communication"
+    ],
+    [
+      "Input",
+      "is part of",
+      "system analysis"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "are in",
+    "is a type of"
+  ]
+}

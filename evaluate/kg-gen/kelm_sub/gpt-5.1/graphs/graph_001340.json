@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "DSB",
+    "DSB Class ME",
+    "Co-Co wheel arrangement",
+    "DSB railway company",
+    "diesel-electric locomotive class",
+    "Henschel & Son"
+  ],
+  "relations": [
+    [
+      "DSB",
+      "is also known as",
+      "DSB railway company"
+    ],
+    [
+      "DSB railway company",
+      "is also known as",
+      "DSB"
+    ],
+    [
+      "DSB Class ME",
+      "has wheel arrangement",
+      "Co-Co wheel arrangement"
+    ],
+    [
+      "DSB Class ME",
+      "is a",
+      "diesel-electric locomotive class"
+    ],
+    [
+      "DSB Class ME",
+      "is made by",
+      "Henschel & Son"
+    ],
+    [
+      "DSB Class ME",
+      "is operated by",
+      "DSB"
+    ],
+    [
+      "DSB Class ME",
+      "is operated by",
+      "DSB railway company"
+    ]
+  ],
+  "edges": [
+    "is operated by",
+    "has wheel arrangement",
+    "is a",
+    "is made by",
+    "is also known as"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Lounge Hall",
+    "Nottingham",
+    "surge in popularity",
+    "title",
+    "1931 World Snooker Championship",
+    "twice runner-up",
+    "snooker tournament",
+    "Tom Dennis",
+    "England",
+    "the game",
+    "defending champion",
+    "Joe Davis"
+  ],
+  "relations": [
+    [
+      "1931 World Snooker Championship",
+      "was held at",
+      "Lounge Hall"
+    ],
+    [
+      "Tom Dennis",
+      "was",
+      "twice runner-up"
+    ],
+    [
+      "Tom Dennis",
+      "competed for",
+      "title"
+    ],
+    [
+      "Lounge Hall",
+      "is in",
+      "Nottingham"
+    ],
+    [
+      "Nottingham",
+      "is in",
+      "England"
+    ],
+    [
+      "1931 World Snooker Championship",
+      "was a",
+      "snooker tournament"
+    ],
+    [
+      "Joe Davis",
+      "was",
+      "defending champion"
+    ],
+    [
+      "Joe Davis",
+      "competed for",
+      "title"
+    ],
+    [
+      "surge in popularity",
+      "was in",
+      "the game"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was a",
+    "competed for",
+    "is in",
+    "was in",
+    "was held at"
+  ]
+}

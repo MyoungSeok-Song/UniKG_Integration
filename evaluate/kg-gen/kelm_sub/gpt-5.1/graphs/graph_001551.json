@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "1974",
+    "poet",
+    "New England College",
+    "US",
+    "Atlanta",
+    "M. Ayodele Heath"
+  ],
+  "relations": [
+    [
+      "M. Ayodele Heath",
+      "born in city",
+      "Atlanta"
+    ],
+    [
+      "M. Ayodele Heath",
+      "occupation",
+      "poet"
+    ],
+    [
+      "M. Ayodele Heath",
+      "graduated from",
+      "New England College"
+    ],
+    [
+      "M. Ayodele Heath",
+      "born in year",
+      "1974"
+    ],
+    [
+      "M. Ayodele Heath",
+      "nationality",
+      "US"
+    ]
+  ],
+  "edges": [
+    "nationality",
+    "occupation",
+    "born in year",
+    "born in city",
+    "graduated from"
+  ]
+}

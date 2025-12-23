@@ -1,0 +1,117 @@
+{
+  "entities": [
+    "Lennon's recording of the song",
+    "Mermaid",
+    "Imagine",
+    "Happy Xmas (War is Over)",
+    "Train",
+    "their performance of the John Lennon song Imagine",
+    "song Imagine",
+    "John Lennon",
+    "song Happy Xmas (War is Over)",
+    "band Train"
+  ],
+  "relations": [
+    [
+      "Happy Xmas (War is Over)",
+      "followed",
+      "Lennon's recording of the song"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "band Train"
+    ],
+    [
+      "band Train",
+      "wrote",
+      "Mermaid"
+    ],
+    [
+      "Imagine",
+      "is a song by",
+      "John Lennon"
+    ],
+    [
+      "song Imagine",
+      "is a song by",
+      "John Lennon"
+    ],
+    [
+      "Happy Xmas (War is Over)",
+      "is also known as",
+      "song Happy Xmas (War is Over)"
+    ],
+    [
+      "Lennon's recording of the song",
+      "was followed by",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "song Imagine",
+      "refers to",
+      "Imagine"
+    ],
+    [
+      "Train",
+      "is also known as",
+      "band Train"
+    ],
+    [
+      "their performance of the John Lennon song Imagine",
+      "is a performance of",
+      "Imagine"
+    ],
+    [
+      "their performance of the John Lennon song Imagine",
+      "is a performance of",
+      "song Imagine"
+    ],
+    [
+      "Lennon's recording of the song",
+      "is a recording of",
+      "Imagine"
+    ],
+    [
+      "band Train",
+      "refers to",
+      "Train"
+    ],
+    [
+      "their performance of the John Lennon song Imagine",
+      "followed",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was followed by",
+      "their performance of the John Lennon song Imagine"
+    ],
+    [
+      "song Happy Xmas (War is Over)",
+      "refers to",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "Imagine",
+      "is also known as",
+      "song Imagine"
+    ],
+    [
+      "Lennon's recording of the song",
+      "is a recording of",
+      "song Imagine"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is a recording of",
+    "was written by",
+    "is a performance of",
+    "is a song by",
+    "refers to",
+    "followed",
+    "is also known as",
+    "wrote"
+  ]
+}

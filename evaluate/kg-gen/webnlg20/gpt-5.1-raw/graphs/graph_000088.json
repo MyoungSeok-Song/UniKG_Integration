@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Velvet Underground",
+    "The Bootleg Series Volume I: The Quine Tapes",
+    "United States",
+    "rock music",
+    "230:05",
+    "rock music genre"
+  ],
+  "relations": [
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "has runtime",
+      "230:05"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "was produced by",
+      "Velvet Underground"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "was released by",
+      "Velvet Underground"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "was recorded in",
+      "United States"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "has genre",
+      "rock music genre"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was released by",
+    "was produced by",
+    "has genre",
+    "was recorded in"
+  ]
+}

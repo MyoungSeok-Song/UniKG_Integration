@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "pitcher",
+    "Bill Kernen",
+    "human being",
+    "Bill",
+    "Aberdeen Pheasants"
+  ],
+  "relations": [
+    [
+      "Bill",
+      "played for",
+      "pitcher"
+    ],
+    [
+      "Bill",
+      "played for",
+      "Aberdeen Pheasants"
+    ],
+    [
+      "Bill Kernen",
+      "played for",
+      "Aberdeen Pheasants"
+    ],
+    [
+      "Bill Kernen",
+      "played for",
+      "pitcher"
+    ],
+    [
+      "Bill Kernen",
+      "is known as",
+      "Bill"
+    ],
+    [
+      "pitcher",
+      "for",
+      "Aberdeen Pheasants"
+    ],
+    [
+      "Bill Kernen",
+      "is a",
+      "human being"
+    ],
+    [
+      "Bill",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "for",
+    "is a",
+    "played for",
+    "is known as"
+  ]
+}

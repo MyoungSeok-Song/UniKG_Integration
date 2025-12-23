@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "regional airline",
+    "JetLink Express",
+    "Freight Complex",
+    "Embakasi",
+    "head office",
+    "Nairobi",
+    "Kenyan"
+  ],
+  "relations": [
+    [
+      "Freight Complex",
+      "is in",
+      "Embakasi"
+    ],
+    [
+      "JetLink Express",
+      "has head office in",
+      "Freight Complex"
+    ],
+    [
+      "head office",
+      "is in",
+      "Freight Complex"
+    ],
+    [
+      "Embakasi",
+      "is in",
+      "Nairobi"
+    ],
+    [
+      "JetLink Express",
+      "has head office in",
+      "head office"
+    ],
+    [
+      "JetLink Express",
+      "is",
+      "Kenyan"
+    ],
+    [
+      "JetLink Express",
+      "is",
+      "regional airline"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has head office in",
+    "is in"
+  ]
+}

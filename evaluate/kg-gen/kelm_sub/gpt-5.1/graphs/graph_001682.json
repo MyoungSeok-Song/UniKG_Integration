@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "soloist",
+    "female singing",
+    "singer",
+    "01/01/2000",
+    "France",
+    "genre of female singing",
+    "Claire Pichet"
+  ],
+  "relations": [
+    [
+      "Claire Pichet",
+      "is a",
+      "soloist"
+    ],
+    [
+      "Claire Pichet",
+      "is from",
+      "France"
+    ],
+    [
+      "Claire Pichet",
+      "was born on",
+      "01/01/2000"
+    ],
+    [
+      "Claire Pichet",
+      "is a",
+      "singer"
+    ],
+    [
+      "Claire Pichet",
+      "performs in",
+      "genre of female singing"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is from",
+    "performs in",
+    "is a"
+  ]
+}

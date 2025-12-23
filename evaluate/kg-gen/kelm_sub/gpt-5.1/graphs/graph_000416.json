@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Rodniki",
+    "hamlet",
+    "Russia",
+    "Iglinsky District",
+    "Bashkortostan"
+  ],
+  "relations": [
+    [
+      "Rodniki",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Rodniki",
+      "is in",
+      "Bashkortostan"
+    ],
+    [
+      "Bashkortostan",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Rodniki",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Iglinsky District",
+      "is in",
+      "Bashkortostan"
+    ],
+    [
+      "Rodniki",
+      "is in",
+      "Iglinsky District"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Stokhusgade",
+    "Denmark",
+    "central Copenhagen",
+    "Rigensgade",
+    "Copenhagen",
+    "Stocks House Street",
+    "Øster Voldgade"
+  ],
+  "relations": [
+    [
+      "Stokhusgade",
+      "has literal meaning",
+      "Stocks House Street"
+    ],
+    [
+      "Stokhusgade",
+      "is located in",
+      "central Copenhagen"
+    ],
+    [
+      "Rigensgade",
+      "is linked with",
+      "Øster Voldgade"
+    ],
+    [
+      "Stokhusgade",
+      "links",
+      "Øster Voldgade"
+    ],
+    [
+      "Stokhusgade",
+      "is located in",
+      "Copenhagen"
+    ],
+    [
+      "Stokhusgade",
+      "is located in",
+      "Denmark"
+    ],
+    [
+      "Copenhagen",
+      "is located in",
+      "Denmark"
+    ],
+    [
+      "Stokhusgade",
+      "links",
+      "Rigensgade"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "links",
+    "has literal meaning",
+    "is linked with"
+  ]
+}

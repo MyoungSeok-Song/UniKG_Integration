@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "April 27th, 1937",
+    "Olga Bondareva",
+    "Leningrad State University",
+    "student",
+    "December 9th, 1991"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "was born on",
+      "April 27th, 1937"
+    ],
+    [
+      "Olga Bondareva",
+      "died on",
+      "December 9th, 1991"
+    ],
+    [
+      "Olga Bondareva",
+      "was a",
+      "student"
+    ],
+    [
+      "student",
+      "at",
+      "Leningrad State University"
+    ],
+    [
+      "Olga Bondareva",
+      "was a student at",
+      "Leningrad State University"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "at",
+    "died on",
+    "was born on",
+    "was a student at"
+  ]
+}

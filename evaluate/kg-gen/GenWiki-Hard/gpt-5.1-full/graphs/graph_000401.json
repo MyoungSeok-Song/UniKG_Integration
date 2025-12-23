@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Estonian",
+    "known units",
+    "2003",
+    "Iraqi",
+    "order of battle",
+    "2008",
+    "Estonian Iraqi Contingent",
+    "Iraqi Contingent",
+    "units"
+  ],
+  "relations": [
+    [
+      "Estonian Iraqi Contingent",
+      "is",
+      "Iraqi Contingent"
+    ],
+    [
+      "known units",
+      "is",
+      "units"
+    ],
+    [
+      "Estonian Iraqi Contingent",
+      "operated until",
+      "2008"
+    ],
+    [
+      "units",
+      "operated within",
+      "Estonian Iraqi Contingent"
+    ],
+    [
+      "Estonian Iraqi Contingent",
+      "operated starting in",
+      "2003"
+    ],
+    [
+      "known units",
+      "operated within",
+      "Estonian Iraqi Contingent"
+    ],
+    [
+      "order of battle",
+      "is of",
+      "known units"
+    ],
+    [
+      "Estonian Iraqi Contingent",
+      "is",
+      "Estonian"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "operated within",
+    "operated starting in",
+    "operated until",
+    "is"
+  ]
+}

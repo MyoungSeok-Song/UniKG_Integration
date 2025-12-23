@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Almería province",
+    "Spain",
+    "Andalusia",
+    "municipality",
+    "Zurgena"
+  ],
+  "relations": [
+    [
+      "Andalusia",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Almería province",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Zurgena",
+      "is in",
+      "Andalusia"
+    ],
+    [
+      "municipality",
+      "of",
+      "Almería province"
+    ],
+    [
+      "Almería province",
+      "is in",
+      "Andalusia"
+    ],
+    [
+      "Zurgena",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Zurgena",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Zurgena",
+      "is in",
+      "Almería province"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in",
+    "of"
+  ]
+}

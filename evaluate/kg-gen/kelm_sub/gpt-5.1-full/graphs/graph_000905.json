@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "male characteristics",
+    "Canada",
+    "Thoroughbred",
+    "2002",
+    "Wild Desert",
+    "filly",
+    "stallion"
+  ],
+  "relations": [
+    [
+      "Wild Desert",
+      "was born in",
+      "2002"
+    ],
+    [
+      "Wild Desert",
+      "is a",
+      "Thoroughbred"
+    ],
+    [
+      "male characteristics",
+      "are a combination of",
+      "filly"
+    ],
+    [
+      "Wild Desert",
+      "is from",
+      "Canada"
+    ],
+    [
+      "Wild Desert",
+      "has",
+      "male characteristics"
+    ],
+    [
+      "male characteristics",
+      "are a combination of",
+      "stallion"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "are a combination of",
+    "has",
+    "is from"
+  ]
+}

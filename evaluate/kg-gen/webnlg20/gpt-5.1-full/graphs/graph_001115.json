@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Turn Me On",
+    "American band",
+    "The Honeymoon Killers",
+    "punk blues album",
+    "album"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "is produced by",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "punk blues album"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "Turn Me On"
+    ],
+    [
+      "American band",
+      "is produced by",
+      "The Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is produced by"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "film music",
+    "box office",
+    "282,838",
+    "Cyril Frankel",
+    "It’s Great to Be Young",
+    "1956 film",
+    "Gilbert Taylor",
+    "94 minutes",
+    "Ted Willis",
+    "cinematographer",
+    "John Mills",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "Gilbert Taylor",
+      "served as",
+      "cinematographer"
+    ],
+    [
+      "It’s Great to Be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It’s Great to Be Young",
+      "has runtime",
+      "94 minutes"
+    ],
+    [
+      "It’s Great to Be Young",
+      "was written by",
+      "Ted Willis"
+    ],
+    [
+      "Louis Levy",
+      "wrote",
+      "film music"
+    ],
+    [
+      "It’s Great to Be Young",
+      "collected",
+      "282,838"
+    ],
+    [
+      "It’s Great to Be Young",
+      "is a",
+      "1956 film"
+    ],
+    [
+      "It’s Great to Be Young",
+      "collected",
+      "box office"
+    ],
+    [
+      "John Mills",
+      "acted in",
+      "It’s Great to Be Young"
+    ],
+    [
+      "It’s Great to Be Young",
+      "has",
+      "film music"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "acted in",
+    "served as",
+    "was directed by",
+    "collected",
+    "has runtime",
+    "wrote",
+    "has",
+    "was written by"
+  ]
+}

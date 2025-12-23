@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "German",
+    "Daniel Sans",
+    "1975",
+    "tenor",
+    "German tenor"
+  ],
+  "relations": [
+    [
+      "Daniel Sans",
+      "was born in",
+      "1975"
+    ],
+    [
+      "Daniel Sans",
+      "is a",
+      "German tenor"
+    ],
+    [
+      "German tenor",
+      "has nationality",
+      "German"
+    ],
+    [
+      "German tenor",
+      "has occupation",
+      "tenor"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has nationality",
+    "is a",
+    "has occupation"
+  ]
+}

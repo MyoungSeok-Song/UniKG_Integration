@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "US citizen",
+    "actor",
+    "The Man",
+    "Tacoma",
+    "July 30, 1977",
+    "Washington",
+    "TV series",
+    "Troy Montero"
+  ],
+  "relations": [
+    [
+      "Troy Montero",
+      "is a",
+      "US citizen"
+    ],
+    [
+      "Troy Montero",
+      "was born in",
+      "Washington"
+    ],
+    [
+      "Troy Montero",
+      "is a",
+      "actor"
+    ],
+    [
+      "The Man",
+      "is a",
+      "TV series"
+    ],
+    [
+      "Troy Montero",
+      "appeared in",
+      "The Man"
+    ],
+    [
+      "Troy Montero",
+      "was born in",
+      "July 30, 1977"
+    ],
+    [
+      "Tacoma",
+      "is in",
+      "Washington"
+    ],
+    [
+      "Troy Montero",
+      "appeared in",
+      "TV series"
+    ],
+    [
+      "Troy Montero",
+      "was born in",
+      "Tacoma"
+    ]
+  ],
+  "edges": [
+    "appeared in",
+    "is in",
+    "is a",
+    "was born in"
+  ]
+}

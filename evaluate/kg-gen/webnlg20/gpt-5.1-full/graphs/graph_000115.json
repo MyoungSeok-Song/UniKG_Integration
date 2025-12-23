@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "leader",
+    "Gdynia",
+    "Mayor",
+    "Poland"
+  ],
+  "relations": [
+    [
+      "leader",
+      "is called",
+      "Mayor"
+    ],
+    [
+      "leader",
+      "is leader of",
+      "Gdynia"
+    ],
+    [
+      "Gdynia",
+      "is located in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is leader of",
+    "is called"
+  ]
+}

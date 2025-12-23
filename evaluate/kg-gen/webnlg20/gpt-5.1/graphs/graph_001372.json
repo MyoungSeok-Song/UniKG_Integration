@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "January 01, 1913",
+    "LaCrosse, Wisconsin",
+    "Wisconsin",
+    "Trane company",
+    "building materials industry",
+    "Ireland"
+  ],
+  "relations": [
+    [
+      "Trane company",
+      "is located in",
+      "Ireland"
+    ],
+    [
+      "Trane company",
+      "is in industry",
+      "building materials industry"
+    ],
+    [
+      "LaCrosse, Wisconsin",
+      "is in",
+      "Wisconsin"
+    ],
+    [
+      "Trane company",
+      "was founded in",
+      "January 01, 1913"
+    ],
+    [
+      "Trane company",
+      "was founded in",
+      "LaCrosse, Wisconsin"
+    ]
+  ],
+  "edges": [
+    "is in industry",
+    "is located in",
+    "is in",
+    "was founded in"
+  ]
+}

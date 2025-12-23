@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Jalisco",
+    "region Jalisco",
+    "Bionico",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "region Jalisco",
+      "refers to",
+      "Jalisco"
+    ],
+    [
+      "Jalisco",
+      "is from region",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a food found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is from region",
+      "region Jalisco"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is a food found in",
+    "is from region"
+  ]
+}

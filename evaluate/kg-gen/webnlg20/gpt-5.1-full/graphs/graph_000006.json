@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "sea level",
+    "1147.0",
+    "governator",
+    "PDT time zone",
+    "Mexico",
+    "elevated 1147.0 above sea level",
+    "Ciudad Ayala",
+    "leader",
+    "population density of 1604.0"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has",
+      "elevated 1147.0 above sea level"
+    ],
+    [
+      "elevated 1147.0 above sea level",
+      "is above",
+      "sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "PDT time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604.0"
+    ],
+    [
+      "elevated 1147.0 above sea level",
+      "has value",
+      "1147.0"
+    ],
+    [
+      "leader",
+      "is called",
+      "governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "leader"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "leader",
+      "is",
+      "governator"
+    ]
+  ],
+  "edges": [
+    "has leader",
+    "is above",
+    "is",
+    "has",
+    "has value",
+    "is in",
+    "is called"
+  ]
+}

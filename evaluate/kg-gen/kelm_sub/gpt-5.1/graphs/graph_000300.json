@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "human being",
+    "Hauschildt",
+    "family name",
+    "Bodil Hauschildt"
+  ],
+  "relations": [
+    [
+      "Hauschildt",
+      "is a",
+      "family name"
+    ],
+    [
+      "Bodil Hauschildt",
+      "is a",
+      "human being"
+    ],
+    [
+      "Bodil Hauschildt",
+      "has family name",
+      "Hauschildt"
+    ],
+    [
+      "family name",
+      "of",
+      "Bodil Hauschildt"
+    ]
+  ],
+  "edges": [
+    "of",
+    "has family name",
+    "is a"
+  ]
+}

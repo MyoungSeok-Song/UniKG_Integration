@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "Vincent Riotta",
+    "Marc Benardout",
+    "film",
+    "A Little Worm",
+    "1995",
+    "drama short film",
+    "short film"
+  ],
+  "relations": [
+    [
+      "Vincent Riotta",
+      "starred in",
+      "A Little Worm"
+    ],
+    [
+      "1995",
+      "is release year of",
+      "A Little Worm"
+    ],
+    [
+      "Marc Benardout",
+      "produced",
+      "A Little Worm"
+    ],
+    [
+      "A Little Worm",
+      "was produced by",
+      "Marc Benardout"
+    ],
+    [
+      "A Little Worm",
+      "is",
+      "film"
+    ],
+    [
+      "A Little Worm",
+      "was released in",
+      "1995"
+    ],
+    [
+      "A Little Worm",
+      "stars",
+      "Vincent Riotta"
+    ],
+    [
+      "A Little Worm",
+      "is",
+      "drama short film"
+    ],
+    [
+      "A Little Worm",
+      "was directed by",
+      "Marc Benardout"
+    ],
+    [
+      "A Little Worm",
+      "is",
+      "short film"
+    ],
+    [
+      "Marc Benardout",
+      "directed",
+      "A Little Worm"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "produced",
+    "was directed by",
+    "was produced by",
+    "directed",
+    "is release year of",
+    "stars",
+    "is",
+    "starred in"
+  ]
+}

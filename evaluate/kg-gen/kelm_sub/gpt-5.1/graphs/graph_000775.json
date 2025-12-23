@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "train station",
+    "Walsall",
+    "North Walsall railway station",
+    "United Kingdom"
+  ],
+  "relations": [
+    [
+      "Walsall",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "North Walsall railway station",
+      "is a",
+      "train station"
+    ],
+    [
+      "North Walsall railway station",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "North Walsall railway station",
+      "is in",
+      "Walsall"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

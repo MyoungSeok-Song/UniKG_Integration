@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "83 minutes",
+    "Sarah Teale",
+    "Death on a Factory Farm",
+    "HBO",
+    "Jamie Lawrence",
+    "film",
+    "music"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "is produced by",
+      "Sarah Teale"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is directed by",
+      "Sarah Teale"
+    ],
+    [
+      "music",
+      "is composed by",
+      "Jamie Lawrence"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has running time",
+      "83 minutes"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is associated with",
+      "HBO"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is produced by",
+    "is a",
+    "has running time",
+    "is associated with",
+    "is directed by",
+    "is composed by"
+  ]
+}

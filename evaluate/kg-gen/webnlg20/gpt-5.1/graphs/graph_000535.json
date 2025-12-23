@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "reggae",
+    "Columbia Records",
+    "Imagine",
+    "Train",
+    "3 minutes and 16 seconds",
+    "Espionage production team",
+    "Sony Music Entertainment",
+    "song",
+    "Mermaid",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage production team"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "reggae"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Mermaid",
+      "has length",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Columbia Records"
+    ],
+    [
+      "Imagine",
+      "is sung by",
+      "John Lennon"
+    ],
+    [
+      "Mermaid",
+      "comes after",
+      "Imagine"
+    ]
+  ],
+  "edges": [
+    "was released under",
+    "comes after",
+    "is a",
+    "has length",
+    "is by",
+    "has genre",
+    "was produced by",
+    "is sung by"
+  ]
+}

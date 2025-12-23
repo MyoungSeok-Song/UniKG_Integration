@@ -1,0 +1,110 @@
+{
+  "entities": [
+    "arbiter-based combination strategies",
+    "Combination methods",
+    "state-of-the-art",
+    "Senseval-3 data set",
+    "predominant senses",
+    "ensembles",
+    "unsupervised WSD",
+    "results",
+    "SemCor",
+    "raw text",
+    "voting-based combination strategies",
+    "diverse pool of unsupervised WSD systems",
+    "system performance",
+    "Experiments"
+  ],
+  "relations": [
+    [
+      "Combination methods",
+      "use",
+      "predominant senses"
+    ],
+    [
+      "Senseval-3 data set",
+      "corresponds to",
+      "Senseval-3 data set"
+    ],
+    [
+      "Combination methods",
+      "use",
+      "unsupervised WSD"
+    ],
+    [
+      "arbiter-based combination strategies",
+      "operate over",
+      "diverse pool of unsupervised WSD systems"
+    ],
+    [
+      "predominant senses",
+      "are derived automatically from",
+      "raw text"
+    ],
+    [
+      "results",
+      "are better than",
+      "state-of-the-art"
+    ],
+    [
+      "Experiments",
+      "use",
+      "Senseval-3 data set"
+    ],
+    [
+      "voting-based combination strategies",
+      "operate over",
+      "diverse pool of unsupervised WSD systems"
+    ],
+    [
+      "voting-based combination strategies",
+      "are investigated together with",
+      "arbiter-based combination strategies"
+    ],
+    [
+      "ensembles",
+      "improve",
+      "results"
+    ],
+    [
+      "ensembles",
+      "improve",
+      "state-of-the-art"
+    ],
+    [
+      "Combination methods",
+      "improve",
+      "system performance"
+    ],
+    [
+      "Combination methods",
+      "improve",
+      "unsupervised WSD"
+    ],
+    [
+      "Experiments",
+      "demonstrate that",
+      "ensembles"
+    ],
+    [
+      "Experiments",
+      "use",
+      "SemCor"
+    ],
+    [
+      "SemCor",
+      "corresponds to",
+      "SemCor"
+    ]
+  ],
+  "edges": [
+    "improve",
+    "are derived automatically from",
+    "corresponds to",
+    "demonstrate that",
+    "operate over",
+    "are better than",
+    "use",
+    "are investigated together with"
+  ]
+}

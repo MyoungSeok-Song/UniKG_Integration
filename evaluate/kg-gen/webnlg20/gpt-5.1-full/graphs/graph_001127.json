@@ -1,0 +1,112 @@
+{
+  "entities": [
+    "California",
+    "Chief of the Astronaut Office",
+    "M.A.",
+    "NWC",
+    "United States Navy",
+    "November 18th, 1923",
+    "1957",
+    "1963",
+    "Alan Shepard",
+    "Distinguished Service Medal",
+    "Astronaut Office",
+    "New Hampshire",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "born in",
+      "November 18th, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "held position in year",
+      "1963"
+    ],
+    [
+      "Chief of the Astronaut Office",
+      "held position in year",
+      "1963"
+    ],
+    [
+      "Alan Shepard",
+      "received degree",
+      "M.A."
+    ],
+    [
+      "Distinguished Service Medal",
+      "awarded",
+      "United States Navy"
+    ],
+    [
+      "United States Navy",
+      "awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Alan Shepard",
+      "is citizen of",
+      "United States"
+    ],
+    [
+      "M.A.",
+      "awarded",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Chief of the Astronaut Office",
+      "position in",
+      "Astronaut Office"
+    ],
+    [
+      "Alan Shepard",
+      "graduated in year",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "recipient of",
+      "Distinguished Service Medal"
+    ],
+    [
+      "NWC",
+      "awarded degree",
+      "M.A."
+    ],
+    [
+      "Alan Shepard",
+      "graduated from",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "held position",
+      "Chief of the Astronaut Office"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "graduated in year",
+    "awarded degree",
+    "held position",
+    "graduated from",
+    "awarded",
+    "held position in year",
+    "recipient of",
+    "died in",
+    "position in",
+    "is citizen of"
+  ]
+}

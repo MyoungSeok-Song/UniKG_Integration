@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Ptychoderidae family",
+    "acorn worm",
+    "parent taxon",
+    "biology",
+    "family"
+  ],
+  "relations": [
+    [
+      "parent taxon",
+      "is",
+      "acorn worm"
+    ],
+    [
+      "Ptychoderidae family",
+      "is",
+      "family"
+    ],
+    [
+      "Ptychoderidae family",
+      "has parent taxon",
+      "acorn worm"
+    ],
+    [
+      "Ptychoderidae family",
+      "is in",
+      "biology"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "has parent taxon"
+  ]
+}

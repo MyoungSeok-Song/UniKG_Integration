@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Brazilian-based Campeonato Brasileiro Série C league",
+    "17000 members",
+    "Estadio Municipal Coaracy da Mata Fonseca grounds",
+    "team Agremiação Sportiva Arapiraquense",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C",
+    "Estadio Municipal Coaracy da Mata Fonseca"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Brazilian-based Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca grounds",
+      "part of",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "team Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ],
+    [
+      "team Agremiação Sportiva Arapiraquense",
+      "refers to",
+      "Agremiação Sportiva Arapiraquense"
+    ],
+    [
+      "team Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Brazilian-based Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in stadium",
+      "Estadio Municipal Coaracy da Mata Fonseca grounds"
+    ],
+    [
+      "team Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ],
+    [
+      "team Agremiação Sportiva Arapiraquense",
+      "plays in stadium",
+      "Estadio Municipal Coaracy da Mata Fonseca grounds"
+    ]
+  ],
+  "edges": [
+    "part of",
+    "plays in stadium",
+    "has",
+    "plays in league",
+    "refers to"
+  ]
+}

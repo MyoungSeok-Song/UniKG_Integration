@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Soalala",
+    "ICAO",
+    "FMNO",
+    "airport",
+    "DWB",
+    "Madagascar",
+    "Boeny Region",
+    "Soalala Airport",
+    "IATA"
+  ],
+  "relations": [
+    [
+      "Soalala Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Soalala Airport",
+      "has ICAO code",
+      "FMNO"
+    ],
+    [
+      "Soalala Airport",
+      "is in",
+      "Boeny Region"
+    ],
+    [
+      "Soalala",
+      "is in",
+      "Madagascar"
+    ],
+    [
+      "Boeny Region",
+      "is in",
+      "Madagascar"
+    ],
+    [
+      "Soalala Airport",
+      "is in",
+      "Soalala"
+    ],
+    [
+      "Soalala Airport",
+      "is in",
+      "Madagascar"
+    ],
+    [
+      "Soalala",
+      "is in",
+      "Boeny Region"
+    ],
+    [
+      "Soalala Airport",
+      "has IATA code",
+      "DWB"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "has IATA code",
+    "has ICAO code"
+  ]
+}

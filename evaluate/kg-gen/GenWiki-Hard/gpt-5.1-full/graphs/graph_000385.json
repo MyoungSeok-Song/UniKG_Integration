@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "historic manor",
+    "Burlescombe",
+    "hamlet",
+    "Mid-Devon",
+    "Ayshford",
+    "Devon",
+    "England"
+  ],
+  "relations": [
+    [
+      "Ayshford",
+      "is",
+      "hamlet"
+    ],
+    [
+      "Burlescombe",
+      "is in",
+      "Mid-Devon"
+    ],
+    [
+      "Devon",
+      "is in",
+      "England"
+    ],
+    [
+      "Ayshford",
+      "is",
+      "historic manor"
+    ],
+    [
+      "Burlescombe",
+      "is parish of",
+      "Burlescombe"
+    ],
+    [
+      "Mid-Devon",
+      "is",
+      "Mid-Devon"
+    ],
+    [
+      "Ayshford",
+      "is in",
+      "Burlescombe"
+    ],
+    [
+      "Mid-Devon",
+      "is in",
+      "Devon"
+    ]
+  ],
+  "edges": [
+    "is parish of",
+    "is in",
+    "is"
+  ]
+}

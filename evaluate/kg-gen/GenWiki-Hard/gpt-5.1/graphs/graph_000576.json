@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "series",
+    "Image Comics",
+    "Allen the Alien",
+    "character"
+  ],
+  "relations": [
+    [
+      "Allen the Alien",
+      "is a",
+      "character"
+    ],
+    [
+      "Allen the Alien",
+      "is a character of",
+      "Image Comics"
+    ],
+    [
+      "Allen the Alien",
+      "first appeared in",
+      "series"
+    ],
+    [
+      "character",
+      "is associated with",
+      "Image Comics"
+    ]
+  ],
+  "edges": [
+    "is a character of",
+    "is a",
+    "first appeared in",
+    "is associated with"
+  ]
+}

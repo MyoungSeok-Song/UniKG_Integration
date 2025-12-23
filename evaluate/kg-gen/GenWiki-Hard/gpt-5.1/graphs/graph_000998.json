@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "software developer",
+    "arcade game systems",
+    "Italian",
+    "MAME",
+    "Nicola Salmoria",
+    "emulator application",
+    "original developer",
+    "software",
+    "hardware"
+  ],
+  "relations": [
+    [
+      "emulator application",
+      "is designed to recreate hardware of",
+      "arcade game systems"
+    ],
+    [
+      "MAME",
+      "is",
+      "emulator application"
+    ],
+    [
+      "Nicola Salmoria",
+      "is",
+      "original developer"
+    ],
+    [
+      "hardware",
+      "is of",
+      "arcade game systems"
+    ],
+    [
+      "Nicola Salmoria",
+      "is",
+      "software developer"
+    ],
+    [
+      "Nicola Salmoria",
+      "is original developer of",
+      "MAME"
+    ],
+    [
+      "emulator application",
+      "is designed to recreate",
+      "hardware"
+    ],
+    [
+      "Nicola Salmoria",
+      "is",
+      "Italian"
+    ],
+    [
+      "hardware",
+      "is recreated in",
+      "software"
+    ]
+  ],
+  "edges": [
+    "is designed to recreate hardware of",
+    "is",
+    "is original developer of",
+    "is of",
+    "is designed to recreate",
+    "is recreated in"
+  ]
+}

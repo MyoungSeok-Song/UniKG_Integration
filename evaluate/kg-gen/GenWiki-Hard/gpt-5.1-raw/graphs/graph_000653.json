@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "rally driver",
+    "19 March 1965",
+    "Rick Bates",
+    "Australian"
+  ],
+  "relations": [
+    [
+      "Rick Bates",
+      "was born on",
+      "19 March 1965"
+    ],
+    [
+      "rally driver",
+      "is occupation of",
+      "Rick Bates"
+    ],
+    [
+      "Australian",
+      "describes nationality of",
+      "Rick Bates"
+    ],
+    [
+      "Rick Bates",
+      "is an",
+      "Australian"
+    ],
+    [
+      "Rick Bates",
+      "is a",
+      "rally driver"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "describes nationality of",
+    "is an",
+    "is a",
+    "is occupation of"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Coordinated Universal Time (UTC)",
+    "-7",
+    "The Bootleg Series Volume I: The Quine Tapes",
+    "total area of around 9.8 million square kilometers",
+    "UTC offset",
+    "San Francisco",
+    "United States"
+  ],
+  "relations": [
+    [
+      "San Francisco",
+      "is in",
+      "United States"
+    ],
+    [
+      "UTC offset",
+      "is",
+      "-7"
+    ],
+    [
+      "United States",
+      "has",
+      "total area of around 9.8 million square kilometers"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "San Francisco",
+      "has",
+      "UTC offset"
+    ],
+    [
+      "Coordinated Universal Time (UTC)",
+      "has offset",
+      "-7"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "has",
+    "was recorded in",
+    "has offset"
+  ]
+}

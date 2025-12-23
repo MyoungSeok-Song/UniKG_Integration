@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Istanbul",
+    "2691 people per square kilometer",
+    "State Award for Superior Achievement",
+    "Nurhan Atasoy",
+    "Resadiye",
+    "Turkey"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Resadiye"
+    ],
+    [
+      "Istanbul",
+      "has population density",
+      "2691 people per square kilometer"
+    ],
+    [
+      "Nurhan Atasoy",
+      "currently lives in",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was awarded",
+      "State Award for Superior Achievement"
+    ],
+    [
+      "Nurhan Atasoy",
+      "previously resided in",
+      "Istanbul"
+    ]
+  ],
+  "edges": [
+    "was awarded",
+    "previously resided in",
+    "was born in",
+    "currently lives in",
+    "has population density"
+  ]
+}

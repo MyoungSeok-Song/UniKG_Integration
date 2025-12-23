@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "TV",
+    "USA",
+    "actor",
+    "Joseph Brutsman",
+    "Cheyenne",
+    "Cheyenne, Wyoming, USA",
+    "man",
+    "Wyoming",
+    "23 June 1960"
+  ],
+  "relations": [
+    [
+      "Joseph Brutsman",
+      "was born in",
+      "23 June 1960"
+    ],
+    [
+      "Joseph Brutsman",
+      "was born in",
+      "Cheyenne, Wyoming, USA"
+    ],
+    [
+      "Joseph Brutsman",
+      "is a",
+      "man"
+    ],
+    [
+      "Joseph Brutsman",
+      "works in genre",
+      "TV"
+    ],
+    [
+      "Joseph Brutsman",
+      "is a",
+      "actor"
+    ]
+  ],
+  "edges": [
+    "works in genre",
+    "is a",
+    "was born in"
+  ]
+}

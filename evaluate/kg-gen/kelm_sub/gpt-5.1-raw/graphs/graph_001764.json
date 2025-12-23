@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Berlin",
+    "Mark Ehrenfried",
+    "June 24, 1991",
+    "man",
+    "pianist",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Mark Ehrenfried",
+      "was born on",
+      "June 24, 1991"
+    ],
+    [
+      "Mark Ehrenfried",
+      "was born in",
+      "Berlin"
+    ],
+    [
+      "Mark Ehrenfried",
+      "was born in",
+      "Germany"
+    ],
+    [
+      "Mark Ehrenfried",
+      "is a",
+      "pianist"
+    ],
+    [
+      "Mark Ehrenfried",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

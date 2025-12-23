@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Alan B. Miller Hall",
+    "College of William and Mary",
+    "Mason School of Business",
+    "Robert A M Stern",
+    "01/06/2009"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "College of William and Mary"
+    ],
+    [
+      "Mason School of Business",
+      "is a tenant of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has address",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was completed on",
+      "01/06/2009"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has tenant",
+      "Mason School of Business"
+    ],
+    [
+      "Mason School of Business",
+      "has address",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A M Stern"
+    ],
+    [
+      "College of William and Mary",
+      "owns",
+      "Alan B. Miller Hall"
+    ]
+  ],
+  "edges": [
+    "has tenant",
+    "owns",
+    "refers to",
+    "was designed by",
+    "has address",
+    "is a tenant of",
+    "is owned by",
+    "was completed on"
+  ]
+}

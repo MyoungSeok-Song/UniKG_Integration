@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Busega",
+    "Kampala",
+    "Uganda"
+  ],
+  "relations": [
+    [
+      "Kampala",
+      "is the largest city of",
+      "Uganda"
+    ],
+    [
+      "Busega",
+      "is a neighborhood within",
+      "Kampala"
+    ],
+    [
+      "Uganda",
+      "has largest city",
+      "Kampala"
+    ],
+    [
+      "Uganda",
+      "has capital",
+      "Kampala"
+    ],
+    [
+      "Kampala",
+      "is the capital of",
+      "Uganda"
+    ]
+  ],
+  "edges": [
+    "is a neighborhood within",
+    "has largest city",
+    "is the largest city of",
+    "has capital",
+    "is the capital of"
+  ]
+}

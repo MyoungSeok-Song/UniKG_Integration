@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "101 Ukrop Way",
+    "Virginia",
+    "Robert A.M. Stern",
+    "Alan B. Miller Hall",
+    "Williamsburg",
+    "Alan B. Miller",
+    "Williamsburg, Virginia",
+    "Mason School of Business"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "is tenanted by",
+      "Mason School of Business"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "Williamsburg, Virginia"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has address",
+      "101 Ukrop Way"
+    ]
+  ],
+  "edges": [
+    "has address",
+    "is located in",
+    "is tenanted by",
+    "was designed by",
+    "is owned by"
+  ]
+}

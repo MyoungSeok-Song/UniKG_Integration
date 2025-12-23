@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "UTC",
+    "Istanbul",
+    "+2 UTC timezone"
+  ],
+  "relations": [
+    [
+      "Istanbul",
+      "is located in",
+      "+2 UTC timezone"
+    ],
+    [
+      "+2 UTC timezone",
+      "is offset from",
+      "UTC"
+    ]
+  ],
+  "edges": [
+    "is offset from",
+    "is located in"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "Association Football",
+    "American soccer team",
+    "Davidson Wildcats men's soccer team",
+    "soccer"
+  ],
+  "relations": [
+    [
+      "Davidson Wildcats men's soccer team",
+      "competes in",
+      "Association Football"
+    ],
+    [
+      "Davidson Wildcats men's soccer team",
+      "is",
+      "American soccer team"
+    ]
+  ],
+  "edges": [
+    "is",
+    "competes in"
+  ]
+}

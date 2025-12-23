@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Savoie",
+    "Hautes-Alpes",
+    "France",
+    "Mont Thabor"
+  ],
+  "relations": [
+    [
+      "Hautes-Alpes",
+      "is in",
+      "France"
+    ],
+    [
+      "Mont Thabor",
+      "is in",
+      "France"
+    ],
+    [
+      "Savoie",
+      "is in",
+      "France"
+    ],
+    [
+      "Mont Thabor",
+      "is a mountain of",
+      "Hautes-Alpes"
+    ],
+    [
+      "Mont Thabor",
+      "is a mountain of",
+      "Savoie"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a mountain of"
+  ]
+}

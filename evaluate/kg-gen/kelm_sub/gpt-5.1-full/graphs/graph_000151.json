@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "dish",
+    "disambiguation page",
+    "Lemps"
+  ],
+  "relations": [
+    [
+      "Lemps",
+      "is a",
+      "dish"
+    ],
+    [
+      "Lemps",
+      "can refer to",
+      "dish"
+    ],
+    [
+      "Lemps",
+      "can refer to",
+      "disambiguation page"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "can refer to"
+  ]
+}

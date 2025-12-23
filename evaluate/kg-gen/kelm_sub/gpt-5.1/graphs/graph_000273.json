@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "office",
+    "Arenys de Mar",
+    "Mayor of Arenys de Mar"
+  ],
+  "relations": [
+    [
+      "Mayor of Arenys de Mar",
+      "is",
+      "office"
+    ],
+    [
+      "Mayor of Arenys de Mar",
+      "is held in",
+      "Arenys de Mar"
+    ],
+    [
+      "office",
+      "is held in",
+      "Arenys de Mar"
+    ]
+  ],
+  "edges": [
+    "is held in",
+    "is"
+  ]
+}

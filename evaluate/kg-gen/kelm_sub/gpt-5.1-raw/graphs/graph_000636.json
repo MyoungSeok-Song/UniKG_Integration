@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "fictional cyborg",
+    "Neon Genesis Evangelion",
+    "manga genre",
+    "anime",
+    "Angels",
+    "Evangelion",
+    "List of Angels in Neon Genesis Evangelion"
+  ],
+  "relations": [
+    [
+      "Evangelion",
+      "is from",
+      "anime"
+    ],
+    [
+      "Evangelion",
+      "is from",
+      "manga genre"
+    ],
+    [
+      "Evangelion",
+      "is a",
+      "fictional cyborg"
+    ],
+    [
+      "List of Angels in Neon Genesis Evangelion",
+      "is list of",
+      "Angels"
+    ],
+    [
+      "List of Angels in Neon Genesis Evangelion",
+      "is in",
+      "Neon Genesis Evangelion"
+    ],
+    [
+      "Evangelion",
+      "is based on",
+      "List of Angels in Neon Genesis Evangelion"
+    ]
+  ],
+  "edges": [
+    "is based on",
+    "is from",
+    "is a",
+    "is list of",
+    "is in"
+  ]
+}

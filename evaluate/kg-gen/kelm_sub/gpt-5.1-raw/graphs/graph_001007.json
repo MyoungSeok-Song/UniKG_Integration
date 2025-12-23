@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Super Junior",
+    "Bonamana",
+    "Super Show 2",
+    "Super Show",
+    "concert tour"
+  ],
+  "relations": [
+    [
+      "Super Show 2",
+      "was a",
+      "concert tour"
+    ],
+    [
+      "Super Show 2",
+      "was followed by",
+      "Bonamana"
+    ],
+    [
+      "Super Show 2",
+      "was a sequel to",
+      "Super Show"
+    ],
+    [
+      "Super Show 2",
+      "was a concert tour by",
+      "Super Junior"
+    ]
+  ],
+  "edges": [
+    "was a concert tour by",
+    "was followed by",
+    "was a sequel to",
+    "was a"
+  ]
+}

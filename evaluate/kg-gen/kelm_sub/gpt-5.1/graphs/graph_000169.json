@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "4662992036.2073 United States dollar",
+    "4662992036.2073",
+    "United States dollar",
+    "Gabon",
+    "nominal GDP"
+  ],
+  "relations": [
+    [
+      "nominal GDP",
+      "equals",
+      "4662992036.2073 United States dollar"
+    ],
+    [
+      "4662992036.2073 United States dollar",
+      "has currency",
+      "United States dollar"
+    ],
+    [
+      "4662992036.2073 United States dollar",
+      "has amount",
+      "4662992036.2073"
+    ],
+    [
+      "nominal GDP",
+      "of country",
+      "Gabon"
+    ],
+    [
+      "Gabon",
+      "has nominal GDP of",
+      "4662992036.2073 United States dollar"
+    ]
+  ],
+  "edges": [
+    "has amount",
+    "has currency",
+    "has nominal GDP of",
+    "of country",
+    "equals"
+  ]
+}

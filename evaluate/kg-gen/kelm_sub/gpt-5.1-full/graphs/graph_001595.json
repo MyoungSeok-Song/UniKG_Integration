@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "José Oliver",
+    "10 July 1954",
+    "archaeologist",
+    "Spain",
+    "M.A.",
+    "Barcelona",
+    "Miami University"
+  ],
+  "relations": [
+    [
+      "José Oliver",
+      "was born in",
+      "Spain"
+    ],
+    [
+      "José Oliver",
+      "graduated from",
+      "Miami University"
+    ],
+    [
+      "José Oliver",
+      "was born in",
+      "Barcelona"
+    ],
+    [
+      "José Oliver",
+      "was born in",
+      "10 July 1954"
+    ],
+    [
+      "José Oliver",
+      "is an",
+      "archaeologist"
+    ],
+    [
+      "José Oliver",
+      "obtained degree",
+      "M.A."
+    ]
+  ],
+  "edges": [
+    "obtained degree",
+    "was born in",
+    "graduated from",
+    "is an"
+  ]
+}

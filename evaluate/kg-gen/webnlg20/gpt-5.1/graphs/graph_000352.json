@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "orbital period",
+    "1249.6",
+    "epoch",
+    "31 July 2016",
+    "JD2457600.5",
+    "periapsis",
+    "260855000000.0",
+    "1147 Stavropolis"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "JD2457600.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "31 July 2016"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6"
+    ],
+    [
+      "31 July 2016",
+      "is equivalent to",
+      "JD2457600.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "260855000000.0"
+    ]
+  ],
+  "edges": [
+    "has orbital period",
+    "has epoch",
+    "is equivalent to",
+    "has periapsis"
+  ]
+}

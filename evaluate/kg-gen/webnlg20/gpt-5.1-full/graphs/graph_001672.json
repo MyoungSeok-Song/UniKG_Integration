@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Mermaid",
+    "Train",
+    "the song Imagine",
+    "FIMI certification",
+    "Espionage production team",
+    "John Lennon",
+    "the band’s cover of Imagine"
+  ],
+  "relations": [
+    [
+      "the band’s cover of Imagine",
+      "was released after",
+      "Mermaid"
+    ],
+    [
+      "the song Imagine",
+      "earned",
+      "FIMI certification"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage production team"
+    ],
+    [
+      "the song Imagine",
+      "was written by",
+      "John Lennon"
+    ],
+    [
+      "the band’s cover of Imagine",
+      "is a cover of",
+      "the song Imagine"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "earned",
+    "was produced by",
+    "was released after",
+    "is a cover of",
+    "was written by"
+  ]
+}

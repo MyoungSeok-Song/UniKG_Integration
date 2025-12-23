@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Maria Linley",
+    "William Linley",
+    "brother"
+  ],
+  "relations": [
+    [
+      "Maria Linley",
+      "has brother",
+      "William Linley"
+    ],
+    [
+      "William Linley",
+      "is brother of",
+      "Maria Linley"
+    ]
+  ],
+  "edges": [
+    "has brother",
+    "is brother of"
+  ]
+}

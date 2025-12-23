@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Redhill",
+    "Earlswood",
+    "suburb",
+    "Horley",
+    "England",
+    "Surrey",
+    "A23",
+    "Gatwick Airport",
+    "London"
+  ],
+  "relations": [
+    [
+      "Redhill",
+      "is in",
+      "England"
+    ],
+    [
+      "Earlswood",
+      "is in",
+      "England"
+    ],
+    [
+      "Earlswood",
+      "is suburb of",
+      "Redhill"
+    ],
+    [
+      "A23",
+      "runs between",
+      "Redhill"
+    ],
+    [
+      "Redhill",
+      "is in",
+      "Surrey"
+    ],
+    [
+      "Redhill",
+      "is in direction of",
+      "London"
+    ],
+    [
+      "Earlswood",
+      "is in",
+      "Surrey"
+    ],
+    [
+      "Earlswood",
+      "lies on",
+      "A23"
+    ],
+    [
+      "A23",
+      "runs between",
+      "Horley"
+    ],
+    [
+      "Horley",
+      "is next to",
+      "Gatwick Airport"
+    ]
+  ],
+  "edges": [
+    "runs between",
+    "is in",
+    "is suburb of",
+    "lies on",
+    "is in direction of",
+    "is next to"
+  ]
+}

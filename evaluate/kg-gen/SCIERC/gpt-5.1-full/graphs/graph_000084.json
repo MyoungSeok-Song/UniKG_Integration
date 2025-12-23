@@ -1,0 +1,106 @@
+{
+  "entities": [
+    "experimental results",
+    "word-aligned corpora",
+    "beam-search decoder",
+    "training method",
+    "translations",
+    "method for producing such phrases",
+    "translation accuracy",
+    "NIST evaluation metric",
+    "statistical translation model",
+    "proposed method",
+    "non-contiguous phrases",
+    "paper",
+    "phrase-based statistical machine translation method",
+    "training data"
+  ],
+  "relations": [
+    [
+      "paper",
+      "presents",
+      "phrase-based statistical machine translation method"
+    ],
+    [
+      "paper",
+      "presents",
+      "method for producing such phrases"
+    ],
+    [
+      "training method",
+      "based on",
+      "maximization of translation accuracy"
+    ],
+    [
+      "paper",
+      "presents",
+      "statistical translation model"
+    ],
+    [
+      "paper",
+      "presents",
+      "training method"
+    ],
+    [
+      "proposed method",
+      "based on",
+      "training data"
+    ],
+    [
+      "paper",
+      "presents",
+      "experimental results"
+    ],
+    [
+      "experimental results",
+      "demonstrate",
+      "proposed method"
+    ],
+    [
+      "maximization of translation accuracy",
+      "of",
+      "translation accuracy"
+    ],
+    [
+      "translation accuracy",
+      "measured with",
+      "NIST evaluation metric"
+    ],
+    [
+      "phrase-based statistical machine translation method",
+      "based on",
+      "non-contiguous phrases"
+    ],
+    [
+      "statistical translation model",
+      "deals with",
+      "non-contiguous phrases"
+    ],
+    [
+      "non-contiguous phrases",
+      "i.e.",
+      "non-contiguous phrases"
+    ],
+    [
+      "translations",
+      "produced by means of",
+      "beam-search decoder"
+    ],
+    [
+      "method for producing such phrases",
+      "from",
+      "word-aligned corpora"
+    ]
+  ],
+  "edges": [
+    "measured with",
+    "based on",
+    "demonstrate",
+    "i.e.",
+    "presents",
+    "from",
+    "deals with",
+    "of",
+    "produced by means of"
+  ]
+}

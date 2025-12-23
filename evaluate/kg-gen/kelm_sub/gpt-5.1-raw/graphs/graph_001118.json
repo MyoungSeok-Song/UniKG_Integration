@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "NFL Xtreme",
+    "American football",
+    "Washington D.C.",
+    "United States",
+    "video game"
+  ],
+  "relations": [
+    [
+      "NFL Xtreme",
+      "is a",
+      "video game"
+    ],
+    [
+      "video game",
+      "has genre",
+      "American football"
+    ],
+    [
+      "NFL Xtreme",
+      "is based in",
+      "Washington D.C."
+    ],
+    [
+      "NFL Xtreme",
+      "comes from",
+      "United States"
+    ],
+    [
+      "NFL Xtreme",
+      "has genre",
+      "American football"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "comes from",
+    "is based in",
+    "is a"
+  ]
+}

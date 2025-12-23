@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Scottish League Cup",
+    "18 March 2001",
+    "2001 Scottish League Cup Final",
+    "Glasgow",
+    "final",
+    "54th Scottish League Cup",
+    "Hampden Park"
+  ],
+  "relations": [
+    [
+      "2001 Scottish League Cup Final",
+      "was the final of",
+      "54th Scottish League Cup"
+    ],
+    [
+      "2001 Scottish League Cup Final",
+      "was played at",
+      "Hampden Park"
+    ],
+    [
+      "54th Scottish League Cup",
+      "is an edition of",
+      "Scottish League Cup"
+    ],
+    [
+      "Hampden Park",
+      "is located in",
+      "Glasgow"
+    ],
+    [
+      "2001 Scottish League Cup Final",
+      "was played on",
+      "18 March 2001"
+    ]
+  ],
+  "edges": [
+    "was played on",
+    "is an edition of",
+    "is located in",
+    "was played at",
+    "was the final of"
+  ]
+}

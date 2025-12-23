@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Rooksey Green",
+    "Suffolk",
+    "Preston St Mary",
+    "hamlet",
+    "Babergh District"
+  ],
+  "relations": [
+    [
+      "Suffolk",
+      "is",
+      "Suffolk"
+    ],
+    [
+      "Preston St Mary",
+      "is in",
+      "Babergh District"
+    ],
+    [
+      "Rooksey Green",
+      "is in",
+      "Preston St Mary"
+    ],
+    [
+      "Babergh District",
+      "is in",
+      "Suffolk"
+    ],
+    [
+      "Rooksey Green",
+      "is",
+      "hamlet"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

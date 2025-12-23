@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "books",
+    "literary genre",
+    "The Two Towers",
+    "George Allen & Unwin",
+    "The Fellowship of the Ring",
+    "fantasy",
+    "fantasy literary genre"
+  ],
+  "relations": [
+    [
+      "fantasy literary genre",
+      "is a",
+      "literary genre"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "The Two Towers",
+      "was published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "fantasy literary genre",
+      "is a",
+      "fantasy"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "is a",
+      "books"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "belongs to genre",
+      "fantasy literary genre"
+    ],
+    [
+      "The Two Towers",
+      "belongs to genre",
+      "fantasy literary genre"
+    ],
+    [
+      "The Two Towers",
+      "is a",
+      "books"
+    ],
+    [
+      "books",
+      "were published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "books",
+      "belongs to genre",
+      "fantasy literary genre"
+    ]
+  ],
+  "edges": [
+    "was published by",
+    "is a",
+    "belongs to genre",
+    "were published by"
+  ]
+}

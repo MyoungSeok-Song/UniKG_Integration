@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Walt Disney Studios Motion pictures",
+    "Baymax",
+    "Big Hero 6 film",
+    "character",
+    "Big Hero 6"
+  ],
+  "relations": [
+    [
+      "Walt Disney Studios Motion pictures",
+      "distributed",
+      "Big Hero 6 film"
+    ],
+    [
+      "Baymax",
+      "is a",
+      "character"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "distributed"
+  ]
+}

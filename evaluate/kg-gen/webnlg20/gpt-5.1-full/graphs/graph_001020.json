@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Leningrad State University",
+    "Olga Bondareva",
+    "Bondareva-Shapley theorem",
+    "Economics"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "graduated from",
+      "Leningrad State University"
+    ],
+    [
+      "Olga Bondareva",
+      "works in field of",
+      "Economics"
+    ],
+    [
+      "Olga Bondareva",
+      "is known for",
+      "Bondareva-Shapley theorem"
+    ]
+  ],
+  "edges": [
+    "works in field of",
+    "is known for",
+    "graduated from"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "1,777,539",
+    "Pacific Daylight Time Zone",
+    "Ciudad Ayala",
+    "governator"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "leader is called",
+      "governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "has metropolitan population of",
+      "1,777,539"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Pacific Daylight Time Zone"
+    ]
+  ],
+  "edges": [
+    "leader is called",
+    "is located in",
+    "has metropolitan population of"
+  ]
+}

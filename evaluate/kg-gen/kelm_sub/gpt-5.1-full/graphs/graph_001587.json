@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "writer",
+    "New Zealand",
+    "woman",
+    "Debra Daley",
+    "screenwriter",
+    "1967"
+  ],
+  "relations": [
+    [
+      "Debra Daley",
+      "was a",
+      "woman"
+    ],
+    [
+      "Debra Daley",
+      "was a",
+      "writer"
+    ],
+    [
+      "Debra Daley",
+      "was born in",
+      "1967"
+    ],
+    [
+      "Debra Daley",
+      "was a",
+      "screenwriter"
+    ],
+    [
+      "Debra Daley",
+      "was born in",
+      "New Zealand"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "was born in"
+  ]
+}

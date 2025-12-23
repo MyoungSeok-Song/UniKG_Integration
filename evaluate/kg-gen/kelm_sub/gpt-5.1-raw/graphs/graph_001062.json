@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "1939",
+    "Hiroshima",
+    "Japan",
+    "Hijiyama University"
+  ],
+  "relations": [
+    [
+      "Hijiyama University",
+      "is located in",
+      "Japan"
+    ],
+    [
+      "Hijiyama University",
+      "was founded in",
+      "1939"
+    ],
+    [
+      "Hijiyama University",
+      "is located in",
+      "Hiroshima"
+    ],
+    [
+      "Hiroshima",
+      "is in",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is in",
+    "is located in"
+  ]
+}

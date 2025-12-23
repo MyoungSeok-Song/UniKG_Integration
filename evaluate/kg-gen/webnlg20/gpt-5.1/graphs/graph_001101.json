@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "American Locomotive Company",
+    "August 1956",
+    "May 1950",
+    "production period",
+    "builder",
+    "1418",
+    "ALCO RS-3",
+    "length",
+    "total production amount"
+  ],
+  "relations": [
+    [
+      "production period",
+      "ends in",
+      "August 1956"
+    ],
+    [
+      "ALCO RS-3",
+      "has production period start",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "has builder",
+      "American Locomotive Company"
+    ],
+    [
+      "production period",
+      "starts in",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "has total production amount",
+      "1418"
+    ],
+    [
+      "total production amount",
+      "value of",
+      "1418"
+    ],
+    [
+      "length",
+      "value of",
+      "17068.8 millimetres"
+    ],
+    [
+      "builder",
+      "is attribute of",
+      "ALCO RS-3"
+    ],
+    [
+      "ALCO RS-3",
+      "has production period end",
+      "August 1956"
+    ]
+  ],
+  "edges": [
+    "value of",
+    "has length",
+    "has production period end",
+    "has production period start",
+    "ends in",
+    "has builder",
+    "is attribute of",
+    "starts in",
+    "has total production amount"
+  ]
+}

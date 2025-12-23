@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "city",
+    "Ciudad Ayala",
+    "Mexico",
+    "Morelos",
+    "state of Morelos",
+    "1147 metres above sea level",
+    "Pacific Daylight time zone"
+  ],
+  "relations": [
+    [
+      "state of Morelos",
+      "is a",
+      "Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "1147 metres above sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "is based in",
+      "state of Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Pacific Daylight time zone"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "is in",
+    "is based in"
+  ]
+}

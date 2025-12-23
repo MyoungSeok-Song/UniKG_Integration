@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "pop rock",
+    "Baroque pop",
+    "fusion genre",
+    "elements of pop rock"
+  ],
+  "relations": [
+    [
+      "Baroque pop",
+      "is",
+      "fusion genre"
+    ],
+    [
+      "Baroque pop",
+      "includes",
+      "elements of pop rock"
+    ],
+    [
+      "elements of pop rock",
+      "includes",
+      "pop rock"
+    ]
+  ],
+  "edges": [
+    "is",
+    "includes"
+  ]
+}

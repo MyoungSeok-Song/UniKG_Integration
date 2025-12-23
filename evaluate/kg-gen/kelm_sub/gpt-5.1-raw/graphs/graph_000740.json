@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "flowering plant",
+    "family Asteraceae",
+    "Asteraceae",
+    "parent taxon",
+    "Keiferia brunnea",
+    "species"
+  ],
+  "relations": [
+    [
+      "Keiferia brunnea",
+      "is in the family",
+      "Asteraceae"
+    ],
+    [
+      "Keiferia brunnea",
+      "is a",
+      "species"
+    ],
+    [
+      "Keiferia brunnea",
+      "is in the family",
+      "family Asteraceae"
+    ],
+    [
+      "Keiferia brunnea",
+      "has parent taxon",
+      "Keiferia brunnea"
+    ],
+    [
+      "Keiferia brunnea",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "Keiferia brunnea"
+    ]
+  ],
+  "edges": [
+    "has parent taxon",
+    "is in the family",
+    "is a",
+    "of"
+  ]
+}

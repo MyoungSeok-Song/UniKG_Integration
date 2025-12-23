@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Algeria",
+    "commune",
+    "Souk Ahras Province",
+    "Ouled Driss",
+    "town",
+    "north-eastern Algeria"
+  ],
+  "relations": [
+    [
+      "Ouled Driss",
+      "is in",
+      "Souk Ahras Province"
+    ],
+    [
+      "Ouled Driss",
+      "is a",
+      "commune"
+    ],
+    [
+      "north-eastern Algeria",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "Ouled Driss",
+      "is a",
+      "town"
+    ],
+    [
+      "Souk Ahras Province",
+      "is in",
+      "north-eastern Algeria"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

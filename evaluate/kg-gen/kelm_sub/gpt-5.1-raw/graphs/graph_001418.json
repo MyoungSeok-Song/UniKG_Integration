@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "group of musicians",
+    "the Grammy Museum Experience",
+    "The Grammy Museum Mississippi",
+    "United States",
+    "The Grammy Museum"
+  ],
+  "relations": [
+    [
+      "The Grammy Museum",
+      "is in",
+      "United States"
+    ],
+    [
+      "The Grammy Museum",
+      "includes",
+      "the Grammy Museum Experience"
+    ],
+    [
+      "The Grammy Museum",
+      "includes",
+      "The Grammy Museum Mississippi"
+    ],
+    [
+      "the Grammy Museum Experience",
+      "is part of",
+      "The Grammy Museum"
+    ],
+    [
+      "The Grammy Museum Mississippi",
+      "is part of",
+      "The Grammy Museum"
+    ],
+    [
+      "The Grammy Museum",
+      "is a",
+      "group of musicians"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is in",
+    "includes",
+    "is a"
+  ]
+}

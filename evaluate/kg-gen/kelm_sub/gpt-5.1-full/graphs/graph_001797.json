@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "actor",
+    "South Korea",
+    "model",
+    "February 28th 1986",
+    "female model",
+    "Goo Jae-yee"
+  ],
+  "relations": [
+    [
+      "Goo Jae-yee",
+      "was born on",
+      "South Korea"
+    ],
+    [
+      "Goo Jae-yee",
+      "is a",
+      "actor"
+    ],
+    [
+      "Goo Jae-yee",
+      "is a",
+      "female model"
+    ],
+    [
+      "Goo Jae-yee",
+      "is a",
+      "model"
+    ],
+    [
+      "Goo Jae-yee",
+      "was born on",
+      "February 28th 1986"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on"
+  ]
+}

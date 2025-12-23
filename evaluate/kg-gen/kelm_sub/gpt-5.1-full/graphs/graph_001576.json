@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "actor",
+    "cast",
+    "tv series",
+    "The Man from U.N.C.L.E.",
+    "Michael McGlone"
+  ],
+  "relations": [
+    [
+      "Michael McGlone",
+      "born as",
+      "Michael McGlone"
+    ],
+    [
+      "Michael McGlone",
+      "is a",
+      "actor"
+    ],
+    [
+      "Michael McGlone",
+      "is a",
+      "cast"
+    ],
+    [
+      "The Man from U.N.C.L.E.",
+      "is a",
+      "tv series"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "born as"
+  ]
+}

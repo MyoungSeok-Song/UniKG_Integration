@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Salween",
+    "Sorapong Chatree",
+    "Chatchai Plengpanich",
+    "action film",
+    "Chatrichalerm Yukol",
+    "1998"
+  ],
+  "relations": [
+    [
+      "Salween",
+      "is",
+      "action film"
+    ],
+    [
+      "Salween",
+      "stars",
+      "Chatchai Plengpanich"
+    ],
+    [
+      "Salween",
+      "was directed by",
+      "Chatrichalerm Yukol"
+    ],
+    [
+      "Salween",
+      "was released in",
+      "1998"
+    ],
+    [
+      "Salween",
+      "stars",
+      "Sorapong Chatree"
+    ]
+  ],
+  "edges": [
+    "was directed by",
+    "is",
+    "stars",
+    "was released in"
+  ]
+}

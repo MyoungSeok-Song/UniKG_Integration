@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "remote administration",
+    "Netop Remote Control",
+    "software program"
+  ],
+  "relations": [
+    [
+      "Netop Remote Control",
+      "is a",
+      "software program"
+    ],
+    [
+      "software program",
+      "is used for",
+      "remote administration"
+    ],
+    [
+      "Netop Remote Control",
+      "is used for",
+      "remote administration"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is used for"
+  ]
+}

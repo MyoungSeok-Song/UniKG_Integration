@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "current tenants",
+    "designer",
+    "College of William and Mary",
+    "Mason School of Business",
+    "Robert A M Stern",
+    "Alan B Miller Hall",
+    "Hall’s owner",
+    "Virginia"
+  ],
+  "relations": [
+    [
+      "Alan B Miller Hall",
+      "has designer",
+      "Robert A M Stern"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has current tenants",
+      "Mason School of Business"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has owner",
+      "College of William and Mary"
+    ],
+    [
+      "designer",
+      "refers to",
+      "Robert A M Stern"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "Hall’s owner",
+      "is",
+      "College of William and Mary"
+    ],
+    [
+      "current tenants",
+      "are",
+      "Mason School of Business"
+    ]
+  ],
+  "edges": [
+    "has owner",
+    "refers to",
+    "has current tenants",
+    "is",
+    "are",
+    "is located in",
+    "has designer"
+  ]
+}

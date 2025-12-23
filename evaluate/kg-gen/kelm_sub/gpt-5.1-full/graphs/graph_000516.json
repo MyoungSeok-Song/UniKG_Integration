@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "1961-62 Detroit Red Wings season",
+    "Detroit Red Wings",
+    "1960-61 Detroit Red Wings season",
+    "1959-60 Detroit Red Wings season"
+  ],
+  "relations": [
+    [
+      "1960-61 Detroit Red Wings season",
+      "followed",
+      "1961-62 Detroit Red Wings season"
+    ],
+    [
+      "1960-61 Detroit Red Wings season",
+      "is season of",
+      "Detroit Red Wings"
+    ],
+    [
+      "1961-62 Detroit Red Wings season",
+      "is season of",
+      "Detroit Red Wings"
+    ],
+    [
+      "1960-61 Detroit Red Wings season",
+      "followed",
+      "1959-60 Detroit Red Wings season"
+    ],
+    [
+      "1959-60 Detroit Red Wings season",
+      "is season of",
+      "Detroit Red Wings"
+    ]
+  ],
+  "edges": [
+    "followed",
+    "is season of"
+  ]
+}

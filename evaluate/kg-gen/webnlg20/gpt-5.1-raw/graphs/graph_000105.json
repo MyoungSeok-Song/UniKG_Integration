@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "BBC",
+    "Bananaman",
+    "Bill Oddie",
+    "10/03/83",
+    "Broadcasting House",
+    "this show",
+    "the channel",
+    "John Geering"
+  ],
+  "relations": [
+    [
+      "BBC",
+      "broadcast",
+      "Bananaman"
+    ],
+    [
+      "BBC",
+      "broadcasts",
+      "this show"
+    ],
+    [
+      "Bananaman",
+      "starred",
+      "Bill Oddie"
+    ],
+    [
+      "Bananaman",
+      "was created by",
+      "John Geering"
+    ],
+    [
+      "the channel",
+      "broadcasts",
+      "this show"
+    ],
+    [
+      "this show",
+      "first aired on",
+      "10/03/83"
+    ],
+    [
+      "Broadcasting House",
+      "is owned by",
+      "BBC"
+    ],
+    [
+      "BBC",
+      "is",
+      "the channel"
+    ],
+    [
+      "this show",
+      "is",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "broadcast",
+    "was created by",
+    "is owned by",
+    "is",
+    "first aired on",
+    "broadcasts",
+    "starred"
+  ]
+}

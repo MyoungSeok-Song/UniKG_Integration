@@ -1,0 +1,120 @@
+{
+  "entities": [
+    "artist",
+    "American band",
+    "Turn Me On album",
+    "Honeymoon Killers",
+    "self-produced",
+    "genre of the album",
+    "punk blues",
+    "35.1 minutes",
+    "the album",
+    "run time",
+    "noise rock"
+  ],
+  "relations": [
+    [
+      "Honeymoon Killers",
+      "is",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On album",
+      "is same as",
+      "Turn Me On album"
+    ],
+    [
+      "Turn Me On album",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "the album",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "Turn Me On album",
+      "has run time",
+      "35.1 minutes"
+    ],
+    [
+      "the album",
+      "has run time",
+      "35.1 minutes"
+    ],
+    [
+      "genre of the album",
+      "includes",
+      "noise rock"
+    ],
+    [
+      "genre of the album",
+      "is",
+      "noise rock"
+    ],
+    [
+      "the album",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "Turn Me On album",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "the album",
+      "has artist",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On album",
+      "has artist",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On album",
+      "is same as",
+      "the album"
+    ],
+    [
+      "self-produced",
+      "has artist",
+      "Honeymoon Killers"
+    ],
+    [
+      "artist",
+      "is",
+      "Honeymoon Killers"
+    ],
+    [
+      "run time",
+      "is",
+      "35.1 minutes"
+    ],
+    [
+      "genre of the album",
+      "includes",
+      "punk blues"
+    ],
+    [
+      "the album",
+      "is",
+      "self-produced"
+    ],
+    [
+      "Turn Me On album",
+      "is",
+      "self-produced"
+    ]
+  ],
+  "edges": [
+    "is same as",
+    "includes",
+    "has genre",
+    "has run time",
+    "is",
+    "has artist"
+  ]
+}

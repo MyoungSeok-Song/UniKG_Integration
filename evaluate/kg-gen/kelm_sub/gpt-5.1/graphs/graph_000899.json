@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Turkey",
+    "rock and pop band",
+    "pop",
+    "Blimpliza",
+    "rock",
+    "band"
+  ],
+  "relations": [
+    [
+      "Blimpliza",
+      "has genre",
+      "pop"
+    ],
+    [
+      "rock and pop band",
+      "is a",
+      "band"
+    ],
+    [
+      "Blimpliza",
+      "has genre",
+      "rock"
+    ],
+    [
+      "Blimpliza",
+      "is a",
+      "rock and pop band"
+    ],
+    [
+      "rock and pop band",
+      "has genre",
+      "pop"
+    ],
+    [
+      "rock and pop band",
+      "has genre",
+      "rock"
+    ],
+    [
+      "Blimpliza",
+      "is from",
+      "Turkey"
+    ],
+    [
+      "Blimpliza",
+      "is a",
+      "band"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "is a",
+    "is from"
+  ]
+}

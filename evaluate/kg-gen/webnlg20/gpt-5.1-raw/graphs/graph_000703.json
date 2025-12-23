@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "The Mason School of Business",
+    "Virginia",
+    "Williamsburg",
+    "Mason School of Business",
+    "Williamsburg, Virginia",
+    "Alan B Miller Hall"
+  ],
+  "relations": [
+    [
+      "Mason School of Business",
+      "are current tenants of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "The Mason School of Business",
+      "are current tenants of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located in",
+      "Williamsburg, Virginia"
+    ],
+    [
+      "Williamsburg",
+      "is in",
+      "Virginia"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located in",
+      "Williamsburg"
+    ]
+  ],
+  "edges": [
+    "are current tenants of",
+    "is in",
+    "is located in"
+  ]
+}

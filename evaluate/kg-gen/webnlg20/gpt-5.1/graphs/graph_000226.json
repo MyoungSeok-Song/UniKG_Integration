@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "1604.0",
+    "population density",
+    "elevation above the sea level",
+    "sea level",
+    "1147.0"
+  ],
+  "relations": [
+    [
+      "elevation above the sea level",
+      "has value",
+      "1147.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "elevation above the sea level",
+      "is measured relative to",
+      "sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "has elevation above the sea level",
+      "1147.0"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604.0"
+    ]
+  ],
+  "edges": [
+    "has elevation above the sea level",
+    "has population density",
+    "has value",
+    "is measured relative to"
+  ]
+}

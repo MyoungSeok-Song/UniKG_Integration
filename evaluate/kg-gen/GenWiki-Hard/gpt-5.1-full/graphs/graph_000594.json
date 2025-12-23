@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "2014",
+    "Spain",
+    "Aizarnazabal",
+    "town",
+    "total population of 775 inhabitants",
+    "north of Spain",
+    "population",
+    "Gipuzkoa",
+    "Basque Country"
+  ],
+  "relations": [
+    [
+      "Aizarnazabal",
+      "had",
+      "total population of 775 inhabitants"
+    ],
+    [
+      "total population of 775 inhabitants",
+      "is",
+      "population"
+    ],
+    [
+      "Aizarnazabal",
+      "is",
+      "town"
+    ],
+    [
+      "north of Spain",
+      "is part of",
+      "Spain"
+    ],
+    [
+      "Aizarnazabal",
+      "as of",
+      "2014"
+    ],
+    [
+      "Aizarnazabal",
+      "had",
+      "population"
+    ],
+    [
+      "Basque Country",
+      "is located in",
+      "north of Spain"
+    ],
+    [
+      "total population of 775 inhabitants",
+      "is",
+      "total population of 775 inhabitants"
+    ],
+    [
+      "Aizarnazabal",
+      "is located in",
+      "Gipuzkoa"
+    ],
+    [
+      "Aizarnazabal",
+      "is located in",
+      "Basque Country"
+    ]
+  ],
+  "edges": [
+    "had",
+    "as of",
+    "is",
+    "is part of",
+    "is located in"
+  ]
+}

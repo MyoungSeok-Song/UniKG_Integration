@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "electoral district",
+    "British Columbia",
+    "Canada",
+    "Dewdney"
+  ],
+  "relations": [
+    [
+      "Dewdney",
+      "is",
+      "electoral district"
+    ],
+    [
+      "Dewdney",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Dewdney",
+      "is in",
+      "British Columbia"
+    ],
+    [
+      "British Columbia",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "entities": [
+    "automatic parse-based evaluation",
+    "linguistic parser/generator",
+    "system",
+    "stochastic output selection",
+    "constraint-based parser/generator",
+    "generated strings",
+    "parse reduction",
+    "parser/generator for LFG",
+    "state-of-the-art",
+    "maximum-entropy model",
+    "proposed system",
+    "automatic evaluation",
+    "guaranteed grammaticality",
+    "sentence condensation",
+    "experimental evaluation",
+    "Lexical-Functional Grammars",
+    "ambiguity packing",
+    "standard parser evaluation methods",
+    "packed parse forests",
+    "manual evaluation",
+    "transfer component",
+    "overall summarization quality",
+    "stochastic disambiguation techniques"
+  ],
+  "relations": [
+    [
+      "Lexical-Functional Grammars",
+      "uses",
+      "sentence condensation"
+    ],
+    [
+      "Lexical-Functional Grammars",
+      "is abbreviated as",
+      "Lexical-Functional Grammars"
+    ],
+    [
+      "proposed system",
+      "is",
+      "system"
+    ],
+    [
+      "experimental evaluation",
+      "shows correlation between",
+      "automatic parse-based evaluation"
+    ],
+    [
+      "maximum-entropy model",
+      "uses",
+      "stochastic output selection"
+    ],
+    [
+      "stochastic disambiguation techniques",
+      "uses",
+      "Lexical-Functional Grammars"
+    ],
+    [
+      "standard parser evaluation methods",
+      "uses",
+      "automatic evaluation"
+    ],
+    [
+      "parser/generator for LFG",
+      "uses",
+      "Lexical-Functional Grammars"
+    ],
+    [
+      "experimental evaluation",
+      "shows correlation between",
+      "manual evaluation"
+    ],
+    [
+      "transfer component",
+      "uses",
+      "parse reduction"
+    ],
+    [
+      "system",
+      "incorporates",
+      "transfer component"
+    ],
+    [
+      "ambiguity packing",
+      "is applied to",
+      "sentence condensation"
+    ],
+    [
+      "proposed system",
+      "has",
+      "guaranteed grammaticality"
+    ],
+    [
+      "overall summarization quality",
+      "is of",
+      "sentence condensation"
+    ],
+    [
+      "parse reduction",
+      "operates on",
+      "packed parse forests"
+    ],
+    [
+      "guaranteed grammaticality",
+      "is due to",
+      "constraint-based parser/generator"
+    ],
+    [
+      "system",
+      "incorporates",
+      "maximum-entropy model"
+    ],
+    [
+      "stochastic disambiguation techniques",
+      "is applied to",
+      "sentence condensation"
+    ],
+    [
+      "overall summarization quality",
+      "is of",
+      "proposed system"
+    ],
+    [
+      "automatic parse-based evaluation",
+      "is a type of",
+      "automatic evaluation"
+    ],
+    [
+      "experimental evaluation",
+      "is of",
+      "overall summarization quality"
+    ],
+    [
+      "system",
+      "incorporates",
+      "linguistic parser/generator"
+    ],
+    [
+      "linguistic parser/generator",
+      "is",
+      "parser/generator for LFG"
+    ],
+    [
+      "manual evaluation",
+      "is of",
+      "generated strings"
+    ],
+    [
+      "automatic evaluation",
+      "uses",
+      "sentence condensation"
+    ],
+    [
+      "automatic evaluation",
+      "evaluates",
+      "overall summarization quality"
+    ],
+    [
+      "ambiguity packing",
+      "uses",
+      "Lexical-Functional Grammars"
+    ],
+    [
+      "overall summarization quality",
+      "is",
+      "overall summarization quality"
+    ],
+    [
+      "proposed system",
+      "uses",
+      "constraint-based parser/generator"
+    ],
+    [
+      "overall summarization quality",
+      "is",
+      "state-of-the-art"
+    ]
+  ],
+  "edges": [
+    "incorporates",
+    "shows correlation between",
+    "is due to",
+    "is abbreviated as",
+    "uses",
+    "has",
+    "is applied to",
+    "is of",
+    "is",
+    "is a type of",
+    "evaluates"
+  ]
+}

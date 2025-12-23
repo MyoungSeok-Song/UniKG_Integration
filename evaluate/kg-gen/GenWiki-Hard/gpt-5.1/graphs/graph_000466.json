@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "complex",
+    "Russia",
+    "Imperia Tower",
+    "Moscow",
+    "Moscow International Business Center",
+    "plot 4"
+  ],
+  "relations": [
+    [
+      "Imperia Tower",
+      "located on",
+      "Moscow"
+    ],
+    [
+      "Imperia Tower",
+      "located on",
+      "Moscow International Business Center"
+    ],
+    [
+      "Moscow International Business Center",
+      "located on",
+      "Moscow"
+    ],
+    [
+      "Imperia Tower",
+      "is a",
+      "complex"
+    ],
+    [
+      "Moscow",
+      "located on",
+      "Russia"
+    ],
+    [
+      "Imperia Tower",
+      "located on",
+      "plot 4"
+    ],
+    [
+      "plot 4",
+      "part of",
+      "Moscow International Business Center"
+    ],
+    [
+      "Imperia Tower",
+      "located on",
+      "Russia"
+    ]
+  ],
+  "edges": [
+    "located on",
+    "is a",
+    "part of"
+  ]
+}

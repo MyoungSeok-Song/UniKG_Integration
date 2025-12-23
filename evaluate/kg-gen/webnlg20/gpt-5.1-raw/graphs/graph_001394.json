@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "United States",
+    "Darinka Dentcheva",
+    "area total",
+    "9,833,520",
+    "United States Citizen",
+    "January 1, 1958",
+    "Andrzej Piotr Ruszczynski"
+  ],
+  "relations": [
+    [
+      "United States",
+      "has area total",
+      "9,833,520"
+    ],
+    [
+      "area total",
+      "of",
+      "United States"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was born on",
+      "January 1, 1958"
+    ],
+    [
+      "area total",
+      "is",
+      "9,833,520"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is a",
+      "United States Citizen"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was influenced by",
+      "Andrzej Piotr Ruszczynski"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "is",
+    "of",
+    "has area total",
+    "was influenced by"
+  ]
+}

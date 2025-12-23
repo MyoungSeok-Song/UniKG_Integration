@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Apollo 11",
+    "Buzz Aldrin",
+    "Apollo 11 crew member",
+    "Glen Ridge",
+    "New Jersey"
+  ],
+  "relations": [
+    [
+      "Buzz Aldrin",
+      "was born in",
+      "Glen Ridge"
+    ],
+    [
+      "Glen Ridge",
+      "is located in",
+      "New Jersey"
+    ],
+    [
+      "Buzz Aldrin",
+      "is crew member of",
+      "Apollo 11"
+    ],
+    [
+      "Buzz Aldrin",
+      "was born in",
+      "New Jersey"
+    ],
+    [
+      "Buzz Aldrin",
+      "is",
+      "Apollo 11 crew member"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is crew member of",
+    "was born in",
+    "is located in"
+  ]
+}

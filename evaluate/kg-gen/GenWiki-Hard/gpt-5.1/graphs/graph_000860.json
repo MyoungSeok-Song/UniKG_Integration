@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "11000 S",
+    "State Street",
+    "Crescent Elementary School",
+    "Sandy",
+    "Utah",
+    "Sandy, Utah"
+  ],
+  "relations": [
+    [
+      "Sandy, Utah",
+      "is located in",
+      "Utah"
+    ],
+    [
+      "Sandy",
+      "is located in",
+      "Utah"
+    ],
+    [
+      "Crescent Elementary School",
+      "was located in",
+      "Utah"
+    ],
+    [
+      "Crescent Elementary School",
+      "was located in",
+      "State Street"
+    ],
+    [
+      "Crescent Elementary School",
+      "was located in",
+      "Sandy"
+    ],
+    [
+      "Crescent Elementary School",
+      "was located in",
+      "11000 S"
+    ],
+    [
+      "11000 S",
+      "is located in",
+      "Sandy, Utah"
+    ],
+    [
+      "Crescent Elementary School",
+      "was located in",
+      "Sandy, Utah"
+    ],
+    [
+      "State Street",
+      "is located in",
+      "Sandy, Utah"
+    ]
+  ],
+  "edges": [
+    "was located in",
+    "is located in"
+  ]
+}

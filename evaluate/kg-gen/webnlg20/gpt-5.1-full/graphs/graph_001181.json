@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Columbia Records",
+    "Mermaid",
+    "Train",
+    "record labels",
+    "Sony Music Entertainment",
+    "song"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "was released on",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Columbia Records",
+      "is a",
+      "record labels"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Sony Music Entertainment",
+      "is a",
+      "record labels"
+    ],
+    [
+      "song",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was released on",
+      "Columbia Records"
+    ]
+  ],
+  "edges": [
+    "was released on",
+    "is a",
+    "is by"
+  ]
+}

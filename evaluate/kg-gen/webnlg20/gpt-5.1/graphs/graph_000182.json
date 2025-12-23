@@ -1,0 +1,85 @@
+{
+  "entities": [
+    "metropolitan area of Ciudad Ayala",
+    "country of Mexico",
+    "PDT",
+    "Ciudad Ayala",
+    "Mexico",
+    "population 1,777,539",
+    "sea level",
+    "elevation 1147.0",
+    "UTC offset -6",
+    "Morelos",
+    "time zone PDT"
+  ],
+  "relations": [
+    [
+      "population 1,777,539",
+      "is population of",
+      "metropolitan area of Ciudad Ayala"
+    ],
+    [
+      "metropolitan area of Ciudad Ayala",
+      "is associated with",
+      "Ciudad Ayala"
+    ],
+    [
+      "metropolitan area of Ciudad Ayala",
+      "has population",
+      "population 1,777,539"
+    ],
+    [
+      "elevation 1147.0",
+      "is above",
+      "sea level"
+    ],
+    [
+      "country of Mexico",
+      "is also known as",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "has time zone",
+      "time zone PDT"
+    ],
+    [
+      "Ciudad Ayala",
+      "has elevation",
+      "elevation 1147.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "UTC offset -6"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "PDT",
+      "is time zone of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "country of Mexico"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "is also known as",
+    "is time zone of",
+    "has time zone",
+    "has UTC offset",
+    "is associated with",
+    "is located in",
+    "is population of",
+    "is part of",
+    "has elevation",
+    "is above"
+  ]
+}

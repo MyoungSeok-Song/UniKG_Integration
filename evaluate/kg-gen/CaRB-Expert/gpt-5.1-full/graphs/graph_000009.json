@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "resource depletion",
+    "perceptible threat",
+    "resource dependence",
+    "difficulty to find substitutes",
+    "threat of resource depletion",
+    "substitutes",
+    "second factor"
+  ],
+  "relations": [
+    [
+      "threat of resource depletion",
+      "is",
+      "perceptible threat"
+    ],
+    [
+      "perceptible threat",
+      "of",
+      "resource depletion"
+    ],
+    [
+      "difficulty to find substitutes",
+      "is about",
+      "substitutes"
+    ],
+    [
+      "second factor",
+      "is",
+      "resource dependence"
+    ]
+  ],
+  "edges": [
+    "is about",
+    "of",
+    "is"
+  ]
+}

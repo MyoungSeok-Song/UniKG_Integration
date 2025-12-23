@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "University of Cambridge",
+    "Brandon Carter",
+    "January 1",
+    "David Sainsbury",
+    "chancellor",
+    "Baron Sainsbury of Turville",
+    "Dennis William Sciama",
+    "advisor",
+    "Carter",
+    "1942"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "graduated from",
+      "University of Cambridge"
+    ],
+    [
+      "Carter",
+      "has advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "David Sainsbury",
+      "is chancellor of",
+      "University of Cambridge"
+    ],
+    [
+      "Dennis William Sciama",
+      "was advisor of",
+      "Carter"
+    ],
+    [
+      "David Sainsbury",
+      "is a",
+      "chancellor"
+    ],
+    [
+      "Brandon Carter",
+      "was born in year",
+      "1942"
+    ],
+    [
+      "Brandon Carter",
+      "is also known as",
+      "Carter"
+    ],
+    [
+      "David Sainsbury",
+      "is also known as",
+      "Baron Sainsbury of Turville"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is a",
+    "has advisor",
+    "was advisor of",
+    "was born on",
+    "graduated from",
+    "was born in year",
+    "is chancellor of"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "municipality",
+    "Santiago Tetepec",
+    "town",
+    "Mexico",
+    "south-western Mexico",
+    "Oaxaca"
+  ],
+  "relations": [
+    [
+      "Santiago Tetepec",
+      "is a",
+      "town"
+    ],
+    [
+      "Oaxaca",
+      "is in",
+      "south-western Mexico"
+    ],
+    [
+      "Oaxaca",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "south-western Mexico",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Santiago Tetepec",
+      "is in",
+      "Oaxaca"
+    ],
+    [
+      "Santiago Tetepec",
+      "is in",
+      "south-western Mexico"
+    ],
+    [
+      "Santiago Tetepec",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Santiago Tetepec",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

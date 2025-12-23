@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Maryland",
+    "Pennsylvania",
+    "Adams County, Pennsylvania",
+    "Carroll County, Maryland",
+    "11th Mississippi Infantry Monument",
+    "year 2000",
+    "Gettysburg"
+  ],
+  "relations": [
+    [
+      "Carroll County, Maryland",
+      "lies to the southeast of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "Carroll County, Maryland",
+      "is located in",
+      "Maryland"
+    ],
+    [
+      "Gettysburg",
+      "is located in",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "was established in",
+      "year 2000"
+    ],
+    [
+      "Adams County, Pennsylvania",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "Gettysburg"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "lies to the southeast of",
+    "was established in"
+  ]
+}

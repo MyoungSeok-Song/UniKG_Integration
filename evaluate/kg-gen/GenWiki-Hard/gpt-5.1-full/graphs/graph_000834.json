@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Kamrup district",
+    "Assam",
+    "village",
+    "India",
+    "Dagaon"
+  ],
+  "relations": [
+    [
+      "Assam",
+      "is in",
+      "India"
+    ],
+    [
+      "Kamrup district",
+      "is in",
+      "India"
+    ],
+    [
+      "Dagaon",
+      "is in",
+      "Kamrup district"
+    ],
+    [
+      "Dagaon",
+      "is in",
+      "India"
+    ],
+    [
+      "Dagaon",
+      "is a",
+      "village"
+    ],
+    [
+      "Kamrup district",
+      "is in",
+      "Assam"
+    ],
+    [
+      "Dagaon",
+      "is in",
+      "Assam"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

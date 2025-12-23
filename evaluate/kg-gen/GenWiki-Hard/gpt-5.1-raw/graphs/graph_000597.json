@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "village",
+    "Tamanrasset Province",
+    "Algeria",
+    "Tefert El Tahtania",
+    "Abalessa",
+    "commune of Abalessa"
+  ],
+  "relations": [
+    [
+      "Tefert El Tahtania",
+      "is a",
+      "village"
+    ],
+    [
+      "Tefert El Tahtania",
+      "is in",
+      "Tamanrasset Province"
+    ],
+    [
+      "Tamanrasset Province",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "commune of Abalessa",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "Tefert El Tahtania",
+      "is in",
+      "commune of Abalessa"
+    ],
+    [
+      "Tefert El Tahtania",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "commune of Abalessa",
+      "is in",
+      "Tamanrasset Province"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

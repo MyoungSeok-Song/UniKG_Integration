@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "film English Without Tears",
+    "89 minutes long",
+    "edited by Alan Jaggs",
+    "cinematography was done by Bernard Knowles",
+    "music composed by Nicholas Brodszky",
+    "Nicholas Brodszky",
+    "cinematography",
+    "Bernard Knowles",
+    "editing",
+    "Alan Jaggs",
+    "English Without Tears",
+    "89 minutes",
+    "music"
+  ],
+  "relations": [
+    [
+      "edited by Alan Jaggs",
+      "refers to",
+      "editing"
+    ],
+    [
+      "English Without Tears",
+      "has cinematography",
+      "cinematography was done by Bernard Knowles"
+    ],
+    [
+      "English Without Tears",
+      "has editing",
+      "edited by Alan Jaggs"
+    ],
+    [
+      "film English Without Tears",
+      "features",
+      "music"
+    ],
+    [
+      "cinematography was done by Bernard Knowles",
+      "refers to",
+      "cinematography"
+    ],
+    [
+      "edited by Alan Jaggs",
+      "was done by",
+      "Alan Jaggs"
+    ],
+    [
+      "89 minutes long",
+      "equals",
+      "89 minutes"
+    ],
+    [
+      "cinematography was done by Bernard Knowles",
+      "was done by",
+      "Bernard Knowles"
+    ],
+    [
+      "film English Without Tears",
+      "has runtime",
+      "89 minutes long"
+    ],
+    [
+      "film English Without Tears",
+      "features",
+      "music composed by Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "was edited by",
+      "Alan Jaggs"
+    ],
+    [
+      "music composed by Nicholas Brodszky",
+      "was composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "music composed by Nicholas Brodszky",
+      "is a type of",
+      "music"
+    ],
+    [
+      "film English Without Tears",
+      "has editing",
+      "editing"
+    ],
+    [
+      "film English Without Tears",
+      "has title",
+      "English Without Tears"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was composed by",
+    "was edited by",
+    "equals",
+    "has cinematography",
+    "has editing",
+    "refers to",
+    "features",
+    "was done by",
+    "has title",
+    "is a type of"
+  ]
+}

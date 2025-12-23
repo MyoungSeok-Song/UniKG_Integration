@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Velvet Underground album Squeeze",
+    "Polydor Records",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "Universal Music Group"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Universal Music Group"
+    ],
+    [
+      "Velvet Underground album Squeeze",
+      "is an album by",
+      "The Velvet Underground"
+    ],
+    [
+      "Velvet Underground album Squeeze",
+      "has title",
+      "Velvet Underground album Squeeze"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded through",
+      "Polydor Records"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was preceded by",
+      "Velvet Underground album Squeeze"
+    ]
+  ],
+  "edges": [
+    "is an album by",
+    "was recorded through",
+    "was released by",
+    "has title",
+    "was preceded by"
+  ]
+}

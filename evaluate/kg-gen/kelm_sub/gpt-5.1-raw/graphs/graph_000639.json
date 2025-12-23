@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "cichlid",
+    "Macrobaenetes",
+    "species",
+    "Macrobaenetes algodonensis"
+  ],
+  "relations": [
+    [
+      "Macrobaenetes algodonensis",
+      "is a",
+      "species"
+    ],
+    [
+      "Macrobaenetes algodonensis",
+      "has parent",
+      "Macrobaenetes"
+    ],
+    [
+      "Macrobaenetes algodonensis",
+      "is a",
+      "cichlid"
+    ],
+    [
+      "Macrobaenetes",
+      "is parent of",
+      "Macrobaenetes algodonensis"
+    ],
+    [
+      "species",
+      "of",
+      "cichlid"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "of",
+    "is parent of",
+    "has parent"
+  ]
+}

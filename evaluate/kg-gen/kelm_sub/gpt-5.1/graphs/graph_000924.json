@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "surname",
+    "human",
+    "female",
+    "Agnes Hennessy",
+    "name"
+  ],
+  "relations": [
+    [
+      "Agnes Hennessy",
+      "is",
+      "female"
+    ],
+    [
+      "Agnes Hennessy",
+      "is",
+      "human"
+    ],
+    [
+      "Agnes Hennessy",
+      "is",
+      "surname"
+    ],
+    [
+      "Agnes Hennessy",
+      "is",
+      "name"
+    ]
+  ],
+  "edges": [
+    "is"
+  ]
+}

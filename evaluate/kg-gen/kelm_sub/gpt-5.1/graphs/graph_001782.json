@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "University of Wollongong",
+    "1975",
+    "human being",
+    "jazz musician",
+    "Australia",
+    "Fabian Hevia",
+    "man"
+  ],
+  "relations": [
+    [
+      "Fabian Hevia",
+      "is a",
+      "jazz musician"
+    ],
+    [
+      "Fabian Hevia",
+      "is a",
+      "man"
+    ],
+    [
+      "Fabian Hevia",
+      "graduated from",
+      "University of Wollongong"
+    ],
+    [
+      "Fabian Hevia",
+      "born in",
+      "1975"
+    ],
+    [
+      "Fabian Hevia",
+      "born in",
+      "Australia"
+    ],
+    [
+      "Fabian Hevia",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "graduated from",
+    "is a"
+  ]
+}

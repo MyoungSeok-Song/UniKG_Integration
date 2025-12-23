@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "1956 film It's Great to Be Young",
+    "Writer",
+    "film",
+    "It's Great to Be Young",
+    "Ted Willis",
+    "1956"
+  ],
+  "relations": [
+    [
+      "Ted Willis",
+      "is writer of",
+      "1956 film It's Great to Be Young"
+    ],
+    [
+      "Writer",
+      "of",
+      "1956 film It's Great to Be Young"
+    ],
+    [
+      "1956 film It's Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "1956 film It's Great to Be Young",
+      "also known as",
+      "It's Great to Be Young"
+    ],
+    [
+      "1956 film It's Great to Be Young",
+      "has year",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "of",
+    "has year",
+    "also known as",
+    "is writer of"
+  ]
+}

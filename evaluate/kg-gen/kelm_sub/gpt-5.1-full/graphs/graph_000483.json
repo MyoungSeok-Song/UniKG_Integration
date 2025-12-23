@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Epson PX-8 Geneva",
+    "laptop",
+    "Epson PX-4"
+  ],
+  "relations": [
+    [
+      "Epson PX-8 Geneva",
+      "was succeeded by",
+      "Epson PX-4"
+    ],
+    [
+      "Epson PX-8 Geneva",
+      "is a",
+      "laptop"
+    ],
+    [
+      "Epson PX-4",
+      "succeeds",
+      "Epson PX-8 Geneva"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "succeeds",
+    "was succeeded by"
+  ]
+}

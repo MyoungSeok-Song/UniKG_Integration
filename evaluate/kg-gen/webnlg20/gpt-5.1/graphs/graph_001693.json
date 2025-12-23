@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "ethnic group",
+    "Connecticut",
+    "USA",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "governor of Connecticut",
+    "African Americans"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was married to",
+      "Ruth Ribicoff"
+    ],
+    [
+      "African Americans",
+      "are an",
+      "ethnic group"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "USA"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "governor of Connecticut"
+    ],
+    [
+      "Ruth Ribicoff",
+      "was married to",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "African Americans",
+      "are an ethnic group in",
+      "USA"
+    ],
+    [
+      "governor of Connecticut",
+      "is position in",
+      "Connecticut"
+    ]
+  ],
+  "edges": [
+    "are an ethnic group in",
+    "is position in",
+    "are an",
+    "was married to",
+    "was",
+    "was born in"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Grozny",
+    "FC Terek Grozny",
+    "FC Amkar Perm",
+    "member",
+    "height 185 cm",
+    "Aleksandr Prudnikov",
+    "youth side",
+    "club",
+    "FC Spartak Moscow"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "FC Terek Grozny",
+      "is",
+      "club"
+    ],
+    [
+      "youth side",
+      "of",
+      "FC Spartak Moscow"
+    ],
+    [
+      "FC Terek Grozny",
+      "is based at",
+      "Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "is in",
+      "FC Terek Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "has height",
+      "height 185 cm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "is",
+      "member"
+    ],
+    [
+      "club",
+      "based at",
+      "Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "is member of",
+      "youth side"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "is based at",
+    "is member of",
+    "is in",
+    "has height",
+    "based at",
+    "is",
+    "of"
+  ]
+}

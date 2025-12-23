@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Jamaica",
+    "private beach",
+    "Ocean View Beach",
+    "St Ann",
+    "Runaway Bay"
+  ],
+  "relations": [
+    [
+      "St Ann",
+      "is located in",
+      "Jamaica"
+    ],
+    [
+      "Runaway Bay",
+      "is located in",
+      "St Ann"
+    ],
+    [
+      "Ocean View Beach",
+      "is located in",
+      "St Ann"
+    ],
+    [
+      "Ocean View Beach",
+      "is a",
+      "private beach"
+    ],
+    [
+      "Ocean View Beach",
+      "is located in",
+      "Jamaica"
+    ],
+    [
+      "Ocean View Beach",
+      "is located in",
+      "Runaway Bay"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

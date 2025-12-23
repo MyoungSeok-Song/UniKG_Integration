@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Cree Lake",
+    "largest island",
+    "Ispatinow Island",
+    "Canada",
+    "Saskatchewan",
+    "island",
+    "Northern Saskatchewan"
+  ],
+  "relations": [
+    [
+      "Ispatinow Island",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Ispatinow Island",
+      "is a",
+      "island"
+    ],
+    [
+      "Ispatinow Island",
+      "is on",
+      "Cree Lake"
+    ],
+    [
+      "Ispatinow Island",
+      "is a",
+      "largest island"
+    ],
+    [
+      "largest island",
+      "is on",
+      "Cree Lake"
+    ],
+    [
+      "Saskatchewan",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Northern Saskatchewan",
+      "is in",
+      "Saskatchewan"
+    ],
+    [
+      "Ispatinow Island",
+      "is in",
+      "Northern Saskatchewan"
+    ]
+  ],
+  "edges": [
+    "is on",
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "book",
+    "Rhona Beech",
+    "2014",
+    "Scotland",
+    "Scots",
+    "Keep Walking, Rhona Beech"
+  ],
+  "relations": [
+    [
+      "Keep Walking, Rhona Beech",
+      "is written in",
+      "Scots"
+    ],
+    [
+      "Keep Walking, Rhona Beech",
+      "is",
+      "book"
+    ],
+    [
+      "Keep Walking, Rhona Beech",
+      "originates from",
+      "Scotland"
+    ],
+    [
+      "Keep Walking, Rhona Beech",
+      "was written in",
+      "2014"
+    ]
+  ],
+  "edges": [
+    "originates from",
+    "is written in",
+    "was written in",
+    "is"
+  ]
+}

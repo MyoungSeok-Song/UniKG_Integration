@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "film festival",
+    "Spain",
+    "1974",
+    "Festival de Cine Iberoamericano de Huelva",
+    "Huelva",
+    "Latin American cinema",
+    "Europe"
+  ],
+  "relations": [
+    [
+      "Festival de Cine Iberoamericano de Huelva",
+      "celebrated since",
+      "1974"
+    ],
+    [
+      "Festival de Cine Iberoamericano de Huelva",
+      "celebrated in",
+      "Spain"
+    ],
+    [
+      "Festival de Cine Iberoamericano de Huelva",
+      "dedicated to promoting",
+      "Latin American cinema"
+    ],
+    [
+      "Festival de Cine Iberoamericano de Huelva",
+      "is a",
+      "film festival"
+    ],
+    [
+      "Latin American cinema",
+      "promotes in",
+      "Europe"
+    ],
+    [
+      "Festival de Cine Iberoamericano de Huelva",
+      "celebrated in",
+      "Huelva"
+    ],
+    [
+      "Festival de Cine Iberoamericano de Huelva",
+      "promotes in",
+      "Europe"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "dedicated to promoting",
+    "celebrated in",
+    "promotes in",
+    "celebrated since"
+  ]
+}

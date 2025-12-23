@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "human being",
+    "East Germany",
+    "Horst",
+    "Horst Fügner"
+  ],
+  "relations": [
+    [
+      "Horst",
+      "born in",
+      "East Germany"
+    ],
+    [
+      "Horst Fügner",
+      "is a",
+      "human being"
+    ],
+    [
+      "Horst Fügner",
+      "has full name",
+      "Horst"
+    ],
+    [
+      "Horst",
+      "is a",
+      "human being"
+    ],
+    [
+      "Horst Fügner",
+      "also known as",
+      "Horst"
+    ],
+    [
+      "Horst Fügner",
+      "born in",
+      "East Germany"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "has full name",
+    "is a",
+    "also known as"
+  ]
+}

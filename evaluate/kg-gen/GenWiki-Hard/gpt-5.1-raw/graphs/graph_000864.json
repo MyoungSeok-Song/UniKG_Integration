@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Germany",
+    "municipality",
+    "Ellern",
+    "collective municipality",
+    "Rhineland-Palatinate",
+    "district",
+    "Rhein-Hunsrück-Kreis"
+  ],
+  "relations": [
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Rhein-Hunsrück-Kreis",
+      "is a",
+      "district"
+    ],
+    [
+      "Ellern",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Ellern",
+      "is in",
+      "Rhein-Hunsrück-Kreis"
+    ],
+    [
+      "Ellern",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Rhein-Hunsrück-Kreis",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Ellern",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "East West Records",
+    "Tanita Tikaram",
+    "Rod Argent",
+    "1990",
+    "folk music",
+    "The Sweet Keeper",
+    "album"
+  ],
+  "relations": [
+    [
+      "The Sweet Keeper",
+      "was released in",
+      "1990"
+    ],
+    [
+      "The Sweet Keeper",
+      "is",
+      "album"
+    ],
+    [
+      "The Sweet Keeper",
+      "is by",
+      "Tanita Tikaram"
+    ],
+    [
+      "The Sweet Keeper",
+      "was released on",
+      "East West Records"
+    ],
+    [
+      "The Sweet Keeper",
+      "was produced by",
+      "Rod Argent"
+    ],
+    [
+      "The Sweet Keeper",
+      "has genre",
+      "folk music"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "was released in",
+    "is by",
+    "was released on",
+    "was produced by",
+    "is"
+  ]
+}

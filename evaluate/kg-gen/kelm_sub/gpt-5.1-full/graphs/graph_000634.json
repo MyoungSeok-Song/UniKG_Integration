@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Van Meter Township",
+    "United States",
+    "Dallas County",
+    "Iowa"
+  ],
+  "relations": [
+    [
+      "Dallas County",
+      "is located in",
+      "Iowa"
+    ],
+    [
+      "Van Meter Township",
+      "is located in",
+      "Dallas County"
+    ],
+    [
+      "Iowa",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "artist",
+    "female artist",
+    "human being",
+    "Lois Fine",
+    "Canada",
+    "1931"
+  ],
+  "relations": [
+    [
+      "Lois Fine",
+      "is a",
+      "human being"
+    ],
+    [
+      "Lois Fine",
+      "was born in",
+      "1931"
+    ],
+    [
+      "Lois Fine",
+      "is a",
+      "artist"
+    ],
+    [
+      "Lois Fine",
+      "was born in",
+      "Canada"
+    ],
+    [
+      "Lois Fine",
+      "is a",
+      "female artist"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is a"
+  ]
+}

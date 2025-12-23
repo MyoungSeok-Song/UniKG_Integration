@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Andrzej Piotr Ruszczyński",
+    "Darinka Dentcheva",
+    "professional",
+    "mathematical optimization",
+    "field of mathematical optimization"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "was influenced by",
+      "Andrzej Piotr Ruszczyński"
+    ],
+    [
+      "Darinka Dentcheva",
+      "became",
+      "professional"
+    ],
+    [
+      "professional",
+      "in",
+      "field of mathematical optimization"
+    ],
+    [
+      "field of mathematical optimization",
+      "is field of",
+      "mathematical optimization"
+    ]
+  ],
+  "edges": [
+    "is field of",
+    "in",
+    "became",
+    "was influenced by"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Dereköy",
+    "Germencik",
+    "Turkey",
+    "Mahalle"
+  ],
+  "relations": [
+    [
+      "Germencik",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "Mahalle",
+      "is in",
+      "Germencik"
+    ],
+    [
+      "Dereköy",
+      "is in",
+      "Germencik"
+    ],
+    [
+      "Mahalle",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "Dereköy",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "Dereköy",
+      "is a",
+      "Mahalle"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

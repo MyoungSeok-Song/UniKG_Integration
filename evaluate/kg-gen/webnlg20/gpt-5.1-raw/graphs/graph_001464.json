@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "Sandesh",
+    "granola",
+    "sour cream",
+    "condensed milk",
+    "dessert food",
+    "Mexicans",
+    "Bionico",
+    "pesos",
+    "chopped fruits",
+    "region of Guadalajara",
+    "Guadalajara",
+    "currency",
+    "raisins",
+    "shredded coconut",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "contains",
+      "granola"
+    ],
+    [
+      "Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "pesos",
+      "is a",
+      "currency"
+    ],
+    [
+      "Mexico",
+      "uses",
+      "pesos"
+    ],
+    [
+      "region of Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is",
+      "dessert food"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "condensed milk"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "sour cream"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "shredded coconut"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "raisins"
+    ],
+    [
+      "Bionico",
+      "is from",
+      "region of Guadalajara"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "chopped fruits"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "is in",
+    "is from",
+    "is a",
+    "is inhabited by",
+    "is",
+    "uses"
+  ]
+}

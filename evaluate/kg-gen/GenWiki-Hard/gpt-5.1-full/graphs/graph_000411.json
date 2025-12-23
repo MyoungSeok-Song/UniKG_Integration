@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Microsoft Windows",
+    "RPG Maker 2000",
+    "Enterbrain",
+    "RPG Maker series",
+    "ASCII"
+  ],
+  "relations": [
+    [
+      "RPG Maker 2000",
+      "is a Microsoft Windows version of",
+      "RPG Maker series"
+    ],
+    [
+      "RPG Maker 2000",
+      "is also known as",
+      "RPG Maker 2000"
+    ],
+    [
+      "RPG Maker series",
+      "is published by",
+      "ASCII"
+    ],
+    [
+      "RPG Maker series",
+      "is developed by",
+      "Enterbrain"
+    ],
+    [
+      "RPG Maker 2000",
+      "runs on",
+      "Microsoft Windows"
+    ]
+  ],
+  "edges": [
+    "runs on",
+    "is published by",
+    "is developed by",
+    "is also known as",
+    "is a Microsoft Windows version of"
+  ]
+}

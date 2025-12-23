@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "government",
+    "nationality",
+    "Kingdom of England",
+    "Lady Anne Monson",
+    "unitary state"
+  ],
+  "relations": [
+    [
+      "Kingdom of England",
+      "is nationality of",
+      "Lady Anne Monson"
+    ],
+    [
+      "Kingdom of England",
+      "is",
+      "unitary state"
+    ],
+    [
+      "unitary state",
+      "is a form of",
+      "government"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality",
+      "Kingdom of England"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is a form of",
+    "has nationality"
+  ]
+}

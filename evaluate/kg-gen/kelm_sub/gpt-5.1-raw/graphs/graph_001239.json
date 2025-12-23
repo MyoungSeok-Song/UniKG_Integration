@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Titanium Resources Group",
+    "The company",
+    "mining industry",
+    "company",
+    "location",
+    "1980",
+    "mining industry company",
+    "headquarters",
+    "The London Stock Exchange",
+    "London Stock Exchange"
+  ],
+  "relations": [
+    [
+      "The London Stock Exchange",
+      "is location of headquarters of",
+      "Titanium Resources Group"
+    ],
+    [
+      "The London Stock Exchange",
+      "is same as",
+      "London Stock Exchange"
+    ],
+    [
+      "The company",
+      "is a",
+      "company"
+    ],
+    [
+      "The company",
+      "refers to",
+      "Titanium Resources Group"
+    ],
+    [
+      "Titanium Resources Group",
+      "was founded in",
+      "1980"
+    ],
+    [
+      "The company",
+      "is in industry",
+      "mining industry"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is same as",
+    "was founded in",
+    "is location of headquarters of",
+    "is a",
+    "is in industry"
+  ]
+}

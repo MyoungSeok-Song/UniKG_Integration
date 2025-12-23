@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "107 BC",
+    "100s BC",
+    "108 BC",
+    "January 1, 0107",
+    "109 BC"
+  ],
+  "relations": [
+    [
+      "109 BC",
+      "follows",
+      "108 BC"
+    ],
+    [
+      "108 BC",
+      "is a year in",
+      "100s BC"
+    ],
+    [
+      "107 BC",
+      "follows",
+      "108 BC"
+    ],
+    [
+      "108 BC",
+      "began on",
+      "January 1, 0107"
+    ]
+  ],
+  "edges": [
+    "began on",
+    "follows",
+    "is a year in"
+  ]
+}

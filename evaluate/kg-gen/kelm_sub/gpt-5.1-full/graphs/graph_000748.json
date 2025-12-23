@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Gunman",
+    "thriller film",
+    "Thai",
+    "language",
+    "Thailand"
+  ],
+  "relations": [
+    [
+      "Gunman",
+      "is a",
+      "thriller film"
+    ],
+    [
+      "Thai",
+      "is a",
+      "language"
+    ],
+    [
+      "Gunman",
+      "is set in",
+      "Thailand"
+    ],
+    [
+      "Gunman",
+      "uses language",
+      "Thai"
+    ],
+    [
+      "Thai",
+      "is the language used in",
+      "Gunman"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is set in",
+    "uses language"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "President of Acharya Institute of Technology",
+    "Bangalore",
+    "B. M. Reddy",
+    "Soldevanahalli",
+    "campus",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "Bangalore – 560090",
+    "Hessarghatta Main Road"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "campus"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Bangalore – 560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Soldevanahalli"
+    ],
+    [
+      "B. M. Reddy",
+      "is",
+      "President of Acharya Institute of Technology"
+    ],
+    [
+      "campus",
+      "belongs to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Hessarghatta Main Road"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located in",
+    "is affiliated with",
+    "has",
+    "belongs to"
+  ]
+}

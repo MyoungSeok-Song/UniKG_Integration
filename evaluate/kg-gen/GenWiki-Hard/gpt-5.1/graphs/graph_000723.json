@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Riespach",
+    "commune",
+    "north-eastern France",
+    "Haut-Rhin department",
+    "Alsace",
+    "Haut-Rhin",
+    "France"
+  ],
+  "relations": [
+    [
+      "Haut-Rhin department",
+      "is in",
+      "Alsace"
+    ],
+    [
+      "Riespach",
+      "is in",
+      "Haut-Rhin department"
+    ],
+    [
+      "Riespach",
+      "is a",
+      "commune"
+    ],
+    [
+      "north-eastern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Alsace",
+      "is in",
+      "north-eastern France"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

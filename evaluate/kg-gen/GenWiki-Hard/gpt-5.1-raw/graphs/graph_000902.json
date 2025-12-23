@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "village",
+    "Bhopal district",
+    "India",
+    "Madhya Pradesh",
+    "Untkheda",
+    "Berasia tehsil"
+  ],
+  "relations": [
+    [
+      "Untkheda",
+      "is located in",
+      "Madhya Pradesh"
+    ],
+    [
+      "Untkheda",
+      "is a",
+      "village"
+    ],
+    [
+      "Madhya Pradesh",
+      "is located in",
+      "India"
+    ],
+    [
+      "Untkheda",
+      "is located in",
+      "Berasia tehsil"
+    ],
+    [
+      "Untkheda",
+      "is located in",
+      "India"
+    ],
+    [
+      "Bhopal district",
+      "is located in",
+      "Madhya Pradesh"
+    ],
+    [
+      "Untkheda",
+      "is located in",
+      "Bhopal district"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

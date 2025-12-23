@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "king",
+    "human being",
+    "Paramara dynasty",
+    "Yashovarman"
+  ],
+  "relations": [
+    [
+      "Yashovarman",
+      "is a",
+      "king"
+    ],
+    [
+      "Yashovarman",
+      "is a king of",
+      "Paramara dynasty"
+    ],
+    [
+      "Yashovarman",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a king of"
+  ]
+}

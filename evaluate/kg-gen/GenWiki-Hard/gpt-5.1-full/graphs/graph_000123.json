@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Microsoft",
+    "online social marketplace",
+    "Windows Live Expo"
+  ],
+  "relations": [
+    [
+      "Microsoft",
+      "described as",
+      "online social marketplace"
+    ],
+    [
+      "Windows Live Expo",
+      "is",
+      "online social marketplace"
+    ],
+    [
+      "Windows Live Expo",
+      "was described by",
+      "Microsoft"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was described by",
+    "described as"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "surname",
+    "list of regicides of Charles I",
+    "regicides",
+    "human",
+    "Blakiston",
+    "John Blakiston",
+    "man",
+    "Charles I"
+  ],
+  "relations": [
+    [
+      "regicides",
+      "of",
+      "Charles I"
+    ],
+    [
+      "John Blakiston",
+      "is part of",
+      "list of regicides of Charles I"
+    ],
+    [
+      "John Blakiston",
+      "is",
+      "human"
+    ],
+    [
+      "John Blakiston",
+      "has surname",
+      "Blakiston"
+    ],
+    [
+      "list of regicides of Charles I",
+      "is a list of",
+      "regicides"
+    ],
+    [
+      "John Blakiston",
+      "is",
+      "man"
+    ],
+    [
+      "list of regicides of Charles I",
+      "of",
+      "Charles I"
+    ],
+    [
+      "surname",
+      "is",
+      "Blakiston"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is a list of",
+    "of",
+    "is part of",
+    "has surname"
+  ]
+}

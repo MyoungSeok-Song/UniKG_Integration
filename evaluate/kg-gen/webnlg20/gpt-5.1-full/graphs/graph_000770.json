@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "doctoral advisor",
+    "Brandon Carter",
+    "England",
+    "Dennis William Sciama"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ],
+    [
+      "Dennis William Sciama",
+      "was doctoral advisor of",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ]
+  ],
+  "edges": [
+    "had doctoral advisor",
+    "was born in",
+    "was doctoral advisor of"
+  ]
+}

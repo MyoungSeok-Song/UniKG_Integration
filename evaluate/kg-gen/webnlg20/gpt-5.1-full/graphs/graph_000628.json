@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "ICAO location identifier",
+    "Bedford Aerodrome",
+    "Thurleigh"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "identifier code",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has ICAO location identifier",
+    "identifier code"
+  ]
+}

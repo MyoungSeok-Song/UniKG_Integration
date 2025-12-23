@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Year of No Light",
+    "June 9th, 2006",
+    "sludge metal",
+    "Live at Roadburn 2008",
+    "Nord"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "produced",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "falls into the genre",
+      "sludge metal"
+    ],
+    [
+      "Year of No Light",
+      "next album was",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "June 9th, 2006"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "falls into the genre",
+    "was released on",
+    "next album was"
+  ]
+}

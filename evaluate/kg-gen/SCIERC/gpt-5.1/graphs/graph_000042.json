@@ -1,0 +1,144 @@
+{
+  "entities": [
+    "predicates",
+    "corpus-based sample",
+    "probabilistic Horn clauses",
+    "input dataset",
+    "SLIPPER",
+    "predictive power",
+    "heuristic principles",
+    "dialogue",
+    "Horn clauses",
+    "clauses",
+    "machine learning algorithms",
+    "machine learning approach",
+    "domain independent features",
+    "success rates of approx 90 %",
+    "TiMBL",
+    "rule-based learning algorithm",
+    "rules",
+    "learners",
+    "features",
+    "memory-based system",
+    "bare slice disambiguation"
+  ],
+  "relations": [
+    [
+      "SLIPPER",
+      "is a",
+      "rule-based learning algorithm"
+    ],
+    [
+      "rules",
+      "are learnt from",
+      "features"
+    ],
+    [
+      "heuristic principles",
+      "are extracted from",
+      "corpus-based sample"
+    ],
+    [
+      "machine learning approach",
+      "is applied to",
+      "bare slice disambiguation"
+    ],
+    [
+      "learners",
+      "include",
+      "SLIPPER"
+    ],
+    [
+      "learners",
+      "include",
+      "TiMBL"
+    ],
+    [
+      "predictive power",
+      "is possessed by",
+      "features"
+    ],
+    [
+      "rules",
+      "resemble",
+      "Horn clauses"
+    ],
+    [
+      "heuristic principles",
+      "are formulated as",
+      "probabilistic Horn clauses"
+    ],
+    [
+      "probabilistic Horn clauses",
+      "have",
+      "predicates"
+    ],
+    [
+      "features",
+      "have",
+      "predictive power"
+    ],
+    [
+      "learners",
+      "yield",
+      "success rates of approx 90 %"
+    ],
+    [
+      "TiMBL",
+      "is a",
+      "memory-based system"
+    ],
+    [
+      "predicates",
+      "belong to",
+      "clauses"
+    ],
+    [
+      "domain independent features",
+      "are used to annotate",
+      "input dataset"
+    ],
+    [
+      "machine learning algorithms",
+      "include",
+      "SLIPPER"
+    ],
+    [
+      "machine learning algorithms",
+      "include",
+      "TiMBL"
+    ],
+    [
+      "machine learning approach",
+      "is used in",
+      "dialogue"
+    ],
+    [
+      "machine learning approach",
+      "uses",
+      "machine learning algorithms"
+    ],
+    [
+      "predicates",
+      "are used to create",
+      "domain independent features"
+    ]
+  ],
+  "edges": [
+    "are used to annotate",
+    "are learnt from",
+    "is a",
+    "are extracted from",
+    "yield",
+    "are used to create",
+    "is used in",
+    "uses",
+    "belong to",
+    "include",
+    "resemble",
+    "have",
+    "is applied to",
+    "is possessed by",
+    "are formulated as"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Georgy Poltavchenko",
+    "leader",
+    "Saint Petersburg"
+  ],
+  "relations": [
+    [
+      "Georgy Poltavchenko",
+      "is leader of",
+      "Saint Petersburg"
+    ],
+    [
+      "leader",
+      "is position in",
+      "Saint Petersburg"
+    ],
+    [
+      "Georgy Poltavchenko",
+      "holds position of",
+      "leader"
+    ],
+    [
+      "Saint Petersburg",
+      "has leader",
+      "Georgy Poltavchenko"
+    ]
+  ],
+  "edges": [
+    "is position in",
+    "holds position of",
+    "has leader",
+    "is leader of"
+  ]
+}

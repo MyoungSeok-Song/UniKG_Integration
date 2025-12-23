@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "rugby union",
+    "Madagascar national rugby union team",
+    "sport of rugby union",
+    "Madagascar"
+  ],
+  "relations": [
+    [
+      "Madagascar national rugby union team",
+      "represents",
+      "Madagascar"
+    ],
+    [
+      "Madagascar national rugby union team",
+      "competes in",
+      "sport of rugby union"
+    ],
+    [
+      "sport of rugby union",
+      "is",
+      "rugby union"
+    ]
+  ],
+  "edges": [
+    "represents",
+    "competes in",
+    "is"
+  ]
+}

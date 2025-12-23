@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "railway station",
+    "Rugby to Leamington line",
+    "Warwickshire",
+    "Rugby",
+    "English county of Warwickshire",
+    "Dunchurch railway station",
+    "Rugby to Leamington",
+    "Dunchurch",
+    "Leamington"
+  ],
+  "relations": [
+    [
+      "Dunchurch railway station",
+      "is on",
+      "Rugby to Leamington line"
+    ],
+    [
+      "Rugby to Leamington line",
+      "is also known as",
+      "Rugby to Leamington"
+    ],
+    [
+      "Rugby to Leamington line",
+      "runs between",
+      "Leamington"
+    ],
+    [
+      "Dunchurch railway station",
+      "was a",
+      "railway station"
+    ],
+    [
+      "Dunchurch",
+      "is in",
+      "English county of Warwickshire"
+    ],
+    [
+      "Dunchurch railway station",
+      "served",
+      "Dunchurch"
+    ],
+    [
+      "Rugby to Leamington line",
+      "runs between",
+      "Rugby"
+    ],
+    [
+      "English county of Warwickshire",
+      "refers to",
+      "Warwickshire"
+    ]
+  ],
+  "edges": [
+    "runs between",
+    "refers to",
+    "was a",
+    "is also known as",
+    "served",
+    "is in",
+    "is on"
+  ]
+}

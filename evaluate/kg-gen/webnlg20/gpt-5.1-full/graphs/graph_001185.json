@@ -1,0 +1,91 @@
+{
+  "entities": [
+    "Mermaid",
+    "3 minutes and 16 seconds",
+    "Imagine",
+    "Train song Mermaid",
+    "Train",
+    "Amund Bjørklund",
+    "Espionage production team",
+    "John Lennon",
+    "reggae genre",
+    "Espen Lind"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "Train song Mermaid"
+    ],
+    [
+      "Train song Mermaid",
+      "was produced by",
+      "Espionage production team"
+    ],
+    [
+      "Train song Mermaid",
+      "has runtime",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "Train song Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Train song Mermaid",
+      "is by",
+      "Amund Bjørklund"
+    ],
+    [
+      "Train song Mermaid",
+      "was followed by",
+      "Imagine"
+    ],
+    [
+      "3 minutes and 16 seconds",
+      "equals",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Train song Mermaid",
+      "is by",
+      "Espen Lind"
+    ],
+    [
+      "Train song Mermaid",
+      "is of genre",
+      "reggae genre"
+    ],
+    [
+      "Imagine",
+      "is a",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Train song Mermaid",
+      "has title",
+      "Mermaid"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was followed by",
+    "was produced by",
+    "is of genre",
+    "equals",
+    "has title",
+    "is by",
+    "is a"
+  ]
+}

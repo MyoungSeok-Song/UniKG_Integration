@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Poh Siew Wah",
+    "Southeast Asia",
+    "Singaporean",
+    "Abstract Expressionistic styled paintings",
+    "artist",
+    "Singapore",
+    "Southeast Asian landscapes"
+  ],
+  "relations": [
+    [
+      "Southeast Asian landscapes",
+      "are landscapes of",
+      "Southeast Asia"
+    ],
+    [
+      "Abstract Expressionistic styled paintings",
+      "are themed to",
+      "Southeast Asian landscapes"
+    ],
+    [
+      "Poh Siew Wah",
+      "is known for",
+      "Abstract Expressionistic styled paintings"
+    ],
+    [
+      "Abstract Expressionistic styled paintings",
+      "are themed to",
+      "Singapore"
+    ],
+    [
+      "Poh Siew Wah",
+      "is",
+      "Singaporean"
+    ],
+    [
+      "Poh Siew Wah",
+      "is",
+      "artist"
+    ]
+  ],
+  "edges": [
+    "are themed to",
+    "is",
+    "are landscapes of",
+    "is known for"
+  ]
+}

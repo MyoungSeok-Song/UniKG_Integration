@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Sarah Fowler",
+    "Richard Fowler (chancellor)",
+    "child",
+    "human being",
+    "chancellor"
+  ],
+  "relations": [
+    [
+      "Richard Fowler (chancellor)",
+      "is a",
+      "human being"
+    ],
+    [
+      "Richard Fowler (chancellor)",
+      "has child",
+      "Sarah Fowler"
+    ],
+    [
+      "Sarah Fowler",
+      "is child of",
+      "Richard Fowler (chancellor)"
+    ]
+  ],
+  "edges": [
+    "has child",
+    "is a",
+    "is child of"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Columbia Records",
+    "Mermaid",
+    "pop rock song",
+    "record label",
+    "Train"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "pop rock song"
+    ],
+    [
+      "Train",
+      "is also known as",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Columbia Records",
+      "is a",
+      "record label"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Columbia Records"
+    ]
+  ],
+  "edges": [
+    "was released under",
+    "is by",
+    "is a",
+    "is also known as"
+  ]
+}

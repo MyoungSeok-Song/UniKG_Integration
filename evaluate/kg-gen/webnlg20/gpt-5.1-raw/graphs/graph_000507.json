@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Grigory Neujmin",
+    "1147 Stavropolis",
+    "Stavropolis",
+    "orbital period of 1249.6 days",
+    "20378.5",
+    "rotation period of 20378.5",
+    "Dec 17, 1946",
+    "1249.6 days"
+  ],
+  "relations": [
+    [
+      "rotation period of 20378.5",
+      "equals",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has",
+      "rotation period of 20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has",
+      "orbital period of 1249.6 days"
+    ],
+    [
+      "Grigory Neujmin",
+      "died on",
+      "Dec 17, 1946"
+    ],
+    [
+      "Grigory Neujmin",
+      "discovered",
+      "1147 Stavropolis"
+    ],
+    [
+      "orbital period of 1249.6 days",
+      "equals",
+      "1249.6 days"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "discovered",
+    "died on",
+    "has"
+  ]
+}

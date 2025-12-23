@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "June 11, 1929",
+    "418476000000.0 AU",
+    "260855000000.0",
+    "1147 Stavropolis",
+    "periapsis",
+    "apoapsis"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0 AU"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0 AU"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ],
+    [
+      "periapsis",
+      "has value",
+      "260855000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "260855000000.0"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has apoapsis",
+    "has periapsis",
+    "was discovered on"
+  ]
+}

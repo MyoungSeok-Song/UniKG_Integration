@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "14 January 1893",
+    "film actor",
+    "30 July 1980",
+    "Lucien Dalsace",
+    "French film actor",
+    "French"
+  ],
+  "relations": [
+    [
+      "Lucien Dalsace",
+      "is a",
+      "French film actor"
+    ],
+    [
+      "Lucien Dalsace",
+      "was born on",
+      "14 January 1893"
+    ],
+    [
+      "Lucien Dalsace",
+      "has nationality",
+      "French"
+    ],
+    [
+      "Lucien Dalsace",
+      "has occupation",
+      "film actor"
+    ],
+    [
+      "Lucien Dalsace",
+      "died on",
+      "30 July 1980"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "has nationality",
+    "is a",
+    "was born on",
+    "has occupation"
+  ]
+}

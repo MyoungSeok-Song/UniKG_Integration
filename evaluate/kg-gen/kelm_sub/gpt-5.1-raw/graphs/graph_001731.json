@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "dance pop performer",
+    "August 1, 1992",
+    "MCA Records",
+    "Alanis Morissette",
+    "second album",
+    "Now Is the Time"
+  ],
+  "relations": [
+    [
+      "Now Is the Time",
+      "is",
+      "second album"
+    ],
+    [
+      "second album",
+      "is by",
+      "Alanis Morissette"
+    ],
+    [
+      "August 1, 1992",
+      "is release date of",
+      "Now Is the Time"
+    ],
+    [
+      "Now Is the Time",
+      "was released by",
+      "MCA Records"
+    ],
+    [
+      "Now Is the Time",
+      "is album by",
+      "Alanis Morissette"
+    ],
+    [
+      "Now Is the Time",
+      "was released on",
+      "August 1, 1992"
+    ],
+    [
+      "Alanis Morissette",
+      "is",
+      "dance pop performer"
+    ],
+    [
+      "MCA Records",
+      "released",
+      "Now Is the Time"
+    ]
+  ],
+  "edges": [
+    "is release date of",
+    "is by",
+    "was released by",
+    "was released on",
+    "released",
+    "is album by",
+    "is"
+  ]
+}

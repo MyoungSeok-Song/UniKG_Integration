@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Tom Simon",
+    "Geof Bartz",
+    "83 minute movie",
+    "Death on a Factory Farm",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Geof Bartz",
+      "edited",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "HBO",
+      "broadcasted",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is",
+      "83 minute movie"
+    ]
+  ],
+  "edges": [
+    "is",
+    "broadcasted",
+    "produced",
+    "directed",
+    "edited"
+  ]
+}

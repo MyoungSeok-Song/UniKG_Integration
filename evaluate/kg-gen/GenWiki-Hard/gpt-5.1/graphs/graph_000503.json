@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Devon",
+    "the United Kingdom",
+    "The Beast of Exmoor",
+    "Somerset",
+    "fields of Exmoor",
+    "Exmoor",
+    "phantom cat",
+    "cryptozoological felid"
+  ],
+  "relations": [
+    [
+      "fields of Exmoor",
+      "are in",
+      "Exmoor"
+    ],
+    [
+      "The Beast of Exmoor",
+      "is a",
+      "cryptozoological felid"
+    ],
+    [
+      "The Beast of Exmoor",
+      "is reported to roam",
+      "fields of Exmoor"
+    ],
+    [
+      "The Beast of Exmoor",
+      "see also",
+      "phantom cat"
+    ],
+    [
+      "Somerset",
+      "is in",
+      "the United Kingdom"
+    ],
+    [
+      "Exmoor",
+      "is in",
+      "Somerset"
+    ],
+    [
+      "Devon",
+      "is in",
+      "the United Kingdom"
+    ],
+    [
+      "Exmoor",
+      "is in",
+      "Devon"
+    ]
+  ],
+  "edges": [
+    "is reported to roam",
+    "is a",
+    "see also",
+    "are in",
+    "is in"
+  ]
+}

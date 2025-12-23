@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Germany",
+    "Celle, Germany",
+    "M.S.",
+    "Gustav Humbert",
+    "Celle",
+    "1950",
+    "mechanical engineer"
+  ],
+  "relations": [
+    [
+      "Gustav Humbert",
+      "has a",
+      "M.S."
+    ],
+    [
+      "Gustav Humbert",
+      "was born in",
+      "Germany"
+    ],
+    [
+      "Gustav Humbert",
+      "is a",
+      "mechanical engineer"
+    ],
+    [
+      "Gustav Humbert",
+      "was born in",
+      "Celle, Germany"
+    ],
+    [
+      "Gustav Humbert",
+      "was born in",
+      "1950"
+    ],
+    [
+      "Gustav Humbert",
+      "was born in",
+      "Celle"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has a",
+    "is a"
+  ]
+}

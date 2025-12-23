@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Fox Deportes",
+    "television station",
+    "1996",
+    "Spanish",
+    "United States",
+    "Fox Entertainment group"
+  ],
+  "relations": [
+    [
+      "Fox Deportes",
+      "is owned by",
+      "Fox Entertainment group"
+    ],
+    [
+      "Fox Deportes",
+      "was created in",
+      "1996"
+    ],
+    [
+      "Fox Deportes",
+      "uses language",
+      "Spanish"
+    ],
+    [
+      "Fox Deportes",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Fox Deportes",
+      "is a",
+      "television station"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is a",
+    "uses language",
+    "was created in",
+    "is located in"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "tourism",
+    "main attractions",
+    "attractions",
+    "town",
+    "Horsley Hills",
+    "industry"
+  ],
+  "relations": [
+    [
+      "main attractions",
+      "of",
+      "town"
+    ],
+    [
+      "industry",
+      "is",
+      "tourism"
+    ],
+    [
+      "industry",
+      "of",
+      "Horsley Hills"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Pontiac",
+    "Detroit",
+    "plant in Detroit",
+    "Rageous coupe",
+    "plant"
+  ],
+  "relations": [
+    [
+      "plant in Detroit",
+      "is a",
+      "plant"
+    ],
+    [
+      "plant in Detroit",
+      "located in",
+      "Detroit"
+    ],
+    [
+      "Pontiac",
+      "makes",
+      "Rageous coupe"
+    ],
+    [
+      "Pontiac",
+      "has plant",
+      "plant in Detroit"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in",
+    "makes",
+    "has plant"
+  ]
+}

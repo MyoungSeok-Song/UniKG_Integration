@@ -1,0 +1,106 @@
+{
+  "entities": [
+    "Mumbai",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "institute's director",
+    "Soldevanahalli",
+    "Kempe Gowda I",
+    "campus",
+    "Acharya Institute of Technology",
+    "Dr. G.P. Prabhukumar",
+    "Bangalore",
+    "Bangalore - 560090",
+    "Technical Campus",
+    "Hessarghatta Main Road",
+    "700 postgraduate students",
+    "All India Council for Technical Education"
+  ],
+  "relations": [
+    [
+      "campus",
+      "is in",
+      "Bangalore"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is in",
+      "Mumbai"
+    ],
+    [
+      "campus",
+      "is in",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "Dr. G.P. Prabhukumar",
+      "is",
+      "institute's director"
+    ],
+    [
+      "campus",
+      "has postal code",
+      "Bangalore - 560090"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave status to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is in",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has campus",
+      "campus"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is led by",
+      "Dr. G.P. Prabhukumar"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has status",
+      "Technical Campus"
+    ],
+    [
+      "Bangalore",
+      "was founded by",
+      "Kempe Gowda I"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "700 postgraduate students"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave status to",
+      "Technical Campus"
+    ],
+    [
+      "campus",
+      "is in",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "campus",
+      "is in",
+      "Soldevanahalli"
+    ]
+  ],
+  "edges": [
+    "was founded by",
+    "gave status to",
+    "is",
+    "has",
+    "has campus",
+    "has postal code",
+    "is in",
+    "is led by",
+    "has status"
+  ]
+}

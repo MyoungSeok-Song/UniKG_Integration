@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "University of Cambridge",
+    "Brandon Carter",
+    "General Relativity",
+    "January 1, 1942"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "works in field of",
+      "General Relativity"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1, 1942"
+    ],
+    [
+      "Brandon Carter",
+      "is alum of",
+      "University of Cambridge"
+    ]
+  ],
+  "edges": [
+    "is alum of",
+    "was born on",
+    "works in field of"
+  ]
+}

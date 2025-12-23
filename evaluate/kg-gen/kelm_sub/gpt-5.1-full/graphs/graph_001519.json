@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "protein-coding gene",
+    "chromosome 1",
+    "CLCA4 gene",
+    "Clca4b",
+    "ortholog"
+  ],
+  "relations": [
+    [
+      "CLCA4 gene",
+      "is encoded by",
+      "CLCA4 gene"
+    ],
+    [
+      "CLCA4 gene",
+      "is a",
+      "protein-coding gene"
+    ],
+    [
+      "Clca4b",
+      "is ortholog of",
+      "CLCA4 gene"
+    ],
+    [
+      "CLCA4 gene",
+      "is located on",
+      "chromosome 1"
+    ],
+    [
+      "CLCA4 gene",
+      "encodes",
+      "CLCA4 gene"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is encoded by",
+    "is ortholog of",
+    "is located on",
+    "encodes"
+  ]
+}

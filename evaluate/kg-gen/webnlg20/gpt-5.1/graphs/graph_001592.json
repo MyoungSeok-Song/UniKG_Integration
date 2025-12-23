@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "John F. Kennedy",
+    "US citizen",
+    "president",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "United States",
+    "United States Secretary of Health, Education, and Welfare"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was married to",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "held office as",
+      "United States Secretary of Health, Education, and Welfare"
+    ],
+    [
+      "John F. Kennedy",
+      "was",
+      "president"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "died in",
+      "United States"
+    ],
+    [
+      "Ruth Ribicoff",
+      "was married to",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "US citizen"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was in office at the same time as",
+      "John F. Kennedy"
+    ]
+  ],
+  "edges": [
+    "was in office at the same time as",
+    "was married to",
+    "was",
+    "died in",
+    "held office as"
+  ]
+}

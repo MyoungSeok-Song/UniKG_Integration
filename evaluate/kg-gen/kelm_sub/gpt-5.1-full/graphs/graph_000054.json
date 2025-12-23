@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Osijek",
+    "people",
+    "Births in Osijek",
+    "category"
+  ],
+  "relations": [
+    [
+      "Births in Osijek",
+      "is a",
+      "category"
+    ],
+    [
+      "people",
+      "are born in",
+      "Osijek"
+    ],
+    [
+      "Births in Osijek",
+      "is a category for",
+      "people"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a category for",
+    "are born in"
+  ]
+}

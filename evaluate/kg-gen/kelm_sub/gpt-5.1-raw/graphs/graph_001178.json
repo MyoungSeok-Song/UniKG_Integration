@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "United States",
+    "Alaska Range",
+    "mountain",
+    "Kahiltna Peaks"
+  ],
+  "relations": [
+    [
+      "Kahiltna Peaks",
+      "is in",
+      "Alaska Range"
+    ],
+    [
+      "Kahiltna Peaks",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Alaska Range",
+      "is in",
+      "United States"
+    ],
+    [
+      "Kahiltna Peaks",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

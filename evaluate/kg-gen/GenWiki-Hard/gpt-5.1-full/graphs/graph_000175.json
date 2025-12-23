@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "lake",
+    "Finnvollvatnet",
+    "Norway",
+    "Trøndelag county",
+    "Namsos"
+  ],
+  "relations": [
+    [
+      "Namsos",
+      "is located in",
+      "Trøndelag county"
+    ],
+    [
+      "Finnvollvatnet",
+      "is a",
+      "lake"
+    ],
+    [
+      "Namsos",
+      "has name",
+      "Namsos"
+    ],
+    [
+      "Finnvollvatnet",
+      "is located in",
+      "Norway"
+    ],
+    [
+      "Trøndelag county",
+      "is located in",
+      "Norway"
+    ],
+    [
+      "Finnvollvatnet",
+      "is located in",
+      "Trøndelag county"
+    ],
+    [
+      "Finnvollvatnet",
+      "is located in",
+      "Namsos"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "has name"
+  ]
+}

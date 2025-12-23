@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Mermaid",
+    "California 37",
+    "Amund Bjorklund",
+    "Train",
+    "Espionage production team",
+    "digital format",
+    "Espionage",
+    "Stargate"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is on album",
+      "California 37"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage production team"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Amund Bjorklund"
+    ],
+    [
+      "Mermaid",
+      "is a song by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Stargate"
+    ],
+    [
+      "Espionage production team",
+      "is named",
+      "Espionage"
+    ],
+    [
+      "Mermaid",
+      "is available in",
+      "digital format"
+    ],
+    [
+      "California 37",
+      "is on album",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is named",
+    "is on album",
+    "is available in",
+    "is a song by",
+    "was produced by",
+    "was written by"
+  ]
+}

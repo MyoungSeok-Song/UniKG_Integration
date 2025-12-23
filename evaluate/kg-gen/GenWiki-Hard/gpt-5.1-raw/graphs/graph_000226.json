@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "America",
+    "band",
+    "Westville",
+    "Westville, Oklahoma",
+    "Oklahoma",
+    "Motortrain",
+    "2010",
+    "United States",
+    "southern rock",
+    "American",
+    "American southern rock band"
+  ],
+  "relations": [
+    [
+      "Motortrain",
+      "is",
+      "American southern rock band"
+    ],
+    [
+      "Westville",
+      "is in",
+      "Oklahoma"
+    ],
+    [
+      "Motortrain",
+      "is a",
+      "band"
+    ],
+    [
+      "Motortrain",
+      "was formed in",
+      "Westville, Oklahoma"
+    ],
+    [
+      "Motortrain",
+      "was formed in",
+      "2010"
+    ],
+    [
+      "American southern rock band",
+      "is a",
+      "band"
+    ],
+    [
+      "Westville, Oklahoma",
+      "is in",
+      "Oklahoma"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a",
+    "was formed in"
+  ]
+}

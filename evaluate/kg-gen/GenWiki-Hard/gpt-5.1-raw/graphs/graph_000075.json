@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "village",
+    "Karnataka",
+    "India",
+    "Dharwad district",
+    "Mandihal"
+  ],
+  "relations": [
+    [
+      "Dharwad district",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Dharwad district",
+      "is in",
+      "India"
+    ],
+    [
+      "Mandihal",
+      "is in",
+      "Dharwad district"
+    ],
+    [
+      "Mandihal",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Mandihal",
+      "is a",
+      "village"
+    ],
+    [
+      "Mandihal",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

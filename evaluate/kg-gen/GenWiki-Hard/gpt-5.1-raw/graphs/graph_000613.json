@@ -1,0 +1,87 @@
+{
+  "entities": [
+    "village",
+    "districts",
+    "Punnavely",
+    "border",
+    "Pathanamthitta district",
+    "India",
+    "Kottayam",
+    "Kerala",
+    "Kottayam district",
+    "Pathanamthitta"
+  ],
+  "relations": [
+    [
+      "Punnavely",
+      "is situated on",
+      "border"
+    ],
+    [
+      "Pathanamthitta district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "border",
+      "is between",
+      "Pathanamthitta district"
+    ],
+    [
+      "Kottayam district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Punnavely",
+      "is a",
+      "village"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Kottayam",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "border",
+      "is between",
+      "Kottayam district"
+    ],
+    [
+      "Pathanamthitta",
+      "is a",
+      "districts"
+    ],
+    [
+      "Kottayam district",
+      "is a",
+      "districts"
+    ],
+    [
+      "Kottayam",
+      "is a",
+      "districts"
+    ],
+    [
+      "Pathanamthitta district",
+      "is a",
+      "districts"
+    ],
+    [
+      "Pathanamthitta",
+      "is in",
+      "Kerala"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is situated on",
+    "is a",
+    "is between"
+  ]
+}

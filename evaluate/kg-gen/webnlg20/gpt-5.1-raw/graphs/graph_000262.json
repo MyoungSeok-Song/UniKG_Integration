@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Baroque pop",
+    "pop rock",
+    "Train song",
+    "Train",
+    "fusion genre",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Baroque pop",
+      "is a",
+      "fusion genre"
+    ],
+    [
+      "Baroque pop",
+      "includes elements of",
+      "pop rock"
+    ],
+    [
+      "Train song",
+      "is an example of",
+      "pop rock"
+    ],
+    [
+      "Train song",
+      "is by",
+      "Mermaid"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "includes elements of",
+    "is an example of",
+    "is by"
+  ]
+}

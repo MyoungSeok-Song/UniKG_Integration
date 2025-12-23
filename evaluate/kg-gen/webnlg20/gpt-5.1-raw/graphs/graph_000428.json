@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "American",
+    "November of 1923",
+    "1923",
+    "California",
+    "test pilot",
+    "NASA",
+    "New Hampshire",
+    "state",
+    "1959",
+    "Alan Shepard"
+  ],
+  "relations": [
+    [
+      "November of 1923",
+      "is in year",
+      "1923"
+    ],
+    [
+      "Alan Shepard",
+      "was selected by",
+      "NASA"
+    ],
+    [
+      "Alan Shepard",
+      "is",
+      "American"
+    ],
+    [
+      "New Hampshire",
+      "is",
+      "state"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "state"
+    ],
+    [
+      "Alan Shepard",
+      "was raised in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "was selected in",
+      "1959"
+    ],
+    [
+      "Alan Shepard",
+      "was",
+      "test pilot"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "November of 1923"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "is in year",
+    "died in",
+    "was selected in",
+    "was selected by",
+    "was raised in",
+    "was born in",
+    "was",
+    "is"
+  ]
+}

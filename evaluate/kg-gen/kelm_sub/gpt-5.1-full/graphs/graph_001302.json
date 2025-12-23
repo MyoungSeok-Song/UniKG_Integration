@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Rowing",
+    "men's coxless four",
+    "human being",
+    "Rolf Streuli",
+    "1960 Summer Olympics"
+  ],
+  "relations": [
+    [
+      "Rolf Streuli",
+      "competed in",
+      "men's coxless four"
+    ],
+    [
+      "Rolf Streuli",
+      "competed in",
+      "Rowing"
+    ],
+    [
+      "Rolf Streuli",
+      "is a",
+      "human being"
+    ],
+    [
+      "Rolf Streuli",
+      "competed in",
+      "1960 Summer Olympics"
+    ],
+    [
+      "Rowing",
+      "took place at",
+      "1960 Summer Olympics"
+    ],
+    [
+      "men's coxless four",
+      "is a discipline of",
+      "Rowing"
+    ],
+    [
+      "men's coxless four",
+      "took place at",
+      "1960 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "took place at",
+    "is a discipline of",
+    "competed in"
+  ]
+}

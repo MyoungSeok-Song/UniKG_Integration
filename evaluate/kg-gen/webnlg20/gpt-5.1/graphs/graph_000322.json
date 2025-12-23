@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Super Capers",
+    "Rooker",
+    "San Francisco",
+    "birth location of Rooker",
+    "Justin Whalin",
+    "April 6th, 1955",
+    "Whalin",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Rooker",
+      "stars in",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars in",
+      "Michael Rooker"
+    ],
+    [
+      "Whalin",
+      "stars in",
+      "Super Capers"
+    ],
+    [
+      "Whalin",
+      "was born in",
+      "San Francisco"
+    ],
+    [
+      "Super Capers",
+      "stars in",
+      "Justin Whalin"
+    ],
+    [
+      "Whalin",
+      "is",
+      "Justin Whalin"
+    ],
+    [
+      "Rooker",
+      "is",
+      "Michael Rooker"
+    ],
+    [
+      "Rooker",
+      "was born in",
+      "April 6th, 1955"
+    ]
+  ],
+  "edges": [
+    "is",
+    "stars in",
+    "was born in"
+  ]
+}

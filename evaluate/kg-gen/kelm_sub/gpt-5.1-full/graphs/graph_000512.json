@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Ordinary",
+    "priest",
+    "profession",
+    "type",
+    "Orthodox priest"
+  ],
+  "relations": [
+    [
+      "Ordinary",
+      "is a",
+      "profession"
+    ],
+    [
+      "Ordinary",
+      "is a",
+      "type"
+    ],
+    [
+      "Ordinary",
+      "is a type of",
+      "Orthodox priest"
+    ]
+  ],
+  "edges": [
+    "is a type of",
+    "is a"
+  ]
+}

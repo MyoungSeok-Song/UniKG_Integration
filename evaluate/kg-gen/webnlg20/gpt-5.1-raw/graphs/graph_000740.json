@@ -1,0 +1,99 @@
+{
+  "entities": [
+    "Brian Kelly",
+    "composer",
+    "pianist",
+    "artist",
+    "Expect a Miracle",
+    "easy listening",
+    "Artist Brian Kelly",
+    "easy listening album",
+    "instrumental music genre",
+    "instrumental music",
+    "album"
+  ],
+  "relations": [
+    [
+      "Brian Kelly",
+      "is",
+      "pianist"
+    ],
+    [
+      "Expect a Miracle",
+      "is",
+      "album"
+    ],
+    [
+      "Artist Brian Kelly",
+      "created",
+      "Expect a Miracle"
+    ],
+    [
+      "Artist Brian Kelly",
+      "is",
+      "artist"
+    ],
+    [
+      "easy listening album",
+      "is a type of",
+      "album"
+    ],
+    [
+      "easy listening album",
+      "has genre",
+      "easy listening"
+    ],
+    [
+      "Brian Kelly",
+      "is",
+      "composer"
+    ],
+    [
+      "Artist Brian Kelly",
+      "is",
+      "pianist"
+    ],
+    [
+      "Brian Kelly",
+      "is",
+      "artist"
+    ],
+    [
+      "Brian Kelly",
+      "created",
+      "Expect a Miracle"
+    ],
+    [
+      "Artist Brian Kelly",
+      "is",
+      "composer"
+    ],
+    [
+      "Expect a Miracle",
+      "is in genre",
+      "instrumental music genre"
+    ],
+    [
+      "Artist Brian Kelly",
+      "is",
+      "Brian Kelly"
+    ],
+    [
+      "instrumental music genre",
+      "is a type of",
+      "instrumental music"
+    ],
+    [
+      "Expect a Miracle",
+      "is",
+      "easy listening album"
+    ]
+  ],
+  "edges": [
+    "is in genre",
+    "has genre",
+    "created",
+    "is",
+    "is a type of"
+  ]
+}

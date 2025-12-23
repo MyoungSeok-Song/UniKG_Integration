@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "species",
+    "Synaphea",
+    "parent taxon",
+    "taxon",
+    "Synaphea cervifolia"
+  ],
+  "relations": [
+    [
+      "Synaphea cervifolia",
+      "is a",
+      "species"
+    ],
+    [
+      "Synaphea cervifolia",
+      "is parent taxon of",
+      "Synaphea"
+    ],
+    [
+      "Synaphea cervifolia",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is parent taxon of"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "business services",
+    "company",
+    "United Kingdom",
+    "Imperial Typewriter Company"
+  ],
+  "relations": [
+    [
+      "Imperial Typewriter Company",
+      "is based in",
+      "United Kingdom"
+    ],
+    [
+      "Imperial Typewriter Company",
+      "is a",
+      "company"
+    ],
+    [
+      "Imperial Typewriter Company",
+      "offers",
+      "business services"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "is a",
+    "offers"
+  ]
+}

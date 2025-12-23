@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "runtime",
+    "compilation album",
+    "Pools of Light",
+    "54.56",
+    "Afterplay",
+    "composer",
+    "Brian Kelly's Afterplay album",
+    "Expect a Miracle",
+    "pianist",
+    "Brian Kelly",
+    "Brian Kelly album Expect a Miracle"
+  ],
+  "relations": [
+    [
+      "Brian Kelly album Expect a Miracle",
+      "was preceded by",
+      "Pools of Light"
+    ],
+    [
+      "Brian Kelly's Afterplay album",
+      "is a",
+      "Afterplay"
+    ],
+    [
+      "54.56",
+      "is a",
+      "runtime"
+    ],
+    [
+      "Brian Kelly",
+      "is a",
+      "pianist"
+    ],
+    [
+      "Expect a Miracle",
+      "was produced by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "54.56"
+    ],
+    [
+      "Brian Kelly",
+      "is a",
+      "composer"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "compilation album"
+    ],
+    [
+      "Brian Kelly album Expect a Miracle",
+      "was followed by",
+      "Brian Kelly's Afterplay album"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is a",
+    "has runtime",
+    "was preceded by",
+    "was produced by"
+  ]
+}

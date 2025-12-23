@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "The Best of Bette",
+    "Mud Will Be Flung Tonight",
+    "1981",
+    "No Frills"
+  ],
+  "relations": [
+    [
+      "The Best of Bette",
+      "was followed by",
+      "Mud Will Be Flung Tonight"
+    ],
+    [
+      "The Best of Bette",
+      "was followed by",
+      "No Frills"
+    ],
+    [
+      "The Best of Bette",
+      "was released in",
+      "1981"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "was released in"
+  ]
+}

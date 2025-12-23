@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "village",
+    "Bhopal district",
+    "India",
+    "Madhya Pradesh",
+    "Thikariya Banramda",
+    "Berasia tehsil"
+  ],
+  "relations": [
+    [
+      "Thikariya Banramda",
+      "is a",
+      "village"
+    ],
+    [
+      "Bhopal district",
+      "is in",
+      "Madhya Pradesh"
+    ],
+    [
+      "Thikariya Banramda",
+      "is located in",
+      "Berasia tehsil"
+    ],
+    [
+      "Thikariya Banramda",
+      "is in",
+      "Madhya Pradesh"
+    ],
+    [
+      "Madhya Pradesh",
+      "is in",
+      "India"
+    ],
+    [
+      "Thikariya Banramda",
+      "is in",
+      "India"
+    ],
+    [
+      "Thikariya Banramda",
+      "is in",
+      "Bhopal district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is located in",
+    "is a"
+  ]
+}

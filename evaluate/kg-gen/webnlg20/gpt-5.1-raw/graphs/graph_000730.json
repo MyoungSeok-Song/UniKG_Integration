@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "songs",
+    "Harold French",
+    "Nicholas Brodszky",
+    "cinematography",
+    "Bernard Knowles",
+    "movie",
+    "Anatole de Grunwald",
+    "English Without Tears"
+  ],
+  "relations": [
+    [
+      "Anatole de Grunwald",
+      "produced",
+      "English Without Tears"
+    ],
+    [
+      "cinematography",
+      "was for",
+      "English Without Tears"
+    ],
+    [
+      "Nicholas Brodszky",
+      "composed",
+      "songs"
+    ],
+    [
+      "songs",
+      "were used in",
+      "movie"
+    ],
+    [
+      "movie",
+      "is",
+      "English Without Tears"
+    ],
+    [
+      "Harold French",
+      "directed",
+      "English Without Tears"
+    ],
+    [
+      "Bernard Knowles",
+      "was in charge of",
+      "cinematography"
+    ]
+  ],
+  "edges": [
+    "was in charge of",
+    "directed",
+    "were used in",
+    "produced",
+    "is",
+    "composed",
+    "was for"
+  ]
+}

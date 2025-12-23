@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "Pontiac",
+    "coupe body style",
+    "1997",
+    "car"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "manufactured by",
+      "Pontiac"
+    ],
+    [
+      "Pontiac Rageous",
+      "last produced in",
+      "1997"
+    ],
+    [
+      "Pontiac Rageous",
+      "first produced in",
+      "1997"
+    ],
+    [
+      "Pontiac Rageous",
+      "is a",
+      "car"
+    ],
+    [
+      "Pontiac Rageous",
+      "has body style",
+      "coupe body style"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "first produced in",
+    "has body style",
+    "last produced in",
+    "manufactured by"
+  ]
+}

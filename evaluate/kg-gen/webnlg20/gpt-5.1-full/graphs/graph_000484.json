@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "leaders",
+    "Itzik Braverman",
+    "Petah Tikva"
+  ],
+  "relations": [
+    [
+      "Itzik Braverman",
+      "is one of",
+      "leaders"
+    ],
+    [
+      "Itzik Braverman",
+      "is leader of",
+      "Petah Tikva"
+    ],
+    [
+      "leaders",
+      "are of",
+      "Petah Tikva"
+    ]
+  ],
+  "edges": [
+    "are of",
+    "is leader of",
+    "is one of"
+  ]
+}

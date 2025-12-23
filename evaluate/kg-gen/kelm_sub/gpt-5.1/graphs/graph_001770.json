@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Sisworo Gautama Putra",
+    "Suzzanna",
+    "1981",
+    "Sundelbolong",
+    "Ram Soraya",
+    "horror film"
+  ],
+  "relations": [
+    [
+      "Sundelbolong",
+      "produced by",
+      "Ram Soraya"
+    ],
+    [
+      "Sundelbolong",
+      "directed by",
+      "Sisworo Gautama Putra"
+    ],
+    [
+      "Sundelbolong",
+      "is a",
+      "horror film"
+    ],
+    [
+      "Sundelbolong",
+      "release year",
+      "1981"
+    ],
+    [
+      "Sundelbolong",
+      "stars",
+      "Suzzanna"
+    ]
+  ],
+  "edges": [
+    "directed by",
+    "stars",
+    "is a",
+    "release year",
+    "produced by"
+  ]
+}

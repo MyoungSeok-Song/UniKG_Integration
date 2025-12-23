@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "post-metal genre",
+    "instrument",
+    "synthesizer",
+    "Nord",
+    "sludge metal genre",
+    "Year of No Light album Nord",
+    "singing",
+    "The Year of No Light"
+  ],
+  "relations": [
+    [
+      "Year of No Light album Nord",
+      "is in",
+      "post-metal genre"
+    ],
+    [
+      "Year of No Light album Nord",
+      "is in",
+      "sludge metal genre"
+    ],
+    [
+      "synthesizer",
+      "is an",
+      "instrument"
+    ],
+    [
+      "post-metal genre",
+      "uses",
+      "synthesizer"
+    ],
+    [
+      "sludge metal genre",
+      "includes",
+      "singing"
+    ],
+    [
+      "The Year of No Light",
+      "has album",
+      "Nord"
+    ],
+    [
+      "The Year of No Light",
+      "has album",
+      "Year of No Light album Nord"
+    ],
+    [
+      "Year of No Light album Nord",
+      "is also known as",
+      "Nord"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "has album",
+    "is in",
+    "is also known as",
+    "uses",
+    "includes"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "unincorporated community",
+    "St. Louis County",
+    "Missouri",
+    "Calm",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Calm",
+      "is in",
+      "United States"
+    ],
+    [
+      "Calm",
+      "is an",
+      "unincorporated community"
+    ],
+    [
+      "St. Louis County",
+      "is in",
+      "Missouri"
+    ],
+    [
+      "Calm",
+      "is in",
+      "St. Louis County"
+    ],
+    [
+      "Calm",
+      "is in",
+      "Missouri"
+    ],
+    [
+      "Missouri",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is in"
+  ]
+}

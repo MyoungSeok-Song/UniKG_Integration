@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "co-op education program",
+    "University of Victoria Faculty of Law",
+    "Canada",
+    "common law school"
+  ],
+  "relations": [
+    [
+      "common law school",
+      "is in",
+      "Canada"
+    ],
+    [
+      "University of Victoria Faculty of Law",
+      "is a",
+      "common law school"
+    ],
+    [
+      "University of Victoria Faculty of Law",
+      "offers",
+      "co-op education program"
+    ],
+    [
+      "University of Victoria Faculty of Law",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "offers",
+    "is a",
+    "is in"
+  ]
+}

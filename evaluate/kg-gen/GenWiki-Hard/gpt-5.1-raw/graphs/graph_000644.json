@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "priest",
+    "Jakarta",
+    "December 26, 1966",
+    "Gilbert Lumoindong",
+    "Indonesia"
+  ],
+  "relations": [
+    [
+      "Gilbert Lumoindong",
+      "was born on",
+      "December 26, 1966"
+    ],
+    [
+      "Gilbert Lumoindong",
+      "was born in",
+      "Jakarta"
+    ],
+    [
+      "Gilbert Lumoindong",
+      "is from",
+      "Indonesia"
+    ],
+    [
+      "Gilbert Lumoindong",
+      "is a",
+      "priest"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was born on",
+    "is a",
+    "was born in"
+  ]
+}

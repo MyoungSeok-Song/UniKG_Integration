@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "family of longhorn beetles",
+    "genus",
+    "Falsischnolea",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "Falsischnolea",
+      "is in",
+      "family of longhorn beetles"
+    ],
+    [
+      "family of longhorn beetles",
+      "is parent taxon of",
+      "Falsischnolea"
+    ],
+    [
+      "Falsischnolea",
+      "is a",
+      "genus"
+    ],
+    [
+      "family of longhorn beetles",
+      "is family of",
+      "family of longhorn beetles"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is family of",
+    "is parent taxon of"
+  ]
+}

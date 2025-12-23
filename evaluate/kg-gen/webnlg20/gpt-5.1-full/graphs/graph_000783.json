@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "230.05 minute long album",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The Velvet Underground",
+      "recorded in",
+      "United States"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is",
+      "230.05 minute long album"
+    ],
+    [
+      "The Velvet Underground",
+      "recorded in",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "230.05 minute long album",
+      "recorded in",
+      "United States"
+    ],
+    [
+      "230.05 minute long album",
+      "is",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "recorded in",
+      "United States"
+    ],
+    [
+      "The Velvet Underground",
+      "recorded in",
+      "230.05 minute long album"
+    ]
+  ],
+  "edges": [
+    "recorded in",
+    "is"
+  ]
+}

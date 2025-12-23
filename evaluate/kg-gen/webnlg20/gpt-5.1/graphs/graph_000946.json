@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "$108,600,000",
+    "S.A. corporation",
+    "10,252 employees",
+    "healthcare products",
+    "Mantecorp",
+    "parent",
+    "pharmaceutical company",
+    "net income",
+    "Hypermarcas"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is parent of",
+      "Mantecorp"
+    ],
+    [
+      "Hypermarcas",
+      "makes",
+      "healthcare products"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "pharmaceutical company"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "net income"
+    ],
+    [
+      "parent",
+      "to",
+      "Mantecorp"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "10,252 employees"
+    ],
+    [
+      "Hypermarcas",
+      "has net income of",
+      "$108,600,000"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "parent"
+    ],
+    [
+      "Hypermarcas",
+      "operates as",
+      "S.A. corporation"
+    ],
+    [
+      "net income",
+      "amount",
+      "$108,600,000"
+    ]
+  ],
+  "edges": [
+    "has net income of",
+    "is a",
+    "is parent of",
+    "makes",
+    "operates as",
+    "has",
+    "amount",
+    "to"
+  ]
+}

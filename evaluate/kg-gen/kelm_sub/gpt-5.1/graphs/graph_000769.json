@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "family Menesiaceae",
+    "species of fungus",
+    "Menesia gleneoides",
+    "Menesiaceae",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Menesia gleneoides",
+      "is",
+      "species of fungus"
+    ],
+    [
+      "Menesia gleneoides",
+      "is",
+      "taxon"
+    ],
+    [
+      "taxon",
+      "is also called",
+      "Menesia gleneoides"
+    ],
+    [
+      "Menesia gleneoides",
+      "belongs to",
+      "family Menesiaceae"
+    ],
+    [
+      "Menesia gleneoides",
+      "is in",
+      "Menesiaceae"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is",
+    "is in",
+    "is also called"
+  ]
+}

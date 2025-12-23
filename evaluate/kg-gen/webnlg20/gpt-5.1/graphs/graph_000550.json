@@ -1,0 +1,99 @@
+{
+  "entities": [
+    "orbital period",
+    "418476000000.0 AU",
+    "1249.6",
+    "epoch",
+    "apoapsis",
+    "31 July 2016",
+    "JD2457600.5",
+    "periapsis",
+    "20378.5",
+    "asteroid",
+    "rotation period",
+    "Stavropolis 1147",
+    "260855000000.0"
+  ],
+  "relations": [
+    [
+      "epoch",
+      "has value",
+      "JD2457600.5"
+    ],
+    [
+      "epoch",
+      "has value",
+      "31 July 2016"
+    ],
+    [
+      "Stavropolis 1147",
+      "has rotation period",
+      "20378.5"
+    ],
+    [
+      "Stavropolis 1147",
+      "is a",
+      "asteroid"
+    ],
+    [
+      "rotation period",
+      "has value",
+      "20378.5"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0 AU"
+    ],
+    [
+      "Stavropolis 1147",
+      "has epoch",
+      "JD2457600.5"
+    ],
+    [
+      "Stavropolis 1147",
+      "has epoch",
+      "31 July 2016"
+    ],
+    [
+      "Stavropolis 1147",
+      "has orbital period",
+      "1249.6"
+    ],
+    [
+      "orbital period",
+      "has value",
+      "1249.6"
+    ],
+    [
+      "31 July 2016",
+      "corresponds to",
+      "JD2457600.5"
+    ],
+    [
+      "periapsis",
+      "has value",
+      "260855000000.0"
+    ],
+    [
+      "Stavropolis 1147",
+      "has periapsis",
+      "260855000000.0"
+    ],
+    [
+      "Stavropolis 1147",
+      "has apoapsis",
+      "418476000000.0 AU"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has apoapsis",
+    "has epoch",
+    "has periapsis",
+    "has orbital period",
+    "corresponds to",
+    "has rotation period",
+    "has value"
+  ]
+}

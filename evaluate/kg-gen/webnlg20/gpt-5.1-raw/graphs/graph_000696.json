@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "HBO",
+    "the film ‘Death on a Factory Farm’",
+    "Tom Simon",
+    "Geof Bartz"
+  ],
+  "relations": [
+    [
+      "HBO",
+      "broadcasted",
+      "the film ‘Death on a Factory Farm’"
+    ],
+    [
+      "Geof Bartz",
+      "edited",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Geof Bartz",
+      "edited",
+      "the film ‘Death on a Factory Farm’"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "the film ‘Death on a Factory Farm’"
+    ],
+    [
+      "HBO",
+      "broadcasted",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "edited",
+    "directed",
+    "broadcasted"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "actor",
+    "The Devil's Advocate",
+    "May 25, 1995",
+    "films",
+    "Chicago",
+    "United States",
+    "Brandon Perea",
+    "The Man from U.N.A."
+  ],
+  "relations": [
+    [
+      "Brandon Perea",
+      "starred in",
+      "The Devil's Advocate"
+    ],
+    [
+      "Chicago",
+      "is in",
+      "United States"
+    ],
+    [
+      "Brandon Perea",
+      "was born in",
+      "United States"
+    ],
+    [
+      "The Devil's Advocate",
+      "is a",
+      "films"
+    ],
+    [
+      "Brandon Perea",
+      "was born in",
+      "May 25, 1995"
+    ],
+    [
+      "Brandon Perea",
+      "is a",
+      "actor"
+    ],
+    [
+      "Brandon Perea",
+      "was born in",
+      "Chicago"
+    ],
+    [
+      "Brandon Perea",
+      "starred in",
+      "The Man from U.N.A."
+    ],
+    [
+      "The Man from U.N.A.",
+      "is a",
+      "films"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was born in",
+    "starred in"
+  ]
+}

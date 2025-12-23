@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "stock corporation",
+    "Heinrich Schurter",
+    "limited partnership",
+    "1949",
+    "Switzerland",
+    "1933",
+    "Lucerne",
+    "1990",
+    "Schurter Holding AG"
+  ],
+  "relations": [
+    [
+      "Schurter Holding AG",
+      "was converted into",
+      "1949"
+    ],
+    [
+      "Lucerne",
+      "is in",
+      "Switzerland"
+    ],
+    [
+      "Schurter Holding AG",
+      "was founded by",
+      "Heinrich Schurter"
+    ],
+    [
+      "Schurter Holding AG",
+      "was founded in",
+      "Lucerne"
+    ],
+    [
+      "Schurter Holding AG",
+      "was founded in",
+      "limited partnership"
+    ],
+    [
+      "Schurter Holding AG",
+      "was founded in",
+      "1933"
+    ],
+    [
+      "Schurter Holding AG",
+      "was founded in",
+      "1990"
+    ],
+    [
+      "Schurter Holding AG",
+      "was converted into",
+      "stock corporation"
+    ]
+  ],
+  "edges": [
+    "was converted into",
+    "was founded by",
+    "is in"
+  ]
+}

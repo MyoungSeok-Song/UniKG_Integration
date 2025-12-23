@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Susan Helper",
+    "writer",
+    "woman",
+    "Susan",
+    "Oberlin College",
+    "economist",
+    "Case Western Reserve University"
+  ],
+  "relations": [
+    [
+      "Susan Helper",
+      "graduated from",
+      "Oberlin College"
+    ],
+    [
+      "Susan",
+      "worked at",
+      "Case Western Reserve University"
+    ],
+    [
+      "Susan",
+      "is a",
+      "woman"
+    ],
+    [
+      "Susan Helper",
+      "is a",
+      "economist"
+    ],
+    [
+      "Susan",
+      "is a",
+      "writer"
+    ],
+    [
+      "Susan Helper",
+      "has birth name",
+      "Susan"
+    ]
+  ],
+  "edges": [
+    "has birth name",
+    "worked at",
+    "is a",
+    "graduated from"
+  ]
+}

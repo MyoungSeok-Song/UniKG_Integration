@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "genre",
+    "proto-punk",
+    "Velvet Underground"
+  ],
+  "relations": [
+    [
+      "Velvet Underground",
+      "has genre",
+      "proto-punk"
+    ],
+    [
+      "proto-punk",
+      "is a",
+      "genre"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "is a"
+  ]
+}

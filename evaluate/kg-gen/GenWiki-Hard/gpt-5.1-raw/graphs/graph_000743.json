@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "strong tropical cyclone",
+    "Severe Tropical Cyclone Amos",
+    "Samoan Islands",
+    "Wallis and Futuna",
+    "Fijian Islands"
+  ],
+  "relations": [
+    [
+      "Severe Tropical Cyclone Amos",
+      "affected",
+      "Fijian Islands"
+    ],
+    [
+      "Severe Tropical Cyclone Amos",
+      "was",
+      "strong tropical cyclone"
+    ],
+    [
+      "Severe Tropical Cyclone Amos",
+      "affected",
+      "Wallis and Futuna"
+    ],
+    [
+      "Severe Tropical Cyclone Amos",
+      "affected",
+      "Samoan Islands"
+    ]
+  ],
+  "edges": [
+    "was",
+    "affected"
+  ]
+}

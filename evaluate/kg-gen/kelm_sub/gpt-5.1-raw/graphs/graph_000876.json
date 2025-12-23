@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "village",
+    "administrative district",
+    "Gieregi",
+    "Poland",
+    "Gmina Wielkie Oczy"
+  ],
+  "relations": [
+    [
+      "Gieregi",
+      "is a",
+      "village"
+    ],
+    [
+      "Gieregi",
+      "is in administrative district of",
+      "Gmina Wielkie Oczy"
+    ],
+    [
+      "Gieregi",
+      "is in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "is in administrative district of",
+    "is in",
+    "is a"
+  ]
+}

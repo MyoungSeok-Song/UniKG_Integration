@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "producer",
+    "director",
+    "Jamie Lawrence",
+    "music",
+    "movie",
+    "Tom Simon"
+  ],
+  "relations": [
+    [
+      "music",
+      "for",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "is a",
+      "producer"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed",
+      "music"
+    ],
+    [
+      "director",
+      "of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "producer",
+      "of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "movie"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "is a",
+      "director"
+    ]
+  ],
+  "edges": [
+    "for",
+    "composed",
+    "produced",
+    "directed",
+    "of",
+    "is a"
+  ]
+}

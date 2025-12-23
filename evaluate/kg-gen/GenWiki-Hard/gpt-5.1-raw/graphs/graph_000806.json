@@ -1,0 +1,106 @@
+{
+  "entities": [
+    "towns",
+    "airstrip",
+    "Paga",
+    "ICAO",
+    "Navrongo",
+    "Navrongo Airport",
+    "Paga Airstrip",
+    "Upper East Region",
+    "Ghana",
+    "Kassena-Nankana District",
+    "DGLN"
+  ],
+  "relations": [
+    [
+      "Navrongo Airport",
+      "is",
+      "airstrip"
+    ],
+    [
+      "Paga",
+      "is in",
+      "Kassena-Nankana District"
+    ],
+    [
+      "Navrongo Airport",
+      "serves",
+      "Paga"
+    ],
+    [
+      "Navrongo",
+      "is a",
+      "towns"
+    ],
+    [
+      "Paga Airstrip",
+      "has ICAO code",
+      "DGLN"
+    ],
+    [
+      "Paga Airstrip",
+      "serves",
+      "Navrongo"
+    ],
+    [
+      "Paga",
+      "is a",
+      "towns"
+    ],
+    [
+      "Kassena-Nankana District",
+      "is in",
+      "Upper East Region"
+    ],
+    [
+      "Upper East Region",
+      "is in",
+      "Ghana"
+    ],
+    [
+      "Navrongo Airport",
+      "serves",
+      "Navrongo"
+    ],
+    [
+      "Paga Airstrip",
+      "is",
+      "airstrip"
+    ],
+    [
+      "Navrongo",
+      "is in",
+      "Kassena-Nankana District"
+    ],
+    [
+      "ICAO",
+      "code",
+      "DGLN"
+    ],
+    [
+      "Navrongo Airport",
+      "is also known as",
+      "Paga Airstrip"
+    ],
+    [
+      "Paga Airstrip",
+      "serves",
+      "Paga"
+    ],
+    [
+      "Navrongo Airport",
+      "has ICAO code",
+      "DGLN"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is",
+    "is also known as",
+    "is in",
+    "code",
+    "is a",
+    "serves"
+  ]
+}

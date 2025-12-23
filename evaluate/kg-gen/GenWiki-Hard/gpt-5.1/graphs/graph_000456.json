@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "fine art photographer",
+    "German artist",
+    "sculptor",
+    "1964",
+    "painter",
+    "Lower Saxony",
+    "Ralph Tepel",
+    "sound performance artist",
+    "Germany",
+    "Celle"
+  ],
+  "relations": [
+    [
+      "Ralph Tepel",
+      "was born in",
+      "Celle"
+    ],
+    [
+      "Celle",
+      "is in",
+      "Lower Saxony"
+    ],
+    [
+      "Ralph Tepel",
+      "is a",
+      "sound performance artist"
+    ],
+    [
+      "Ralph Tepel",
+      "is a",
+      "painter"
+    ],
+    [
+      "Ralph Tepel",
+      "is a",
+      "German artist"
+    ],
+    [
+      "Ralph Tepel",
+      "was born in",
+      "Lower Saxony"
+    ],
+    [
+      "Ralph Tepel",
+      "was born in",
+      "Germany"
+    ],
+    [
+      "Ralph Tepel",
+      "was born in year",
+      "1964"
+    ],
+    [
+      "Ralph Tepel",
+      "is a",
+      "fine art photographer"
+    ],
+    [
+      "Lower Saxony",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Ralph Tepel",
+      "is a",
+      "sculptor"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is a",
+    "was born in year",
+    "is in"
+  ]
+}

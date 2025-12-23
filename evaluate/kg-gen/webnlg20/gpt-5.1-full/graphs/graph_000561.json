@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Harry Carey",
+    "Alliance Films Corporation",
+    "IMDb id 0004319",
+    "Progressive Motion Picture Company",
+    "McVeagh of the South Seas"
+  ],
+  "relations": [
+    [
+      "McVeagh of the South Seas",
+      "has IMDb id",
+      "IMDb id 0004319"
+    ],
+    [
+      "Alliance Films Corporation",
+      "distributed",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "had a role in",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Progressive Motion Picture Company",
+      "produced",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "produced",
+      "Progressive Motion Picture Company"
+    ],
+    [
+      "Harry Carey",
+      "wrote",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "was written by",
+      "Harry Carey"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "distributed",
+      "Alliance Films Corporation"
+    ]
+  ],
+  "edges": [
+    "had a role in",
+    "wrote",
+    "has IMDb id",
+    "produced",
+    "distributed",
+    "was written by"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "June 11, 1929",
+    "260855000000.0",
+    "Grigory Neujmin",
+    "418476000000.0",
+    "1147 Stavropolis",
+    "periapsis",
+    "rotation period",
+    "apoapsis",
+    "20378.5"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has physical property",
+      "rotation period"
+    ],
+    [
+      "1147 Stavropolis",
+      "has rotation period",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis (distance)",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis (distance)",
+      "260855000000.0"
+    ],
+    [
+      "rotation period",
+      "has numerical value",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ],
+    [
+      "Grigory Neujmin",
+      "discovered",
+      "1147 Stavropolis"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital parameter",
+      "apoapsis"
+    ],
+    [
+      "apoapsis",
+      "has numerical value",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital parameter",
+      "periapsis"
+    ],
+    [
+      "periapsis",
+      "has numerical value",
+      "260855000000.0"
+    ]
+  ],
+  "edges": [
+    "discovered",
+    "has apoapsis (distance)",
+    "has physical property",
+    "has numerical value",
+    "has orbital parameter",
+    "has periapsis (distance)",
+    "has rotation period",
+    "was discovered on"
+  ]
+}

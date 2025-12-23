@@ -1,0 +1,96 @@
+{
+  "entities": [
+    "North-West District",
+    "village of Savuti",
+    "ICAO : FBSV",
+    "Savuti",
+    "airport",
+    "Savuti Airport",
+    "FBSV",
+    "Botswana",
+    "SVT",
+    "campsites of Savuti",
+    "runway",
+    "IATA : SVT",
+    "Chobe National Park"
+  ],
+  "relations": [
+    [
+      "Savuti Airport",
+      "has IATA code",
+      "SVT"
+    ],
+    [
+      "runway",
+      "is north of",
+      "village of Savuti"
+    ],
+    [
+      "Savuti Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "runway",
+      "is north of",
+      "campsites of Savuti"
+    ],
+    [
+      "Savuti Airport",
+      "has IATA designation",
+      "IATA : SVT"
+    ],
+    [
+      "Savuti Airport",
+      "has ICAO designation",
+      "ICAO : FBSV"
+    ],
+    [
+      "North-West District",
+      "is in",
+      "Botswana"
+    ],
+    [
+      "campsites of Savuti",
+      "are part of",
+      "Savuti"
+    ],
+    [
+      "village of Savuti",
+      "is part of",
+      "Savuti"
+    ],
+    [
+      "Savuti Airport",
+      "serves",
+      "Chobe National Park"
+    ],
+    [
+      "Chobe National Park",
+      "is in",
+      "North-West District"
+    ],
+    [
+      "Chobe National Park",
+      "is in",
+      "Botswana"
+    ],
+    [
+      "Savuti Airport",
+      "has ICAO code",
+      "FBSV"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "has IATA designation",
+    "has ICAO designation",
+    "is part of",
+    "is in",
+    "is a",
+    "is north of",
+    "serves",
+    "are part of",
+    "has IATA code"
+  ]
+}

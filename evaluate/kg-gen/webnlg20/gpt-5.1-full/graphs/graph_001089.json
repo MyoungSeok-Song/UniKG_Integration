@@ -1,0 +1,91 @@
+{
+  "entities": [
+    "California",
+    "Department of Commerce gold medal",
+    "Chief of the Astronaut Office",
+    "United States Navy",
+    "November 18th, 1923",
+    "1963",
+    "Alan Shepard",
+    "Department of Commerce",
+    "United States national",
+    "Distinguished Service Medal",
+    "Astronaut Office",
+    "New Hampshire",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "born in",
+      "November 18th, 1923"
+    ],
+    [
+      "Chief of the Astronaut Office",
+      "of organization",
+      "Astronaut Office"
+    ],
+    [
+      "Alan Shepard",
+      "awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Alan Shepard",
+      "born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "national of",
+      "United States"
+    ],
+    [
+      "Alan Shepard",
+      "held position in year",
+      "1963"
+    ],
+    [
+      "United States Navy",
+      "awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Department of Commerce gold medal",
+      "associated with",
+      "Department of Commerce"
+    ],
+    [
+      "Distinguished Service Medal",
+      "higher than",
+      "Department of Commerce gold medal"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "is a",
+      "United States national"
+    ],
+    [
+      "Alan Shepard",
+      "held position",
+      "Chief of the Astronaut Office"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "higher than",
+    "held position",
+    "awarded",
+    "held position in year",
+    "of organization",
+    "died in",
+    "is a",
+    "associated with",
+    "national of"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Ciudad Madero",
+    "Tamaulipas",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Ciudad Madero",
+      "is the capital of",
+      "Ciudad Madero"
+    ],
+    [
+      "Ciudad Madero",
+      "is located in",
+      "Tamaulipas"
+    ],
+    [
+      "Ciudad Madero",
+      "is located in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is the capital of",
+    "is located in"
+  ]
+}

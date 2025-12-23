@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "1819",
+    "Francisco Goya",
+    "canvas",
+    "Frick Collection",
+    "The Forge",
+    "The Forge (Goya)",
+    "genre art painting"
+  ],
+  "relations": [
+    [
+      "The Forge (Goya)",
+      "is in",
+      "Frick Collection"
+    ],
+    [
+      "The Forge (Goya)",
+      "is made of",
+      "canvas"
+    ],
+    [
+      "The Forge (Goya)",
+      "was created in",
+      "1819"
+    ],
+    [
+      "The Forge",
+      "was created in",
+      "1819"
+    ],
+    [
+      "The Forge (Goya)",
+      "is a",
+      "genre art painting"
+    ],
+    [
+      "The Forge",
+      "is a",
+      "genre art painting"
+    ],
+    [
+      "The Forge (Goya)",
+      "was created in",
+      "Francisco Goya"
+    ],
+    [
+      "The Forge",
+      "was created in",
+      "Francisco Goya"
+    ]
+  ],
+  "edges": [
+    "is made of",
+    "was created in",
+    "is in",
+    "is a"
+  ]
+}

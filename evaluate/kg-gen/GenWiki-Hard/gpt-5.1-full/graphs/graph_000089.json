@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "2012 NCAA Division I FBS football season",
+    "West Virginia University",
+    "Big 12 Conference",
+    "2012 West Virginia Mountaineers football team",
+    "West Virginia Mountaineers"
+  ],
+  "relations": [
+    [
+      "2012 West Virginia Mountaineers football team",
+      "represented",
+      "West Virginia University"
+    ],
+    [
+      "West Virginia Mountaineers",
+      "had first season as members of",
+      "Big 12 Conference"
+    ],
+    [
+      "2012 West Virginia Mountaineers football team",
+      "were members of",
+      "Big 12 Conference"
+    ],
+    [
+      "2012 NCAA Division I FBS football season",
+      "was first Big 12 Conference season for",
+      "West Virginia Mountaineers"
+    ],
+    [
+      "2012 West Virginia Mountaineers football team",
+      "played in",
+      "2012 NCAA Division I FBS football season"
+    ]
+  ],
+  "edges": [
+    "were members of",
+    "was first Big 12 Conference season for",
+    "played in",
+    "represented",
+    "had first season as members of"
+  ]
+}

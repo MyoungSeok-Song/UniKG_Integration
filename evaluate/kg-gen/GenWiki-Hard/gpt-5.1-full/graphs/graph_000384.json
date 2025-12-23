@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Devon",
+    "Bickingcott",
+    "England",
+    "village"
+  ],
+  "relations": [
+    [
+      "Bickingcott",
+      "is in",
+      "England"
+    ],
+    [
+      "Bickingcott",
+      "is in",
+      "Devon"
+    ],
+    [
+      "Devon",
+      "is in",
+      "England"
+    ],
+    [
+      "Bickingcott",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "St. Louis",
+    "230:05",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Missouri",
+    "the Velvet Underground",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was produced by",
+      "the Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "Missouri"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St. Louis"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "United States"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "the Velvet Underground"
+    ],
+    [
+      "Missouri",
+      "is in",
+      "United States"
+    ],
+    [
+      "St. Louis",
+      "is in",
+      "Missouri"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has run time",
+      "230:05"
+    ]
+  ],
+  "edges": [
+    "has run time",
+    "was released by",
+    "was recorded in",
+    "is in",
+    "was produced by"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "fruit chafer",
+    "Pachnoda impressa",
+    "Scarabaeidae",
+    "beetles",
+    "Cetoniinae",
+    "species"
+  ],
+  "relations": [
+    [
+      "Pachnoda impressa",
+      "belongs to",
+      "Scarabaeidae"
+    ],
+    [
+      "Pachnoda impressa",
+      "is",
+      "Pachnoda impressa"
+    ],
+    [
+      "Pachnoda impressa",
+      "belongs to",
+      "fruit chafer"
+    ],
+    [
+      "Scarabaeidae",
+      "is also called",
+      "Scarabaeidae"
+    ],
+    [
+      "Pachnoda impressa",
+      "belongs to",
+      "beetles"
+    ],
+    [
+      "Cetoniinae",
+      "is also called",
+      "Cetoniinae"
+    ],
+    [
+      "Pachnoda impressa",
+      "is",
+      "species"
+    ],
+    [
+      "Pachnoda impressa",
+      "belongs to",
+      "Cetoniinae"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is also called",
+    "belongs to"
+  ]
+}

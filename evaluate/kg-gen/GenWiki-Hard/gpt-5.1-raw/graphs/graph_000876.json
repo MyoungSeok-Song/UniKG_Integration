@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Mexican",
+    "politician",
+    "23 August 1956",
+    "PRI",
+    "Alberto Curi Naime",
+    "Mexican politician"
+  ],
+  "relations": [
+    [
+      "Alberto Curi Naime",
+      "is a",
+      "Mexican politician"
+    ],
+    [
+      "Mexican politician",
+      "has occupation",
+      "politician"
+    ],
+    [
+      "Alberto Curi Naime",
+      "was born on",
+      "23 August 1956"
+    ],
+    [
+      "Alberto Curi Naime",
+      "is a",
+      "politician"
+    ],
+    [
+      "Mexican politician",
+      "has nationality",
+      "Mexican"
+    ],
+    [
+      "Alberto Curi Naime",
+      "is affiliated with",
+      "PRI"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has occupation",
+    "has nationality",
+    "is affiliated with",
+    "is a"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "entities": [
+    "Plesetsk Cosmodrome Site 133",
+    "Plesetsk Cosmodrome",
+    "Rokot",
+    "European Space Agency",
+    "CryoSat-1",
+    "launchpad",
+    "launch of the CryoSat-1",
+    "rocket carrier",
+    "October 8, 2005",
+    "Earth observation satellite",
+    "operator"
+  ],
+  "relations": [
+    [
+      "European Space Agency",
+      "is",
+      "operator"
+    ],
+    [
+      "Rokot",
+      "used",
+      "launch of the CryoSat-1"
+    ],
+    [
+      "rocket carrier",
+      "is",
+      "Rokot"
+    ],
+    [
+      "operator",
+      "of",
+      "CryoSat-1"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "used",
+      "rocket carrier"
+    ],
+    [
+      "CryoSat-1",
+      "is",
+      "Earth observation satellite"
+    ],
+    [
+      "CryoSat-1",
+      "is",
+      "CryoSat-1"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "occurred on",
+      "October 8, 2005"
+    ],
+    [
+      "launchpad",
+      "occurred on",
+      "Plesetsk Cosmodrome Site 133"
+    ],
+    [
+      "European Space Agency",
+      "is operator of",
+      "CryoSat-1"
+    ],
+    [
+      "CryoSat-1",
+      "is operated by",
+      "European Space Agency"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "used",
+      "Rokot"
+    ],
+    [
+      "Rokot",
+      "is",
+      "rocket carrier"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "had launchpad at",
+      "Plesetsk Cosmodrome Site 133"
+    ],
+    [
+      "rocket carrier",
+      "used",
+      "launch of the CryoSat-1"
+    ],
+    [
+      "Plesetsk Cosmodrome Site 133",
+      "is site of",
+      "Plesetsk Cosmodrome"
+    ],
+    [
+      "launchpad",
+      "occurred on",
+      "October 8, 2005"
+    ]
+  ],
+  "edges": [
+    "used",
+    "had launchpad at",
+    "is",
+    "occurred on",
+    "of",
+    "is operated by",
+    "is site of",
+    "is operator of"
+  ]
+}

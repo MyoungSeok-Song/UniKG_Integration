@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "taxon",
+    "Paraselotis",
+    "type species",
+    "family Gelechiidae",
+    "moths",
+    "Paraselotis pelochroa",
+    "genus",
+    "Gelechiidae"
+  ],
+  "relations": [
+    [
+      "family Gelechiidae",
+      "refers to",
+      "Gelechiidae"
+    ],
+    [
+      "Paraselotis",
+      "is a",
+      "genus"
+    ],
+    [
+      "Paraselotis",
+      "is in",
+      "family Gelechiidae"
+    ],
+    [
+      "Paraselotis",
+      "is in family",
+      "Gelechiidae"
+    ],
+    [
+      "Paraselotis pelochroa",
+      "is type species of",
+      "Paraselotis"
+    ],
+    [
+      "Paraselotis pelochroa",
+      "is type species of",
+      "taxon"
+    ],
+    [
+      "Paraselotis",
+      "is a genus of",
+      "moths"
+    ],
+    [
+      "Paraselotis pelochroa",
+      "is",
+      "type species"
+    ],
+    [
+      "Paraselotis",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is type species of",
+    "is a genus of",
+    "is in family",
+    "is a",
+    "is in",
+    "is"
+  ]
+}

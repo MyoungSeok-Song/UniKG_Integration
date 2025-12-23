@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "CROC",
+    "1992",
+    "Moscow",
+    "closed joint-stock company"
+  ],
+  "relations": [
+    [
+      "CROC",
+      "was founded in",
+      "1992"
+    ],
+    [
+      "CROC",
+      "is a",
+      "closed joint-stock company"
+    ],
+    [
+      "CROC",
+      "was founded in",
+      "Moscow"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is a"
+  ]
+}

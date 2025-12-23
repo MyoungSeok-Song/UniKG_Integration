@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Trane",
+    "LaCrosse, Wisconsin",
+    "operating income of $875.4 million",
+    "company",
+    "net income of $556 million"
+  ],
+  "relations": [
+    [
+      "Trane",
+      "has",
+      "operating income of $875.4 million"
+    ],
+    [
+      "Trane",
+      "has",
+      "net income of $556 million"
+    ],
+    [
+      "Trane",
+      "is a",
+      "company"
+    ],
+    [
+      "Trane",
+      "was founded in",
+      "LaCrosse, Wisconsin"
+    ]
+  ],
+  "edges": [
+    "has",
+    "was founded in",
+    "is a"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "American Locomotive Company",
+    "August 1956",
+    "May 1950",
+    "diesel-electric transmission",
+    "ALCO RS-3",
+    "length"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has transmission type",
+      "diesel-electric transmission"
+    ],
+    [
+      "American Locomotive Company",
+      "built",
+      "ALCO RS-3"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced starting in",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced until",
+      "August 1956"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "length",
+      "is measured as",
+      "17068.8 millimetres"
+    ]
+  ],
+  "edges": [
+    "was produced until",
+    "was produced starting in",
+    "has length",
+    "has transmission type",
+    "built",
+    "is measured as"
+  ]
+}

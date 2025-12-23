@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "football player",
+    "Paraguay",
+    "Luque",
+    "manager",
+    "December 12, 1986",
+    "Derlis Ortiz"
+  ],
+  "relations": [
+    [
+      "Derlis Ortiz",
+      "is a",
+      "manager"
+    ],
+    [
+      "Derlis Ortiz",
+      "is a",
+      "football player"
+    ],
+    [
+      "Derlis Ortiz",
+      "born on",
+      "Luque"
+    ],
+    [
+      "Derlis Ortiz",
+      "born on",
+      "December 12, 1986"
+    ],
+    [
+      "Derlis Ortiz",
+      "from",
+      "Paraguay"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "born on",
+    "from"
+  ]
+}

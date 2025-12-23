@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "England",
+    "Lady Anne Monson",
+    "Kingdom of England",
+    "India",
+    "George Monson"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "is from",
+      "Kingdom of England"
+    ],
+    [
+      "George Monson",
+      "was married to",
+      "Lady Anne Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "resided in",
+      "India"
+    ],
+    [
+      "Lady Anne Monson",
+      "was married to",
+      "George Monson"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was married to",
+    "resided in"
+  ]
+}

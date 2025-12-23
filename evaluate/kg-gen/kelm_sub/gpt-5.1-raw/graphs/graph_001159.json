@@ -1,0 +1,26 @@
+{
+  "entities": [
+    "Minister of Internal Affairs",
+    "Minister of Internal Affairs (position)",
+    "subordinate position",
+    "Interior Minister",
+    "Serbia",
+    "Cabinet of Serbia"
+  ],
+  "relations": [
+    [
+      "Minister of Internal Affairs",
+      "is a position in",
+      "Cabinet of Serbia"
+    ],
+    [
+      "Interior Minister",
+      "is subordinate position of",
+      "Minister of Internal Affairs"
+    ]
+  ],
+  "edges": [
+    "is a position in",
+    "is subordinate position of"
+  ]
+}

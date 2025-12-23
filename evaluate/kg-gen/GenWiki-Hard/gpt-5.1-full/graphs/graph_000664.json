@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Peru",
+    "Imperial District",
+    "sixteen districts",
+    "Cañete"
+  ],
+  "relations": [
+    [
+      "Imperial District",
+      "is in",
+      "sixteen districts"
+    ],
+    [
+      "Cañete",
+      "is in",
+      "Peru"
+    ],
+    [
+      "sixteen districts",
+      "are of",
+      "Cañete"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "are of"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "national museum",
+    "National Museum of Qatar",
+    "Qatar",
+    "Doha"
+  ],
+  "relations": [
+    [
+      "National Museum of Qatar",
+      "is a",
+      "national museum"
+    ],
+    [
+      "National Museum of Qatar",
+      "is in",
+      "Doha"
+    ],
+    [
+      "Doha",
+      "is in",
+      "Qatar"
+    ],
+    [
+      "National Museum of Qatar",
+      "is in",
+      "Qatar"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

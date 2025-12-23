@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Bedford Aerodrome",
+    "sea level",
+    "83.2 meters"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "is above",
+      "sea level"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2 meters"
+    ]
+  ],
+  "edges": [
+    "has elevation",
+    "is above"
+  ]
+}

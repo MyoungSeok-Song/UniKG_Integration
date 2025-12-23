@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Cincinnati",
+    "American football player",
+    "USA",
+    "Steve Apke",
+    "August 3rd 1965",
+    "US Men's National Football Team member",
+    "US Men's National Football Team"
+  ],
+  "relations": [
+    [
+      "US Men's National Football Team member",
+      "is a member of",
+      "US Men's National Football Team"
+    ],
+    [
+      "Steve Apke",
+      "is a",
+      "American football player"
+    ],
+    [
+      "Steve Apke",
+      "is a",
+      "US Men's National Football Team member"
+    ],
+    [
+      "Steve Apke",
+      "is a member of",
+      "US Men's National Football Team"
+    ],
+    [
+      "Steve Apke",
+      "was born on",
+      "Cincinnati"
+    ],
+    [
+      "Steve Apke",
+      "was born on",
+      "August 3rd 1965"
+    ],
+    [
+      "Steve Apke",
+      "was born on",
+      "USA"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a member of",
+    "is a"
+  ]
+}

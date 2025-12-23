@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "neurological problems",
+    "Adnan Latif",
+    "car accident",
+    "head injuries",
+    "1994"
+  ],
+  "relations": [
+    [
+      "car accident",
+      "occurred in",
+      "1994"
+    ],
+    [
+      "car accident",
+      "resulted in",
+      "head injuries"
+    ],
+    [
+      "head injuries",
+      "led to",
+      "neurological problems"
+    ],
+    [
+      "Adnan Latif",
+      "suffered",
+      "head injuries"
+    ],
+    [
+      "Adnan Latif",
+      "has",
+      "neurological problems"
+    ],
+    [
+      "Adnan Latif",
+      "was in",
+      "car accident"
+    ]
+  ],
+  "edges": [
+    "was in",
+    "led to",
+    "resulted in",
+    "occurred in",
+    "has",
+    "suffered"
+  ]
+}

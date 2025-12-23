@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Ontario",
+    "Canadian College of Naturopathic Medicine",
+    "private not-for-profit institution",
+    "CCNM",
+    "Toronto",
+    "Canada"
+  ],
+  "relations": [
+    [
+      "Canadian College of Naturopathic Medicine",
+      "is located in",
+      "Ontario"
+    ],
+    [
+      "Canadian College of Naturopathic Medicine",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Canadian College of Naturopathic Medicine",
+      "abbreviated as",
+      "CCNM"
+    ],
+    [
+      "CCNM",
+      "refers to",
+      "Canadian College of Naturopathic Medicine"
+    ],
+    [
+      "Canadian College of Naturopathic Medicine",
+      "is a",
+      "private not-for-profit institution"
+    ],
+    [
+      "Ontario",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Canadian College of Naturopathic Medicine",
+      "is located in",
+      "Toronto"
+    ],
+    [
+      "Toronto",
+      "is in",
+      "Ontario"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is in",
+    "abbreviated as",
+    "is a",
+    "is located in"
+  ]
+}

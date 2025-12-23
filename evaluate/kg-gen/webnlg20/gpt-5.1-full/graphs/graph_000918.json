@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Lionsgate",
+    "English-language movie",
+    "Super Capers",
+    "en",
+    "Roadside Attractions",
+    "ISO 639-1 code"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is",
+      "English-language movie"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "Super Capers"
+    ],
+    [
+      "en",
+      "is",
+      "ISO 639-1 code"
+    ],
+    [
+      "Super Capers",
+      "has ISO 639-1 code",
+      "en"
+    ],
+    [
+      "Lionsgate",
+      "distributed",
+      "Super Capers"
+    ],
+    [
+      "Roadside Attractions",
+      "distributed",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "has ISO 639-1 code",
+    "is",
+    "distributed"
+  ]
+}

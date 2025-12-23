@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Nijkerk",
+    "hamlet",
+    "Gelderland",
+    "Holk",
+    "Amersfoort"
+  ],
+  "relations": [
+    [
+      "Holk",
+      "is in",
+      "Nijkerk"
+    ],
+    [
+      "Gelderland",
+      "is",
+      "Gelderland"
+    ],
+    [
+      "Holk",
+      "is",
+      "hamlet"
+    ],
+    [
+      "Holk",
+      "lies about 7 km northeast of",
+      "Amersfoort"
+    ],
+    [
+      "Holk",
+      "is in",
+      "Gelderland"
+    ],
+    [
+      "Nijkerk",
+      "is",
+      "Nijkerk"
+    ]
+  ],
+  "edges": [
+    "is",
+    "lies about 7 km northeast of",
+    "is in"
+  ]
+}

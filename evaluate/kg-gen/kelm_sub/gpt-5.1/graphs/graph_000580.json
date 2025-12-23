@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Thomas Jefferson High School",
+    "Mission Revival architectural style",
+    "San Antonio",
+    "National Register of Historic Places"
+  ],
+  "relations": [
+    [
+      "National Register of Historic Places",
+      "includes",
+      "Thomas Jefferson High School"
+    ],
+    [
+      "Thomas Jefferson High School",
+      "was listed on",
+      "National Register of Historic Places"
+    ],
+    [
+      "Mission Revival architectural style",
+      "is architectural style of",
+      "Thomas Jefferson High School"
+    ],
+    [
+      "Thomas Jefferson High School",
+      "has architectural style",
+      "Mission Revival architectural style"
+    ],
+    [
+      "Thomas Jefferson High School",
+      "is located in",
+      "San Antonio"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is architectural style of",
+    "has architectural style",
+    "includes",
+    "was listed on"
+  ]
+}

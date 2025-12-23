@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "England",
+    "Devon",
+    "civil parish",
+    "Plymouth",
+    "South Hams district",
+    "Holbeton",
+    "village"
+  ],
+  "relations": [
+    [
+      "Holbeton",
+      "is in",
+      "South Hams district"
+    ],
+    [
+      "South Hams district",
+      "is in",
+      "Devon"
+    ],
+    [
+      "Holbeton",
+      "is in",
+      "England"
+    ],
+    [
+      "Holbeton",
+      "is a",
+      "civil parish"
+    ],
+    [
+      "Holbeton",
+      "is in",
+      "Devon"
+    ],
+    [
+      "Holbeton",
+      "is located 9 miles south east of",
+      "Plymouth"
+    ],
+    [
+      "Devon",
+      "is in",
+      "England"
+    ],
+    [
+      "Holbeton",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is located 9 miles south east of",
+    "is a",
+    "is in"
+  ]
+}

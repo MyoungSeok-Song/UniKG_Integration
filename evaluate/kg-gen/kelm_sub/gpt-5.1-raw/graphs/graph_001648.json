@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "musical genre",
+    "hip hop",
+    "music composer",
+    "record producer",
+    "United States",
+    "human",
+    "hip hop music",
+    "KutMasta Kurt"
+  ],
+  "relations": [
+    [
+      "KutMasta Kurt",
+      "composes",
+      "hip hop music"
+    ],
+    [
+      "KutMasta Kurt",
+      "is a",
+      "record producer"
+    ],
+    [
+      "KutMasta Kurt",
+      "is from",
+      "United States"
+    ],
+    [
+      "KutMasta Kurt",
+      "is a",
+      "music composer"
+    ],
+    [
+      "musical genre",
+      "is",
+      "human"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "composes",
+    "is",
+    "is a"
+  ]
+}

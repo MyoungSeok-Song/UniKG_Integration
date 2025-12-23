@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "private school",
+    "academy",
+    "1948",
+    "Dominican Academy in Unisan",
+    "Quezon",
+    "Unisan",
+    "Dominican Academy",
+    "Philippines",
+    "The Dominican Academy in Unisan, Quezon, Philippines"
+  ],
+  "relations": [
+    [
+      "Dominican Academy in Unisan",
+      "is in",
+      "Unisan"
+    ],
+    [
+      "Dominican Academy in Unisan",
+      "is in",
+      "Quezon"
+    ],
+    [
+      "The Dominican Academy in Unisan, Quezon, Philippines",
+      "is a",
+      "private school"
+    ],
+    [
+      "The Dominican Academy in Unisan, Quezon, Philippines",
+      "was established in",
+      "1948"
+    ],
+    [
+      "Dominican Academy in Unisan",
+      "is in",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was established in"
+  ]
+}

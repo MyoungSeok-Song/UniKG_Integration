@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "banker",
+    "Canada",
+    "April 11, 1944",
+    "Malcolm Knight",
+    "Ontario",
+    "economist",
+    "man",
+    "Windsor"
+  ],
+  "relations": [
+    [
+      "Malcolm Knight",
+      "is a",
+      "banker"
+    ],
+    [
+      "Malcolm Knight",
+      "was born on",
+      "Windsor"
+    ],
+    [
+      "Malcolm Knight",
+      "is a",
+      "man"
+    ],
+    [
+      "Malcolm Knight",
+      "was born on",
+      "Ontario"
+    ],
+    [
+      "Malcolm Knight",
+      "is a",
+      "economist"
+    ],
+    [
+      "Malcolm Knight",
+      "was born on",
+      "Canada"
+    ],
+    [
+      "Malcolm Knight",
+      "was born on",
+      "April 11, 1944"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on"
+  ]
+}

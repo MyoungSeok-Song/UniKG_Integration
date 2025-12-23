@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Claude Bartolone",
+    "France",
+    "one of the leaders",
+    "University of Burgundy"
+  ],
+  "relations": [
+    [
+      "Claude Bartolone",
+      "is",
+      "one of the leaders"
+    ],
+    [
+      "one of the leaders",
+      "is a leader of",
+      "France"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "France"
+    ],
+    [
+      "one of the leaders",
+      "is",
+      "one of the leaders"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is",
+    "is a leader of"
+  ]
+}

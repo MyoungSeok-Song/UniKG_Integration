@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "Bangladesh",
+    "Gulshan-2 circle",
+    "92 meters (302 feet)",
+    "Doreen Tower",
+    "High-rise building",
+    "11th tallest building",
+    "25-story building",
+    "Dhaka"
+  ],
+  "relations": [
+    [
+      "Doreen Tower",
+      "is in",
+      "Bangladesh"
+    ],
+    [
+      "Doreen Tower",
+      "is in",
+      "Dhaka"
+    ],
+    [
+      "11th tallest building",
+      "in",
+      "Bangladesh"
+    ],
+    [
+      "Doreen Tower",
+      "is a",
+      "High-rise building"
+    ],
+    [
+      "Doreen Tower",
+      "has height",
+      "92 meters (302 feet)"
+    ],
+    [
+      "Doreen Tower",
+      "is a",
+      "25-story building"
+    ],
+    [
+      "Gulshan-2 circle",
+      "is in",
+      "Dhaka"
+    ],
+    [
+      "Doreen Tower",
+      "is centered in",
+      "Gulshan-2 circle"
+    ],
+    [
+      "Doreen Tower",
+      "is the",
+      "11th tallest building"
+    ]
+  ],
+  "edges": [
+    "is centered in",
+    "is in",
+    "in",
+    "is a",
+    "has height",
+    "is the"
+  ]
+}

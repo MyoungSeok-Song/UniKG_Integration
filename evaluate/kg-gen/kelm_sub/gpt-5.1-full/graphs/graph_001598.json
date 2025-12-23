@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "2004 Summer Olympics baseball team",
+    "baseball player",
+    "Laurence Heisler",
+    "2004 Summer Olympics",
+    "United States",
+    "man",
+    "February 13, 1969",
+    "1969"
+  ],
+  "relations": [
+    [
+      "Laurence Heisler",
+      "is a",
+      "baseball player"
+    ],
+    [
+      "Laurence Heisler",
+      "is a",
+      "man"
+    ],
+    [
+      "February 13, 1969",
+      "includes year",
+      "1969"
+    ],
+    [
+      "Laurence Heisler",
+      "was a member of",
+      "2004 Summer Olympics baseball team"
+    ],
+    [
+      "Laurence Heisler",
+      "was born in",
+      "February 13, 1969"
+    ],
+    [
+      "Laurence Heisler",
+      "was born in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "includes year",
+    "was a member of"
+  ]
+}

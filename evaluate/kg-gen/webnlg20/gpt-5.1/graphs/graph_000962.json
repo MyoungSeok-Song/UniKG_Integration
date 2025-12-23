@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Imagine",
+    "Train",
+    "Espionage",
+    "the production team",
+    "the Train song, Mermaid",
+    "a recording of Imagine",
+    "Mermaid",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "the production team"
+    ],
+    [
+      "the Train song, Mermaid",
+      "was produced by",
+      "Espionage"
+    ],
+    [
+      "a recording of Imagine",
+      "is a recording of",
+      "Imagine"
+    ],
+    [
+      "the Train song, Mermaid",
+      "was produced by",
+      "the production team"
+    ],
+    [
+      "the production team",
+      "is",
+      "Espionage"
+    ],
+    [
+      "the Train song, Mermaid",
+      "was followed with",
+      "a recording of Imagine"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is a recording of",
+    "is by",
+    "was followed with",
+    "was produced by"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "state of Kerala",
+    "Kerala",
+    "Parappukkara",
+    "Thrissur district"
+  ],
+  "relations": [
+    [
+      "Parappukkara",
+      "is in",
+      "India"
+    ],
+    [
+      "Thrissur district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Thrissur district",
+      "is in",
+      "state of Kerala"
+    ],
+    [
+      "Parappukkara",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Parappukkara",
+      "is a",
+      "village"
+    ],
+    [
+      "Parappukkara",
+      "is in",
+      "Thrissur district"
+    ],
+    [
+      "state of Kerala",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

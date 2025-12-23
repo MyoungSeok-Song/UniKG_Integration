@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Oakland",
+    "band",
+    "2001",
+    "Gravy Train! ! ! !",
+    "electroclash band",
+    "California",
+    "United States"
+  ],
+  "relations": [
+    [
+      "California",
+      "is in",
+      "United States"
+    ],
+    [
+      "Oakland",
+      "is in",
+      "California"
+    ],
+    [
+      "Gravy Train! ! ! !",
+      "is",
+      "electroclash band"
+    ],
+    [
+      "Gravy Train! ! ! !",
+      "was formed in",
+      "2001"
+    ],
+    [
+      "Gravy Train! ! ! !",
+      "is",
+      "band"
+    ],
+    [
+      "Gravy Train! ! ! !",
+      "is from",
+      "Oakland"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was formed in",
+    "is",
+    "is from"
+  ]
+}

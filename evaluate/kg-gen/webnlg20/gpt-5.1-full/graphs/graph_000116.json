@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "DL2",
+    "Darlington",
+    "zip code areas",
+    "DL1",
+    "DL3"
+  ],
+  "relations": [
+    [
+      "zip code areas",
+      "include",
+      "DL1"
+    ],
+    [
+      "DL2",
+      "is zip code area of",
+      "Darlington"
+    ],
+    [
+      "DL1",
+      "is zip code area of",
+      "Darlington"
+    ],
+    [
+      "zip code areas",
+      "include",
+      "DL3"
+    ],
+    [
+      "DL3",
+      "is zip code area of",
+      "Darlington"
+    ],
+    [
+      "zip code areas",
+      "are in",
+      "Darlington"
+    ],
+    [
+      "zip code areas",
+      "include",
+      "DL2"
+    ]
+  ],
+  "edges": [
+    "include",
+    "is zip code area of",
+    "are in"
+  ]
+}

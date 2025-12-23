@@ -1,0 +1,231 @@
+{
+  "entities": [
+    "decision-tree classifier",
+    "presence of grammatical relations",
+    "66 % recall rate",
+    "powerful pattern-matching language",
+    "adjectival subcategorization frames",
+    "process of obtaining training data",
+    "novel system for acquiring adjectival subcategorization frames",
+    "frames",
+    "new tool for linguistic annotation of scfs in corpus data",
+    "test data for subcategorization acquisition",
+    "linguistic annotation of scfs",
+    "output of a robust statistical parser",
+    "associated frequency information",
+    "robust statistical parser",
+    "scf types",
+    "process of obtaining test data",
+    "subcategorization acquisition",
+    "scfs",
+    "experiments",
+    "English corpus data",
+    "grammatical relations",
+    "inheritance-based lexica",
+    "training data for subcategorization acquisition",
+    "70 % precision"
+  ],
+  "relations": [
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "detects",
+      "scf types"
+    ],
+    [
+      "scf types",
+      "detects",
+      "70 % precision"
+    ],
+    [
+      "decision-tree classifier",
+      "for",
+      "scf types"
+    ],
+    [
+      "process of obtaining training data",
+      "for",
+      "training data for subcategorization acquisition"
+    ],
+    [
+      "powerful pattern-matching language",
+      "classifies",
+      "frames"
+    ],
+    [
+      "new tool for linguistic annotation of scfs in corpus data",
+      "supports",
+      "linguistic annotation of scfs"
+    ],
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "acquires",
+      "adjectival subcategorization frames"
+    ],
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "incorporates",
+      "decision-tree classifier"
+    ],
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "uses",
+      "powerful pattern-matching language"
+    ],
+    [
+      "experiments",
+      "detects",
+      "scf types"
+    ],
+    [
+      "experiments",
+      "show",
+      "66 % recall rate"
+    ],
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "from",
+      "English corpus data"
+    ],
+    [
+      "new tool for linguistic annotation of scfs in corpus data",
+      "alleviates",
+      "process of obtaining training data"
+    ],
+    [
+      "experiments",
+      "evaluate",
+      "novel system for acquiring adjectival subcategorization frames"
+    ],
+    [
+      "adjectival subcategorization frames",
+      "are abbreviated as",
+      "scfs"
+    ],
+    [
+      "new tool for linguistic annotation of scfs in corpus data",
+      "for",
+      "linguistic annotation of scfs"
+    ],
+    [
+      "scf types",
+      "detects",
+      "66 % recall rate"
+    ],
+    [
+      "linguistic annotation of scfs",
+      "in",
+      "English corpus data"
+    ],
+    [
+      "linguistic annotation of scfs",
+      "of",
+      "scfs"
+    ],
+    [
+      "associated frequency information",
+      "from",
+      "English corpus data"
+    ],
+    [
+      "powerful pattern-matching language",
+      "classifies",
+      "grammatical relations"
+    ],
+    [
+      "process of obtaining test data",
+      "for",
+      "test data for subcategorization acquisition"
+    ],
+    [
+      "scfs",
+      "are",
+      "adjectival subcategorization frames"
+    ],
+    [
+      "frames",
+      "mirror",
+      "inheritance-based lexica"
+    ],
+    [
+      "output of a robust statistical parser",
+      "is produced by",
+      "robust statistical parser"
+    ],
+    [
+      "decision-tree classifier",
+      "detects",
+      "presence of grammatical relations"
+    ],
+    [
+      "training data for subcategorization acquisition",
+      "for",
+      "subcategorization acquisition"
+    ],
+    [
+      "test data for subcategorization acquisition",
+      "for",
+      "subcategorization acquisition"
+    ],
+    [
+      "scf types",
+      "are",
+      "scf types"
+    ],
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "acquires",
+      "scfs"
+    ],
+    [
+      "new tool for linguistic annotation of scfs in corpus data",
+      "alleviates",
+      "process of obtaining test data"
+    ],
+    [
+      "robust statistical parser",
+      "produces",
+      "output of a robust statistical parser"
+    ],
+    [
+      "presence of grammatical relations",
+      "in",
+      "output of a robust statistical parser"
+    ],
+    [
+      "experiments",
+      "show",
+      "70 % precision"
+    ],
+    [
+      "English corpus data",
+      "is a type of",
+      "English corpus data"
+    ],
+    [
+      "novel system for acquiring adjectival subcategorization frames",
+      "acquires",
+      "associated frequency information"
+    ]
+  ],
+  "edges": [
+    "is produced by",
+    "of",
+    "alleviates",
+    "produces",
+    "from",
+    "are",
+    "supports",
+    "evaluate",
+    "for",
+    "show",
+    "detects",
+    "acquires",
+    "in",
+    "incorporates",
+    "uses",
+    "are abbreviated as",
+    "mirror",
+    "classifies",
+    "is a type of"
+  ]
+}

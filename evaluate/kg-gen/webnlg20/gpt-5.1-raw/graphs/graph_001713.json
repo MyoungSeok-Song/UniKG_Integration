@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "song",
+    "pop rock",
+    "Band Train",
+    "Train",
+    "total runtime",
+    "three minutes and sixteen seconds",
+    "Mermaid",
+    "Columbia Records"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "has",
+      "total runtime"
+    ],
+    [
+      "total runtime",
+      "is",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Band Train"
+    ],
+    [
+      "Mermaid",
+      "was released by",
+      "Columbia Records"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "pop rock"
+    ]
+  ],
+  "edges": [
+    "was released by",
+    "was written by",
+    "is a",
+    "has genre",
+    "has",
+    "is"
+  ]
+}

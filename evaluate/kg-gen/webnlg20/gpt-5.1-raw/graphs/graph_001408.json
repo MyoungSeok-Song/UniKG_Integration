@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Apollo 11",
+    "Buzz Aldrin",
+    "Apollo 11 crew",
+    "January 20th, 1930"
+  ],
+  "relations": [
+    [
+      "Apollo 11 crew",
+      "is crew of",
+      "Apollo 11"
+    ],
+    [
+      "Buzz Aldrin",
+      "was born on",
+      "January 20th, 1930"
+    ],
+    [
+      "Buzz Aldrin",
+      "is part of",
+      "Apollo 11 crew"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is crew of",
+    "is part of"
+  ]
+}

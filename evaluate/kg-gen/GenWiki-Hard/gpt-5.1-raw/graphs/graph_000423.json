@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "period of expansion of Tooting",
+    "turn of the 20th century",
+    "Tooting",
+    "20th century",
+    "Ensham School"
+  ],
+  "relations": [
+    [
+      "Ensham School",
+      "was constructed during",
+      "period of expansion of Tooting"
+    ],
+    [
+      "period of expansion of Tooting",
+      "of",
+      "Tooting"
+    ],
+    [
+      "Ensham School",
+      "was constructed at",
+      "turn of the 20th century"
+    ],
+    [
+      "turn of the 20th century",
+      "part of",
+      "20th century"
+    ]
+  ],
+  "edges": [
+    "was constructed at",
+    "of",
+    "was constructed during",
+    "part of"
+  ]
+}

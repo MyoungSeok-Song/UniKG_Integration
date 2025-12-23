@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "New York",
+    "Queens",
+    "USA",
+    "The Judge Charles J. Vallone School",
+    "Public School 85"
+  ],
+  "relations": [
+    [
+      "Public School 85",
+      "is in",
+      "New York"
+    ],
+    [
+      "The Judge Charles J. Vallone School",
+      "is in",
+      "USA"
+    ],
+    [
+      "The Judge Charles J. Vallone School",
+      "is",
+      "Public School 85"
+    ],
+    [
+      "The Judge Charles J. Vallone School",
+      "is in",
+      "Queens"
+    ],
+    [
+      "Public School 85",
+      "is in",
+      "USA"
+    ],
+    [
+      "Public School 85",
+      "is in",
+      "Queens"
+    ],
+    [
+      "The Judge Charles J. Vallone School",
+      "is in",
+      "New York"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

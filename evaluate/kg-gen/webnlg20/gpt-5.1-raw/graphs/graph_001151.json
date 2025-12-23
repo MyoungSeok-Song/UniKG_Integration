@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "August 1st,1974",
+    "California",
+    "New Hampshire"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "retired on",
+      "August 1st,1974"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "retired on",
+    "died in"
+  ]
+}

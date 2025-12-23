@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Huang Shujing",
+    "Huang",
+    "Shulin Huang",
+    "brother"
+  ],
+  "relations": [
+    [
+      "Huang Shujing",
+      "is brother of",
+      "Shulin Huang"
+    ],
+    [
+      "Huang Shujing",
+      "has surname",
+      "Huang"
+    ],
+    [
+      "Huang Shujing",
+      "is a",
+      "brother"
+    ],
+    [
+      "Shulin Huang",
+      "has brother",
+      "Huang Shujing"
+    ]
+  ],
+  "edges": [
+    "has brother",
+    "has surname",
+    "is a",
+    "is brother of"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "United States Air Force",
+    "Boeing C-17 Globemaster III",
+    "Al Asad Airbase",
+    "transport aircraft"
+  ],
+  "relations": [
+    [
+      "Boeing C-17 Globemaster III",
+      "is a",
+      "transport aircraft"
+    ],
+    [
+      "United States Air Force",
+      "has",
+      "Boeing C-17 Globemaster III"
+    ],
+    [
+      "Al Asad Airbase",
+      "is operated by",
+      "United States Air Force"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is operated by",
+    "has"
+  ]
+}

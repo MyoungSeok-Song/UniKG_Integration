@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "armoured personnel carrier",
+    "Patria",
+    "Hämeenlinna",
+    "Patria AMV"
+  ],
+  "relations": [
+    [
+      "Patria AMV",
+      "is a",
+      "armoured personnel carrier"
+    ],
+    [
+      "Patria AMV",
+      "was manufactured by",
+      "Patria"
+    ],
+    [
+      "Patria AMV",
+      "is from",
+      "Hämeenlinna"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was manufactured by",
+    "is a"
+  ]
+}

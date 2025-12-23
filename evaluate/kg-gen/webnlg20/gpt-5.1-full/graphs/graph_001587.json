@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "John Mills",
+    "Louis Levy",
+    "film",
+    "music",
+    "It's Great to be Young",
+    "1956"
+  ],
+  "relations": [
+    [
+      "It's Great to be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's Great to be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "It's Great to be Young",
+      "stars",
+      "Cecil Parker"
+    ],
+    [
+      "It's Great to be Young",
+      "stars",
+      "John Mills"
+    ],
+    [
+      "Louis Levy",
+      "composed music for",
+      "It's Great to be Young"
+    ],
+    [
+      "Louis Levy",
+      "composed",
+      "music"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "composed music for",
+    "composed",
+    "was released in",
+    "is a"
+  ]
+}

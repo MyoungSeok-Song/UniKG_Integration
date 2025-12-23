@@ -1,0 +1,103 @@
+{
+  "entities": [
+    "700 post graduate students",
+    "Institute's director",
+    "Hessarghatta Main Road",
+    "Acharya Institute of Technology",
+    "Mumbai",
+    "Soldevanahalli",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Bangalore - 560090",
+    "Bangalore",
+    "Visvesvaraya Technological University",
+    "All India Council for Technical Education",
+    "Dr. G. P. Prabhukumar",
+    "Technical Campus",
+    "campus address"
+  ],
+  "relations": [
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "Bangalore - 560090",
+      "is in city",
+      "Bangalore"
+    ],
+    [
+      "Institute's director",
+      "is",
+      "Dr. G. P. Prabhukumar"
+    ],
+    [
+      "campus address",
+      "includes road",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "campus address",
+      "includes city and PIN",
+      "Bangalore - 560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "campus address",
+      "includes road",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "campus address",
+      "includes locality",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "Institute's director"
+    ],
+    [
+      "Technical Campus",
+      "status given by",
+      "All India Council for Technical Education"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "campus address"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has status of",
+      "Technical Campus"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has about",
+      "700 post graduate students"
+    ]
+  ],
+  "edges": [
+    "status given by",
+    "has status of",
+    "includes city and PIN",
+    "has",
+    "is located in",
+    "is affiliated with",
+    "is",
+    "is in city",
+    "includes road",
+    "has about",
+    "includes locality"
+  ]
+}

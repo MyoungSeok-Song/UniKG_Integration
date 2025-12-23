@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Mighty High Coup",
+    "Lexington",
+    "CunninLynguists",
+    "hip hop trio",
+    "solo material",
+    "Mr. SOS"
+  ],
+  "relations": [
+    [
+      "CunninLynguists",
+      "is",
+      "hip hop trio"
+    ],
+    [
+      "CunninLynguists",
+      "is based in",
+      "Lexington"
+    ],
+    [
+      "solo material",
+      "is released under moniker",
+      "Mr. SOS"
+    ]
+  ],
+  "edges": [
+    "is released under moniker",
+    "is based in",
+    "is"
+  ]
+}

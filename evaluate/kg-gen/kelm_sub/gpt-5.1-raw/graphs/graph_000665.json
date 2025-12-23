@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "German",
+    "Bernhard Ludwig Suphan",
+    "Bernhard"
+  ],
+  "relations": [
+    [
+      "Bernhard Ludwig Suphan",
+      "speaks",
+      "German"
+    ],
+    [
+      "Bernhard Ludwig Suphan",
+      "was born as",
+      "Bernhard"
+    ],
+    [
+      "Bernhard",
+      "is birth name of",
+      "Bernhard Ludwig Suphan"
+    ]
+  ],
+  "edges": [
+    "is birth name of",
+    "was born as",
+    "speaks"
+  ]
+}

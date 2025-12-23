@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Nurhan Atasoy",
+    "Turkey",
+    "Istanbul",
+    "Turk",
+    "+2 UTC timezone",
+    "UTC",
+    "residents of Turkey"
+  ],
+  "relations": [
+    [
+      "Istanbul",
+      "is located in",
+      "+2 UTC timezone"
+    ],
+    [
+      "residents of Turkey",
+      "are residents of",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turk"
+    ],
+    [
+      "Turk",
+      "is demonym for",
+      "residents of Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is residing in",
+      "Istanbul"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "are residents of",
+    "is located in",
+    "is residing in",
+    "is demonym for"
+  ]
+}

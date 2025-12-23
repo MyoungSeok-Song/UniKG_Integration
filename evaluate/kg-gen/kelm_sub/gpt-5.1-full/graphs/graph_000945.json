@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "1549",
+    "1550",
+    "the beginning of 1550 in India",
+    "The year 1549 in India",
+    "India"
+  ],
+  "relations": [
+    [
+      "The year 1549 in India",
+      "is in year",
+      "1549"
+    ],
+    [
+      "the beginning of 1550 in India",
+      "is in",
+      "India"
+    ],
+    [
+      "the beginning of 1550 in India",
+      "is the beginning of",
+      "1550"
+    ],
+    [
+      "The year 1549 in India",
+      "is in",
+      "India"
+    ],
+    [
+      "The year 1549 in India",
+      "is",
+      "the beginning of 1550 in India"
+    ]
+  ],
+  "edges": [
+    "is in year",
+    "is in",
+    "is",
+    "is the beginning of"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "public use airport",
+    "Dangriga Airport",
+    "1 kilometre (1 mi)",
+    "coastal town",
+    "north of Dangriga",
+    "Stann Creek District",
+    "DGA",
+    "Belize",
+    "Pelican Beach Airstrip",
+    "Dangriga",
+    "IATA"
+  ],
+  "relations": [
+    [
+      "Dangriga Airport",
+      "is located",
+      "north of Dangriga"
+    ],
+    [
+      "Dangriga",
+      "is located in",
+      "Stann Creek District"
+    ],
+    [
+      "Dangriga Airport",
+      "is located",
+      "1 kilometre (1 mi)"
+    ],
+    [
+      "Stann Creek District",
+      "is in",
+      "Belize"
+    ],
+    [
+      "Dangriga Airport",
+      "also called",
+      "Pelican Beach Airstrip"
+    ],
+    [
+      "Dangriga Airport",
+      "is near",
+      "Dangriga"
+    ],
+    [
+      "Dangriga Airport",
+      "has IATA code",
+      "DGA"
+    ],
+    [
+      "Dangriga Airport",
+      "is a",
+      "public use airport"
+    ],
+    [
+      "Dangriga",
+      "is a",
+      "coastal town"
+    ]
+  ],
+  "edges": [
+    "is located",
+    "is in",
+    "also called",
+    "is a",
+    "is located in",
+    "is near",
+    "has IATA code"
+  ]
+}

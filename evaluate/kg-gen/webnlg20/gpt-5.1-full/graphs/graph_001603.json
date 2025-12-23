@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Mexico",
+    "Governator",
+    "Morelos",
+    "Ciudad Ayala"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "Governator"
+    ]
+  ],
+  "edges": [
+    "has leader",
+    "is part of"
+  ]
+}

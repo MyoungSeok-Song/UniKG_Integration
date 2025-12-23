@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "human being",
+    "Hillsboro Pioneer Cemetery",
+    "John Smith Griffin",
+    "John"
+  ],
+  "relations": [
+    [
+      "John",
+      "is given name of",
+      "John Smith Griffin"
+    ],
+    [
+      "John Smith Griffin",
+      "is a",
+      "human being"
+    ],
+    [
+      "Hillsboro Pioneer Cemetery",
+      "is burial place of",
+      "John Smith Griffin"
+    ],
+    [
+      "John Smith Griffin",
+      "has given name",
+      "John"
+    ],
+    [
+      "John Smith Griffin",
+      "is buried in",
+      "Hillsboro Pioneer Cemetery"
+    ]
+  ],
+  "edges": [
+    "is buried in",
+    "is burial place of",
+    "is given name of",
+    "has given name",
+    "is a"
+  ]
+}

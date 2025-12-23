@@ -1,0 +1,91 @@
+{
+  "entities": [
+    "Oregon",
+    "hospital",
+    "Sacred Heart facilities",
+    "PeaceHealth Sacred Heart Medical Center at RiverBend",
+    "2008",
+    "388-bed regional medical center",
+    "PeaceHealth",
+    "Eugene-Springfield area",
+    "Eugene",
+    "Springfield"
+  ],
+  "relations": [
+    [
+      "Sacred Heart facilities",
+      "are located in",
+      "Eugene-Springfield area"
+    ],
+    [
+      "Eugene-Springfield area",
+      "includes",
+      "Eugene"
+    ],
+    [
+      "PeaceHealth Sacred Heart Medical Center at RiverBend",
+      "was established in",
+      "2008"
+    ],
+    [
+      "Sacred Heart facilities",
+      "are",
+      "Sacred Heart facilities"
+    ],
+    [
+      "hospital",
+      "are located in",
+      "Springfield"
+    ],
+    [
+      "PeaceHealth Sacred Heart Medical Center at RiverBend",
+      "is one of",
+      "Sacred Heart facilities"
+    ],
+    [
+      "Springfield",
+      "are located in",
+      "Oregon"
+    ],
+    [
+      "PeaceHealth",
+      "owns",
+      "Sacred Heart facilities"
+    ],
+    [
+      "Oregon",
+      "is also known as",
+      "Oregon"
+    ],
+    [
+      "Eugene-Springfield area",
+      "includes",
+      "Springfield"
+    ],
+    [
+      "PeaceHealth",
+      "owns",
+      "PeaceHealth Sacred Heart Medical Center at RiverBend"
+    ],
+    [
+      "PeaceHealth Sacred Heart Medical Center at RiverBend",
+      "is a",
+      "hospital"
+    ],
+    [
+      "PeaceHealth Sacred Heart Medical Center at RiverBend",
+      "is a",
+      "388-bed regional medical center"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "are located in",
+    "is one of",
+    "includes",
+    "was established in",
+    "owns",
+    "are",
+    "is also known as"
+  ]
+}

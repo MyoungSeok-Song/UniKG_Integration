@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Trane",
+    "County Manager",
+    "location",
+    "Swords Dublin",
+    "leader"
+  ],
+  "relations": [
+    [
+      "County Manager",
+      "is leader in",
+      "Swords Dublin"
+    ],
+    [
+      "location",
+      "is",
+      "Swords Dublin"
+    ],
+    [
+      "location",
+      "of",
+      "Trane"
+    ],
+    [
+      "County Manager",
+      "is",
+      "leader"
+    ],
+    [
+      "Trane",
+      "has location",
+      "Swords Dublin"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has location",
+    "is leader in",
+    "of"
+  ]
+}

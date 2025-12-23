@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "village",
+    "Iran",
+    "Khoda Kandi",
+    "Ardabil Province"
+  ],
+  "relations": [
+    [
+      "village",
+      "located in",
+      "Ardabil Province"
+    ],
+    [
+      "Khoda Kandi",
+      "is a",
+      "village"
+    ],
+    [
+      "Khoda Kandi",
+      "located in",
+      "Iran"
+    ],
+    [
+      "village",
+      "located in",
+      "Iran"
+    ],
+    [
+      "Khoda Kandi",
+      "located in",
+      "Ardabil Province"
+    ],
+    [
+      "Ardabil Province",
+      "located in",
+      "Iran"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

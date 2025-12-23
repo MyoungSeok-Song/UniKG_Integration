@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "The Kingdom of England",
+    "a unitary state",
+    "the place where Lady Anne Monson was born",
+    "Lady Anne Monson"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "The Kingdom of England"
+    ],
+    [
+      "the place where Lady Anne Monson was born",
+      "was",
+      "The Kingdom of England"
+    ],
+    [
+      "The Kingdom of England",
+      "was",
+      "a unitary state"
+    ],
+    [
+      "The Kingdom of England",
+      "was",
+      "the place where Lady Anne Monson was born"
+    ],
+    [
+      "the place where Lady Anne Monson was born",
+      "was",
+      "a unitary state"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was born in"
+  ]
+}

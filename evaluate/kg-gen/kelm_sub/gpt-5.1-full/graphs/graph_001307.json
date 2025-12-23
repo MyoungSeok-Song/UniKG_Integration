@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "English",
+    "1925",
+    "scientific journal",
+    "American Speech",
+    "United States",
+    "Duke University Press"
+  ],
+  "relations": [
+    [
+      "American Speech",
+      "is from",
+      "United States"
+    ],
+    [
+      "American Speech",
+      "established in",
+      "1925"
+    ],
+    [
+      "American Speech",
+      "is a",
+      "scientific journal"
+    ],
+    [
+      "American Speech",
+      "published by",
+      "Duke University Press"
+    ],
+    [
+      "American Speech",
+      "published by",
+      "English"
+    ]
+  ],
+  "edges": [
+    "established in",
+    "is a",
+    "is from",
+    "published by"
+  ]
+}

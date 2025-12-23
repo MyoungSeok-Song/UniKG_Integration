@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "HD 96700",
+    "G-type main sequence star",
+    "G0 V",
+    "stellar classification"
+  ],
+  "relations": [
+    [
+      "HD 96700",
+      "is a",
+      "G-type main sequence star"
+    ],
+    [
+      "HD 96700",
+      "has",
+      "stellar classification"
+    ],
+    [
+      "stellar classification",
+      "is a",
+      "G0 V"
+    ],
+    [
+      "HD 96700",
+      "has stellar classification",
+      "G0 V"
+    ]
+  ],
+  "edges": [
+    "has stellar classification",
+    "has",
+    "is a"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Curculionidae family taxon rank",
+    "taxon rank",
+    "genus",
+    "genus Dryotribus",
+    "Curculionidae",
+    "Dryotribus",
+    "family"
+  ],
+  "relations": [
+    [
+      "genus Dryotribus",
+      "is a",
+      "genus"
+    ],
+    [
+      "Curculionidae",
+      "is a",
+      "family"
+    ],
+    [
+      "Dryotribus",
+      "refers to",
+      "genus Dryotribus"
+    ],
+    [
+      "Curculionidae",
+      "refers to",
+      "Curculionidae"
+    ],
+    [
+      "genus Dryotribus",
+      "is part of",
+      "Curculionidae"
+    ],
+    [
+      "genus Dryotribus",
+      "has",
+      "taxon rank"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is part of",
+    "has",
+    "is a"
+  ]
+}

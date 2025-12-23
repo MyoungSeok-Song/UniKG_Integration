@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "35 minutes 10 seconds",
+    "Turn Me On",
+    "American band",
+    "the Honeymoon Killers"
+  ],
+  "relations": [
+    [
+      "the Honeymoon Killers",
+      "is",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "has length",
+      "35 minutes 10 seconds"
+    ],
+    [
+      "Turn Me On",
+      "is produced by",
+      "the Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "Turn Me On"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is produced by",
+    "has length"
+  ]
+}

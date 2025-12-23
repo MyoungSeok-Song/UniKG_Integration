@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Metropolis of Lyon",
+    "France",
+    "Lyon",
+    "eastern France",
+    "commune",
+    "Auvergne-Rhône-Alpes",
+    "Craponne",
+    "region"
+  ],
+  "relations": [
+    [
+      "Metropolis of Lyon",
+      "is in",
+      "Auvergne-Rhône-Alpes"
+    ],
+    [
+      "eastern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Auvergne-Rhône-Alpes",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Auvergne-Rhône-Alpes",
+      "is a",
+      "region"
+    ],
+    [
+      "Craponne",
+      "is a",
+      "commune"
+    ],
+    [
+      "Craponne",
+      "is in",
+      "Metropolis of Lyon"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

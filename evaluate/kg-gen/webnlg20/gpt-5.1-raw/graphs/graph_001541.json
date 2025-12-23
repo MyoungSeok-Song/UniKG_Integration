@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Brian Kelly",
+    "Expect a Miracle",
+    "runtime of 54:56",
+    "Pools of Light",
+    "54:56"
+  ],
+  "relations": [
+    [
+      "Pools of Light",
+      "is by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "54:56"
+    ],
+    [
+      "runtime of 54:56",
+      "equals",
+      "54:56"
+    ],
+    [
+      "Expect a Miracle",
+      "was preceded by",
+      "Pools of Light"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "runtime of 54:56"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "has runtime",
+    "was preceded by",
+    "is by"
+  ]
+}

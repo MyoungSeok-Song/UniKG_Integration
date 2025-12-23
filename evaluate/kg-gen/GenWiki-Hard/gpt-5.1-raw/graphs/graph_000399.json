@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Henry Potez",
+    "war-surplus SEA IV aircraft",
+    "French aircraft manufacturer",
+    "Aubervilliers",
+    "Potez SEA VII",
+    "Aéroplanes Henry Potez",
+    "1919",
+    "Potez",
+    "SEA IV aircraft"
+  ],
+  "relations": [
+    [
+      "Potez",
+      "refurbished",
+      "war-surplus SEA IV aircraft"
+    ],
+    [
+      "Aéroplanes Henry Potez",
+      "was founded at",
+      "Aubervilliers"
+    ],
+    [
+      "Aéroplanes Henry Potez",
+      "was founded by",
+      "Henry Potez"
+    ],
+    [
+      "Potez",
+      "was",
+      "French aircraft manufacturer"
+    ],
+    [
+      "Aéroplanes Henry Potez",
+      "was founded in",
+      "1919"
+    ],
+    [
+      "war-surplus SEA IV aircraft",
+      "are",
+      "SEA IV aircraft"
+    ],
+    [
+      "Potez",
+      "was founded as",
+      "Aéroplanes Henry Potez"
+    ],
+    [
+      "Potez SEA VII",
+      "is an improved version of",
+      "SEA IV aircraft"
+    ],
+    [
+      "Potez",
+      "built",
+      "Potez SEA VII"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was founded in",
+    "is an improved version of",
+    "was founded at",
+    "are",
+    "was founded by",
+    "refurbished",
+    "was founded as",
+    "built"
+  ]
+}

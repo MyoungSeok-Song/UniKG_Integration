@@ -1,0 +1,104 @@
+{
+  "entities": [
+    "reggae",
+    "Pop rock genre",
+    "Train",
+    "musical band Train",
+    "genre",
+    "Pop rock",
+    "song Mermaid",
+    "music genre",
+    "reggae music",
+    "musical band",
+    "song",
+    "reggae music genre",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "song Mermaid",
+      "has genre",
+      "reggae music genre"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "song Mermaid",
+      "has genre",
+      "Pop rock"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "Pop rock"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "reggae music genre"
+    ],
+    [
+      "Pop rock",
+      "is a",
+      "genre"
+    ],
+    [
+      "song Mermaid",
+      "belongs to",
+      "musical band Train"
+    ],
+    [
+      "Pop rock genre",
+      "is a",
+      "music genre"
+    ],
+    [
+      "song Mermaid",
+      "belongs to",
+      "Train"
+    ],
+    [
+      "Train",
+      "is a",
+      "musical band"
+    ],
+    [
+      "music genre",
+      "is a",
+      "genre"
+    ],
+    [
+      "song Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "belongs to",
+      "musical band Train"
+    ],
+    [
+      "Mermaid",
+      "belongs to",
+      "Train"
+    ],
+    [
+      "reggae music genre",
+      "is a",
+      "music genre"
+    ],
+    [
+      "musical band Train",
+      "is a",
+      "musical band"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "belongs to",
+    "has genre"
+  ]
+}

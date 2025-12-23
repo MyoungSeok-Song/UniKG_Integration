@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "Demo 2004",
+    "Demo 2004 album",
+    "Nord album",
+    "Nord"
+  ],
+  "relations": [
+    [
+      "Demo 2004 album",
+      "precedes",
+      "Nord album"
+    ],
+    [
+      "Nord album",
+      "is preceded by",
+      "Demo 2004 album"
+    ]
+  ],
+  "edges": [
+    "is preceded by",
+    "precedes"
+  ]
+}

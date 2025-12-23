@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Polydor Records",
+    "record label",
+    "Squeeze",
+    "album",
+    "The Quine Tapes"
+  ],
+  "relations": [
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Polydor Records"
+    ],
+    [
+      "Squeeze",
+      "is an",
+      "album"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was preceded by",
+      "Squeeze"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is an",
+    "was released by",
+    "was preceded by"
+  ]
+}

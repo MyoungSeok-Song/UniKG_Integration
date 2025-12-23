@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Campbellton-Dalhousie",
+    "provincial electoral district",
+    "Canada",
+    "New Brunswick",
+    "Legislative Assembly of New Brunswick"
+  ],
+  "relations": [
+    [
+      "Campbellton-Dalhousie",
+      "is a",
+      "provincial electoral district"
+    ],
+    [
+      "Campbellton-Dalhousie",
+      "is a provincial electoral district for",
+      "Legislative Assembly of New Brunswick"
+    ],
+    [
+      "New Brunswick",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Legislative Assembly of New Brunswick",
+      "is in",
+      "New Brunswick"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a provincial electoral district for",
+    "is in"
+  ]
+}

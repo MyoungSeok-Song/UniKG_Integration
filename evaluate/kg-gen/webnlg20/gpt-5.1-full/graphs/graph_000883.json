@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "sea level",
+    "leader",
+    "population density",
+    "Ciudad Ayala",
+    "1147 metres above sea level",
+    "1604",
+    "Governator",
+    "Pacific Daylight/Standard Time Zone"
+  ],
+  "relations": [
+    [
+      "1147 metres above sea level",
+      "\"equals\"",
+      "1147 metres"
+    ],
+    [
+      "1147 metres above sea level",
+      "is above",
+      "sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "population density"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "leader"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has elevation",
+      "1147 metres above sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "\"equals\"",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "Governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in time zone",
+      "Pacific Daylight/Standard Time Zone"
+    ],
+    [
+      "leader",
+      "is known as",
+      "Governator"
+    ]
+  ],
+  "edges": [
+    "is known as",
+    "has leader",
+    "is in time zone",
+    "\"equals\"",
+    "has population density",
+    "has elevation",
+    "has value",
+    "is above"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "surname",
+    "woman",
+    "Ramsey",
+    "Ocean Ramsey",
+    "human being",
+    "conservationist",
+    "she"
+  ],
+  "relations": [
+    [
+      "Ocean Ramsey",
+      "is",
+      "surname"
+    ],
+    [
+      "she",
+      "refers to",
+      "Ocean Ramsey"
+    ],
+    [
+      "she",
+      "is",
+      "human being"
+    ],
+    [
+      "she",
+      "is",
+      "woman"
+    ],
+    [
+      "she",
+      "is",
+      "conservationist"
+    ]
+  ],
+  "edges": [
+    "is",
+    "refers to"
+  ]
+}

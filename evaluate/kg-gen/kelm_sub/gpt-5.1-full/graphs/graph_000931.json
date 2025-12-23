@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Karim Tulaganov",
+    "1996 Summer Olympics",
+    "boxing competition",
+    "human being",
+    "light middleweight division"
+  ],
+  "relations": [
+    [
+      "Karim Tulaganov",
+      "competed in division",
+      "light middleweight division"
+    ],
+    [
+      "boxing competition",
+      "had division",
+      "light middleweight division"
+    ],
+    [
+      "Karim Tulaganov",
+      "was in",
+      "boxing competition"
+    ],
+    [
+      "boxing competition",
+      "took place at",
+      "1996 Summer Olympics"
+    ],
+    [
+      "Karim Tulaganov",
+      "competed at",
+      "1996 Summer Olympics"
+    ],
+    [
+      "Karim Tulaganov",
+      "has real name",
+      "Karim Tulaganov"
+    ],
+    [
+      "Karim Tulaganov",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "was in",
+    "has real name",
+    "had division",
+    "is",
+    "competed at",
+    "took place at",
+    "competed in division"
+  ]
+}

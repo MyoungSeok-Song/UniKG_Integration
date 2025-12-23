@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "1956 movie It's Great to Be Young",
+    "Cecil Parker",
+    "Ted Willis",
+    "1956",
+    "Max Benedict"
+  ],
+  "relations": [
+    [
+      "1956 movie It's Great to Be Young",
+      "has year",
+      "1956"
+    ],
+    [
+      "1956 movie It's Great to Be Young",
+      "was written by",
+      "Ted Willis"
+    ],
+    [
+      "Cecil Parker",
+      "starred in",
+      "1956 movie It's Great to Be Young"
+    ],
+    [
+      "1956 movie It's Great to Be Young",
+      "is also known as",
+      "1956 movie It's Great to Be Young"
+    ],
+    [
+      "1956 movie It's Great to Be Young",
+      "was edited by",
+      "Max Benedict"
+    ]
+  ],
+  "edges": [
+    "has year",
+    "is also known as",
+    "was edited by",
+    "starred in",
+    "was written by"
+  ]
+}

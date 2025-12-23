@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Rachecourt-sur-Marne",
+    "Troisfontaines-la-Ville",
+    "border"
+  ],
+  "relations": [
+    [
+      "Rachecourt-sur-Marne",
+      "is located on",
+      "border"
+    ],
+    [
+      "Troisfontaines-la-Ville",
+      "is located on",
+      "border"
+    ],
+    [
+      "Troisfontaines-la-Ville",
+      "is located on the border with",
+      "Rachecourt-sur-Marne"
+    ]
+  ],
+  "edges": [
+    "is located on",
+    "is located on the border with"
+  ]
+}

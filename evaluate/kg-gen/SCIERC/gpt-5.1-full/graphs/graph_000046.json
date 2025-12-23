@@ -1,0 +1,109 @@
+{
+  "entities": [
+    "post level indicators",
+    "retrieval process",
+    "blog level indicators",
+    "blog posts",
+    "retrieval approach",
+    "topic",
+    "credibility indicators",
+    "language models",
+    "TREC Blog track test set",
+    "textual credibility indicators",
+    "Topical blog post retrieval",
+    "underlying blogs",
+    "performance",
+    "retrieval effectiveness"
+  ],
+  "relations": [
+    [
+      "textual credibility indicators",
+      "are a type of",
+      "credibility indicators"
+    ],
+    [
+      "credibility indicators",
+      "are integrated into",
+      "retrieval approach"
+    ],
+    [
+      "retrieval approach",
+      "is based on",
+      "language models"
+    ],
+    [
+      "Topical blog post retrieval",
+      "is task of ranking",
+      "blog posts"
+    ],
+    [
+      "blog level indicators",
+      "are a group of",
+      "credibility indicators"
+    ],
+    [
+      "post level indicators",
+      "are a group of",
+      "credibility indicators"
+    ],
+    [
+      "credibility indicators",
+      "significantly improve",
+      "retrieval effectiveness"
+    ],
+    [
+      "textual credibility indicators",
+      "aim to improve",
+      "Topical blog post retrieval"
+    ],
+    [
+      "textual credibility indicators",
+      "are integrated into",
+      "retrieval process"
+    ],
+    [
+      "post level indicators",
+      "are determined using information about",
+      "blog posts"
+    ],
+    [
+      "Topical blog post retrieval",
+      "ranks blog posts with respect to relevance for",
+      "topic"
+    ],
+    [
+      "credibility indicators",
+      "when combined, achieve best",
+      "performance"
+    ],
+    [
+      "TREC Blog track test set",
+      "is used to measure",
+      "retrieval effectiveness"
+    ],
+    [
+      "credibility indicators",
+      "are evaluated on",
+      "TREC Blog track test set"
+    ],
+    [
+      "blog level indicators",
+      "are determined using information about",
+      "underlying blogs"
+    ]
+  ],
+  "edges": [
+    "are determined using information about",
+    "is used to measure",
+    "are a group of",
+    "are a type of",
+    "when combined, achieve best",
+    "aim to improve",
+    "is based on",
+    "are evaluated on",
+    "ranks blog posts with respect to relevance for",
+    "significantly improve",
+    "is task of ranking",
+    "are integrated into"
+  ]
+}

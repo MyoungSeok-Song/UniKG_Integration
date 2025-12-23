@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "post metal genre",
+    "Nord",
+    "album",
+    "Year of No Light"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is a",
+      "album"
+    ],
+    [
+      "Nord",
+      "is by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "is in genre",
+      "post metal genre"
+    ]
+  ],
+  "edges": [
+    "is in genre",
+    "is a",
+    "is by"
+  ]
+}

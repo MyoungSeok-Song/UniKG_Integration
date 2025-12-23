@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "noise rock",
+    "musical genre",
+    "Turn Me On",
+    "album"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "is a",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "has musical genre",
+      "noise rock"
+    ],
+    [
+      "noise rock",
+      "is a",
+      "musical genre"
+    ]
+  ],
+  "edges": [
+    "has musical genre",
+    "is a"
+  ]
+}

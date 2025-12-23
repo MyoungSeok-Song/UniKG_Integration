@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "Mexicans",
+    "Bionico",
+    "Silvano Aureoles Conejo",
+    "Guadalajara",
+    "currency",
+    "inhabitants of Mexico",
+    "dessert",
+    "peso",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "inhabitants of Mexico",
+      "use",
+      "peso"
+    ],
+    [
+      "Mexicans",
+      "use",
+      "peso"
+    ],
+    [
+      "Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is from",
+      "Guadalajara"
+    ],
+    [
+      "Mexicans",
+      "are",
+      "inhabitants of Mexico"
+    ],
+    [
+      "peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "Mexico",
+      "uses",
+      "peso"
+    ],
+    [
+      "Mexico",
+      "has leader",
+      "Silvano Aureoles Conejo"
+    ]
+  ],
+  "edges": [
+    "has leader",
+    "is in",
+    "is a",
+    "is from",
+    "use",
+    "uses",
+    "are"
+  ]
+}

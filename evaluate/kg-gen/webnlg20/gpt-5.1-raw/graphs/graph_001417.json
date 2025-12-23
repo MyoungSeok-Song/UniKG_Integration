@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Alvinegro",
+    "Campeonato Brasileiro Série C league",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is nicknamed",
+      "Alvinegro"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Campeonato Brasileiro Série C league",
+      "refers to",
+      "Campeonato Brasileiro Série C"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "is nicknamed",
+    "refers to"
+  ]
+}

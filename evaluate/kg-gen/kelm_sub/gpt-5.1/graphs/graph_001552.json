@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "game",
+    "businessperson",
+    "video game developer",
+    "Tony Goodman",
+    "The Game of Death",
+    "man",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The Game of Death",
+      "is a",
+      "game"
+    ],
+    [
+      "Tony Goodman",
+      "is from",
+      "United States"
+    ],
+    [
+      "Tony Goodman",
+      "wrote",
+      "The Game of Death"
+    ],
+    [
+      "Tony Goodman",
+      "is a",
+      "businessperson"
+    ],
+    [
+      "Tony Goodman",
+      "is a",
+      "man"
+    ],
+    [
+      "Tony Goodman",
+      "is a",
+      "video game developer"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "is a",
+    "is from"
+  ]
+}

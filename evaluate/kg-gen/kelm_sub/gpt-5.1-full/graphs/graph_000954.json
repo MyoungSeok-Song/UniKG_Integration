@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "South Westfunk",
+    "Germany",
+    "Rhineland-Palatinate",
+    "Eifel Transmitter"
+  ],
+  "relations": [
+    [
+      "Eifel Transmitter",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Eifel Transmitter",
+      "is located in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Eifel Transmitter",
+      "was commissioned by",
+      "South Westfunk"
+    ]
+  ],
+  "edges": [
+    "was commissioned by",
+    "is located in"
+  ]
+}

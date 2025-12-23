@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "St. Louis",
+    "Missouri",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Ed Lee",
+    "San Francisco",
+    "political leader",
+    "St. Louis, Missouri"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St. Louis, Missouri"
+    ],
+    [
+      "Ed Lee",
+      "is political leader of",
+      "San Francisco"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "Ed Lee",
+      "is",
+      "political leader"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is political leader of",
+    "was recorded in"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "entities": [
+    "Columbia Records",
+    "Mermaid",
+    "3 minutes and 16 seconds",
+    "Train",
+    "reggae",
+    "Amund Bjørklund",
+    "record labels",
+    "total runtime",
+    "Sony Music Entertainment",
+    "Espen Lind"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "was released under",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Columbia Records",
+      "is a",
+      "record labels"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "reggae"
+    ],
+    [
+      "Mermaid",
+      "has total runtime",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "Mermaid",
+      "is a song by",
+      "Train"
+    ],
+    [
+      "Sony Music Entertainment",
+      "is a",
+      "record labels"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Amund Bjørklund"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Columbia Records"
+    ],
+    [
+      "Mermaid",
+      "has",
+      "total runtime"
+    ],
+    [
+      "3 minutes and 16 seconds",
+      "is total runtime of",
+      "Mermaid"
+    ],
+    [
+      "total runtime",
+      "is a",
+      "3 minutes and 16 seconds"
+    ]
+  ],
+  "edges": [
+    "is a song by",
+    "has genre",
+    "was released under",
+    "has total runtime",
+    "has",
+    "was written by",
+    "is a"
+  ]
+}

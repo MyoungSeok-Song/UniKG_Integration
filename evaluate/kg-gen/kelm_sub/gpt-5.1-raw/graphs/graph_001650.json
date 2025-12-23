@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "judoka",
+    "Liaoyang",
+    "Women's 70kg Judo",
+    "2004 Summer Olympics",
+    "Qin Dongya",
+    "July 8, 1978",
+    "Chinese"
+  ],
+  "relations": [
+    [
+      "Qin Dongya",
+      "has nationality",
+      "Chinese"
+    ],
+    [
+      "Qin Dongya",
+      "was born on",
+      "July 8, 1978"
+    ],
+    [
+      "Qin Dongya",
+      "is a",
+      "judoka"
+    ],
+    [
+      "Qin Dongya",
+      "competed in",
+      "Women's 70kg Judo"
+    ],
+    [
+      "Women's 70kg Judo",
+      "was held at",
+      "2004 Summer Olympics"
+    ],
+    [
+      "Qin Dongya",
+      "was born in",
+      "Liaoyang"
+    ],
+    [
+      "Qin Dongya",
+      "competed at",
+      "2004 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "has nationality",
+    "was held at",
+    "was born in",
+    "is a",
+    "competed at",
+    "was born on"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Markham",
+    "Markham Thunder",
+    "Birchard",
+    "human",
+    "Markham Thunder team",
+    "Courtney Kessel"
+  ],
+  "relations": [
+    [
+      "Courtney Kessel",
+      "is a",
+      "human"
+    ],
+    [
+      "Courtney Kessel",
+      "has family name",
+      "Birchard"
+    ],
+    [
+      "Courtney Kessel",
+      "is a member of",
+      "Markham Thunder team"
+    ],
+    [
+      "Courtney Kessel",
+      "was born in",
+      "Markham"
+    ]
+  ],
+  "edges": [
+    "is a member of",
+    "was born in",
+    "has family name",
+    "is a"
+  ]
+}

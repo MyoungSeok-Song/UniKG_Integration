@@ -1,0 +1,94 @@
+{
+  "entities": [
+    "2004",
+    "Cabinet of Ministers of Uzbekistan",
+    "Tashkent Institute of Irrigation and Melioration",
+    "30 March",
+    "Uzbekistan",
+    "its current name",
+    "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+    "edict",
+    "Tashkent"
+  ],
+  "relations": [
+    [
+      "its current name",
+      "refers_to",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "edict",
+      "was_issued_in_year",
+      "2004"
+    ],
+    [
+      "edict",
+      "was_issued_on_date",
+      "30 March"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "was_renamed_by",
+      "edict"
+    ],
+    [
+      "Tashkent Institute of Irrigation and Melioration",
+      "is_associated_with",
+      "Tashkent"
+    ],
+    [
+      "Cabinet of Ministers of Uzbekistan",
+      "is_in",
+      "Uzbekistan"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "has_current_name",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "was_renamed_by",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "had_former_name",
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "obtained",
+      "its current name"
+    ],
+    [
+      "edict",
+      "was_issued_by",
+      "Cabinet of Ministers of Uzbekistan"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "obtained_its_current_name_in_year",
+      "2004"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "obtained_its_current_name_on_date",
+      "30 March"
+    ]
+  ],
+  "edges": [
+    "has_current_name",
+    "is_associated_with",
+    "was_issued_on_date",
+    "was_renamed_by",
+    "obtained",
+    "obtained_its_current_name_in_year",
+    "obtained_its_current_name_on_date",
+    "was_issued_by",
+    "is_in",
+    "was_issued_in_year",
+    "had_former_name",
+    "refers_to"
+  ]
+}

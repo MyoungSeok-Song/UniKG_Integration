@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Tennessee",
+    "Civil Air Patrol",
+    "Tennessee Wing Civil Air Patrol"
+  ],
+  "relations": [
+    [
+      "Tennessee Wing Civil Air Patrol",
+      "is abbreviated as",
+      "Civil Air Patrol"
+    ],
+    [
+      "Tennessee Wing Civil Air Patrol",
+      "is in",
+      "Tennessee"
+    ],
+    [
+      "Tennessee",
+      "is also known as",
+      "Tennessee"
+    ],
+    [
+      "Civil Air Patrol",
+      "operates in",
+      "Tennessee"
+    ],
+    [
+      "Tennessee Wing Civil Air Patrol",
+      "is the highest echelon of",
+      "Civil Air Patrol"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is the highest echelon of",
+    "is abbreviated as",
+    "is in",
+    "operates in"
+  ]
+}

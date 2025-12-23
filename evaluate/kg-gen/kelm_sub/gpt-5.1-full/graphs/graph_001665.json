@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "guitarist",
+    "musical genre",
+    "United Kingdom",
+    "composer",
+    "Casablanca",
+    "M.A.",
+    "October 6th 1947",
+    "Paul Martinez"
+  ],
+  "relations": [
+    [
+      "M.A.",
+      "is a",
+      "musical genre"
+    ],
+    [
+      "Paul Martinez",
+      "was born on",
+      "Casablanca"
+    ],
+    [
+      "Paul Martinez",
+      "has musical genre",
+      "M.A."
+    ],
+    [
+      "Paul Martinez",
+      "was born on",
+      "October 6th 1947"
+    ],
+    [
+      "Paul Martinez",
+      "is a",
+      "composer"
+    ],
+    [
+      "Paul Martinez",
+      "was born on",
+      "United Kingdom"
+    ],
+    [
+      "Paul Martinez",
+      "is a",
+      "guitarist"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has musical genre",
+    "was born on"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "fossils",
+    "geologic formation",
+    "Choza Formation",
+    "Texas",
+    "Permian period"
+  ],
+  "relations": [
+    [
+      "Choza Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Permian period"
+    ],
+    [
+      "Choza Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Choza Formation",
+      "is located in",
+      "Texas"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "preserves",
+    "is a",
+    "date back to"
+  ]
+}

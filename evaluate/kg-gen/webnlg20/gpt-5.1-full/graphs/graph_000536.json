@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "Pat Monahan and Train",
+    "California 37",
+    "Imagine",
+    "Mermaid",
+    "production team",
+    "Train",
+    "Train and Espionage",
+    "Pat Monahan",
+    "John Lennon",
+    "Espionage",
+    "song"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is by",
+      "Pat Monahan and Train"
+    ],
+    [
+      "California 37",
+      "refers to",
+      "California 37"
+    ],
+    [
+      "Mermaid",
+      "refers to",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Pat Monahan"
+    ],
+    [
+      "Mermaid",
+      "is from",
+      "California 37"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Espionage",
+      "is production team of",
+      "Mermaid"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "is production team of",
+    "refers to",
+    "is followed by",
+    "is by",
+    "is from"
+  ]
+}

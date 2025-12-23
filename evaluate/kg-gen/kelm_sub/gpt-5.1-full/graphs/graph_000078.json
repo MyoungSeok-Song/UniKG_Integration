@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "races",
+    "637 races",
+    "Steve Bernier",
+    "637",
+    "matches",
+    "637 matches"
+  ],
+  "relations": [
+    [
+      "Steve Bernier",
+      "has started in",
+      "637 races"
+    ],
+    [
+      "637 races",
+      "has quantity",
+      "races"
+    ],
+    [
+      "637 matches",
+      "has quantity",
+      "637"
+    ],
+    [
+      "637 matches",
+      "has quantity",
+      "matches"
+    ],
+    [
+      "637 races",
+      "has quantity",
+      "637"
+    ],
+    [
+      "Steve Bernier",
+      "has played in",
+      "637 matches"
+    ]
+  ],
+  "edges": [
+    "has quantity",
+    "has played in",
+    "has started in"
+  ]
+}

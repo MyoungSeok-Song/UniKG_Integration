@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "1956",
+    "It's Great to Be Young",
+    "Cyril Frankel",
+    "film"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "release year",
+      "1956"
+    ],
+    [
+      "Cyril Frankel",
+      "directed",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "directed",
+    "directed by",
+    "release year"
+  ]
+}

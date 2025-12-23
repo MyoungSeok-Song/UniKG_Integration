@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "EGBF",
+    "Bedford Aerodrome",
+    "runway",
+    "08/26",
+    "identifier",
+    "International Civil Aviation Organization"
+  ],
+  "relations": [
+    [
+      "runway",
+      "called",
+      "08/26"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway",
+      "runway"
+    ],
+    [
+      "International Civil Aviation Organization",
+      "stands for",
+      "International Civil Aviation Organization"
+    ],
+    [
+      "identifier",
+      "is",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO identifier",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has identifier",
+      "EGBF"
+    ]
+  ],
+  "edges": [
+    "has runway",
+    "has ICAO identifier",
+    "stands for",
+    "called",
+    "is",
+    "has identifier"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Kansas",
+    "geologic formation",
+    "fossils",
+    "Stranger Formation",
+    "Carboniferous period"
+  ],
+  "relations": [
+    [
+      "Stranger Formation",
+      "is located in",
+      "Kansas"
+    ],
+    [
+      "Stranger Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Carboniferous period"
+    ],
+    [
+      "Stranger Formation",
+      "is a",
+      "geologic formation"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "date back to",
+    "is a",
+    "preserves"
+  ]
+}

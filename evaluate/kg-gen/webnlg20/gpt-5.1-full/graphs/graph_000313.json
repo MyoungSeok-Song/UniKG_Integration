@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "COSPAR ID",
+    "Nie Haisheng",
+    "Shenzhou 6"
+  ],
+  "relations": [
+    [
+      "Shenzhou 6",
+      "has COSPAR ID",
+      "Shenzhou 6"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6"
+    ],
+    [
+      "COSPAR ID",
+      "has value",
+      "Shenzhou 6"
+    ]
+  ],
+  "edges": [
+    "has COSPAR ID",
+    "took part in",
+    "has value"
+  ]
+}

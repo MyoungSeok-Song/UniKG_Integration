@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "German",
+    "bobsledder",
+    "November 11, 1980",
+    "Munich",
+    "Alex Mann",
+    "men's bobsled",
+    "2010 Winter Olympics",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Alex Mann",
+      "competed in",
+      "men's bobsled"
+    ],
+    [
+      "Alex Mann",
+      "is a",
+      "German"
+    ],
+    [
+      "Alex Mann",
+      "was born on",
+      "Munich"
+    ],
+    [
+      "Alex Mann",
+      "was born on",
+      "November 11, 1980"
+    ],
+    [
+      "Alex Mann",
+      "competed in",
+      "2010 Winter Olympics"
+    ],
+    [
+      "Alex Mann",
+      "is a",
+      "bobsledder"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "competed in"
+  ]
+}

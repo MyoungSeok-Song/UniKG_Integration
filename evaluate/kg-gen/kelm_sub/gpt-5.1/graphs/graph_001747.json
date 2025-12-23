@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "human",
+    "musician",
+    "New York state",
+    "disc jockey",
+    "Luca Lush"
+  ],
+  "relations": [
+    [
+      "Luca Lush",
+      "is a",
+      "human"
+    ],
+    [
+      "Luca Lush",
+      "is a",
+      "disc jockey"
+    ],
+    [
+      "Luca Lush",
+      "is a",
+      "musician"
+    ],
+    [
+      "Luca Lush",
+      "was born in",
+      "New York state"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is a"
+  ]
+}

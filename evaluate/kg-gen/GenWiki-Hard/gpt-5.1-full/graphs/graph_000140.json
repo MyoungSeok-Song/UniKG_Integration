@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "57 films",
+    "Nick Grinde",
+    "January 12, 1893",
+    "American",
+    "1928",
+    "June 19, 1979",
+    "1945",
+    "film director",
+    "screenwriter"
+  ],
+  "relations": [
+    [
+      "Nick Grinde",
+      "directed",
+      "57 films"
+    ],
+    [
+      "Nick Grinde",
+      "was a",
+      "screenwriter"
+    ],
+    [
+      "Nick Grinde",
+      "was a",
+      "film director"
+    ],
+    [
+      "Nick Grinde",
+      "was born on",
+      "January 12, 1893"
+    ],
+    [
+      "Nick Grinde",
+      "directed films until",
+      "1945"
+    ],
+    [
+      "Nick Grinde",
+      "directed films starting in",
+      "1928"
+    ],
+    [
+      "Nick Grinde",
+      "was a",
+      "American"
+    ],
+    [
+      "Nick Grinde",
+      "died on",
+      "June 19, 1979"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "directed films until",
+    "died on",
+    "directed",
+    "directed films starting in",
+    "was born on"
+  ]
+}

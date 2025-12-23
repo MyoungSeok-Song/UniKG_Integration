@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "parent taxon",
+    "Aethalopteryx",
+    "Aethalopteryx mesosticta",
+    "species"
+  ],
+  "relations": [
+    [
+      "Aethalopteryx",
+      "is parent taxon of",
+      "Aethalopteryx mesosticta"
+    ],
+    [
+      "Aethalopteryx mesosticta",
+      "is a",
+      "species"
+    ],
+    [
+      "Aethalopteryx mesosticta",
+      "has parent taxon",
+      "Aethalopteryx"
+    ],
+    [
+      "Aethalopteryx mesosticta",
+      "is a species of",
+      "Aethalopteryx"
+    ]
+  ],
+  "edges": [
+    "has parent taxon",
+    "is a species of",
+    "is parent taxon of",
+    "is a"
+  ]
+}

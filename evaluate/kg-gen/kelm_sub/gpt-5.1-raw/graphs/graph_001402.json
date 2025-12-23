@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Ohio",
+    "Colerain High School",
+    "Sims",
+    "wide receiver",
+    "Cincinnati",
+    "human being",
+    "Quentin Sims",
+    "surname"
+  ],
+  "relations": [
+    [
+      "Cincinnati",
+      "is located in",
+      "Ohio"
+    ],
+    [
+      "Sims",
+      "is surname of",
+      "Quentin Sims"
+    ],
+    [
+      "Quentin Sims",
+      "has surname",
+      "Sims"
+    ],
+    [
+      "surname",
+      "of",
+      "Quentin Sims"
+    ],
+    [
+      "Quentin Sims",
+      "is a",
+      "wide receiver"
+    ],
+    [
+      "Quentin Sims",
+      "graduated from",
+      "Colerain High School"
+    ],
+    [
+      "surname",
+      "is",
+      "Sims"
+    ],
+    [
+      "Colerain High School",
+      "is located in",
+      "Cincinnati"
+    ],
+    [
+      "Quentin Sims",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is surname of",
+    "has surname",
+    "of",
+    "is located in",
+    "graduated from",
+    "is a",
+    "is"
+  ]
+}

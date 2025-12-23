@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "861 females",
+    "2011 India census",
+    "Koderu",
+    "Koderu village",
+    "India",
+    "average sex ratio of 992",
+    "population of 1729",
+    "868 males"
+  ],
+  "relations": [
+    [
+      "population of 1729",
+      "includes",
+      "861 females"
+    ],
+    [
+      "Koderu village",
+      "has average sex ratio",
+      "average sex ratio of 992"
+    ],
+    [
+      "2011 India census",
+      "is census of",
+      "India"
+    ],
+    [
+      "Koderu",
+      "is also known as",
+      "Koderu village"
+    ],
+    [
+      "Koderu",
+      "has population",
+      "population of 1729"
+    ],
+    [
+      "population of 1729",
+      "includes",
+      "868 males"
+    ],
+    [
+      "2011 India census",
+      "reports population of",
+      "population of 1729"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "has population",
+    "is census of",
+    "reports population of",
+    "is also known as",
+    "has average sex ratio"
+  ]
+}

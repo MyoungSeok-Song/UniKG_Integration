@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "England",
+    "Carter Constant",
+    "Brandon Carter",
+    "No-Hair Theorem",
+    "General Relativity",
+    "Dennis William Sciama"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "is known for",
+      "Carter Constant"
+    ],
+    [
+      "Brandon Carter",
+      "contributed to",
+      "No-Hair Theorem"
+    ],
+    [
+      "Dennis William Sciama",
+      "was doctoral advisor of",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "worked in",
+      "General Relativity"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "is native of",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is native of",
+    "had doctoral advisor",
+    "contributed to",
+    "was doctoral advisor of",
+    "is known for",
+    "worked in"
+  ]
+}

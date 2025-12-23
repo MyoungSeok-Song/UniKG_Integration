@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Karnataka",
+    "Adivikyadigihalli"
+  ],
+  "relations": [
+    [
+      "Adivikyadigihalli",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Adivikyadigihalli",
+      "is a",
+      "village"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Adivikyadigihalli",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

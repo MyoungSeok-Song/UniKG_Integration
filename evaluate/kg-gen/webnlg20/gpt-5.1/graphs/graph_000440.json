@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Universal Music Group",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Polydor Records",
+    "record label",
+    "Lucian Grainge"
+  ],
+  "relations": [
+    [
+      "Universal Music Group",
+      "is a",
+      "record label"
+    ],
+    [
+      "Polydor Records",
+      "recorded",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Universal Music Group",
+      "is run by",
+      "Lucian Grainge"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Universal Music Group"
+    ]
+  ],
+  "edges": [
+    "is run by",
+    "is a",
+    "was released by",
+    "recorded"
+  ]
+}

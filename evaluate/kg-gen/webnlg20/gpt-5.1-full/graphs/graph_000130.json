@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Harry Carey",
+    "South Seas",
+    "Progressive Motion Picture Company",
+    "McVeagh of the South Seas",
+    "1878"
+  ],
+  "relations": [
+    [
+      "McVeagh of the South Seas",
+      "was written by",
+      "Harry Carey"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "was directed by",
+      "Harry Carey"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "was produced by",
+      "Progressive Motion Picture Company"
+    ],
+    [
+      "Harry Carey",
+      "was born in",
+      "1878"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "was directed by",
+    "was born in",
+    "was produced by"
+  ]
+}

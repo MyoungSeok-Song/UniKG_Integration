@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Pacific Daylight time zone",
+    "sea level",
+    "1,147 m above sea level",
+    "metropolis",
+    "Mexico",
+    "Ciudad Ayala",
+    "density 1,604",
+    "Morelos",
+    "total population of 1,777,539"
+  ],
+  "relations": [
+    [
+      "Morelos",
+      "is part of",
+      "Mexico"
+    ],
+    [
+      "1,147 m above sea level",
+      "is measured from",
+      "sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "total population of 1,777,539"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "metropolis"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "density 1,604"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Pacific Daylight time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "1,147 m above sea level"
+    ]
+  ],
+  "edges": [
+    "is measured from",
+    "is part of",
+    "has",
+    "is in",
+    "is a"
+  ]
+}

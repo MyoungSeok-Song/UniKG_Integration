@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Lepturges epagogus",
+    "Lepturges",
+    "taxon",
+    "species of fish"
+  ],
+  "relations": [
+    [
+      "Lepturges epagogus",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Lepturges epagogus",
+      "is a taxon of",
+      "Lepturges"
+    ],
+    [
+      "Lepturges epagogus",
+      "is a",
+      "species of fish"
+    ]
+  ],
+  "edges": [
+    "is a taxon of",
+    "is a"
+  ]
+}

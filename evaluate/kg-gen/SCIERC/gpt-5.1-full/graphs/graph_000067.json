@@ -1,0 +1,131 @@
+{
+  "entities": [
+    "efficient search algorithm",
+    "statistical machine translation",
+    "dynamic programming",
+    "English",
+    "Verbmobil task",
+    "source language",
+    "DP-based solution",
+    "German",
+    "search procedure",
+    "8000-word vocabulary",
+    "search restriction",
+    "traveling salesman problem",
+    "novel technique",
+    "experimental tests",
+    "German-English",
+    "spoken-language task",
+    "paper",
+    "MT",
+    "target language",
+    "possible word reordering",
+    "limited-domain spoken-language task"
+  ],
+  "relations": [
+    [
+      "DP-based solution",
+      "is for",
+      "traveling salesman problem"
+    ],
+    [
+      "novel technique",
+      "is for",
+      "efficient search algorithm"
+    ],
+    [
+      "dynamic programming",
+      "is abbreviated as",
+      "dynamic programming"
+    ],
+    [
+      "paper",
+      "describes",
+      "search procedure"
+    ],
+    [
+      "German-English",
+      "starts from",
+      "German"
+    ],
+    [
+      "German-English",
+      "goes to",
+      "English"
+    ],
+    [
+      "search restriction",
+      "is for",
+      "German-English"
+    ],
+    [
+      "statistical machine translation",
+      "is abbreviated as",
+      "MT"
+    ],
+    [
+      "search procedure",
+      "is for",
+      "statistical machine translation"
+    ],
+    [
+      "novel technique",
+      "restricts",
+      "possible word reordering"
+    ],
+    [
+      "Verbmobil task",
+      "is",
+      "German-English"
+    ],
+    [
+      "possible word reordering",
+      "is between",
+      "target language"
+    ],
+    [
+      "experimental tests",
+      "are carried out on",
+      "Verbmobil task"
+    ],
+    [
+      "limited-domain spoken-language task",
+      "is a type of",
+      "spoken-language task"
+    ],
+    [
+      "possible word reordering",
+      "is between",
+      "source language"
+    ],
+    [
+      "Verbmobil task",
+      "is",
+      "limited-domain spoken-language task"
+    ],
+    [
+      "Verbmobil task",
+      "has",
+      "8000-word vocabulary"
+    ],
+    [
+      "search procedure",
+      "is based on",
+      "dynamic programming"
+    ]
+  ],
+  "edges": [
+    "is between",
+    "is for",
+    "is abbreviated as",
+    "is based on",
+    "are carried out on",
+    "restricts",
+    "has",
+    "is a type of",
+    "starts from",
+    "is",
+    "goes to",
+    "describes"
+  ]
+}

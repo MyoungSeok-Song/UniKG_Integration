@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Aaron Turner's music",
+    "musical fusion",
+    "Death metal",
+    "music",
+    "Old Man Gloom",
+    "black metal",
+    "Aaron Turner",
+    "genre"
+  ],
+  "relations": [
+    [
+      "black metal",
+      "is a",
+      "genre"
+    ],
+    [
+      "genre",
+      "is a genre of",
+      "Aaron Turner's music"
+    ],
+    [
+      "Death metal",
+      "is a",
+      "musical fusion"
+    ],
+    [
+      "Aaron Turner",
+      "played for",
+      "Old Man Gloom"
+    ],
+    [
+      "Aaron Turner's music",
+      "belongs to",
+      "Aaron Turner"
+    ],
+    [
+      "musical fusion",
+      "is a fusion of",
+      "black metal"
+    ],
+    [
+      "black metal",
+      "is a genre of",
+      "Aaron Turner's music"
+    ],
+    [
+      "Death metal",
+      "is a fusion of",
+      "black metal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a fusion of",
+    "is a genre of",
+    "played for",
+    "belongs to"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Italian",
+    "Argentina",
+    "manager",
+    "October 14th, 1952",
+    "Argentinian",
+    "businessman",
+    "Paolo Rocca",
+    "Milan"
+  ],
+  "relations": [
+    [
+      "Paolo Rocca",
+      "was born in",
+      "Milan"
+    ],
+    [
+      "Paolo Rocca",
+      "is a man of",
+      "Argentina"
+    ],
+    [
+      "Paolo Rocca",
+      "is",
+      "businessman"
+    ],
+    [
+      "Paolo Rocca",
+      "was born in",
+      "October 14th, 1952"
+    ],
+    [
+      "Paolo Rocca",
+      "is",
+      "Italian"
+    ],
+    [
+      "Paolo Rocca",
+      "is",
+      "Argentinian"
+    ],
+    [
+      "Argentinian",
+      "is related to",
+      "Argentina"
+    ],
+    [
+      "Paolo Rocca",
+      "is",
+      "manager"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is related to",
+    "was born in",
+    "is a man of"
+  ]
+}

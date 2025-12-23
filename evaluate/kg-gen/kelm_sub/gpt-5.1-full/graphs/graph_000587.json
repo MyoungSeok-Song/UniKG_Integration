@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Bishop of Vác",
+    "Vác",
+    "Hippolytus",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Hippolytus",
+      "is a",
+      "human being"
+    ],
+    [
+      "Hippolytus",
+      "has title",
+      "Bishop of Vác"
+    ],
+    [
+      "Bishop of Vác",
+      "is associated with",
+      "Vác"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is associated with",
+    "has title"
+  ]
+}

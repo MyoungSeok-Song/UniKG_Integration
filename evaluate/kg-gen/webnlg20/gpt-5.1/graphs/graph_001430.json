@@ -1,0 +1,92 @@
+{
+  "entities": [
+    "Imagine",
+    "The John Lennon song Imagine",
+    "Train",
+    "Espionage",
+    "Espionage production team",
+    "Phil Spector",
+    "the song Imagine",
+    "The Train song Mermaid",
+    "Mermaid",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Imagine",
+      "is produced by",
+      "Phil Spector"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "The John Lennon song Imagine",
+      "is produced by",
+      "Phil Spector"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Espionage production team",
+      "is the same as",
+      "Espionage"
+    ],
+    [
+      "The Train song Mermaid",
+      "is produced by",
+      "Espionage production team"
+    ],
+    [
+      "The John Lennon song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "The Train song Mermaid",
+      "is the same as",
+      "Mermaid"
+    ],
+    [
+      "The Train song Mermaid",
+      "is followed by",
+      "the song Imagine"
+    ],
+    [
+      "The Train song Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "the song Imagine",
+      "is produced by",
+      "Phil Spector"
+    ],
+    [
+      "Mermaid",
+      "is produced by",
+      "Espionage production team"
+    ],
+    [
+      "the song Imagine",
+      "is the same as",
+      "Imagine"
+    ],
+    [
+      "The John Lennon song Imagine",
+      "is the same as",
+      "the song Imagine"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "is the same as",
+    "is produced by",
+    "is by"
+  ]
+}

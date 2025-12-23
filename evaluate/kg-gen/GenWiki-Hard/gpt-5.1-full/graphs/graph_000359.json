@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Northeast Region of Brazil",
+    "Sumé",
+    "municipality",
+    "Paraíba",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Sumé",
+      "is in",
+      "Paraíba"
+    ],
+    [
+      "Northeast Region of Brazil",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Sumé",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Paraíba",
+      "is in",
+      "Northeast Region of Brazil"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

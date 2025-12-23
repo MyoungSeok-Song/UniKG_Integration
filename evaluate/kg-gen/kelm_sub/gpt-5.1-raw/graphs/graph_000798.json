@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Microsoft Help 2",
+    "Microsoft Visual Studio",
+    "XAML Binary Format",
+    "AXD HTTP Handler File"
+  ],
+  "relations": [
+    [
+      "Microsoft Visual Studio",
+      "can be accessed via",
+      "AXD HTTP Handler File"
+    ],
+    [
+      "Microsoft Visual Studio",
+      "can be accessed via",
+      "XAML Binary Format"
+    ],
+    [
+      "Microsoft Visual Studio",
+      "can be accessed via",
+      "Microsoft Help 2"
+    ]
+  ],
+  "edges": [
+    "can be accessed via"
+  ]
+}

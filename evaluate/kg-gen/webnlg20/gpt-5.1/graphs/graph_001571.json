@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "PDT",
+    "Ciudad Ayala",
+    "Pacific Standard Time",
+    "Juan Nolasco",
+    "population density 1604.0",
+    "governator Juan Nolasco",
+    "council-manager government",
+    "Pacific Standard Time Zone"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is on",
+      "PDT"
+    ],
+    [
+      "Ciudad Ayala",
+      "is led by",
+      "governator Juan Nolasco"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager government"
+    ],
+    [
+      "governator Juan Nolasco",
+      "refers to",
+      "Juan Nolasco"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in time zone",
+      "Pacific Standard Time Zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "population density 1604.0"
+    ]
+  ],
+  "edges": [
+    "is in time zone",
+    "has population density",
+    "has government type",
+    "refers to",
+    "is led by",
+    "is on"
+  ]
+}

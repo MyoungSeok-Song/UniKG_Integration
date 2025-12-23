@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "village",
+    "southern Bulgaria",
+    "Chuchuliga",
+    "Bulgaria",
+    "Haskovo Province",
+    "Ivaylovgrad",
+    "municipality of Ivaylovgrad"
+  ],
+  "relations": [
+    [
+      "Chuchuliga",
+      "is in",
+      "Haskovo Province"
+    ],
+    [
+      "Chuchuliga",
+      "is in",
+      "Bulgaria"
+    ],
+    [
+      "southern Bulgaria",
+      "is part of",
+      "Bulgaria"
+    ],
+    [
+      "Haskovo Province",
+      "is in",
+      "southern Bulgaria"
+    ],
+    [
+      "Chuchuliga",
+      "is in",
+      "municipality of Ivaylovgrad"
+    ],
+    [
+      "Chuchuliga",
+      "is a",
+      "village"
+    ],
+    [
+      "municipality of Ivaylovgrad",
+      "is municipality of",
+      "Ivaylovgrad"
+    ],
+    [
+      "Chuchuliga",
+      "is in",
+      "southern Bulgaria"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is municipality of",
+    "is a"
+  ]
+}

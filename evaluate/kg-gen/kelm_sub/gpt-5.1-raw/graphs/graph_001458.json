@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Yep Roc Records",
+    "rock",
+    "United States",
+    "1999",
+    "pop",
+    "band",
+    "country music",
+    "Tres Chicas"
+  ],
+  "relations": [
+    [
+      "Tres Chicas",
+      "formed in year",
+      "1999"
+    ],
+    [
+      "Tres Chicas",
+      "genre",
+      "rock"
+    ],
+    [
+      "Tres Chicas",
+      "genre",
+      "country music"
+    ],
+    [
+      "Tres Chicas",
+      "genre",
+      "pop"
+    ],
+    [
+      "Tres Chicas",
+      "is a",
+      "band"
+    ],
+    [
+      "Tres Chicas",
+      "formed in country",
+      "United States"
+    ],
+    [
+      "Tres Chicas",
+      "signed with",
+      "Yep Roc Records"
+    ]
+  ],
+  "edges": [
+    "genre",
+    "formed in year",
+    "signed with",
+    "is a",
+    "formed in country"
+  ]
+}

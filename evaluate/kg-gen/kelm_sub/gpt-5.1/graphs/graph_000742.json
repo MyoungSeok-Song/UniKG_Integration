@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Ifor Evans",
+    "human being",
+    "English",
+    "Baronet",
+    "Baron Evans of Hungershall"
+  ],
+  "relations": [
+    [
+      "Baron Evans of Hungershall",
+      "is title of",
+      "Ifor Evans"
+    ],
+    [
+      "Ifor Evans",
+      "has title",
+      "Baron Evans of Hungershall"
+    ],
+    [
+      "Ifor Evans",
+      "speaks",
+      "English"
+    ],
+    [
+      "Baron Evans of Hungershall",
+      "has title",
+      "Baronet"
+    ],
+    [
+      "Ifor Evans",
+      "has title",
+      "Baronet"
+    ],
+    [
+      "Ifor Evans",
+      "is",
+      "human being"
+    ],
+    [
+      "Baron Evans of Hungershall",
+      "is",
+      "human being"
+    ],
+    [
+      "Baron Evans of Hungershall",
+      "speaks",
+      "English"
+    ]
+  ],
+  "edges": [
+    "is title of",
+    "has title",
+    "is",
+    "speaks"
+  ]
+}

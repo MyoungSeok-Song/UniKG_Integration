@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Bedford Autodrome",
+    "EGBF",
+    "ICAO",
+    "Thurleigh",
+    "International Civil Aviation Organization",
+    "sea level",
+    "elevation of 83.2104 above sea level",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "elevation of 83.2104 above sea level"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO identifier",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is situated in",
+      "Thurleigh"
+    ],
+    [
+      "ICAO",
+      "is abbreviation of",
+      "International Civil Aviation Organization"
+    ],
+    [
+      "elevation of 83.2104 above sea level",
+      "is measured relative to",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "is situated in",
+    "is abbreviation of",
+    "is measured relative to",
+    "has elevation",
+    "has ICAO identifier"
+  ]
+}

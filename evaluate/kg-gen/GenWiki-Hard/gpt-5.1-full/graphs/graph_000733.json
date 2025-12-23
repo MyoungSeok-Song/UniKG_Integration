@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "water polo player",
+    "Arianna Garibotti",
+    "9 December 1989",
+    "Italian"
+  ],
+  "relations": [
+    [
+      "Arianna Garibotti",
+      "has nationality",
+      "Italian"
+    ],
+    [
+      "Arianna Garibotti",
+      "date of birth",
+      "9 December 1989"
+    ],
+    [
+      "Arianna Garibotti",
+      "has occupation",
+      "water polo player"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "date of birth",
+    "has occupation"
+  ]
+}

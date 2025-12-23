@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Black metal",
+    "Aaron Turner",
+    "band Twilight",
+    "singer",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "played with",
+      "band Twilight"
+    ],
+    [
+      "band Twilight",
+      "has been described as",
+      "Black metal"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "singer"
+    ],
+    [
+      "Twilight",
+      "has been described as",
+      "Black metal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "played with",
+    "has been described as"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Ubislate 7Ci",
+    "British company",
+    "tablet computer",
+    "Android",
+    "DataWind",
+    "British company DataWind",
+    "Aakash 2"
+  ],
+  "relations": [
+    [
+      "Aakash 2",
+      "is a",
+      "tablet computer"
+    ],
+    [
+      "Aakash 2",
+      "is produced by",
+      "British company DataWind"
+    ],
+    [
+      "DataWind",
+      "is a",
+      "British company"
+    ],
+    [
+      "Aakash 2",
+      "is based on",
+      "Android"
+    ],
+    [
+      "Aakash 2",
+      "also sold as",
+      "Ubislate 7Ci"
+    ]
+  ],
+  "edges": [
+    "also sold as",
+    "is produced by",
+    "is a",
+    "is based on"
+  ]
+}

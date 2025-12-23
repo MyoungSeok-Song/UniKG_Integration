@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Cambodia",
+    "Phnom Penh",
+    "Hang Meas HDTV",
+    "Tiger Beer Road"
+  ],
+  "relations": [
+    [
+      "Hang Meas HDTV",
+      "has transmitter location",
+      "Tiger Beer Road"
+    ],
+    [
+      "Tiger Beer Road",
+      "is in",
+      "Cambodia"
+    ],
+    [
+      "Phnom Penh",
+      "is in",
+      "Cambodia"
+    ],
+    [
+      "Tiger Beer Road",
+      "is in",
+      "Phnom Penh"
+    ]
+  ],
+  "edges": [
+    "has transmitter location",
+    "is in"
+  ]
+}

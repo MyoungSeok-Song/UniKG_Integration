@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "April 27, 1937",
+    "Leningrad",
+    "USSR",
+    "Olga Bondareva"
+  ],
+  "relations": [
+    [
+      "Leningrad",
+      "is in",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Leningrad"
+    ],
+    [
+      "Olga Bondareva",
+      "was born on",
+      "April 27, 1937"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "USSR"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was born on",
+    "is in"
+  ]
+}

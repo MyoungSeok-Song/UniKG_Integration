@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Campeonato Brasileiro Serie C",
+    "17000 members",
+    "Agremiacao Sportiva Arapiraquense",
+    "Alvinegro"
+  ],
+  "relations": [
+    [
+      "Campeonato Brasileiro Serie C",
+      "is",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Agremiacao Sportiva Arapiraquense",
+      "has nickname",
+      "Alvinegro"
+    ],
+    [
+      "Agremiacao Sportiva Arapiraquense",
+      "has members",
+      "17000 members"
+    ],
+    [
+      "Agremiacao Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Serie C"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has nickname",
+    "plays in league",
+    "has members"
+  ]
+}

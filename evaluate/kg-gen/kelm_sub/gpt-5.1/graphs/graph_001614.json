@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Civil Engineer",
+    "human being",
+    "Mark Sarkisian",
+    "University of Connecticut",
+    "man"
+  ],
+  "relations": [
+    [
+      "Mark Sarkisian",
+      "is a",
+      "man"
+    ],
+    [
+      "Mark Sarkisian",
+      "graduated from",
+      "University of Connecticut"
+    ],
+    [
+      "Mark Sarkisian",
+      "is a",
+      "Civil Engineer"
+    ],
+    [
+      "man",
+      "is a",
+      "human being"
+    ],
+    [
+      "Mark Sarkisian",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "graduated from",
+    "is a"
+  ]
+}

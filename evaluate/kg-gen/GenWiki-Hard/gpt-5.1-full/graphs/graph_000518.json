@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "main campus",
+    "Kansas",
+    "students",
+    "faculty members",
+    "1500 students",
+    "University of Kansas",
+    "public business school",
+    "100 faculty members",
+    "1924",
+    "Lawrence",
+    "The University of Kansas School of Business"
+  ],
+  "relations": [
+    [
+      "The University of Kansas School of Business",
+      "is on the main campus of",
+      "University of Kansas"
+    ],
+    [
+      "100 faculty members",
+      "is a",
+      "faculty members"
+    ],
+    [
+      "1500 students",
+      "is a",
+      "students"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "is in",
+      "Lawrence"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "has approximately",
+      "1500 students"
+    ],
+    [
+      "Lawrence",
+      "is in",
+      "Kansas"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "is a",
+      "public business school"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "is also known as",
+      "The University of Kansas School of Business"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "has more than",
+      "100 faculty members"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "was founded in",
+      "1924"
+    ],
+    [
+      "The University of Kansas School of Business",
+      "is on",
+      "main campus"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has more than",
+    "is on",
+    "has approximately",
+    "is on the main campus of",
+    "was founded in",
+    "is in",
+    "is also known as"
+  ]
+}

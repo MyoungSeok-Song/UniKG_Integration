@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "7 June 1988",
+    "model",
+    "human",
+    "actor",
+    "Raihaanun",
+    "Indonesia",
+    "female",
+    "Indonesian"
+  ],
+  "relations": [
+    [
+      "Raihaanun",
+      "is",
+      "model"
+    ],
+    [
+      "Raihaanun",
+      "has gender",
+      "female"
+    ],
+    [
+      "Raihaanun",
+      "is",
+      "Indonesian"
+    ],
+    [
+      "Raihaanun",
+      "born on",
+      "7 June 1988"
+    ],
+    [
+      "Raihaanun",
+      "is",
+      "human"
+    ],
+    [
+      "Raihaanun",
+      "is",
+      "actor"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has gender",
+    "born on"
+  ]
+}

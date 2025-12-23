@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "2012 Recopa Sudamericana",
+    "tournament",
+    "Brazil",
+    "Association football Recopa Sudamericana",
+    "season"
+  ],
+  "relations": [
+    [
+      "2012 Recopa Sudamericana",
+      "took place in",
+      "Brazil"
+    ],
+    [
+      "2012 Recopa Sudamericana",
+      "was",
+      "tournament"
+    ],
+    [
+      "tournament",
+      "took place in",
+      "Brazil"
+    ],
+    [
+      "2012 Recopa Sudamericana",
+      "was season of",
+      "Association football Recopa Sudamericana"
+    ],
+    [
+      "season",
+      "of",
+      "Association football Recopa Sudamericana"
+    ]
+  ],
+  "edges": [
+    "took place in",
+    "was season of",
+    "of",
+    "was"
+  ]
+}

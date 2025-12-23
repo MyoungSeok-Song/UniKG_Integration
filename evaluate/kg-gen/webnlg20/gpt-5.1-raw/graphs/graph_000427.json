@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Alan B. Miller Hall",
+    "The College of William and Mary",
+    "The Mason School of Business",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has tenant",
+      "The Mason School of Business"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has tenant",
+    "is owned by"
+  ]
+}

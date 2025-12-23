@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "song",
+    "record label",
+    "Train",
+    "Sony Music Entertainment record label",
+    "Sony Music Entertainment",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Sony Music Entertainment record label",
+      "is a",
+      "record label"
+    ],
+    [
+      "Mermaid",
+      "is on",
+      "Sony Music Entertainment record label"
+    ],
+    [
+      "song",
+      "is on",
+      "Sony Music Entertainment record label"
+    ],
+    [
+      "song",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Sony Music Entertainment record label",
+      "is associated with",
+      "Sony Music Entertainment"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is on",
+    "is associated with",
+    "is by"
+  ]
+}

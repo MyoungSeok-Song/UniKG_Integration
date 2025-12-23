@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "the lead",
+    "It's Great to Be Young",
+    "John Mills",
+    "1956"
+  ],
+  "relations": [
+    [
+      "John Mills",
+      "is playing in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "is also titled",
+      "It's Great to Be Young"
+    ],
+    [
+      "the lead",
+      "is a role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "John Mills",
+      "is playing in",
+      "the lead"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "is playing in",
+    "was released in",
+    "is a role in",
+    "is also titled"
+  ]
+}

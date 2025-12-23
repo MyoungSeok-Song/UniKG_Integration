@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "BSI",
+    "July 1, 2001",
+    "Boeing Stores, Inc.",
+    "2001"
+  ],
+  "relations": [
+    [
+      "BSI",
+      "was founded on",
+      "July 1, 2001"
+    ],
+    [
+      "BSI",
+      "is also known as",
+      "Boeing Stores, Inc."
+    ],
+    [
+      "July 1, 2001",
+      "is in year",
+      "2001"
+    ],
+    [
+      "Boeing Stores, Inc.",
+      "was founded on",
+      "July 1, 2001"
+    ],
+    [
+      "BSI",
+      "was founded in year",
+      "2001"
+    ],
+    [
+      "Boeing Stores, Inc.",
+      "is also known as",
+      "BSI"
+    ],
+    [
+      "Boeing Stores, Inc.",
+      "was founded in year",
+      "2001"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "was founded on",
+    "was founded in year",
+    "is in year"
+  ]
+}

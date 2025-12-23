@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "California",
+    "New Hampshire",
+    "Nov 18, 1923"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was born on",
+      "Nov 18, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was born on",
+    "died in"
+  ]
+}

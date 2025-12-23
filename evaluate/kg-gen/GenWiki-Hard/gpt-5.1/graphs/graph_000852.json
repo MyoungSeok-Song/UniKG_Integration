@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "1985",
+    "two concerts",
+    "members",
+    "FM",
+    "project",
+    "Urchin",
+    "Iron Maiden",
+    "Hackney",
+    "The Entire Population of Hackney"
+  ],
+  "relations": [
+    [
+      "members",
+      "of",
+      "Iron Maiden"
+    ],
+    [
+      "project",
+      "played",
+      "two concerts"
+    ],
+    [
+      "The Entire Population of Hackney",
+      "is name for",
+      "project"
+    ],
+    [
+      "two concerts",
+      "in",
+      "1985"
+    ],
+    [
+      "members",
+      "of",
+      "FM"
+    ],
+    [
+      "members",
+      "of",
+      "Urchin"
+    ],
+    [
+      "project",
+      "features",
+      "members"
+    ]
+  ],
+  "edges": [
+    "of",
+    "features",
+    "is name for",
+    "played",
+    "in"
+  ]
+}

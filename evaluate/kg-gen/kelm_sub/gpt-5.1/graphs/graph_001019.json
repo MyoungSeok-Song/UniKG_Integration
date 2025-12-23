@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "radio station",
+    "Texas",
+    "1963",
+    "KCLR (AM)",
+    "United States"
+  ],
+  "relations": [
+    [
+      "KCLR (AM)",
+      "was founded in",
+      "1963"
+    ],
+    [
+      "KCLR (AM)",
+      "is in",
+      "Texas"
+    ],
+    [
+      "Texas",
+      "is in",
+      "United States"
+    ],
+    [
+      "KCLR (AM)",
+      "is a",
+      "radio station"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was founded in",
+    "is a"
+  ]
+}

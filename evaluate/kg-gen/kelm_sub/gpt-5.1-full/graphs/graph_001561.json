@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "musical genre",
+    "rapper",
+    "female",
+    "Marz Lovejoy",
+    "Hip hop",
+    "Minneapolis",
+    "human being",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Marz Lovejoy",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Marz Lovejoy",
+      "was born in",
+      "Minneapolis"
+    ],
+    [
+      "Marz Lovejoy",
+      "is",
+      "rapper"
+    ],
+    [
+      "Hip hop",
+      "is",
+      "musical genre"
+    ],
+    [
+      "Marz Lovejoy",
+      "is",
+      "female"
+    ],
+    [
+      "Marz Lovejoy",
+      "has musical genre",
+      "Hip hop"
+    ],
+    [
+      "Marz Lovejoy",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has musical genre",
+    "was born in"
+  ]
+}

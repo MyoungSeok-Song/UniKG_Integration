@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "November 26, 1938",
+    "over 55 romance novels",
+    "American",
+    "romance novels",
+    "1984",
+    "Annette Broadrick",
+    "writer"
+  ],
+  "relations": [
+    [
+      "over 55 romance novels",
+      "wrote",
+      "1984"
+    ],
+    [
+      "Annette Broadrick",
+      "is",
+      "American"
+    ],
+    [
+      "Annette Broadrick",
+      "was born on",
+      "November 26, 1938"
+    ],
+    [
+      "Annette Broadrick",
+      "has been a writer since",
+      "1984"
+    ],
+    [
+      "Annette Broadrick",
+      "is",
+      "writer"
+    ],
+    [
+      "over 55 romance novels",
+      "are",
+      "romance novels"
+    ],
+    [
+      "Annette Broadrick",
+      "wrote",
+      "over 55 romance novels"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has been a writer since",
+    "wrote",
+    "are",
+    "was born on"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "245.0",
+    "Dijon",
+    "elevation",
+    "sea level"
+  ],
+  "relations": [
+    [
+      "245.0",
+      "is above",
+      "sea level"
+    ],
+    [
+      "Dijon",
+      "has elevation",
+      "245.0"
+    ]
+  ],
+  "edges": [
+    "has elevation",
+    "is above"
+  ]
+}

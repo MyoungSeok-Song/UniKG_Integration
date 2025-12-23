@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "English",
+    "Lucy Winchester",
+    "novel",
+    "Christmas Carol Kauffman"
+  ],
+  "relations": [
+    [
+      "Lucy Winchester",
+      "is written in",
+      "English"
+    ],
+    [
+      "Lucy Winchester",
+      "is written in",
+      "Christmas Carol Kauffman"
+    ],
+    [
+      "Lucy Winchester",
+      "is a",
+      "novel"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is written in"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "company",
+    "Bondi Plus",
+    "Malta"
+  ],
+  "relations": [
+    [
+      "company",
+      "is in",
+      "Malta"
+    ],
+    [
+      "Bondi Plus",
+      "is a",
+      "company"
+    ],
+    [
+      "Bondi Plus",
+      "is in",
+      "Malta"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

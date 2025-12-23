@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "human being",
+    "Italian",
+    "Carmine Di Giandomenico"
+  ],
+  "relations": [
+    [
+      "Carmine Di Giandomenico",
+      "speaks",
+      "Italian"
+    ],
+    [
+      "Carmine Di Giandomenico",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "speaks",
+    "is a"
+  ]
+}

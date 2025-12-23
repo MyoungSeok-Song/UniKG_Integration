@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "association football player",
+    "United Kingdom",
+    "Alan Kershaw",
+    "23 April 1954",
+    "man of colour",
+    "Southport F.C."
+  ],
+  "relations": [
+    [
+      "Alan Kershaw",
+      "is from",
+      "United Kingdom"
+    ],
+    [
+      "Alan Kershaw",
+      "is",
+      "association football player"
+    ],
+    [
+      "Alan Kershaw",
+      "is",
+      "man of colour"
+    ],
+    [
+      "Alan Kershaw",
+      "was born on",
+      "23 April 1954"
+    ],
+    [
+      "Alan Kershaw",
+      "plays for",
+      "Southport F.C."
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "is",
+    "was born on",
+    "is from"
+  ]
+}

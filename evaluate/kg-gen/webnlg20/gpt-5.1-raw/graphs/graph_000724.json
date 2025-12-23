@@ -1,0 +1,26 @@
+{
+  "entities": [
+    "Nord",
+    "sludge metal genre",
+    "sludge metal",
+    "Year of No Light album Nord",
+    "The Year of No Light",
+    "southern sludge"
+  ],
+  "relations": [
+    [
+      "Year of No Light album Nord",
+      "is in genre",
+      "sludge metal genre"
+    ],
+    [
+      "southern sludge",
+      "is variety of",
+      "sludge metal genre"
+    ]
+  ],
+  "edges": [
+    "is in genre",
+    "is variety of"
+  ]
+}

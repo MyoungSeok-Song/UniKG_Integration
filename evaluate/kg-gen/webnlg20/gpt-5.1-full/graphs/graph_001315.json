@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Longfield",
+    "runway length of 1095",
+    "Thurleigh",
+    "MotorSport Vision",
+    "Kent",
+    "The Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "The Bedford Aerodrome",
+      "has",
+      "runway length of 1095"
+    ],
+    [
+      "MotorSport Vision",
+      "is located in",
+      "Longfield"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "MotorSport Vision",
+      "operates",
+      "The Bedford Aerodrome"
+    ],
+    [
+      "Longfield",
+      "is located in",
+      "Kent"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has",
+    "operates"
+  ]
+}

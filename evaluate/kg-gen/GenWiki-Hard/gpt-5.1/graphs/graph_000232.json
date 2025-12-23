@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Russian-born German",
+    "German",
+    "film editor",
+    "Rudolf Schaad",
+    "Russian",
+    "14 December 1901",
+    "15 February 1990"
+  ],
+  "relations": [
+    [
+      "Rudolf Schaad",
+      "was born on",
+      "14 December 1901"
+    ],
+    [
+      "Russian-born German",
+      "includes nationality",
+      "German"
+    ],
+    [
+      "Russian-born German",
+      "includes nationality",
+      "Russian"
+    ],
+    [
+      "Rudolf Schaad",
+      "was a",
+      "film editor"
+    ],
+    [
+      "Rudolf Schaad",
+      "died on",
+      "15 February 1990"
+    ],
+    [
+      "Rudolf Schaad",
+      "was a",
+      "Russian-born German"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was a",
+    "died on",
+    "includes nationality"
+  ]
+}

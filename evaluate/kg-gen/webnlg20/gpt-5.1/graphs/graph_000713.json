@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "cottage cheese",
+    "food",
+    "Bionico",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "Bionico",
+      "can be varied by using",
+      "cottage cheese"
+    ]
+  ],
+  "edges": [
+    "can be varied by using",
+    "is a",
+    "is found in"
+  ]
+}

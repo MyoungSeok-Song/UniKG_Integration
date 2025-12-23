@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "94 minutes",
+    "John Mills",
+    "It's Great to Be Young",
+    "£282,838",
+    "Gilbert Taylor",
+    "the movie",
+    "Cecil Parker",
+    "1956",
+    "cinematographer"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "is titled",
+      "It's Great to Be Young"
+    ],
+    [
+      "cinematographer",
+      "of",
+      "It's Great to Be Young"
+    ],
+    [
+      "John Mills",
+      "starred in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "cost",
+      "£282,838"
+    ],
+    [
+      "the movie",
+      "refers to",
+      "It's Great to Be Young"
+    ],
+    [
+      "Gilbert Taylor",
+      "occupation",
+      "cinematographer"
+    ],
+    [
+      "It's Great to Be Young",
+      "refers to",
+      "It's Great to Be Young"
+    ],
+    [
+      "Cecil Parker",
+      "starred in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "has runtime",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "had cinematographer",
+      "Gilbert Taylor"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "is titled",
+    "occupation",
+    "has runtime",
+    "refers to",
+    "starred in",
+    "had cinematographer",
+    "was released in",
+    "cost",
+    "of"
+  ]
+}

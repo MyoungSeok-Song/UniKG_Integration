@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Distributor",
+    "movie",
+    "Roadside Attractions",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "has distributor",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Distributor",
+      "of movie",
+      "Super Capers"
+    ],
+    [
+      "Roadside Attractions",
+      "is distributor of",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is distributor of",
+    "has distributor",
+    "of movie"
+  ]
+}

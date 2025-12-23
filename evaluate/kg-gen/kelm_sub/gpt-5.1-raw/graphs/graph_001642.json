@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "rugby league player",
+    "5 ft 11 in",
+    "Sydney Roosters",
+    "height",
+    "William Lenton",
+    "human being",
+    "Australian national team",
+    "Australia",
+    "Australian"
+  ],
+  "relations": [
+    [
+      "William Lenton",
+      "is a",
+      "rugby league player"
+    ],
+    [
+      "William Lenton",
+      "is a",
+      "human being"
+    ],
+    [
+      "William Lenton",
+      "has height",
+      "5 ft 11 in"
+    ],
+    [
+      "William Lenton",
+      "was born in",
+      "Australia"
+    ],
+    [
+      "height",
+      "has value",
+      "5 ft 11 in"
+    ],
+    [
+      "William Lenton",
+      "plays for",
+      "Sydney Roosters"
+    ],
+    [
+      "William Lenton",
+      "plays for",
+      "Australian national team"
+    ]
+  ],
+  "edges": [
+    "has height",
+    "has value",
+    "was born in",
+    "is a",
+    "plays for"
+  ]
+}

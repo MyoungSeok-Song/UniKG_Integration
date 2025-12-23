@@ -1,0 +1,103 @@
+{
+  "entities": [
+    "local currency",
+    "Mexicans",
+    "condensed milk",
+    "dessert",
+    "Sandesh (confectionary)",
+    "chopped fruits",
+    "raisins",
+    "Bionico",
+    "peso",
+    "Mexico",
+    "sour cream",
+    "granola",
+    "shredded coconut"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "made of",
+      "sour cream"
+    ],
+    [
+      "Bionico",
+      "made of",
+      "granola"
+    ],
+    [
+      "peso",
+      "is a",
+      "local currency"
+    ],
+    [
+      "Mexicans",
+      "is a",
+      "Mexicans"
+    ],
+    [
+      "Bionico",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "made of",
+      "chopped fruits"
+    ],
+    [
+      "Sandesh (confectionary)",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Mexicans",
+      "use",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "made of",
+      "shredded coconut"
+    ],
+    [
+      "peso",
+      "is local currency of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "made of",
+      "condensed milk"
+    ],
+    [
+      "Bionico",
+      "made of",
+      "raisins"
+    ],
+    [
+      "Mexicans",
+      "buy",
+      "Bionico"
+    ],
+    [
+      "Mexicans",
+      "live in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "live in",
+    "use",
+    "is local currency of",
+    "made of",
+    "buy",
+    "found in",
+    "is a"
+  ]
+}

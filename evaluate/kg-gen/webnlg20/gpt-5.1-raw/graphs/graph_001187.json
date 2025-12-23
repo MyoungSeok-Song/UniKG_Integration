@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "French Republic",
+    "Claude Bartolone",
+    "France",
+    "Dijon",
+    "University of Burgundy"
+  ],
+  "relations": [
+    [
+      "French Republic",
+      "is also known as",
+      "France"
+    ],
+    [
+      "France",
+      "is also known as",
+      "French Republic"
+    ],
+    [
+      "France",
+      "is led by",
+      "Claude Bartolone"
+    ],
+    [
+      "French Republic",
+      "is led by",
+      "Claude Bartolone"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "Dijon",
+      "is located in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is led by",
+    "is located in"
+  ]
+}

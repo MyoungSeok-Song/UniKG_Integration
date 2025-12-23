@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Humboldt University",
+    "mathematician",
+    "mathematical optimization",
+    "Darinka Dentcheva"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is a",
+      "mathematician"
+    ],
+    [
+      "Darinka Dentcheva",
+      "works in the field of",
+      "mathematical optimization"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is a graduate of",
+      "Humboldt University"
+    ],
+    [
+      "mathematician",
+      "works in the field of",
+      "mathematical optimization"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "works in the field of",
+    "is a graduate of"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Narzole",
+    "Piedmont",
+    "Barolo",
+    "Piedmont region"
+  ],
+  "relations": [
+    [
+      "Narzole",
+      "is located in",
+      "Piedmont region"
+    ],
+    [
+      "Narzole",
+      "shares border with",
+      "Barolo"
+    ],
+    [
+      "Barolo",
+      "is located in",
+      "Piedmont"
+    ],
+    [
+      "Narzole",
+      "shares border with",
+      "Piedmont"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "shares border with"
+  ]
+}

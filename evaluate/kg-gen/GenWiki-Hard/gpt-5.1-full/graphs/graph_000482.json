@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "KAT-TUN",
+    "folk singer-songwriter",
+    "Bokura no Machi de",
+    "Kazumasa Oda"
+  ],
+  "relations": [
+    [
+      "Bokura no Machi de",
+      "was written by",
+      "KAT-TUN"
+    ],
+    [
+      "folk singer-songwriter",
+      "describes",
+      "Kazumasa Oda"
+    ],
+    [
+      "Bokura no Machi de",
+      "was written by",
+      "Kazumasa Oda"
+    ],
+    [
+      "Kazumasa Oda",
+      "is a",
+      "folk singer-songwriter"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "describes",
+    "was written by"
+  ]
+}

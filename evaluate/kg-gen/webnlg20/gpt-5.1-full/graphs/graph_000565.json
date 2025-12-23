@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Robert A.M. Stern",
+    "Mason School of Business",
+    "Alan B. Miller Hall",
+    "Virginia"
+  ],
+  "relations": [
+    [
+      "Mason School of Business",
+      "occupies",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ]
+  ],
+  "edges": [
+    "was designed by",
+    "is located in",
+    "occupies"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "village",
+    "state of Gujarat",
+    "Surendranagar",
+    "India",
+    "Surendranagar district",
+    "Ravaliyavadar",
+    "Gujarat"
+  ],
+  "relations": [
+    [
+      "Gujarat",
+      "is",
+      "state of Gujarat"
+    ],
+    [
+      "Ravaliyavadar",
+      "is a",
+      "village"
+    ],
+    [
+      "state of Gujarat",
+      "is in",
+      "India"
+    ],
+    [
+      "Surendranagar district",
+      "is in",
+      "state of Gujarat"
+    ],
+    [
+      "Ravaliyavadar",
+      "is in",
+      "Surendranagar district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a"
+  ]
+}

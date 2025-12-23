@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Great Temptation",
+    "book",
+    "Fremantle company",
+    "English language book Great Temptation",
+    "English language",
+    "Fremantle"
+  ],
+  "relations": [
+    [
+      "English language book Great Temptation",
+      "was produced by",
+      "Fremantle company"
+    ],
+    [
+      "Great Temptation",
+      "has language",
+      "English language"
+    ],
+    [
+      "English language book Great Temptation",
+      "is a",
+      "book"
+    ],
+    [
+      "English language book Great Temptation",
+      "has language",
+      "English language"
+    ],
+    [
+      "Fremantle",
+      "is",
+      "Fremantle company"
+    ],
+    [
+      "Great Temptation",
+      "was produced by",
+      "Fremantle company"
+    ],
+    [
+      "Great Temptation",
+      "is a",
+      "book"
+    ]
+  ],
+  "edges": [
+    "has language",
+    "was produced by",
+    "is",
+    "is a"
+  ]
+}

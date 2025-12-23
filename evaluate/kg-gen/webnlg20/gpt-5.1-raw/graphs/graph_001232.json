@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "music composed by Nicholas Brodszky",
+    "Nicholas Brodszky",
+    "the editing",
+    "The 89-minute-long movie English Without Tears",
+    "editing",
+    "Alan Jaggs",
+    "English Without Tears",
+    "music"
+  ],
+  "relations": [
+    [
+      "the editing",
+      "was in charge of",
+      "Alan Jaggs"
+    ],
+    [
+      "The 89-minute-long movie English Without Tears",
+      "includes",
+      "music composed by Nicholas Brodszky"
+    ],
+    [
+      "Alan Jaggs",
+      "was in charge of",
+      "editing"
+    ],
+    [
+      "English Without Tears",
+      "includes",
+      "music composed by Nicholas Brodszky"
+    ],
+    [
+      "editing",
+      "was in charge of",
+      "Alan Jaggs"
+    ],
+    [
+      "music composed by Nicholas Brodszky",
+      "was composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "Alan Jaggs",
+      "was in charge of",
+      "the editing"
+    ],
+    [
+      "music composed by Nicholas Brodszky",
+      "is a type of",
+      "music"
+    ]
+  ],
+  "edges": [
+    "was composed by",
+    "was in charge of",
+    "includes",
+    "is a type of"
+  ]
+}

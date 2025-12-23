@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Imagine",
+    "John Lennon",
+    "The Train song “Mermaid”",
+    "reggae",
+    "Train",
+    "the band’s cover of “Imagine”",
+    "the reggae genre",
+    "the band",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "The Train song “Mermaid”",
+      "is by",
+      "Train"
+    ],
+    [
+      "The Train song “Mermaid”",
+      "is an example of",
+      "reggae"
+    ],
+    [
+      "Mermaid",
+      "is an example of",
+      "reggae"
+    ],
+    [
+      "The Train song “Mermaid”",
+      "refers to",
+      "Mermaid"
+    ],
+    [
+      "the band’s cover of “Imagine”",
+      "is a cover of",
+      "Imagine"
+    ],
+    [
+      "The Train song “Mermaid”",
+      "is an example of",
+      "the reggae genre"
+    ],
+    [
+      "the band",
+      "performed",
+      "the band’s cover of “Imagine”"
+    ],
+    [
+      "Mermaid",
+      "is an example of",
+      "the reggae genre"
+    ],
+    [
+      "The Train song “Mermaid”",
+      "was followed by",
+      "the band’s cover of “Imagine”"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is a cover of",
+    "is an example of",
+    "is by",
+    "performed",
+    "refers to"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "1604.0",
+    "governator",
+    "population density",
+    "Ciudad Ayala",
+    "population density of 1604.0"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604.0"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "is led by",
+      "governator"
+    ]
+  ],
+  "edges": [
+    "is led by",
+    "has",
+    "has value"
+  ]
+}

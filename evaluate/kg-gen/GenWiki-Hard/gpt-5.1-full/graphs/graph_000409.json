@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "East Champaran district",
+    "notified area",
+    "Areraj",
+    "Bihar",
+    "India",
+    "town",
+    "district"
+  ],
+  "relations": [
+    [
+      "East Champaran district",
+      "is a",
+      "district"
+    ],
+    [
+      "Areraj",
+      "is in",
+      "East Champaran district"
+    ],
+    [
+      "Bihar",
+      "is in",
+      "India"
+    ],
+    [
+      "East Champaran district",
+      "is in",
+      "Bihar"
+    ],
+    [
+      "Areraj",
+      "is a",
+      "notified area"
+    ],
+    [
+      "Areraj",
+      "is a",
+      "town"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

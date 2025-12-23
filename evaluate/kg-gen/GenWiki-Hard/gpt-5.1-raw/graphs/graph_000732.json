@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "crime novel",
+    "writer",
+    "Trondheim",
+    "Rikard Spets",
+    "Norwegian",
+    "2011",
+    "March 19, 1971",
+    "Sandefjord"
+  ],
+  "relations": [
+    [
+      "Rikard Spets",
+      "has nationality",
+      "Norwegian"
+    ],
+    [
+      "Rikard Spets",
+      "is from",
+      "Sandefjord"
+    ],
+    [
+      "Rikard Spets",
+      "was born in",
+      "Trondheim"
+    ],
+    [
+      "Rikard Spets",
+      "was born on",
+      "March 19, 1971"
+    ],
+    [
+      "Rikard Spets",
+      "debuted with",
+      "crime novel"
+    ],
+    [
+      "Rikard Spets",
+      "is a",
+      "writer"
+    ],
+    [
+      "Rikard Spets",
+      "debuted in",
+      "2011"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has nationality",
+    "debuted in",
+    "debuted with",
+    "is a",
+    "was born in",
+    "is from"
+  ]
+}

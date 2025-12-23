@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Senate",
+    "President of the Senate",
+    "leader title",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "leader title",
+      "in country",
+      "Mexico"
+    ],
+    [
+      "President of the Senate",
+      "of",
+      "Senate"
+    ],
+    [
+      "leader title",
+      "is",
+      "President of the Senate"
+    ]
+  ],
+  "edges": [
+    "in country",
+    "is",
+    "of"
+  ]
+}

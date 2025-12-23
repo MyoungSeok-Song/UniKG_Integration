@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Time Warner",
+    "Tom Simon",
+    "New York City, New York",
+    "Sarah Teale",
+    "Death on a Factory Farm",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Time Warner",
+      "owns",
+      "HBO"
+    ],
+    [
+      "HBO",
+      "has headquarters in",
+      "New York City, New York"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "HBO",
+      "broadcasted",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "produced",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "broadcasted",
+    "produced",
+    "has headquarters in",
+    "owns"
+  ]
+}

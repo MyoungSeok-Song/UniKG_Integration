@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "sea level",
+    "66 metres",
+    "Prade"
+  ],
+  "relations": [
+    [
+      "Prade",
+      "is elevated above",
+      "sea level"
+    ],
+    [
+      "Prade",
+      "has elevation",
+      "66 metres"
+    ]
+  ],
+  "edges": [
+    "has elevation",
+    "is elevated above"
+  ]
+}

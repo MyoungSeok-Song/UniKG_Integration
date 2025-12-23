@@ -1,0 +1,121 @@
+{
+  "entities": [
+    "coconut",
+    "Mexicans",
+    "condensed milk",
+    "Guadalajara, Mexico",
+    "dessert",
+    "chopped fruits",
+    "raisins",
+    "another dessert",
+    "Bionico",
+    "peso",
+    "Mexico",
+    "sour cream",
+    "cookies",
+    "granola"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is made from",
+      "coconut"
+    ],
+    [
+      "Mexicans",
+      "is",
+      "Mexicans"
+    ],
+    [
+      "Bionico",
+      "is",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "can be found in",
+      "Guadalajara, Mexico"
+    ],
+    [
+      "Bionico",
+      "is made from",
+      "sour cream"
+    ],
+    [
+      "Mexicans",
+      "use",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "is made from",
+      "granola"
+    ],
+    [
+      "cookies",
+      "is",
+      "another dessert"
+    ],
+    [
+      "Mexicans",
+      "can buy",
+      "cookies"
+    ],
+    [
+      "another dessert",
+      "refers to",
+      "cookies"
+    ],
+    [
+      "peso",
+      "is also called",
+      "peso"
+    ],
+    [
+      "cookies",
+      "is",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is made from",
+      "chopped fruits"
+    ],
+    [
+      "Mexicans",
+      "live in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is made from",
+      "condensed milk"
+    ],
+    [
+      "Bionico",
+      "is made from",
+      "raisins"
+    ],
+    [
+      "dessert",
+      "includes",
+      "Bionico"
+    ],
+    [
+      "Mexicans",
+      "can buy",
+      "Bionico"
+    ]
+  ],
+  "edges": [
+    "is also called",
+    "includes",
+    "live in",
+    "refers to",
+    "use",
+    "can buy",
+    "can be found in",
+    "is made from",
+    "is"
+  ]
+}

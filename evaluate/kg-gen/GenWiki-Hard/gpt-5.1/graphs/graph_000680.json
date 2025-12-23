@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Rio de Janeiro",
+    "Leopoldo Penna Franca",
+    "Brazilian-American",
+    "mathematician",
+    "September 19, 2012",
+    "Brazil",
+    "April 7, 1959"
+  ],
+  "relations": [
+    [
+      "Leopoldo Penna Franca",
+      "died on",
+      "Rio de Janeiro"
+    ],
+    [
+      "Leopoldo Penna Franca",
+      "has nationality",
+      "Brazilian-American"
+    ],
+    [
+      "Leopoldo Penna Franca",
+      "occupation",
+      "mathematician"
+    ],
+    [
+      "Rio de Janeiro",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Leopoldo Penna Franca",
+      "died on",
+      "September 19, 2012"
+    ],
+    [
+      "Leopoldo Penna Franca",
+      "was born on",
+      "April 7, 1959"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "has nationality",
+    "occupation",
+    "was born on",
+    "is in"
+  ]
+}

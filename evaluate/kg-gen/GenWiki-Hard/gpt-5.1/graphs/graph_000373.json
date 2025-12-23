@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Thai",
+    "Bangkok",
+    "Thailand",
+    "Sangduen Manwong",
+    "Miss Thailand 1968",
+    "Toom",
+    "January 1, 1949"
+  ],
+  "relations": [
+    [
+      "Sangduen Manwong",
+      "was born in",
+      "January 1, 1949"
+    ],
+    [
+      "Toom",
+      "is nickname of",
+      "Sangduen Manwong"
+    ],
+    [
+      "Sangduen Manwong",
+      "was born in",
+      "Bangkok"
+    ],
+    [
+      "Bangkok",
+      "is in",
+      "Thailand"
+    ],
+    [
+      "Sangduen Manwong",
+      "was",
+      "Miss Thailand 1968"
+    ],
+    [
+      "Sangduen Manwong",
+      "has nickname",
+      "Toom"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was",
+    "has nickname",
+    "is nickname of",
+    "is in"
+  ]
+}

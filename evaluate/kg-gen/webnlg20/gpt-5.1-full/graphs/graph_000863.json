@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "India",
+    "Botany",
+    "George Monson",
+    "Lady Anne Monson",
+    "English"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "is married to",
+      "George Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality",
+      "English"
+    ],
+    [
+      "Lady Anne Monson",
+      "works in the professional field of",
+      "Botany"
+    ],
+    [
+      "Lady Anne Monson",
+      "currently resides in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "currently resides in",
+    "works in the professional field of",
+    "is married to",
+    "has nationality"
+  ]
+}

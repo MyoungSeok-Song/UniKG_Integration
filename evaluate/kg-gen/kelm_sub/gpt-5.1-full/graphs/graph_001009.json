@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Ohio",
+    "town",
+    "Meigs County",
+    "United States",
+    "Middleport"
+  ],
+  "relations": [
+    [
+      "Meigs County",
+      "is in",
+      "Ohio"
+    ],
+    [
+      "Middleport",
+      "is in",
+      "United States"
+    ],
+    [
+      "Middleport",
+      "is in",
+      "Meigs County"
+    ],
+    [
+      "Ohio",
+      "is in",
+      "United States"
+    ],
+    [
+      "Middleport",
+      "is a",
+      "town"
+    ],
+    [
+      "Middleport",
+      "is in",
+      "Ohio"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

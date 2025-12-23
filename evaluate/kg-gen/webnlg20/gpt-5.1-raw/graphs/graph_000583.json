@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "theory",
+    "Andrzej Piotr Ruszczyński",
+    "American citizen",
+    "Darinka Dentcheva",
+    "stochastic programming"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is",
+      "American citizen"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is known for work with",
+      "stochastic programming"
+    ],
+    [
+      "Darinka Dentcheva",
+      "developed",
+      "theory"
+    ],
+    [
+      "theory",
+      "was influenced by",
+      "Andrzej Piotr Ruszczyński"
+    ]
+  ],
+  "edges": [
+    "developed",
+    "is",
+    "is known for work with",
+    "was influenced by"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "BBC",
+    "Bananaman",
+    "Bill Oddie",
+    "BBC children's show Bananaman",
+    "Rochdale",
+    "Broadcasting House",
+    "1983"
+  ],
+  "relations": [
+    [
+      "Bill Oddie",
+      "starred in",
+      "Bananaman"
+    ],
+    [
+      "BBC children's show Bananaman",
+      "is called",
+      "Bananaman"
+    ],
+    [
+      "BBC children's show Bananaman",
+      "is produced by",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "aired in",
+      "1983"
+    ],
+    [
+      "Bill Oddie",
+      "was born in",
+      "Rochdale"
+    ],
+    [
+      "Bill Oddie",
+      "starred in",
+      "BBC children's show Bananaman"
+    ],
+    [
+      "BBC children's show Bananaman",
+      "is based at",
+      "Broadcasting House"
+    ],
+    [
+      "BBC children's show Bananaman",
+      "aired in",
+      "1983"
+    ]
+  ],
+  "edges": [
+    "is based at",
+    "starred in",
+    "is produced by",
+    "was born in",
+    "aired in",
+    "is called"
+  ]
+}

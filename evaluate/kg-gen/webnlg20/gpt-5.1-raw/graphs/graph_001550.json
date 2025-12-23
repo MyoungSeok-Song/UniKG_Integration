@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "1095",
+    "EGBF",
+    "runway length",
+    "Bedford Aerodrome",
+    "ICAO location identifier"
+  ],
+  "relations": [
+    [
+      "1095",
+      "is runway length of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "runway length",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "EGBF",
+      "is ICAO location identifier for",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "has runway length",
+    "is ICAO location identifier for",
+    "has ICAO location identifier",
+    "is runway length of",
+    "of"
+  ]
+}

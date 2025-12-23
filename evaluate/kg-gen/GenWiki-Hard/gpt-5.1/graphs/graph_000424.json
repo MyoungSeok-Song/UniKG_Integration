@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "eastern France",
+    "commune",
+    "Doubs department",
+    "Bourgogne-Franche-Comté region",
+    "France",
+    "Le Crouzet"
+  ],
+  "relations": [
+    [
+      "eastern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Le Crouzet",
+      "is a",
+      "commune"
+    ],
+    [
+      "Bourgogne-Franche-Comté region",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Le Crouzet",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Doubs department",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Bourgogne-Franche-Comté region",
+      "is in",
+      "France"
+    ],
+    [
+      "Le Crouzet",
+      "is in",
+      "France"
+    ],
+    [
+      "Doubs department",
+      "is in",
+      "France"
+    ],
+    [
+      "Le Crouzet",
+      "is in",
+      "Doubs department"
+    ],
+    [
+      "Le Crouzet",
+      "is in",
+      "Bourgogne-Franche-Comté region"
+    ],
+    [
+      "Doubs department",
+      "is in",
+      "Bourgogne-Franche-Comté region"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

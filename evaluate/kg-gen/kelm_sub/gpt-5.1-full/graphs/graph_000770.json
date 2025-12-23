@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Mall",
+    "Eugent Bushpepa"
+  ],
+  "relations": [
+    [
+      "Eugent Bushpepa",
+      "wrote",
+      "Mall"
+    ],
+    [
+      "Eugent Bushpepa",
+      "produced",
+      "Mall"
+    ],
+    [
+      "Mall",
+      "wrote",
+      "Eugent Bushpepa"
+    ],
+    [
+      "Mall",
+      "produced",
+      "Eugent Bushpepa"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "produced"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "geologic formation",
+    "fossils",
+    "Permian period",
+    "Trogkofel Formation",
+    "Austria"
+  ],
+  "relations": [
+    [
+      "Trogkofel Formation",
+      "is in",
+      "Austria"
+    ],
+    [
+      "Trogkofel Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Trogkofel Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Permian period"
+    ],
+    [
+      "Trogkofel Formation",
+      "preserves fossils dating back to",
+      "Permian period"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "date back to",
+    "preserves",
+    "is a",
+    "preserves fossils dating back to"
+  ]
+}

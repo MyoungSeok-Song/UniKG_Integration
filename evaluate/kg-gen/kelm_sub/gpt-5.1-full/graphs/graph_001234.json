@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Aarohi Patel",
+    "film",
+    "star",
+    "Chaal Jeevi Laiye!",
+    "India",
+    "Gujarati language",
+    "comedy film",
+    "road movie"
+  ],
+  "relations": [
+    [
+      "comedy film",
+      "is a type of",
+      "film"
+    ],
+    [
+      "film",
+      "originates from",
+      "India"
+    ],
+    [
+      "Aarohi Patel",
+      "is star of",
+      "Chaal Jeevi Laiye!"
+    ],
+    [
+      "India",
+      "where language spoken is",
+      "Gujarati language"
+    ],
+    [
+      "Chaal Jeevi Laiye!",
+      "is",
+      "road movie"
+    ],
+    [
+      "Aarohi Patel",
+      "is",
+      "star"
+    ],
+    [
+      "Chaal Jeevi Laiye!",
+      "is",
+      "comedy film"
+    ],
+    [
+      "Chaal Jeevi Laiye!",
+      "is",
+      "film"
+    ]
+  ],
+  "edges": [
+    "originates from",
+    "where language spoken is",
+    "is a type of",
+    "is",
+    "is star of"
+  ]
+}

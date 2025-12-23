@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "76131",
+    "professional photographer",
+    "Karlsruhe",
+    "76229",
+    "postal codes"
+  ],
+  "relations": [
+    [
+      "postal codes",
+      "range from",
+      "76229"
+    ],
+    [
+      "postal codes",
+      "range from",
+      "76131"
+    ],
+    [
+      "Karlsruhe",
+      "range from",
+      "76229"
+    ],
+    [
+      "Karlsruhe",
+      "range from",
+      "76131"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was a",
+      "professional photographer"
+    ]
+  ],
+  "edges": [
+    "range from",
+    "was born in",
+    "was a"
+  ]
+}

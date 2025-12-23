@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "October 16, 2001",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "Squeeze",
+    "San Francisco",
+    "230.05 minutes"
+  ],
+  "relations": [
+    [
+      "Velvet Underground album Squeeze",
+      "has title",
+      "Squeeze"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "Velvet Underground album Squeeze",
+      "is an album by",
+      "The Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has length",
+      "230.05 minutes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was preceded by",
+      "Velvet Underground album Squeeze"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released on",
+      "October 16, 2001"
+    ]
+  ],
+  "edges": [
+    "is an album by",
+    "has length",
+    "has title",
+    "was preceded by",
+    "was released on",
+    "was recorded in"
+  ]
+}

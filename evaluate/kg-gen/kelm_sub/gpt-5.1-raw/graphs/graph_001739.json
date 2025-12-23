@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "1988 Summer Olympics",
+    "canoeist",
+    "Canada",
+    "May 29, 1959",
+    "women's kayaking",
+    "Sheila Taylor"
+  ],
+  "relations": [
+    [
+      "Sheila Taylor",
+      "was born on",
+      "May 29, 1959"
+    ],
+    [
+      "Sheila Taylor",
+      "was born in",
+      "Canada"
+    ],
+    [
+      "Sheila Taylor",
+      "competed in",
+      "women's kayaking"
+    ],
+    [
+      "Sheila Taylor",
+      "is a",
+      "canoeist"
+    ],
+    [
+      "Sheila Taylor",
+      "competed in",
+      "1988 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "human being",
+    "Charles Ludlam",
+    "Guggenheim Fellowship",
+    "Charles",
+    "English language"
+  ],
+  "relations": [
+    [
+      "Charles Ludlam",
+      "uses",
+      "English language"
+    ],
+    [
+      "Charles Ludlam",
+      "won",
+      "Guggenheim Fellowship"
+    ],
+    [
+      "Charles Ludlam",
+      "is known as",
+      "Charles"
+    ],
+    [
+      "Charles",
+      "is alias of",
+      "Charles Ludlam"
+    ],
+    [
+      "Charles",
+      "is a",
+      "human being"
+    ],
+    [
+      "Charles",
+      "won",
+      "Guggenheim Fellowship"
+    ],
+    [
+      "Charles Ludlam",
+      "is a",
+      "human being"
+    ],
+    [
+      "Charles",
+      "uses",
+      "English language"
+    ]
+  ],
+  "edges": [
+    "won",
+    "is known as",
+    "uses",
+    "is a",
+    "is alias of"
+  ]
+}

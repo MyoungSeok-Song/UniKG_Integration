@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Eric Flint",
+    "Virginia",
+    "short stories",
+    "Virginia DeMarce",
+    "Grantville Gazettes",
+    "1634: The Bavarian Crisis"
+  ],
+  "relations": [
+    [
+      "Eric Flint",
+      "wrote",
+      "1634: The Bavarian Crisis"
+    ],
+    [
+      "Virginia",
+      "had",
+      "short stories"
+    ],
+    [
+      "Virginia DeMarce",
+      "wrote",
+      "1634: The Bavarian Crisis"
+    ],
+    [
+      "Virginia",
+      "wrote",
+      "short stories"
+    ],
+    [
+      "Virginia DeMarce",
+      "is the same person as",
+      "Virginia"
+    ],
+    [
+      "short stories",
+      "were published in",
+      "Grantville Gazettes"
+    ]
+  ],
+  "edges": [
+    "is the same person as",
+    "wrote",
+    "had",
+    "were published in"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "rugby union",
+    "United Kingdom",
+    "Public School Wanderers",
+    "sports team"
+  ],
+  "relations": [
+    [
+      "Public School Wanderers",
+      "plays",
+      "rugby union"
+    ],
+    [
+      "Public School Wanderers",
+      "is from",
+      "United Kingdom"
+    ],
+    [
+      "Public School Wanderers",
+      "is a",
+      "sports team"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "is a",
+    "plays"
+  ]
+}

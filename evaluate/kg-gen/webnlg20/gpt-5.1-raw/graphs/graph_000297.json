@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Bangalore",
+    "Acharya Institute of Technology",
+    "tennis program",
+    "Visvesvaraya Technological University"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "tennis program"
+    ],
+    [
+      "Bangalore",
+      "has",
+      "Acharya Institute of Technology"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is located in",
+    "is affiliated with"
+  ]
+}

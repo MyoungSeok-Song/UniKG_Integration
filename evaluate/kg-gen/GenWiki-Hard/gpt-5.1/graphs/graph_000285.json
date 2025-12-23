@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "screenwriter",
+    "author",
+    "Fredensborg",
+    "Danish",
+    "Denmark",
+    "humorist",
+    "Willy Breinholst",
+    "27 June 1918",
+    "19 September 2009"
+  ],
+  "relations": [
+    [
+      "Willy Breinholst",
+      "was born in",
+      "Denmark"
+    ],
+    [
+      "Willy Breinholst",
+      "is a",
+      "screenwriter"
+    ],
+    [
+      "Willy Breinholst",
+      "is a",
+      "humorist"
+    ],
+    [
+      "Willy Breinholst",
+      "is an",
+      "author"
+    ],
+    [
+      "Fredensborg",
+      "is in",
+      "Denmark"
+    ],
+    [
+      "Willy Breinholst",
+      "died on",
+      "19 September 2009"
+    ],
+    [
+      "Willy Breinholst",
+      "was born in",
+      "27 June 1918"
+    ],
+    [
+      "Willy Breinholst",
+      "was born in",
+      "Fredensborg"
+    ],
+    [
+      "Willy Breinholst",
+      "has nationality",
+      "Danish"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "died on",
+    "was born in",
+    "has nationality",
+    "is a",
+    "is in"
+  ]
+}

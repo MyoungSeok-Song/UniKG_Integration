@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Bhareh",
+    "Etawah district",
+    "Uttar Pradesh",
+    "town",
+    "India"
+  ],
+  "relations": [
+    [
+      "Bhareh",
+      "is in",
+      "Uttar Pradesh"
+    ],
+    [
+      "Bhareh",
+      "is a",
+      "town"
+    ],
+    [
+      "Etawah district",
+      "is in",
+      "Uttar Pradesh"
+    ],
+    [
+      "Uttar Pradesh",
+      "is in",
+      "India"
+    ],
+    [
+      "Bhareh",
+      "is in",
+      "India"
+    ],
+    [
+      "Bhareh",
+      "is in",
+      "Etawah district"
+    ],
+    [
+      "Etawah district",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

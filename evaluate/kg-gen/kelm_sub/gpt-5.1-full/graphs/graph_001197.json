@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Kaschenbach",
+    "Bitburg-Prüm",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Bitburg-Prüm",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Kaschenbach",
+      "has main topic",
+      "Kaschenbach"
+    ],
+    [
+      "Kaschenbach",
+      "is located in",
+      "Bitburg-Prüm"
+    ]
+  ],
+  "edges": [
+    "has main topic",
+    "is located in"
+  ]
+}

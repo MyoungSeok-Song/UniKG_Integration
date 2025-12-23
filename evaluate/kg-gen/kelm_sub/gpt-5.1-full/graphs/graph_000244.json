@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "redshift",
+    "0.00487",
+    "NGC 5964"
+  ],
+  "relations": [
+    [
+      "NGC 5964",
+      "has redshift",
+      "0.00487"
+    ],
+    [
+      "redshift",
+      "has value",
+      "0.00487"
+    ],
+    [
+      "NGC 5964",
+      "has property",
+      "redshift"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has redshift",
+    "has property"
+  ]
+}

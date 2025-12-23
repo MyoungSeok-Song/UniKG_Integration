@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Pennsylvania",
+    "Schuylkill River",
+    "Girard Point Bridge",
+    "double-decked cantilevered truss bridge",
+    "Philadelphia",
+    "American city",
+    "Interstate 95"
+  ],
+  "relations": [
+    [
+      "Philadelphia",
+      "is",
+      "American city"
+    ],
+    [
+      "Girard Point Bridge",
+      "is",
+      "double-decked cantilevered truss bridge"
+    ],
+    [
+      "Girard Point Bridge",
+      "crosses",
+      "Schuylkill River"
+    ],
+    [
+      "Girard Point Bridge",
+      "is in",
+      "Philadelphia"
+    ],
+    [
+      "Philadelphia",
+      "is in",
+      "Pennsylvania"
+    ],
+    [
+      "Girard Point Bridge",
+      "carries",
+      "Interstate 95"
+    ],
+    [
+      "Philadelphia",
+      "is",
+      "Philadelphia"
+    ]
+  ],
+  "edges": [
+    "crosses",
+    "carries",
+    "is in",
+    "is"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Shiva",
+    "Ganga",
+    "Parvati",
+    "Ragini",
+    "Himavat"
+  ],
+  "relations": [
+    [
+      "Himavat",
+      "father of",
+      "Ganga"
+    ],
+    [
+      "Parvati",
+      "wife of",
+      "Shiva"
+    ],
+    [
+      "Ganga",
+      "is",
+      "Ganga"
+    ],
+    [
+      "Parvati",
+      "is",
+      "Parvati"
+    ],
+    [
+      "Himavat",
+      "father of",
+      "Ragini"
+    ],
+    [
+      "Himavat",
+      "father of",
+      "Parvati"
+    ]
+  ],
+  "edges": [
+    "is",
+    "wife of",
+    "father of"
+  ]
+}

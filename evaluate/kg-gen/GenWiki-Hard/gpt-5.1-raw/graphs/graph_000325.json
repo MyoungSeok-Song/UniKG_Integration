@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "logician",
+    "German",
+    "philosopher",
+    "German philosopher",
+    "21 May 1817",
+    "1 July 1881",
+    "Rudolf Hermann Lotze"
+  ],
+  "relations": [
+    [
+      "Rudolf Hermann Lotze",
+      "was",
+      "German"
+    ],
+    [
+      "Rudolf Hermann Lotze",
+      "died on",
+      "1 July 1881"
+    ],
+    [
+      "Rudolf Hermann Lotze",
+      "was",
+      "German philosopher"
+    ],
+    [
+      "Rudolf Hermann Lotze",
+      "was",
+      "philosopher"
+    ],
+    [
+      "Rudolf Hermann Lotze",
+      "was born on",
+      "21 May 1817"
+    ],
+    [
+      "Rudolf Hermann Lotze",
+      "was",
+      "logician"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was born on",
+    "died on"
+  ]
+}

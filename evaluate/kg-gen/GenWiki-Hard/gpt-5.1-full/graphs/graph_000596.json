@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "mountain",
+    "Rossert",
+    "Germany",
+    "Hesse"
+  ],
+  "relations": [
+    [
+      "Hesse",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Rossert",
+      "is in",
+      "Hesse"
+    ],
+    [
+      "Rossert",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Rossert",
+      "is a",
+      "mountain"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

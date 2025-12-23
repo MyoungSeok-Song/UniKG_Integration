@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Crucial blast",
+    "post metal",
+    "Year of No Light",
+    "Nord"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is an album made by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "was released by",
+      "Crucial blast"
+    ],
+    [
+      "Nord",
+      "belongs to the genre",
+      "post metal"
+    ]
+  ],
+  "edges": [
+    "is an album made by",
+    "was released by",
+    "belongs to the genre"
+  ]
+}

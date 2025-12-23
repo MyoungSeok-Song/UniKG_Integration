@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Sebasto Guala building",
+    "architect",
+    "human being",
+    "Sebastiano Guala"
+  ],
+  "relations": [
+    [
+      "Sebastiano Guala",
+      "is",
+      "man"
+    ],
+    [
+      "Sebastiano Guala",
+      "is",
+      "human being"
+    ],
+    [
+      "Sebastiano Guala",
+      "is",
+      "architect"
+    ],
+    [
+      "Sebastiano Guala",
+      "designed",
+      "Sebasto Guala building"
+    ]
+  ],
+  "edges": [
+    "is",
+    "designed"
+  ]
+}

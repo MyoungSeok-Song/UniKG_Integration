@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "population density of 1604",
+    "government type",
+    "Ciudad Ayala",
+    "city",
+    "1604",
+    "council-manager"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager"
+    ],
+    [
+      "population density of 1604",
+      "has value",
+      "1604"
+    ],
+    [
+      "council-manager",
+      "is a",
+      "government type"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has government type",
+    "has value",
+    "is a"
+  ]
+}

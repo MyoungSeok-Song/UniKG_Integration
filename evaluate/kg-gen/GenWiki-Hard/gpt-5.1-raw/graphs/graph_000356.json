@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "Cape Verde",
+    "Portugal",
+    "Caleijão",
+    "writer",
+    "Lisbon",
+    "Cape Verdean Creole",
+    "poet",
+    "Baltasar Lopes da Silva",
+    "linguist",
+    "Portuguese",
+    "São Nicolau"
+  ],
+  "relations": [
+    [
+      "São Nicolau",
+      "is located in",
+      "Cape Verde"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "died in",
+      "Lisbon"
+    ],
+    [
+      "Lisbon",
+      "is located in",
+      "Portugal"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "was born in",
+      "Caleijão"
+    ],
+    [
+      "Caleijão",
+      "is located in",
+      "São Nicolau"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "is a",
+      "linguist"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "wrote in",
+      "Cape Verdean Creole"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "is from",
+      "Cape Verde"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "is a",
+      "poet"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "wrote in",
+      "Portuguese"
+    ],
+    [
+      "Baltasar Lopes da Silva",
+      "is a",
+      "writer"
+    ]
+  ],
+  "edges": [
+    "died in",
+    "wrote in",
+    "is located in",
+    "is a",
+    "was born in",
+    "is from"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "entities": [
+    "research",
+    "MPS grammars",
+    "metarules",
+    "explanatory adequacy",
+    "proposals for constraining them",
+    "syntax of natural languages",
+    "Unconstrained MPS grammars",
+    "Metagrammatical formalisms",
+    "both criteria",
+    "computational tractability",
+    "context-free phrase structure rules",
+    "natural languages",
+    "computationally safe",
+    "new directions for research"
+  ],
+  "relations": [
+    [
+      "new directions for research",
+      "concern",
+      "Metagrammatical formalisms"
+    ],
+    [
+      "research",
+      "is on",
+      "Metagrammatical formalisms"
+    ],
+    [
+      "Metagrammatical formalisms",
+      "combine",
+      "context-free phrase structure rules"
+    ],
+    [
+      "new directions for research",
+      "are for",
+      "research"
+    ],
+    [
+      "Metagrammatical formalisms",
+      "combine",
+      "metarules"
+    ],
+    [
+      "syntax of natural languages",
+      "is aspect of",
+      "natural languages"
+    ],
+    [
+      "MPS grammars",
+      "are",
+      "Metagrammatical formalisms"
+    ],
+    [
+      "both criteria",
+      "include",
+      "explanatory adequacy"
+    ],
+    [
+      "MPS grammars",
+      "allow concise statement of generalizations about",
+      "syntax of natural languages"
+    ],
+    [
+      "Unconstrained MPS grammars",
+      "are not",
+      "computationally safe"
+    ],
+    [
+      "both criteria",
+      "include",
+      "computational tractability"
+    ],
+    [
+      "proposals for constraining them",
+      "do not satisfy",
+      "both criteria"
+    ],
+    [
+      "proposals for constraining them",
+      "are evaluated on basis of",
+      "computational tractability"
+    ],
+    [
+      "proposals for constraining them",
+      "are evaluated on basis of",
+      "explanatory adequacy"
+    ]
+  ],
+  "edges": [
+    "allow concise statement of generalizations about",
+    "are evaluated on basis of",
+    "are for",
+    "are",
+    "do not satisfy",
+    "combine",
+    "include",
+    "are not",
+    "is on",
+    "is aspect of",
+    "concern"
+  ]
+}

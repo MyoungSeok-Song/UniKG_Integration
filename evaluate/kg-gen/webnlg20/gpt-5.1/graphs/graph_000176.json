@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "city named Ciudad Ayala",
+    "Ciudad Ayala",
+    "Mexico",
+    "Morelos",
+    "country of Mexico",
+    "state called Morelos",
+    "1972550.0"
+  ],
+  "relations": [
+    [
+      "country of Mexico",
+      "refers to",
+      "Mexico"
+    ],
+    [
+      "city named Ciudad Ayala",
+      "is a city in",
+      "state called Morelos"
+    ],
+    [
+      "Mexico",
+      "is",
+      "country of Mexico"
+    ],
+    [
+      "country of Mexico",
+      "has state",
+      "state called Morelos"
+    ],
+    [
+      "state called Morelos",
+      "has city",
+      "city named Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "is",
+      "city named Ciudad Ayala"
+    ],
+    [
+      "Morelos",
+      "is",
+      "state called Morelos"
+    ],
+    [
+      "state called Morelos",
+      "is a state of",
+      "country of Mexico"
+    ],
+    [
+      "country of Mexico",
+      "has total area",
+      "1972550.0"
+    ],
+    [
+      "Mexico",
+      "has state",
+      "state called Morelos"
+    ]
+  ],
+  "edges": [
+    "has total area",
+    "is",
+    "has city",
+    "refers to",
+    "is a state of",
+    "has state",
+    "is a city in"
+  ]
+}

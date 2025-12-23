@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Gulf of California",
+    "Mexico",
+    "San Esteban Island"
+  ],
+  "relations": [
+    [
+      "San Esteban Island",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Gulf of California",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "San Esteban Island",
+      "is located in",
+      "Gulf of California"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Alcobendas",
+    "San Sebastián de los Reyes",
+    "sea level",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "Paracuellos de Jarama",
+    "610 metres above sea level",
+    "ENAIRE",
+    "Madrid"
+  ],
+  "relations": [
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "San Sebastián de los Reyes"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is",
+      "610 metres above sea level"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "Alcobendas"
+    ],
+    [
+      "610 metres above sea level",
+      "is measured relative to",
+      "sea level"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "Paracuellos de Jarama"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located at",
+    "is operated by",
+    "is measured relative to"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "Dennis Lee",
+    "Susan Perly",
+    "author"
+  ],
+  "relations": [
+    [
+      "Dennis Lee",
+      "is",
+      "author"
+    ],
+    [
+      "Dennis Lee",
+      "is",
+      "human being"
+    ],
+    [
+      "Susan Perly",
+      "is married to",
+      "Dennis Lee"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is married to"
+  ]
+}

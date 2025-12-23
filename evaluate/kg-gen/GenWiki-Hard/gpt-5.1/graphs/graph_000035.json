@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "football stadium",
+    "Greece",
+    "Xanthi Ground",
+    "Xanthi"
+  ],
+  "relations": [
+    [
+      "Xanthi Ground",
+      "is a",
+      "football stadium"
+    ],
+    [
+      "Xanthi Ground",
+      "is located in",
+      "Xanthi"
+    ],
+    [
+      "Xanthi Ground",
+      "is located in",
+      "Greece"
+    ],
+    [
+      "Xanthi",
+      "is located in",
+      "Greece"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

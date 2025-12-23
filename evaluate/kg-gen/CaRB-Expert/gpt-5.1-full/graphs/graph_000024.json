@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "less-lethal weapons",
+    "threats",
+    "firearms response",
+    "officers"
+  ],
+  "relations": [
+    [
+      "officers",
+      "are equipped with",
+      "less-lethal weapons"
+    ],
+    [
+      "less-lethal weapons",
+      "are for use against",
+      "threats"
+    ],
+    [
+      "threats",
+      "do not justify",
+      "firearms response"
+    ]
+  ],
+  "edges": [
+    "do not justify",
+    "are equipped with",
+    "are for use against"
+  ]
+}

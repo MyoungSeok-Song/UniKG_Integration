@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Grigory Neujmin",
+    "Tbilisi",
+    "1147 Stavropolis"
+  ],
+  "relations": [
+    [
+      "Tbilisi",
+      "is birthplace of",
+      "Grigory Neujmin"
+    ],
+    [
+      "Grigory Neujmin",
+      "found",
+      "1147 Stavropolis"
+    ],
+    [
+      "1147 Stavropolis",
+      "was found by",
+      "Grigory Neujmin"
+    ],
+    [
+      "Grigory Neujmin",
+      "was born in",
+      "Tbilisi"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "found",
+    "was found by"
+  ]
+}

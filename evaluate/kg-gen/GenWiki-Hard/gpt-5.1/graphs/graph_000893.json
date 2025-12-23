@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Minneapolis",
+    "Minneapolis, Minnesota",
+    "Minnesota",
+    "Amazon Bookstore Cooperative",
+    "1970",
+    "feminist bookstore",
+    "2012"
+  ],
+  "relations": [
+    [
+      "Amazon Bookstore Cooperative",
+      "located in",
+      "Minneapolis, Minnesota"
+    ],
+    [
+      "Amazon Bookstore Cooperative",
+      "located in",
+      "Minneapolis"
+    ],
+    [
+      "Amazon Bookstore Cooperative",
+      "was a",
+      "feminist bookstore"
+    ],
+    [
+      "Amazon Bookstore Cooperative",
+      "located in",
+      "Minnesota"
+    ],
+    [
+      "Amazon Bookstore Cooperative",
+      "operated from",
+      "1970"
+    ],
+    [
+      "1970",
+      "to",
+      "2012"
+    ],
+    [
+      "Amazon Bookstore Cooperative",
+      "operated until",
+      "2012"
+    ]
+  ],
+  "edges": [
+    "operated from",
+    "to",
+    "was a",
+    "located in",
+    "operated until"
+  ]
+}

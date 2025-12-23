@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "north-western part of the Chhattisgarh state",
+    "north-western part",
+    "Chhattisgarh",
+    "Central India",
+    "Korea district",
+    "India",
+    "district"
+  ],
+  "relations": [
+    [
+      "Korea district",
+      "is",
+      "district"
+    ],
+    [
+      "Chhattisgarh",
+      "is",
+      "Chhattisgarh"
+    ],
+    [
+      "north-western part of the Chhattisgarh state",
+      "part of",
+      "Chhattisgarh"
+    ],
+    [
+      "Central India",
+      "part of",
+      "India"
+    ],
+    [
+      "Korea district",
+      "located in",
+      "north-western part of the Chhattisgarh state"
+    ],
+    [
+      "Chhattisgarh",
+      "located in",
+      "Central India"
+    ],
+    [
+      "Korea district",
+      "officially known as",
+      "Korea district"
+    ]
+  ],
+  "edges": [
+    "is",
+    "located in",
+    "part of",
+    "officially known as"
+  ]
+}

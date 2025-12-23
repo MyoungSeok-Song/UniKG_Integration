@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "2013-029A",
+    "Shenzhou 10",
+    "COSPAR ID"
+  ],
+  "relations": [
+    [
+      "COSPAR ID",
+      "of",
+      "Shenzhou 10"
+    ],
+    [
+      "Shenzhou 10",
+      "has COSPAR ID",
+      "2013-029A"
+    ]
+  ],
+  "edges": [
+    "has COSPAR ID",
+    "of"
+  ]
+}

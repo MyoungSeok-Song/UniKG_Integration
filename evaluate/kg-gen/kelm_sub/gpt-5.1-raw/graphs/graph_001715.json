@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Lee Jin-il",
+    "Daegu",
+    "1992 Summer Olympics",
+    "men's 100 metres",
+    "12 January 1973",
+    "South Korea"
+  ],
+  "relations": [
+    [
+      "Lee Jin-il",
+      "was born in",
+      "South Korea"
+    ],
+    [
+      "Lee Jin-il",
+      "was born on",
+      "12 January 1973"
+    ],
+    [
+      "Lee Jin-il",
+      "competed at",
+      "1992 Summer Olympics"
+    ],
+    [
+      "men's 100 metres",
+      "was an event at",
+      "1992 Summer Olympics"
+    ],
+    [
+      "Lee Jin-il",
+      "was born in",
+      "Daegu"
+    ],
+    [
+      "Lee Jin-il",
+      "competed in",
+      "men's 100 metres"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was an event at",
+    "was born in",
+    "competed at",
+    "was born on"
+  ]
+}

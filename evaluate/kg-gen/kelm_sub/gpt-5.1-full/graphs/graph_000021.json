@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "GDP",
+    "56207009877",
+    "Zambia",
+    "PPP",
+    "GDP (PPP)",
+    "currency",
+    "United States dollar"
+  ],
+  "relations": [
+    [
+      "international United States dollar",
+      "is currency of",
+      "Zambia"
+    ],
+    [
+      "56207009877",
+      "is GDP (PPP) of",
+      "Zambia"
+    ],
+    [
+      "GDP (PPP)",
+      "is",
+      "56207009877"
+    ],
+    [
+      "GDP (PPP)",
+      "of",
+      "Zambia"
+    ],
+    [
+      "international United States dollar",
+      "is",
+      "currency"
+    ],
+    [
+      "currency",
+      "of",
+      "Zambia"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is",
+    "is currency of",
+    "is GDP (PPP) of"
+  ]
+}

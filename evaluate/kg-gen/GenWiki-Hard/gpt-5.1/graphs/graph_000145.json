@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "England",
+    "Monks Orchard",
+    "London",
+    "suburb",
+    "edge",
+    "London Borough of Croydon"
+  ],
+  "relations": [
+    [
+      "Monks Orchard",
+      "is on the edge of",
+      "London Borough of Croydon"
+    ],
+    [
+      "Monks Orchard",
+      "is a",
+      "suburb"
+    ],
+    [
+      "Monks Orchard",
+      "is in",
+      "England"
+    ],
+    [
+      "London Borough of Croydon",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is on the edge of",
+    "is a",
+    "is in"
+  ]
+}

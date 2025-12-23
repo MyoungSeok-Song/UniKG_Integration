@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "passenger train",
+    "train",
+    "Turkish State Railways",
+    "The Friendship Express",
+    "Greece"
+  ],
+  "relations": [
+    [
+      "The Friendship Express",
+      "also known as",
+      "The Friendship Express"
+    ],
+    [
+      "passenger train",
+      "is a type of",
+      "train"
+    ],
+    [
+      "The Friendship Express",
+      "is operated by",
+      "Turkish State Railways"
+    ],
+    [
+      "The Friendship Express",
+      "is a",
+      "train"
+    ],
+    [
+      "The Friendship Express",
+      "is a",
+      "passenger train"
+    ],
+    [
+      "The Friendship Express",
+      "is located in",
+      "Greece"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "also known as",
+    "is operated by",
+    "is a",
+    "is a type of"
+  ]
+}

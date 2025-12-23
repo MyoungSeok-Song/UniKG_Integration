@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "three minutes and sixteen seconds",
+    "The Mermaid song",
+    "Train",
+    "Mermaid",
+    "total runtime"
+  ],
+  "relations": [
+    [
+      "The Mermaid song",
+      "has a total runtime of",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "The Mermaid song",
+      "has",
+      "total runtime"
+    ],
+    [
+      "The Mermaid song",
+      "is by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has a total runtime of",
+    "is by"
+  ]
+}

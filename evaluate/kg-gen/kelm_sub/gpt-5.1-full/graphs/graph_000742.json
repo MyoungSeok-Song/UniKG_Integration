@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "English",
+    "Ifor Evans",
+    "Baronet",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Ifor Evans",
+      "is",
+      "human being"
+    ],
+    [
+      "Ifor Evans",
+      "has title",
+      "Baronet"
+    ],
+    [
+      "Ifor Evans",
+      "speaks",
+      "English"
+    ],
+    [
+      "Ifor Evans",
+      "has title",
+      "Ifor Evans"
+    ]
+  ],
+  "edges": [
+    "is",
+    "speaks",
+    "has title"
+  ]
+}

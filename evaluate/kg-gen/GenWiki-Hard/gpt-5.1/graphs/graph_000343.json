@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "England",
+    "B6342 road",
+    "Corbridge",
+    "small village of Colwell",
+    "Northumberland",
+    "Colwell",
+    "A68 road",
+    "Hallington Reservoirs"
+  ],
+  "relations": [
+    [
+      "Hallington Reservoirs",
+      "are located on",
+      "B6342 road"
+    ],
+    [
+      "Hallington Reservoirs",
+      "are located near",
+      "small village of Colwell"
+    ],
+    [
+      "Hallington Reservoirs",
+      "are located near",
+      "Colwell"
+    ],
+    [
+      "Hallington Reservoirs",
+      "are north of",
+      "Corbridge"
+    ],
+    [
+      "Colwell",
+      "is in",
+      "Northumberland"
+    ],
+    [
+      "Colwell",
+      "is in",
+      "England"
+    ],
+    [
+      "Hallington Reservoirs",
+      "are 7 miles north of",
+      "Corbridge"
+    ],
+    [
+      "small village of Colwell",
+      "refers to",
+      "Colwell"
+    ],
+    [
+      "Northumberland",
+      "is in",
+      "England"
+    ],
+    [
+      "B6342 road",
+      "is off",
+      "A68 road"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "are 7 miles north of",
+    "are north of",
+    "are located near",
+    "are located on",
+    "is off",
+    "is in"
+  ]
+}

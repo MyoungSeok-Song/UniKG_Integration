@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Jánico",
+    "Dominican Republic",
+    "municipalities",
+    "list of municipalities of the Dominican Republic"
+  ],
+  "relations": [
+    [
+      "Jánico",
+      "includes",
+      "list of municipalities of the Dominican Republic"
+    ],
+    [
+      "municipalities",
+      "includes",
+      "Dominican Republic"
+    ],
+    [
+      "list of municipalities of the Dominican Republic",
+      "includes",
+      "Jánico"
+    ]
+  ],
+  "edges": [
+    "includes"
+  ]
+}

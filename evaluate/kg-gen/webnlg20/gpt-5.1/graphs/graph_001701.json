@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "Alan Jaggs",
+    "Harold French",
+    "editing",
+    "English Without Tears",
+    "actor",
+    "Anatole de Grunwald",
+    "director",
+    "the movie English Without Tears",
+    "1920",
+    "producing"
+  ],
+  "relations": [
+    [
+      "Alan Jaggs",
+      "did editing of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "did producing of",
+      "the movie English Without Tears"
+    ],
+    [
+      "Alan Jaggs",
+      "did editing of",
+      "the movie English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "had producing by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "editing",
+      "was done by",
+      "Alan Jaggs"
+    ],
+    [
+      "Anatole de Grunwald",
+      "did producing of",
+      "English Without Tears"
+    ],
+    [
+      "Harold French",
+      "has been actor since",
+      "1920"
+    ],
+    [
+      "English Without Tears",
+      "had editing by",
+      "Alan Jaggs"
+    ],
+    [
+      "director",
+      "of",
+      "English Without Tears"
+    ],
+    [
+      "the movie English Without Tears",
+      "had producing by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "producing",
+      "was done by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Harold French",
+      "is director of",
+      "English Without Tears"
+    ],
+    [
+      "the movie English Without Tears",
+      "had editing by",
+      "Alan Jaggs"
+    ],
+    [
+      "Harold French",
+      "is director of",
+      "the movie English Without Tears"
+    ],
+    [
+      "director",
+      "of",
+      "the movie English Without Tears"
+    ],
+    [
+      "Harold French",
+      "is",
+      "actor"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of",
+    "is director of",
+    "had editing by",
+    "had producing by",
+    "was done by",
+    "did editing of",
+    "did producing of",
+    "has been actor since"
+  ]
+}

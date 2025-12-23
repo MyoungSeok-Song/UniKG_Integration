@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "music",
+    "film",
+    "It's Great to Be Young",
+    "Max Benedict",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "Louis Levy",
+      "composed music for",
+      "film"
+    ],
+    [
+      "Louis Levy",
+      "composed",
+      "music"
+    ],
+    [
+      "It's Great to Be Young",
+      "was edited by",
+      "Max Benedict"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "Cecil Parker",
+      "has main role in",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has main role in",
+    "composed music for",
+    "was edited by",
+    "composed"
+  ]
+}

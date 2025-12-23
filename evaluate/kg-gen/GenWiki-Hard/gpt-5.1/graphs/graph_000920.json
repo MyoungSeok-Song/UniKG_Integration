@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Eastern Region of south Ghana",
+    "Eastern Region",
+    "East Akim Municipal District",
+    "south Ghana",
+    "twenty-one (21) districts"
+  ],
+  "relations": [
+    [
+      "Eastern Region of south Ghana",
+      "is part of",
+      "south Ghana"
+    ],
+    [
+      "twenty-one (21) districts",
+      "include",
+      "East Akim Municipal District"
+    ],
+    [
+      "twenty-one (21) districts",
+      "are districts of",
+      "Eastern Region of south Ghana"
+    ],
+    [
+      "East Akim Municipal District",
+      "is one of",
+      "twenty-one (21) districts"
+    ],
+    [
+      "Eastern Region",
+      "is in",
+      "south Ghana"
+    ],
+    [
+      "Eastern Region of south Ghana",
+      "refers to",
+      "Eastern Region"
+    ]
+  ],
+  "edges": [
+    "include",
+    "refers to",
+    "are districts of",
+    "is one of",
+    "is part of",
+    "is in"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Super Capers",
+    "film",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "is a"
+  ]
+}

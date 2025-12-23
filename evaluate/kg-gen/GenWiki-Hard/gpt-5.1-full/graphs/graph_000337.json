@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Yellowknife",
+    "Rayrock Mine",
+    "Maryleer Lake",
+    "uranium",
+    "Rae",
+    "Canada",
+    "Northwest Territories",
+    "Fault Lake"
+  ],
+  "relations": [
+    [
+      "Rayrock Mine",
+      "produces",
+      "uranium"
+    ],
+    [
+      "Rayrock Mine",
+      "is 169 kilometers northwest of",
+      "Yellowknife"
+    ],
+    [
+      "Rayrock Mine",
+      "is located on the north shore of",
+      "Fault Lake"
+    ],
+    [
+      "Rayrock Mine",
+      "is located on the south side of",
+      "Maryleer Lake"
+    ],
+    [
+      "Rayrock Mine",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Rayrock Mine",
+      "is located in",
+      "Northwest Territories"
+    ],
+    [
+      "Rayrock Mine",
+      "is 74 kilometres northwest of",
+      "Rae"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "produces",
+    "is 74 kilometres northwest of",
+    "is 169 kilometers northwest of",
+    "is located on the south side of",
+    "is located on the north shore of"
+  ]
+}

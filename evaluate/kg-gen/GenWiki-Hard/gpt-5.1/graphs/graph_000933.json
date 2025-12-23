@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Spain",
+    "Morocco",
+    "1969",
+    "international pressure",
+    "Sidi Ifni"
+  ],
+  "relations": [
+    [
+      "Spain",
+      "relinquished_due_to",
+      "international pressure"
+    ],
+    [
+      "Spain",
+      "relinquished",
+      "Sidi Ifni"
+    ],
+    [
+      "Spain",
+      "relinquished_in_year",
+      "1969"
+    ],
+    [
+      "Spain",
+      "relinquished",
+      "Morocco"
+    ]
+  ],
+  "edges": [
+    "relinquished",
+    "relinquished_in_year",
+    "relinquished_due_to"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "2016-17 season",
+    "2017-18 season",
+    "St Mirren FC",
+    "2018-19 season"
+  ],
+  "relations": [
+    [
+      "2016-17 season",
+      "was for",
+      "St Mirren FC"
+    ],
+    [
+      "2017-18 season",
+      "was followed by",
+      "2018-19 season"
+    ],
+    [
+      "2018-19 season",
+      "was for",
+      "St Mirren FC"
+    ],
+    [
+      "2017-18 season",
+      "was followed by",
+      "2016-17 season"
+    ],
+    [
+      "2017-18 season",
+      "was for",
+      "St Mirren FC"
+    ]
+  ],
+  "edges": [
+    "was for",
+    "was followed by"
+  ]
+}

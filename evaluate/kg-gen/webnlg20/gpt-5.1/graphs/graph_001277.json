@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "the song Mermaid",
+    "Train",
+    "the band Train",
+    "Pat Monahan",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Train",
+      "is",
+      "the band Train"
+    ],
+    [
+      "Pat Monahan",
+      "is writer of",
+      "Mermaid"
+    ],
+    [
+      "the song Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is",
+      "the song Mermaid"
+    ],
+    [
+      "the song Mermaid",
+      "is by",
+      "the band Train"
+    ],
+    [
+      "Pat Monahan",
+      "is writer of",
+      "the song Mermaid"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is writer of",
+    "is by"
+  ]
+}

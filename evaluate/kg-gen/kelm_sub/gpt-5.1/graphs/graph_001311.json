@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "canton of Valais",
+    "Saashörner",
+    "Lepontine Alps",
+    "mountain",
+    "Valais",
+    "Switzerland",
+    "parent peak",
+    "Muttenhorn"
+  ],
+  "relations": [
+    [
+      "canton of Valais",
+      "is",
+      "Valais"
+    ],
+    [
+      "Saashörner",
+      "is in",
+      "Switzerland"
+    ],
+    [
+      "canton of Valais",
+      "is in",
+      "Switzerland"
+    ],
+    [
+      "Saashörner",
+      "has parent peak",
+      "Muttenhorn"
+    ],
+    [
+      "Saashörner",
+      "is",
+      "mountain"
+    ],
+    [
+      "Muttenhorn",
+      "is",
+      "parent peak"
+    ],
+    [
+      "Saashörner",
+      "is in",
+      "Lepontine Alps"
+    ],
+    [
+      "Saashörner",
+      "is in",
+      "canton of Valais"
+    ],
+    [
+      "Muttenhorn",
+      "is parent peak of",
+      "Saashörner"
+    ]
+  ],
+  "edges": [
+    "is parent peak of",
+    "is",
+    "is in",
+    "has parent peak"
+  ]
+}

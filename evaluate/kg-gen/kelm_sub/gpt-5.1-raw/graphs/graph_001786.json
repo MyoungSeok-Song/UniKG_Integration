@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Carl Berg",
+    "engineer",
+    "American",
+    "business man",
+    "1938",
+    "New Mexico"
+  ],
+  "relations": [
+    [
+      "Carl Berg",
+      "is an",
+      "engineer"
+    ],
+    [
+      "Carl Berg",
+      "was born in",
+      "New Mexico"
+    ],
+    [
+      "Carl Berg",
+      "is a",
+      "business man"
+    ],
+    [
+      "Carl Berg",
+      "is",
+      "American"
+    ],
+    [
+      "Carl Berg",
+      "was born in",
+      "1938"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is",
+    "was born in",
+    "is a"
+  ]
+}

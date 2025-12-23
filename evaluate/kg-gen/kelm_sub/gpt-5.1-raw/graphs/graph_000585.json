@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Honda",
+    "motorcycle model",
+    "Honda SL70"
+  ],
+  "relations": [
+    [
+      "Honda SL70",
+      "is a",
+      "motorcycle model"
+    ],
+    [
+      "Honda SL70",
+      "made by",
+      "Honda"
+    ]
+  ],
+  "edges": [
+    "made by",
+    "is a"
+  ]
+}

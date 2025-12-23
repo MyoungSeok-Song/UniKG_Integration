@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "darts player",
+    "October 1, 1992",
+    "Canada",
+    "male",
+    "Shaun Narain",
+    "1992"
+  ],
+  "relations": [
+    [
+      "Shaun Narain",
+      "is",
+      "darts player"
+    ],
+    [
+      "Shaun Narain",
+      "is",
+      "male"
+    ],
+    [
+      "October 1, 1992",
+      "is in year",
+      "1992"
+    ],
+    [
+      "Shaun Narain",
+      "was born in",
+      "October 1, 1992"
+    ],
+    [
+      "Shaun Narain",
+      "was born in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is in year",
+    "is",
+    "was born in"
+  ]
+}

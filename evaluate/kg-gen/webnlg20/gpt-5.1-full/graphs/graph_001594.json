@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "The Silmarillion",
+    "J.R.R. Tolkien"
+  ],
+  "relations": [
+    [
+      "J.R.R. Tolkien",
+      "authored",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "J.R.R. Tolkien",
+      "authored",
+      "The Silmarillion"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "authored",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "The Silmarillion",
+      "authored",
+      "J.R.R. Tolkien"
+    ]
+  ],
+  "edges": [
+    "authored"
+  ]
+}

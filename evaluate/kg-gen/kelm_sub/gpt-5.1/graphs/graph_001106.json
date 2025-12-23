@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "company",
+    "rail transport industry",
+    "Pittsburgh",
+    "headquarters",
+    "The Union Switch & Signal",
+    "1881"
+  ],
+  "relations": [
+    [
+      "The Union Switch & Signal",
+      "operates in",
+      "rail transport industry"
+    ],
+    [
+      "The Union Switch & Signal",
+      "is a",
+      "company"
+    ],
+    [
+      "The Union Switch & Signal",
+      "was founded in",
+      "1881"
+    ],
+    [
+      "headquarters",
+      "is in",
+      "Pittsburgh"
+    ],
+    [
+      "The Union Switch & Signal",
+      "is also known as",
+      "The Union Switch & Signal"
+    ],
+    [
+      "The Union Switch & Signal",
+      "has",
+      "headquarters"
+    ]
+  ],
+  "edges": [
+    "has",
+    "was founded in",
+    "is a",
+    "operates in",
+    "is also known as",
+    "is in"
+  ]
+}

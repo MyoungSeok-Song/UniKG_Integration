@@ -1,0 +1,103 @@
+{
+  "entities": [
+    "editor",
+    "producer",
+    "Alan Jaggs",
+    "script",
+    "Bernard Knowles",
+    "Anatole de Grunwald",
+    "film",
+    "English Without Tears",
+    "cinematographer",
+    "July 28th, 1944"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "wrote",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "was released on",
+      "July 28th, 1944"
+    ],
+    [
+      "film",
+      "was named",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is",
+      "producer"
+    ],
+    [
+      "Alan Jaggs",
+      "was editor of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "wrote",
+      "script"
+    ],
+    [
+      "Bernard Knowles",
+      "is",
+      "cinematographer"
+    ],
+    [
+      "English Without Tears",
+      "had cinematographer",
+      "Bernard Knowles"
+    ],
+    [
+      "English Without Tears",
+      "was edited by",
+      "Alan Jaggs"
+    ],
+    [
+      "Anatole de Grunwald",
+      "was producer of",
+      "English Without Tears"
+    ],
+    [
+      "script",
+      "wrote",
+      "Anatole de Grunwald"
+    ],
+    [
+      "film",
+      "was released on",
+      "July 28th, 1944"
+    ],
+    [
+      "Alan Jaggs",
+      "is",
+      "editor"
+    ],
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Bernard Knowles",
+      "was cinematographer of",
+      "English Without Tears"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "was edited by",
+    "was producer of",
+    "was produced by",
+    "is",
+    "was released on",
+    "had cinematographer",
+    "was named",
+    "was cinematographer of",
+    "was editor of"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Petah Tikva",
+    "Liselotte Grschebina",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Israel"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Petah Tikva"
+    ],
+    [
+      "Petah Tikva",
+      "is in",
+      "Israel"
+    ]
+  ],
+  "edges": [
+    "died in",
+    "is in"
+  ]
+}

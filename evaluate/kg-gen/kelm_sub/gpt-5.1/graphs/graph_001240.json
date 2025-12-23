@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Phu Ruea District",
+    "Lat Khang",
+    "Loei Province",
+    "Phu Ruea",
+    "Thailand"
+  ],
+  "relations": [
+    [
+      "Phu Ruea District",
+      "is located in",
+      "Loei Province"
+    ],
+    [
+      "Phu Ruea District",
+      "contains",
+      "Lat Khang"
+    ],
+    [
+      "Phu Ruea District",
+      "is named after",
+      "Phu Ruea"
+    ],
+    [
+      "Loei Province",
+      "is located in",
+      "Thailand"
+    ],
+    [
+      "Phu Ruea District",
+      "is located in",
+      "Thailand"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "is located in",
+    "is named after"
+  ]
+}

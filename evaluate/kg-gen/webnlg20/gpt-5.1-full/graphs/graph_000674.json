@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "population of 1777539",
+    "government",
+    "metropolitan area",
+    "Mexico",
+    "UTC offset of -6",
+    "Ciudad Ayala",
+    "city",
+    "Morelos",
+    "council-manager"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has",
+      "metropolitan area"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government",
+      "council-manager"
+    ],
+    [
+      "metropolitan area",
+      "has",
+      "population of 1777539"
+    ],
+    [
+      "government",
+      "is a",
+      "council-manager"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "UTC offset of -6"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "Morelos",
+      "is in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "has government",
+    "is part of",
+    "has",
+    "is in",
+    "is a"
+  ]
+}

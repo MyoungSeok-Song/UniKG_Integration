@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "King Crimson",
+    "live album",
+    "Live at Jacksonville",
+    "1998",
+    "The Beat Club, Bremen",
+    "Live at the Marquee"
+  ],
+  "relations": [
+    [
+      "Live at Jacksonville",
+      "is by",
+      "King Crimson"
+    ],
+    [
+      "Live at Jacksonville",
+      "is a",
+      "live album"
+    ],
+    [
+      "Live at Jacksonville",
+      "was released in",
+      "1998"
+    ],
+    [
+      "Live at Jacksonville",
+      "is the follow up to",
+      "Live at the Marquee"
+    ],
+    [
+      "Live at Jacksonville",
+      "was followed by",
+      "The Beat Club, Bremen"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is by",
+    "was followed by",
+    "is a",
+    "is the follow up to"
+  ]
+}

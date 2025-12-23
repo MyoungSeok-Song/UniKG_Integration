@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "someone",
+    "65 years of age or older",
+    "individuals",
+    "households"
+  ],
+  "relations": [
+    [
+      "households",
+      "were made up of",
+      "individuals"
+    ],
+    [
+      "households",
+      "had",
+      "someone living alone who was 65 years of age or older"
+    ]
+  ],
+  "edges": [
+    "had",
+    "were made up of"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "biological structure",
+    "Caudex",
+    "plant stem"
+  ],
+  "relations": [
+    [
+      "Caudex",
+      "is a",
+      "plant stem"
+    ],
+    [
+      "plant stem",
+      "is a",
+      "biological structure"
+    ],
+    [
+      "Caudex",
+      "is a",
+      "biological structure"
+    ]
+  ],
+  "edges": [
+    "is a"
+  ]
+}

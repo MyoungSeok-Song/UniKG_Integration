@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "lawyers",
+    "Pakistan",
+    "Lahore Bar Association",
+    "Lahore",
+    "professional organization"
+  ],
+  "relations": [
+    [
+      "Lahore Bar Association",
+      "is an organization of",
+      "lawyers"
+    ],
+    [
+      "Lahore",
+      "is in",
+      "Pakistan"
+    ],
+    [
+      "Lahore Bar Association",
+      "is in",
+      "Lahore"
+    ],
+    [
+      "Lahore Bar Association",
+      "is in",
+      "Pakistan"
+    ],
+    [
+      "Lahore Bar Association",
+      "is a",
+      "professional organization"
+    ]
+  ],
+  "edges": [
+    "is an organization of",
+    "is a",
+    "is in"
+  ]
+}

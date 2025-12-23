@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Bread",
+    "Double ka meetha",
+    "food",
+    "dish"
+  ],
+  "relations": [
+    [
+      "Bread",
+      "is part of",
+      "Double ka meetha"
+    ],
+    [
+      "Double ka meetha",
+      "is a",
+      "food"
+    ],
+    [
+      "Double ka meetha",
+      "is a",
+      "dish"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a"
+  ]
+}

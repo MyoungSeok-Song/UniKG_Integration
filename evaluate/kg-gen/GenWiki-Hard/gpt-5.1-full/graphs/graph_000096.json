@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "settlement",
+    "88 people",
+    "2011",
+    "Zagreb County",
+    "Croatia",
+    "Zaklepica",
+    "town",
+    "Ivanić-Grad",
+    "population"
+  ],
+  "relations": [
+    [
+      "Ivanić-Grad",
+      "is in",
+      "Zagreb County"
+    ],
+    [
+      "Zagreb County",
+      "is in",
+      "Croatia"
+    ],
+    [
+      "population",
+      "is",
+      "88 people"
+    ],
+    [
+      "Zaklepica",
+      "is in",
+      "Ivanić-Grad"
+    ],
+    [
+      "Zaklepica",
+      "is",
+      "settlement"
+    ],
+    [
+      "Zaklepica",
+      "has population",
+      "88 people"
+    ],
+    [
+      "Zaklepica",
+      "population as of",
+      "2011"
+    ],
+    [
+      "88 people",
+      "population as of",
+      "Zaklepica"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "population as of",
+    "is in",
+    "is"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Reuven Rivlin",
+    "Liselotte Grschebina",
+    "Israeli nationality",
+    "country",
+    "leader",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "Israeli nationality",
+      "is nationality of",
+      "Israel"
+    ],
+    [
+      "Israel",
+      "is a",
+      "country"
+    ],
+    [
+      "Reuven Rivlin",
+      "is a",
+      "leader"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli nationality"
+    ],
+    [
+      "country",
+      "has leader",
+      "Reuven Rivlin"
+    ],
+    [
+      "Reuven Rivlin",
+      "is leader of",
+      "Israel"
+    ]
+  ],
+  "edges": [
+    "is nationality of",
+    "has leader",
+    "is leader of",
+    "has nationality",
+    "is a"
+  ]
+}

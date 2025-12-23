@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "Domah",
+    "India",
+    "Telangana",
+    "mandal",
+    "Rangareddi district",
+    "Doma"
+  ],
+  "relations": [
+    [
+      "Domah",
+      "is in",
+      "Rangareddi district"
+    ],
+    [
+      "mandal",
+      "is in",
+      "India"
+    ],
+    [
+      "Doma",
+      "is",
+      "mandal"
+    ],
+    [
+      "Doma",
+      "is in",
+      "India"
+    ],
+    [
+      "Doma",
+      "is in",
+      "Rangareddi district"
+    ],
+    [
+      "mandal",
+      "is in",
+      "Rangareddi district"
+    ],
+    [
+      "Domah",
+      "is",
+      "mandal"
+    ],
+    [
+      "Domah",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "mandal",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Doma",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Domah",
+      "is in",
+      "India"
+    ],
+    [
+      "Telangana",
+      "is in",
+      "India"
+    ],
+    [
+      "Rangareddi district",
+      "is in",
+      "Telangana"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Pennsylvania",
+    "Carroll County",
+    "Maryland",
+    "United States of America",
+    "Adams County",
+    "Contributing property",
+    "11th Mississippi Infantry Monument",
+    "location",
+    "Carroll County, Maryland",
+    "USA",
+    "southeast of Adams County, Pennsylvania",
+    "Adams County, Pennsylvania"
+  ],
+  "relations": [
+    [
+      "11th Mississippi Infantry Monument",
+      "has location",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "Adams County, Pennsylvania",
+      "is in",
+      "USA"
+    ],
+    [
+      "Carroll County, Maryland",
+      "is southeast of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "location",
+      "falls under category",
+      "Contributing property"
+    ]
+  ],
+  "edges": [
+    "is southeast of",
+    "is in",
+    "falls under category",
+    "has location"
+  ]
+}

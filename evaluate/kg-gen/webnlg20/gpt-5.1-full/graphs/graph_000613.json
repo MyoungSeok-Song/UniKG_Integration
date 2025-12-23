@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "fighter pilot",
+    "Zaoyang",
+    "Nie Haisheng",
+    "former fighter pilot",
+    "UTC + 8"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "is a",
+      "former fighter pilot"
+    ],
+    [
+      "Nie Haisheng",
+      "is from",
+      "Zaoyang"
+    ],
+    [
+      "Zaoyang",
+      "is in time zone",
+      "UTC + 8"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "is in time zone",
+    "is a"
+  ]
+}

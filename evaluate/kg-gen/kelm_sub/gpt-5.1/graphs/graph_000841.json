@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "films",
+    "Kannada films of 2010",
+    "Kannada",
+    "2010",
+    "list of Kannada films of 2010",
+    "Kannada films",
+    "films produced in Kannada"
+  ],
+  "relations": [
+    [
+      "Kannada films of 2010",
+      "have year",
+      "2010"
+    ],
+    [
+      "Kannada films of 2010",
+      "are a subset of",
+      "Kannada films"
+    ],
+    [
+      "Kannada films",
+      "are",
+      "films produced in Kannada"
+    ],
+    [
+      "films produced in Kannada",
+      "are in language",
+      "Kannada"
+    ],
+    [
+      "list of Kannada films of 2010",
+      "is a list of",
+      "Kannada films of 2010"
+    ],
+    [
+      "list of Kannada films of 2010",
+      "is a list of",
+      "films produced in Kannada"
+    ],
+    [
+      "Kannada films",
+      "are",
+      "films"
+    ]
+  ],
+  "edges": [
+    "are in language",
+    "are a subset of",
+    "is a list of",
+    "have year",
+    "are"
+  ]
+}

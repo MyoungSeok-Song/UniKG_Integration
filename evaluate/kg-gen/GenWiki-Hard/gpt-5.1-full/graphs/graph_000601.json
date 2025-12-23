@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "private support",
+    "Alabama School of Mathematics and Science Foundation",
+    "state government",
+    "1989",
+    "public-private partnership",
+    "The Alabama School of Mathematics and Science"
+  ],
+  "relations": [
+    [
+      "The Alabama School of Mathematics and Science",
+      "was founded in",
+      "1989"
+    ],
+    [
+      "Alabama School of Mathematics and Science Foundation",
+      "coordinates",
+      "private support"
+    ],
+    [
+      "The Alabama School of Mathematics and Science",
+      "is part of",
+      "state government"
+    ],
+    [
+      "The Alabama School of Mathematics and Science",
+      "was founded in",
+      "public-private partnership"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is part of",
+    "coordinates"
+  ]
+}

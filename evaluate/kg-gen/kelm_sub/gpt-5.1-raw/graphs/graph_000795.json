@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Saint-Roman-de-Codières",
+    "Gard",
+    "Sumene",
+    "La Cadiere-et-Cambo"
+  ],
+  "relations": [
+    [
+      "Saint-Roman-de-Codières",
+      "has border with",
+      "Sumene"
+    ],
+    [
+      "Saint-Roman-de-Codières",
+      "has border with",
+      "La Cadiere-et-Cambo"
+    ],
+    [
+      "Saint-Roman-de-Codières",
+      "is located in",
+      "Gard"
+    ]
+  ],
+  "edges": [
+    "has border with",
+    "is located in"
+  ]
+}

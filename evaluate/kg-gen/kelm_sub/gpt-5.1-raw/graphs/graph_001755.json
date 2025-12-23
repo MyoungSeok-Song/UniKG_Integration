@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "association football player",
+    "man",
+    "Anton Kozlov",
+    "2 June 1988",
+    "Bratsk",
+    "Russia"
+  ],
+  "relations": [
+    [
+      "Anton Kozlov",
+      "was born on",
+      "2 June 1988"
+    ],
+    [
+      "Anton Kozlov",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Anton Kozlov",
+      "was born in",
+      "Russia"
+    ],
+    [
+      "Anton Kozlov",
+      "is a",
+      "man"
+    ],
+    [
+      "Anton Kozlov",
+      "was born in",
+      "Bratsk"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

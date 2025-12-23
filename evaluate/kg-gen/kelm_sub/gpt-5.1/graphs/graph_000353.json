@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Workplace OS",
+    "operating system",
+    "IBM"
+  ],
+  "relations": [
+    [
+      "Workplace OS",
+      "is a",
+      "operating system"
+    ],
+    [
+      "IBM",
+      "is developer of",
+      "Workplace OS"
+    ]
+  ],
+  "edges": [
+    "is developer of",
+    "is a"
+  ]
+}

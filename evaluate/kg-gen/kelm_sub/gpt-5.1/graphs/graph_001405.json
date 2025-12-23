@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "Ohio",
+    "Shadow Hare",
+    "1987"
+  ],
+  "relations": [
+    [
+      "Shadow Hare",
+      "is a",
+      "human being"
+    ],
+    [
+      "Shadow Hare",
+      "was born in",
+      "Ohio"
+    ],
+    [
+      "Shadow Hare",
+      "was born in",
+      "1987"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is a"
+  ]
+}

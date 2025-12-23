@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "4 December 1953",
+    "actor",
+    "France",
+    "French",
+    "Jean-Pierre Darroussin",
+    "filmmaker",
+    "Courbevoie"
+  ],
+  "relations": [
+    [
+      "Jean-Pierre Darroussin",
+      "date of birth",
+      "4 December 1953"
+    ],
+    [
+      "Jean-Pierre Darroussin",
+      "country of birth",
+      "France"
+    ],
+    [
+      "Jean-Pierre Darroussin",
+      "nationality",
+      "French"
+    ],
+    [
+      "Jean-Pierre Darroussin",
+      "place of birth",
+      "Courbevoie"
+    ],
+    [
+      "Jean-Pierre Darroussin",
+      "occupation",
+      "actor"
+    ],
+    [
+      "Courbevoie",
+      "country",
+      "France"
+    ],
+    [
+      "Jean-Pierre Darroussin",
+      "occupation",
+      "filmmaker"
+    ]
+  ],
+  "edges": [
+    "country of birth",
+    "date of birth",
+    "place of birth",
+    "country",
+    "nationality",
+    "occupation"
+  ]
+}

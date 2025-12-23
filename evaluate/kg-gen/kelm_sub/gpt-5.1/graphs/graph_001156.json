@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "priest",
+    "human",
+    "1962",
+    "Daoud Lamei",
+    "man"
+  ],
+  "relations": [
+    [
+      "Daoud Lamei",
+      "served as",
+      "priest"
+    ],
+    [
+      "Daoud Lamei",
+      "was a",
+      "human"
+    ],
+    [
+      "Daoud Lamei",
+      "was born in",
+      "1962"
+    ],
+    [
+      "Daoud Lamei",
+      "was a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "served as",
+    "was a"
+  ]
+}

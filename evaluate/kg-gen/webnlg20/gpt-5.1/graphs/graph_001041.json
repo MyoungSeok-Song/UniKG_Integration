@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "700 postgraduate students",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "postgraduate students",
+    "students"
+  ],
+  "relations": [
+    [
+      "700 postgraduate students",
+      "are",
+      "postgraduate students"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "700 postgraduate students"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated to",
+      "Visvesvaraya Technological University"
+    ]
+  ],
+  "edges": [
+    "has",
+    "are",
+    "is affiliated to"
+  ]
+}

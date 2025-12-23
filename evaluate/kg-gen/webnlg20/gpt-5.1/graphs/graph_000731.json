@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "February 18th, 1776",
+    "Lady Anne Monson",
+    "Kingdom of England",
+    "Darlington",
+    "India",
+    "January 1st, 1726"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Darlington"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "January 1st, 1726"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "had nationality of",
+      "Kingdom of England"
+    ],
+    [
+      "Darlington",
+      "is in",
+      "Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "February 18th, 1776"
+    ],
+    [
+      "Lady Anne Monson",
+      "had residence in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "had nationality of",
+    "was born in",
+    "had residence in",
+    "died on",
+    "is in"
+  ]
+}

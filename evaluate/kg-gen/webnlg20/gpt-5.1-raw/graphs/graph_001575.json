@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "time zone",
+    "Ciudad Ayala",
+    "City Manager",
+    "1147.0 m",
+    "sea level",
+    "PDT",
+    "UTC -6",
+    "Morelos",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has elevation",
+      "1147.0 m"
+    ],
+    [
+      "PDT",
+      "is a",
+      "time zone"
+    ],
+    [
+      "City Manager",
+      "is leader of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "UTC -6"
+    ],
+    [
+      "1147.0 m",
+      "is above",
+      "sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "UTC -6",
+      "is offset of",
+      "PDT"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "PDT"
+    ]
+  ],
+  "edges": [
+    "is above",
+    "has elevation",
+    "is in",
+    "is part of",
+    "is a",
+    "is offset of",
+    "is leader of",
+    "has UTC offset"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "species",
+    "gram staining",
+    "Streptomyces hygroscopicus",
+    "Streptomyces",
+    "Gram-positive bacteria",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Streptomyces hygroscopicus",
+      "is a species of",
+      "Streptomyces"
+    ],
+    [
+      "Streptomyces hygroscopicus",
+      "is a",
+      "Gram-positive bacteria"
+    ],
+    [
+      "Streptomyces hygroscopicus",
+      "is a taxon of",
+      "Streptomyces"
+    ],
+    [
+      "Streptomyces hygroscopicus",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Streptomyces hygroscopicus",
+      "has gram staining",
+      "Gram-positive bacteria"
+    ],
+    [
+      "Streptomyces hygroscopicus",
+      "is a",
+      "species"
+    ]
+  ],
+  "edges": [
+    "has gram staining",
+    "is a taxon of",
+    "is a species of",
+    "is a"
+  ]
+}

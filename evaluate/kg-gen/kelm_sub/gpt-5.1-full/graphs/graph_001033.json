@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "profession",
+    "human being",
+    "architect",
+    "University of Jordan",
+    "Raed Jarrar"
+  ],
+  "relations": [
+    [
+      "Raed Jarrar",
+      "has profession",
+      "human being"
+    ],
+    [
+      "Raed Jarrar",
+      "also known as",
+      "Raed Jarrar"
+    ],
+    [
+      "Raed Jarrar",
+      "is an",
+      "architect"
+    ],
+    [
+      "Raed Jarrar",
+      "graduated from",
+      "University of Jordan"
+    ],
+    [
+      "profession",
+      "of",
+      "Raed Jarrar"
+    ]
+  ],
+  "edges": [
+    "also known as",
+    "graduated from",
+    "has profession",
+    "is an",
+    "of"
+  ]
+}

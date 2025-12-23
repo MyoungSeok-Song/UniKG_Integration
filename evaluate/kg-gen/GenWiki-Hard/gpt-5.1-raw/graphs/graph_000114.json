@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Cumbria",
+    "Little Cockup",
+    "Lake District",
+    "Northern Fells",
+    "England",
+    "fell"
+  ],
+  "relations": [
+    [
+      "Little Cockup",
+      "is in",
+      "England"
+    ],
+    [
+      "Little Cockup",
+      "is in",
+      "Lake District"
+    ],
+    [
+      "Cumbria",
+      "is in",
+      "England"
+    ],
+    [
+      "Little Cockup",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Lake District",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Little Cockup",
+      "is a",
+      "fell"
+    ],
+    [
+      "Little Cockup",
+      "is in",
+      "Northern Fells"
+    ],
+    [
+      "Northern Fells",
+      "is in",
+      "Lake District"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

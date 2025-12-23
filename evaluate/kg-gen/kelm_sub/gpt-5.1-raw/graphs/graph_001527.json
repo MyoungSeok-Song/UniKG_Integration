@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "association football player",
+    "men's tournament",
+    "Rijeka",
+    "Elvir Maloku",
+    "May 14, 1996",
+    "Croatia"
+  ],
+  "relations": [
+    [
+      "Elvir Maloku",
+      "was born on",
+      "May 14, 1996"
+    ],
+    [
+      "Elvir Maloku",
+      "is an",
+      "association football player"
+    ],
+    [
+      "Elvir Maloku",
+      "competed in",
+      "men's tournament"
+    ],
+    [
+      "Elvir Maloku",
+      "was born in",
+      "Croatia"
+    ],
+    [
+      "Elvir Maloku",
+      "was born in",
+      "Rijeka"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was born on",
+    "was born in",
+    "is an"
+  ]
+}

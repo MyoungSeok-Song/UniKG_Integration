@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Argentine",
+    "poet",
+    "film actor",
+    "1932",
+    "screenwriter",
+    "1978",
+    "Norberto Aroldi"
+  ],
+  "relations": [
+    [
+      "Norberto Aroldi",
+      "has occupation",
+      "screenwriter"
+    ],
+    [
+      "Norberto Aroldi",
+      "died in",
+      "1978"
+    ],
+    [
+      "Norberto Aroldi",
+      "was born in",
+      "1932"
+    ],
+    [
+      "Norberto Aroldi",
+      "has occupation",
+      "film actor"
+    ],
+    [
+      "Norberto Aroldi",
+      "has nationality",
+      "Argentine"
+    ],
+    [
+      "Norberto Aroldi",
+      "has occupation",
+      "poet"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "died in",
+    "has occupation",
+    "was born in"
+  ]
+}

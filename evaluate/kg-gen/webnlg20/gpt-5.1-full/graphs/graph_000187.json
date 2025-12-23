@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "cylinder count",
+    "17068.8 millimetres",
+    "May 1950",
+    "length",
+    "12",
+    "August 1956",
+    "ALCO RS-3"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has cylinder count",
+      "12"
+    ],
+    [
+      "cylinder count",
+      "value",
+      "12"
+    ],
+    [
+      "ALCO RS-3",
+      "production started",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "production ended",
+      "August 1956"
+    ],
+    [
+      "length",
+      "of",
+      "ALCO RS-3"
+    ],
+    [
+      "length",
+      "value",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "cylinder count",
+      "of",
+      "ALCO RS-3"
+    ]
+  ],
+  "edges": [
+    "production ended",
+    "has length",
+    "production started",
+    "of",
+    "has cylinder count",
+    "value"
+  ]
+}

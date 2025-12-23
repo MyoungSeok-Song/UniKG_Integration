@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "France",
+    "Orne",
+    "north-western France",
+    "Orne department",
+    "commune",
+    "Le Chalange"
+  ],
+  "relations": [
+    [
+      "Le Chalange",
+      "is in",
+      "north-western France"
+    ],
+    [
+      "north-western France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Orne department",
+      "is in",
+      "north-western France"
+    ],
+    [
+      "Le Chalange",
+      "is a",
+      "commune"
+    ],
+    [
+      "Le Chalange",
+      "is in",
+      "Orne department"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

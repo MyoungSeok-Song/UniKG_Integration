@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "river",
+    "Cosumnes River",
+    "California",
+    "northern California",
+    "United States"
+  ],
+  "relations": [
+    [
+      "northern California",
+      "is in",
+      "California"
+    ],
+    [
+      "Cosumnes River",
+      "is in",
+      "northern California"
+    ],
+    [
+      "Cosumnes River",
+      "is in",
+      "California"
+    ],
+    [
+      "California",
+      "is in",
+      "United States"
+    ],
+    [
+      "Cosumnes River",
+      "is a",
+      "river"
+    ],
+    [
+      "Cosumnes River",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Yaeyama",
+    "Yaeyama (ship)",
+    "Japanese ship Yaeyama (disambiguation)",
+    "Japanese ship Yaeyama",
+    "Japanese ship"
+  ],
+  "relations": [
+    [
+      "Japanese ship Yaeyama",
+      "may refer to",
+      "Yaeyama (ship)"
+    ],
+    [
+      "Japanese ship Yaeyama",
+      "may refer to",
+      "Japanese ship Yaeyama (disambiguation)"
+    ],
+    [
+      "Japanese ship Yaeyama (disambiguation)",
+      "has other name",
+      "Yaeyama (ship)"
+    ],
+    [
+      "Yaeyama (ship)",
+      "is",
+      "Japanese ship"
+    ]
+  ],
+  "edges": [
+    "has other name",
+    "may refer to",
+    "is"
+  ]
+}

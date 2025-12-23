@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "15 December 1921",
+    "stage actor",
+    "Paris",
+    "19 January 1999",
+    "French",
+    "coach",
+    "Jacques Lecoq"
+  ],
+  "relations": [
+    [
+      "Jacques Lecoq",
+      "died on",
+      "19 January 1999"
+    ],
+    [
+      "Jacques Lecoq",
+      "was born in",
+      "Paris"
+    ],
+    [
+      "Jacques Lecoq",
+      "had nationality",
+      "French"
+    ],
+    [
+      "Jacques Lecoq",
+      "was a",
+      "stage actor"
+    ],
+    [
+      "Jacques Lecoq",
+      "was born on",
+      "15 December 1921"
+    ],
+    [
+      "Jacques Lecoq",
+      "was a",
+      "coach"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was a",
+    "had nationality",
+    "died on",
+    "was born in"
+  ]
+}

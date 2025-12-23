@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "English Without Tears",
+    "89 minutes",
+    "Anatole de Grunwald",
+    "running time"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "has",
+      "running time"
+    ],
+    [
+      "running time",
+      "is",
+      "89 minutes"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "has a running time of",
+      "89 minutes"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has",
+    "has a running time of",
+    "was written by"
+  ]
+}

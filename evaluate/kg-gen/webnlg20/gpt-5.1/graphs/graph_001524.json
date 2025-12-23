@@ -1,0 +1,98 @@
+{
+  "entities": [
+    "peso",
+    "Mexicans",
+    "Mexico",
+    "people living in Mexico",
+    "dessert",
+    "granola",
+    "local currency",
+    "Silvano Aureoles Conejo",
+    "Bionico",
+    "Guadalajara"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Mexico",
+      "is led by",
+      "Silvano Aureoles Conejo"
+    ],
+    [
+      "Bionico",
+      "can be purchased by",
+      "people living in Mexico"
+    ],
+    [
+      "Mexicans",
+      "are",
+      "people living in Mexico"
+    ],
+    [
+      "people living in Mexico",
+      "use currency called",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "requires ingredient",
+      "granola"
+    ],
+    [
+      "Mexicans",
+      "use currency called",
+      "peso"
+    ],
+    [
+      "Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexicans",
+      "use",
+      "local currency"
+    ],
+    [
+      "Bionico",
+      "can be purchased by",
+      "Mexicans"
+    ],
+    [
+      "local currency",
+      "is called",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Guadalajara"
+    ],
+    [
+      "people living in Mexico",
+      "use",
+      "local currency"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is found in",
+    "are",
+    "use",
+    "can be purchased by",
+    "use currency called",
+    "is led by",
+    "requires ingredient",
+    "is called",
+    "is in"
+  ]
+}

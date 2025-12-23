@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Pune",
+    "Maharashtra",
+    "Swargate",
+    "India",
+    "busiest area"
+  ],
+  "relations": [
+    [
+      "Swargate",
+      "is area of",
+      "Maharashtra"
+    ],
+    [
+      "Swargate",
+      "is area of",
+      "India"
+    ],
+    [
+      "Swargate",
+      "is one of the",
+      "busiest area"
+    ],
+    [
+      "Swargate",
+      "is area of",
+      "Pune"
+    ],
+    [
+      "busiest area",
+      "in",
+      "Pune"
+    ]
+  ],
+  "edges": [
+    "is one of the",
+    "in",
+    "is area of"
+  ]
+}

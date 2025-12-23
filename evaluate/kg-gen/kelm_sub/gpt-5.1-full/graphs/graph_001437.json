@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Nizhny Novgorod",
+    "N.I. Lobachevsky State University of Nizhny Novgorod",
+    "human being",
+    "Ilya V Osipov"
+  ],
+  "relations": [
+    [
+      "Ilya V Osipov",
+      "was born in",
+      "Nizhny Novgorod"
+    ],
+    [
+      "Ilya V Osipov",
+      "was educated at",
+      "N.I. Lobachevsky State University of Nizhny Novgorod"
+    ],
+    [
+      "Ilya V Osipov",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "was educated at"
+  ]
+}

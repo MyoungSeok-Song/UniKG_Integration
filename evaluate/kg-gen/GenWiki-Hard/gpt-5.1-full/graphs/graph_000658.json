@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "lake",
+    "Agder",
+    "Åseral",
+    "Norway",
+    "Nåvatnet"
+  ],
+  "relations": [
+    [
+      "Nåvatnet",
+      "located in",
+      "Åseral"
+    ],
+    [
+      "Nåvatnet",
+      "located in",
+      "Norway"
+    ],
+    [
+      "Nåvatnet",
+      "located in",
+      "Agder"
+    ],
+    [
+      "Åseral",
+      "located in",
+      "Norway"
+    ],
+    [
+      "Åseral",
+      "located in",
+      "Agder"
+    ],
+    [
+      "Agder",
+      "located in",
+      "Norway"
+    ],
+    [
+      "Nåvatnet",
+      "is a",
+      "lake"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

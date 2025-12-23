@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Hasborn",
+    "Rhineland-Palatinate",
+    "Bernkastel-Wittlich district",
+    "municipality",
+    "collective municipality",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Hasborn",
+      "is in",
+      "Bernkastel-Wittlich district"
+    ],
+    [
+      "Bernkastel-Wittlich district",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Hasborn",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Hasborn",
+      "is in",
+      "Germany"
+    ],
+    [
+      "municipality",
+      "belongs to a",
+      "collective municipality"
+    ],
+    [
+      "Bernkastel-Wittlich district",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Hasborn",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "belongs to a",
+    "is a",
+    "is in"
+  ]
+}

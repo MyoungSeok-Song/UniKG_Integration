@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Madrid",
+    "3500",
+    "ENAIRE",
+    "Alcobendas",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "runway",
+    "San Sebastián de los Reyes",
+    "Paracuellos de Jarama"
+  ],
+  "relations": [
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "San Sebastián de los Reyes"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "has runway length",
+      "3500"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "Alcobendas"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "Paracuellos de Jarama"
+    ]
+  ],
+  "edges": [
+    "is located at",
+    "is operated by",
+    "has runway length"
+  ]
+}

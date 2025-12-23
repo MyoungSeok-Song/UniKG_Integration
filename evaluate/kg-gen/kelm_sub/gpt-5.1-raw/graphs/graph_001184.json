@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Jacques E Brandenberger",
+    "1908",
+    "Cellophane",
+    "carbon"
+  ],
+  "relations": [
+    [
+      "Cellophane",
+      "was discovered in",
+      "1908"
+    ],
+    [
+      "Cellophane",
+      "is made with",
+      "carbon"
+    ],
+    [
+      "Cellophane",
+      "was discovered by",
+      "Jacques E Brandenberger"
+    ],
+    [
+      "carbon",
+      "is a component of",
+      "Cellophane"
+    ],
+    [
+      "1908",
+      "is year of discovery of",
+      "Cellophane"
+    ]
+  ],
+  "edges": [
+    "was discovered by",
+    "is year of discovery of",
+    "is made with",
+    "is a component of",
+    "was discovered in"
+  ]
+}

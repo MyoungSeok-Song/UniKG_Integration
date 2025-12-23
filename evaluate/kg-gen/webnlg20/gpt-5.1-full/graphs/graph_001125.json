@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "35 minutes 10 seconds",
+    "Turn Me On",
+    "total length"
+  ],
+  "relations": [
+    [
+      "total length",
+      "is",
+      "35 minutes 10 seconds"
+    ],
+    [
+      "Turn Me On",
+      "has total length",
+      "total length"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has total length"
+  ]
+}

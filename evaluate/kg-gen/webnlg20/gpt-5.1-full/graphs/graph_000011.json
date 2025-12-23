@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "area code",
+    "Darlington",
+    "01325"
+  ],
+  "relations": [
+    [
+      "Darlington",
+      "has area code",
+      "01325"
+    ],
+    [
+      "area code",
+      "has value",
+      "01325"
+    ],
+    [
+      "Darlington",
+      "has",
+      "01325"
+    ],
+    [
+      "Darlington",
+      "has",
+      "area code"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has value",
+    "has area code"
+  ]
+}

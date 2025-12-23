@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "sequel",
+    "The Fellowship of the Ring",
+    "fantasy book",
+    "The Two Towers"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "is a",
+      "fantasy book"
+    ],
+    [
+      "sequel",
+      "to",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Two Towers",
+      "is a",
+      "sequel"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "to"
+  ]
+}

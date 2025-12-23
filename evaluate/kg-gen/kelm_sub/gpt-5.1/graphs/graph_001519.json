@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "protein-coding gene",
+    "chromosome 1",
+    "CLCA4 gene",
+    "Clca4b",
+    "ortholog",
+    "Chloride channel accessory 4"
+  ],
+  "relations": [
+    [
+      "Clca4b",
+      "is ortholog of",
+      "Chloride channel accessory 4"
+    ],
+    [
+      "CLCA4 gene",
+      "encodes",
+      "Chloride channel accessory 4"
+    ],
+    [
+      "Chloride channel accessory 4",
+      "is encoded by",
+      "CLCA4 gene"
+    ],
+    [
+      "CLCA4 gene",
+      "is located on",
+      "chromosome 1"
+    ],
+    [
+      "CLCA4 gene",
+      "is a",
+      "protein-coding gene"
+    ]
+  ],
+  "edges": [
+    "is ortholog of",
+    "is encoded by",
+    "is a",
+    "encodes",
+    "is located on"
+  ]
+}

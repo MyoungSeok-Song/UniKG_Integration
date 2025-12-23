@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "Cyril Frankel",
+    "It's Great to Be Young",
+    "1956 film",
+    "John Mills"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "starred",
+      "John Mills"
+    ],
+    [
+      "It's Great to Be Young",
+      "starred",
+      "Cecil Parker"
+    ],
+    [
+      "It's Great to Be Young",
+      "was produced by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "1956 film"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "is a",
+    "was produced by"
+  ]
+}

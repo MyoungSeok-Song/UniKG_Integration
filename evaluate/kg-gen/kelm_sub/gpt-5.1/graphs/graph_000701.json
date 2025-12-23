@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Antarctic Treaty area",
+    "island",
+    "Armbruster Rocks"
+  ],
+  "relations": [
+    [
+      "Armbruster Rocks",
+      "is located in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Armbruster Rocks",
+      "is a",
+      "island"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Antarctica",
+    "island",
+    "Antarctic Treaty area",
+    "Grunden Rock"
+  ],
+  "relations": [
+    [
+      "Grunden Rock",
+      "is a",
+      "island"
+    ],
+    [
+      "Grunden Rock",
+      "is in",
+      "Antarctica"
+    ],
+    [
+      "Grunden Rock",
+      "is part of",
+      "Antarctic Treaty area"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is in",
+    "is a"
+  ]
+}

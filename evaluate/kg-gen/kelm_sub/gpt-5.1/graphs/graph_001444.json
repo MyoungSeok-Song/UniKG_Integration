@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Ottawa Rough Riders",
+    "human being",
+    "American football",
+    "Ron Calcagni",
+    "quarterback",
+    "former American football quarterback"
+  ],
+  "relations": [
+    [
+      "Ron Calcagni",
+      "is a",
+      "human being"
+    ],
+    [
+      "former American football quarterback",
+      "is a type of",
+      "quarterback"
+    ],
+    [
+      "Ron Calcagni",
+      "is a",
+      "former American football quarterback"
+    ],
+    [
+      "former American football quarterback",
+      "for",
+      "Ottawa Rough Riders"
+    ]
+  ],
+  "edges": [
+    "is a type of",
+    "is a",
+    "for"
+  ]
+}

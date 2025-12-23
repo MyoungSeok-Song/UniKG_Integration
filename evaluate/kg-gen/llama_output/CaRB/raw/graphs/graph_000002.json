@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Train 2 Win",
+    "Gladiators",
+    "British"
+  ],
+  "relations": [
+    [
+      "Gladiators: Train 2 Win",
+      "known as",
+      "A British version of this show"
+    ],
+    [
+      "British",
+      "version of",
+      "Gladiators: Train 2 Win"
+    ]
+  ],
+  "edges": [
+    "known as",
+    "version of"
+  ]
+}

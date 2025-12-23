@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "EGBF",
+    "aerodrome",
+    "Bedford Aerodrome",
+    "operating organization",
+    "Thurleigh",
+    "sea level",
+    "ICAO location identifier",
+    "MotorSport Vision",
+    "83.2 metres"
+  ],
+  "relations": [
+    [
+      "MotorSport Vision",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "83.2 metres",
+      "is above",
+      "sea level"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "aerodrome",
+      "has elevation",
+      "83.2 metres"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organization of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has operating organization",
+      "MotorSport Vision"
+    ],
+    [
+      "EGBF",
+      "is ICAO location identifier of",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "has operating organization",
+    "has ICAO location identifier",
+    "is located in",
+    "is ICAO location identifier of",
+    "has elevation",
+    "is operating organization of",
+    "is above"
+  ]
+}

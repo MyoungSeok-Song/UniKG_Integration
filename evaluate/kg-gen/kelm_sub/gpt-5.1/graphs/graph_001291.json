@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "footballer",
+    "Jiangxi Liansheng F.C.",
+    "forward",
+    "Ge Wei",
+    "member",
+    "Jiangsu Suning F.C."
+  ],
+  "relations": [
+    [
+      "Ge Wei",
+      "is",
+      "member"
+    ],
+    [
+      "Ge Wei",
+      "is",
+      "footballer"
+    ],
+    [
+      "member",
+      "of",
+      "Jiangsu Suning F.C."
+    ],
+    [
+      "Ge Wei",
+      "plays as",
+      "forward"
+    ],
+    [
+      "Ge Wei",
+      "plays as",
+      "Jiangxi Liansheng F.C."
+    ]
+  ],
+  "edges": [
+    "plays as",
+    "is",
+    "of"
+  ]
+}

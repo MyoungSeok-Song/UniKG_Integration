@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "band",
+    "Aaron Turner",
+    "electric guitar",
+    "band Twilight",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "band Twilight",
+      "is a",
+      "band"
+    ],
+    [
+      "Twilight",
+      "is",
+      "band Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "plays with",
+      "band Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "plays with",
+      "Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "plays",
+      "electric guitar"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is",
+    "plays",
+    "plays with"
+  ]
+}

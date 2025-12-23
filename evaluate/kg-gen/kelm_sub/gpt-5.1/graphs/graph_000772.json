@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Downtown Guelph",
+    "Ontario",
+    "Canada",
+    "Guelph",
+    "central business district"
+  ],
+  "relations": [
+    [
+      "Ontario",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Downtown Guelph",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Downtown Guelph",
+      "is",
+      "central business district"
+    ],
+    [
+      "Downtown Guelph",
+      "is located in",
+      "Ontario"
+    ],
+    [
+      "Downtown Guelph",
+      "is located in",
+      "Guelph"
+    ],
+    [
+      "Guelph",
+      "is located in",
+      "Ontario"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is"
+  ]
+}

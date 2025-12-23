@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Luftwaffe",
+    "World War II",
+    "20 September 1914",
+    "2 August 1943",
+    "Gerhard Homuth",
+    "fighter ace"
+  ],
+  "relations": [
+    [
+      "fighter ace",
+      "during",
+      "World War II"
+    ],
+    [
+      "fighter ace",
+      "of",
+      "Luftwaffe"
+    ],
+    [
+      "Gerhard Homuth",
+      "died on",
+      "2 August 1943"
+    ],
+    [
+      "Gerhard Homuth",
+      "was born on",
+      "20 September 1914"
+    ],
+    [
+      "Gerhard Homuth",
+      "participated in",
+      "World War II"
+    ],
+    [
+      "Gerhard Homuth",
+      "was",
+      "fighter ace"
+    ],
+    [
+      "Gerhard Homuth",
+      "served in",
+      "Luftwaffe"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was born on",
+    "participated in",
+    "of",
+    "died on",
+    "during",
+    "served in"
+  ]
+}

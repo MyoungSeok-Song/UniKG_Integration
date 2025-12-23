@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "English",
+    "Photographing Fairies",
+    "The book"
+  ],
+  "relations": [
+    [
+      "The book",
+      "is written in",
+      "English"
+    ],
+    [
+      "Photographing Fairies",
+      "is written in",
+      "English"
+    ],
+    [
+      "The book",
+      "has title",
+      "Photographing Fairies"
+    ]
+  ],
+  "edges": [
+    "is written in",
+    "has title"
+  ]
+}

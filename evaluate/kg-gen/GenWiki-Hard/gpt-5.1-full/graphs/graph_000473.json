@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "German",
+    "Spreuer Bridge",
+    "two extant covered wooden footbridges",
+    "Switzerland",
+    "covered wooden footbridges",
+    "Lucerne"
+  ],
+  "relations": [
+    [
+      "Lucerne",
+      "refers to",
+      "Lucerne"
+    ],
+    [
+      "Spreuer Bridge",
+      "is one of",
+      "two extant covered wooden footbridges"
+    ],
+    [
+      "Lucerne",
+      "is one of",
+      "Switzerland"
+    ],
+    [
+      "Spreuer Bridge",
+      "is one of",
+      "Lucerne"
+    ],
+    [
+      "two extant covered wooden footbridges",
+      "are a type of",
+      "covered wooden footbridges"
+    ]
+  ],
+  "edges": [
+    "is one of",
+    "refers to",
+    "are a type of"
+  ]
+}

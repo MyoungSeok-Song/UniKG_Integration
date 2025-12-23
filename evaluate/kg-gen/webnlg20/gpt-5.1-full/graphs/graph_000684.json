@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Lady Anne Monson",
+    "population 106,000",
+    "Darlington"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Darlington"
+    ],
+    [
+      "Darlington",
+      "was birthplace of",
+      "Lady Anne Monson"
+    ],
+    [
+      "population 106,000",
+      "has population",
+      "Darlington"
+    ],
+    [
+      "Darlington",
+      "has population",
+      "population 106,000"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has population",
+    "was birthplace of"
+  ]
+}

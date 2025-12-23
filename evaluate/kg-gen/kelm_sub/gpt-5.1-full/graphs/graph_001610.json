@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "surname",
+    "man of letters",
+    "Purdue University",
+    "nutritionist",
+    "Richard Mattes",
+    "scientist"
+  ],
+  "relations": [
+    [
+      "Richard Mattes",
+      "is a",
+      "nutritionist"
+    ],
+    [
+      "Richard Mattes",
+      "worked at",
+      "Purdue University"
+    ],
+    [
+      "Richard Mattes",
+      "is a",
+      "scientist"
+    ],
+    [
+      "Richard Mattes",
+      "is a",
+      "man of letters"
+    ],
+    [
+      "surname",
+      "of",
+      "Richard Mattes"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "worked at"
+  ]
+}

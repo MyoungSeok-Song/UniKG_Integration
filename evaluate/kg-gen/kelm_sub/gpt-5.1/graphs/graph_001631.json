@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "California",
+    "American",
+    "Riverside",
+    "male driver",
+    "1 April 1976",
+    "Riverside, California",
+    "auto racing driver",
+    "David Gilliland"
+  ],
+  "relations": [
+    [
+      "David Gilliland",
+      "was born on",
+      "Riverside, California"
+    ],
+    [
+      "David Gilliland",
+      "is",
+      "American"
+    ],
+    [
+      "David Gilliland",
+      "was born on",
+      "Riverside"
+    ],
+    [
+      "David Gilliland",
+      "is",
+      "auto racing driver"
+    ],
+    [
+      "David Gilliland",
+      "was born on",
+      "California"
+    ],
+    [
+      "David Gilliland",
+      "was born on",
+      "1 April 1976"
+    ],
+    [
+      "David Gilliland",
+      "is",
+      "male driver"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is"
+  ]
+}

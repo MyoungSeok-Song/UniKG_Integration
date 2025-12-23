@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "The Mason School of Business",
+    "Virginia",
+    "1st June 2009",
+    "Robert A.M Stern",
+    "June 1, 2009",
+    "Mason School of Business",
+    "Alan B Miller Hall"
+  ],
+  "relations": [
+    [
+      "Robert A.M Stern",
+      "designed",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "The Mason School of Business",
+      "are current tenants of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "was completed on",
+      "1st June 2009"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was completed on",
+    "are current tenants of",
+    "designed"
+  ]
+}

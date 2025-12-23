@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "December 9, 1991",
+    "mathematician",
+    "Leningrad",
+    "economist",
+    "Saint Petersburg",
+    "Olga Bondareva",
+    "USSR"
+  ],
+  "relations": [
+    [
+      "Leningrad",
+      "was part of",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "died in",
+      "Saint Petersburg"
+    ],
+    [
+      "Olga Bondareva",
+      "was an",
+      "mathematician"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Leningrad"
+    ],
+    [
+      "Olga Bondareva",
+      "died in",
+      "December 9, 1991"
+    ],
+    [
+      "Olga Bondareva",
+      "was an",
+      "economist"
+    ]
+  ],
+  "edges": [
+    "was part of",
+    "was an",
+    "died in",
+    "was born in"
+  ]
+}

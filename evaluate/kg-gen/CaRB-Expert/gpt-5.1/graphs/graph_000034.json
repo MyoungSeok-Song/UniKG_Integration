@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "total war",
+    "the work",
+    "public staging",
+    "Third Reich",
+    "theatres",
+    "Arrangements",
+    "20 July plot",
+    "1944",
+    "Hitler",
+    "plot to assassinate Hitler",
+    "Joseph Goebbels",
+    "mid-August performances"
+  ],
+  "relations": [
+    [
+      "theatres",
+      "were within",
+      "Third Reich"
+    ],
+    [
+      "the work",
+      "was not allowed",
+      "public staging"
+    ],
+    [
+      "Arrangements",
+      "were made for",
+      "mid-August performances"
+    ],
+    [
+      "total war",
+      "closed",
+      "theatres"
+    ],
+    [
+      "total war",
+      "resulted in",
+      "the work"
+    ],
+    [
+      "Joseph Goebbels",
+      "declared",
+      "total war"
+    ],
+    [
+      "mid-August performances",
+      "in",
+      "1944"
+    ],
+    [
+      "20 July plot",
+      "is",
+      "plot to assassinate Hitler"
+    ],
+    [
+      "plot to assassinate Hitler",
+      "targeted",
+      "Hitler"
+    ]
+  ],
+  "edges": [
+    "were within",
+    "targeted",
+    "was not allowed",
+    "in",
+    "were made for",
+    "resulted in",
+    "closed",
+    "declared",
+    "is"
+  ]
+}

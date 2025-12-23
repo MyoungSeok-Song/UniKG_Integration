@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Ford Trophy",
+    "one-year period",
+    "cricket competition",
+    "New Zealand",
+    "2018-19 season of the Ford Trophy"
+  ],
+  "relations": [
+    [
+      "2018-19 season of the Ford Trophy",
+      "is a",
+      "cricket competition"
+    ],
+    [
+      "2018-19 season of the Ford Trophy",
+      "takes place in",
+      "New Zealand"
+    ],
+    [
+      "Ford Trophy",
+      "is a",
+      "one-year period"
+    ],
+    [
+      "cricket competition",
+      "takes place in",
+      "New Zealand"
+    ],
+    [
+      "2018-19 season of the Ford Trophy",
+      "is season of",
+      "Ford Trophy"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "takes place in",
+    "is season of"
+  ]
+}

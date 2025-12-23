@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Brian Kelly",
+    "easy listening",
+    "Expect a Miracle",
+    "artist",
+    "genre"
+  ],
+  "relations": [
+    [
+      "genre",
+      "of",
+      "Expect a Miracle"
+    ],
+    [
+      "Expect a Miracle",
+      "has genre",
+      "easy listening"
+    ],
+    [
+      "Expect a Miracle",
+      "was recorded by",
+      "Brian Kelly"
+    ],
+    [
+      "Brian Kelly",
+      "is an",
+      "artist"
+    ],
+    [
+      "easy listening",
+      "is a",
+      "genre"
+    ],
+    [
+      "Expect a Miracle",
+      "was produced by",
+      "Brian Kelly"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was produced by",
+    "is a",
+    "has genre",
+    "was recorded by",
+    "of"
+  ]
+}

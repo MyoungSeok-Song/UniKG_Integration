@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Spanish national futsal team",
+    "Xota FS",
+    "Javier Eseverri Barace",
+    "Spanish",
+    "futsal",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Javier Eseverri Barace",
+      "played futsal for",
+      "Xota FS"
+    ],
+    [
+      "Spanish national futsal team",
+      "has nationality",
+      "Spanish"
+    ],
+    [
+      "Javier Eseverri Barace",
+      "is a",
+      "human being"
+    ],
+    [
+      "Javier Eseverri Barace",
+      "played futsal for",
+      "Spanish national futsal team"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "played futsal for",
+    "has nationality"
+  ]
+}

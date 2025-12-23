@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "family Cerambycidae",
+    "Cerambycidae",
+    "Neolasioptera farinosa",
+    "beetle",
+    "species of beetle",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Neolasioptera farinosa",
+      "is",
+      "species of beetle"
+    ],
+    [
+      "Neolasioptera farinosa",
+      "in family",
+      "family Cerambycidae"
+    ],
+    [
+      "Neolasioptera farinosa",
+      "is",
+      "taxon"
+    ],
+    [
+      "family Cerambycidae",
+      "is",
+      "Cerambycidae"
+    ],
+    [
+      "species of beetle",
+      "is",
+      "beetle"
+    ]
+  ],
+  "edges": [
+    "is",
+    "in family"
+  ]
+}

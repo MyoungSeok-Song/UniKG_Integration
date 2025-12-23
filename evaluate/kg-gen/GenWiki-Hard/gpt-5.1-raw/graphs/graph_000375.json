@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Sweden",
+    "Strängnäs",
+    "IK Viljan",
+    "sports club",
+    "1914"
+  ],
+  "relations": [
+    [
+      "Strängnäs",
+      "is located in",
+      "Sweden"
+    ],
+    [
+      "IK Viljan",
+      "is a",
+      "sports club"
+    ],
+    [
+      "IK Viljan",
+      "is located in",
+      "Sweden"
+    ],
+    [
+      "IK Viljan",
+      "is located in",
+      "Strängnäs"
+    ],
+    [
+      "IK Viljan",
+      "was established in",
+      "1914"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "was established in"
+  ]
+}

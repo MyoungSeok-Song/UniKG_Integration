@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "contributing property",
+    "Cumberland County",
+    "Adams County",
+    "Pennsylvania",
+    "11th Mississippi Infantry Monument",
+    "Gettysburg"
+  ],
+  "relations": [
+    [
+      "11th Mississippi Infantry Monument",
+      "is categorised as",
+      "contributing property"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "Gettysburg"
+    ],
+    [
+      "Gettysburg",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "Cumberland County",
+      "is to the north of",
+      "Adams County"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is to the north of",
+    "is categorised as"
+  ]
+}

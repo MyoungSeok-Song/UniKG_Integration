@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Impostor",
+    "Philippine TV series",
+    "ABS-CBN",
+    "Martha Cecilia",
+    "Filipino",
+    "Philippines"
+  ],
+  "relations": [
+    [
+      "Impostor",
+      "was broadcast by",
+      "ABS-CBN"
+    ],
+    [
+      "Impostor",
+      "was created by",
+      "Martha Cecilia"
+    ],
+    [
+      "Impostor",
+      "is from",
+      "Philippines"
+    ],
+    [
+      "Impostor",
+      "has original language",
+      "Filipino"
+    ],
+    [
+      "Impostor",
+      "is a",
+      "Philippine TV series"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was broadcast by",
+    "has original language",
+    "was created by",
+    "is from"
+  ]
+}

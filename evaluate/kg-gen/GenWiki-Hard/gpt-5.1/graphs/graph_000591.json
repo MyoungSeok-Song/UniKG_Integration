@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Greece",
+    "Athens",
+    "museum",
+    "Municipal Gallery of Athens"
+  ],
+  "relations": [
+    [
+      "Athens",
+      "is in",
+      "Greece"
+    ],
+    [
+      "Municipal Gallery of Athens",
+      "is a",
+      "museum"
+    ],
+    [
+      "Municipal Gallery of Athens",
+      "is in",
+      "Athens"
+    ],
+    [
+      "Municipal Gallery of Athens",
+      "is in",
+      "Greece"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Tom Simon",
+    "music",
+    "Sarah Teale",
+    "Death on a Factory Farm",
+    "film",
+    "Jamie Lawrence"
+  ],
+  "relations": [
+    [
+      "music",
+      "is for",
+      "Death on a Factory Farm"
+    ],
+    [
+      "music",
+      "was composed by",
+      "Jamie Lawrence"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "film"
+    ],
+    [
+      "Sarah Teale",
+      "directed",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "directed",
+    "was composed by"
+  ]
+}

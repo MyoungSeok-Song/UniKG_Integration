@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "professional ice hockey player",
+    "Paul McIlveen",
+    "ECHL",
+    "March 24, 1986",
+    "Canadian",
+    "Elmira Jackals"
+  ],
+  "relations": [
+    [
+      "Paul McIlveen",
+      "plays for",
+      "Elmira Jackals"
+    ],
+    [
+      "Paul McIlveen",
+      "is a",
+      "professional ice hockey player"
+    ],
+    [
+      "Paul McIlveen",
+      "has nationality",
+      "Canadian"
+    ],
+    [
+      "Paul McIlveen",
+      "was born on",
+      "March 24, 1986"
+    ],
+    [
+      "Elmira Jackals",
+      "plays in league",
+      "ECHL"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "plays for",
+    "has nationality",
+    "is a",
+    "plays in league"
+  ]
+}

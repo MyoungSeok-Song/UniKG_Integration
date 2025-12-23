@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Lady Anne Monson",
+    "Kingdom of England",
+    "February 18th, 1776",
+    "1776",
+    "British nationality"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "lived in",
+      "Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "held",
+      "British nationality"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "February 18th, 1776"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Kingdom of England"
+    ],
+    [
+      "February 18th, 1776",
+      "is in year",
+      "1776"
+    ]
+  ],
+  "edges": [
+    "is in year",
+    "held",
+    "died on",
+    "was born in",
+    "lived in"
+  ]
+}

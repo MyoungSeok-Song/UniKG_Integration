@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "Montreal Locomotive Works",
+    "August 1956",
+    "ALCO RS-3",
+    "May 1950"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "was made by",
+      "Montreal Locomotive Works"
+    ],
+    [
+      "Montreal Locomotive Works",
+      "made",
+      "ALCO RS-3"
+    ],
+    [
+      "ALCO RS-3",
+      "production started in",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "production ended in",
+      "August 1956"
+    ]
+  ],
+  "edges": [
+    "made",
+    "production ended in",
+    "has length",
+    "production started in",
+    "was made by"
+  ]
+}

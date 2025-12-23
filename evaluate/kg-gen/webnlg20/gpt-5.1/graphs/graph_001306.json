@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "New Hampshire",
+    "native bird",
+    "purple finch",
+    "California"
+  ],
+  "relations": [
+    [
+      "New Hampshire",
+      "has native bird",
+      "purple finch"
+    ],
+    [
+      "purple finch",
+      "is a",
+      "native bird"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has native bird",
+    "died in",
+    "was born in"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Msida",
+    "Malta",
+    "hamlet",
+    "Birkirkara",
+    "Tas-Swatar"
+  ],
+  "relations": [
+    [
+      "hamlet",
+      "is in",
+      "Malta"
+    ],
+    [
+      "Tas-Swatar",
+      "is in",
+      "Msida"
+    ],
+    [
+      "hamlet",
+      "is in",
+      "Birkirkara"
+    ],
+    [
+      "Tas-Swatar",
+      "is in",
+      "Malta"
+    ],
+    [
+      "Tas-Swatar",
+      "is in",
+      "Birkirkara"
+    ],
+    [
+      "Tas-Swatar",
+      "is an alternative name of",
+      "Tas-Swatar"
+    ],
+    [
+      "Tas-Swatar",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "hamlet",
+      "is in",
+      "Msida"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is an alternative name of",
+    "is in"
+  ]
+}

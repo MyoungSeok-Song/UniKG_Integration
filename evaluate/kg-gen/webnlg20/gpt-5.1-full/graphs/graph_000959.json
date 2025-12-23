@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Vila Nova Futebol Clube",
+    "champions",
+    "Arapiraca",
+    "Campeonato Brasileiro Serie C",
+    "2015",
+    "Agremiação Sportiva Arapiraquense",
+    "Estadio Municipal Coaracy da Mata Fonseca",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has ground",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has full name",
+      "Agremiação Sportiva Arapiraquense"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "are",
+      "champions"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in season",
+      "2015"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "is located in",
+      "Arapiraca"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "has ground",
+    "are",
+    "has full name",
+    "plays in season",
+    "is located in"
+  ]
+}

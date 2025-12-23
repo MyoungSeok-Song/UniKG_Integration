@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Estádio Municipal Coaracy da Mata Fonseca",
+    "Asa Gigante",
+    "17000 members",
+    "Vila Nova Futebol Clube",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C",
+    "Brazil",
+    "Arapiraca"
+  ],
+  "relations": [
+    [
+      "Vila Nova Futebol Clube",
+      "are champions of",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is from country",
+      "Brazil"
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is home ground of",
+      "Agremiação Sportiva Arapiraquense"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is located in",
+      "Arapiraca"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has number of members",
+      "17000 members"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has nickname",
+      "Asa Gigante"
+    ]
+  ],
+  "edges": [
+    "has number of members",
+    "has nickname",
+    "is located in",
+    "is from country",
+    "plays in league",
+    "are champions of",
+    "is home ground of"
+  ]
+}

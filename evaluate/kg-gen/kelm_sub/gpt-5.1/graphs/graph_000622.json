@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "species",
+    "Anthidium punctatum",
+    "Anthidium",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "Anthidium punctatum",
+      "is a species of",
+      "Anthidium"
+    ],
+    [
+      "Anthidium punctatum",
+      "has parent taxon",
+      "Anthidium"
+    ],
+    [
+      "Anthidium punctatum",
+      "is a",
+      "species"
+    ]
+  ],
+  "edges": [
+    "has parent taxon",
+    "is a species of",
+    "is a"
+  ]
+}

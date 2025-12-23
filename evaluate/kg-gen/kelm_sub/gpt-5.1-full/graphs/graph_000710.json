@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "species of fish",
+    "Damias",
+    "taxon",
+    "Damias procrena",
+    "fish"
+  ],
+  "relations": [
+    [
+      "Damias procrena",
+      "is a",
+      "taxon"
+    ],
+    [
+      "species of fish",
+      "is a",
+      "fish"
+    ],
+    [
+      "Damias procrena",
+      "is in genus",
+      "Damias"
+    ],
+    [
+      "Damias procrena",
+      "is a",
+      "species of fish"
+    ]
+  ],
+  "edges": [
+    "is in genus",
+    "is a"
+  ]
+}

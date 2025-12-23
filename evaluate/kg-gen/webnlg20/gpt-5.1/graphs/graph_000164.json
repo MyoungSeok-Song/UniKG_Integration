@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Grozny",
+    "FC Terek Grozny",
+    "1989",
+    "FC Amkar Perm",
+    "185 cm",
+    "February 24, 1989",
+    "Aleksandr Prudnikov"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "February 24, 1989"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "currently plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "was born in year",
+      "1989"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Terek Grozny"
+    ],
+    [
+      "FC Terek Grozny",
+      "is located in",
+      "Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "is tall",
+      "185 cm"
+    ]
+  ],
+  "edges": [
+    "currently plays for",
+    "was born on",
+    "is located in",
+    "was born in year",
+    "played for",
+    "is tall"
+  ]
+}

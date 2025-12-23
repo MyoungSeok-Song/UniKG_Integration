@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Kerala",
+    "Kasaragod district",
+    "Enmakaje",
+    "state of Kerala",
+    "India",
+    "village"
+  ],
+  "relations": [
+    [
+      "Enmakaje",
+      "is in",
+      "Kasaragod district"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Kasaragod district",
+      "is in",
+      "state of Kerala"
+    ],
+    [
+      "Enmakaje",
+      "is a",
+      "village"
+    ],
+    [
+      "state of Kerala",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

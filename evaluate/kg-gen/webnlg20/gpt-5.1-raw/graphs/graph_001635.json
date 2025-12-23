@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "1147 metres above sea level",
+    "city of Ciudad Ayala in Mexico",
+    "1147 metres",
+    "1604",
+    "Pacific Daylight Timezone",
+    "population density of 1604",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "city of Ciudad Ayala in Mexico",
+      "has elevation",
+      "1147 metres above sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "has elevation",
+      "1147 metres above sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "has timezone",
+      "Pacific Daylight Timezone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "population density of 1604"
+    ],
+    [
+      "1147 metres above sea level",
+      "has value",
+      "1147 metres"
+    ],
+    [
+      "population density of 1604",
+      "has value",
+      "1604"
+    ],
+    [
+      "city of Ciudad Ayala in Mexico",
+      "has population density",
+      "population density of 1604"
+    ],
+    [
+      "city of Ciudad Ayala in Mexico",
+      "has timezone",
+      "Pacific Daylight Timezone"
+    ],
+    [
+      "city of Ciudad Ayala in Mexico",
+      "is located in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "has timezone",
+    "has elevation",
+    "is located in",
+    "has population density",
+    "has value"
+  ]
+}

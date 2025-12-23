@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "3.544.04 meters squared",
+    "New Jersey",
+    "In God We Trust",
+    "Darinka Dentcheva",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is resident of",
+      "New Jersey"
+    ],
+    [
+      "New Jersey",
+      "has area of water",
+      "3.544.04 meters squared"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is citizen of",
+      "United States"
+    ],
+    [
+      "United States",
+      "has motto",
+      "In God We Trust"
+    ]
+  ],
+  "edges": [
+    "is citizen of",
+    "has motto",
+    "has area of water",
+    "is resident of"
+  ]
+}

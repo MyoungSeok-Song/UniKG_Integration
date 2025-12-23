@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "George Allen & Unwin",
+    "The Fellowship of the Ring",
+    "J.R.R. Tolkien",
+    "The Two Towers"
+  ],
+  "relations": [
+    [
+      "The Two Towers",
+      "was published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "The Two Towers",
+      "is sequel to",
+      "The Fellowship of the Ring"
+    ]
+  ],
+  "edges": [
+    "was published by",
+    "is sequel to",
+    "was written by"
+  ]
+}

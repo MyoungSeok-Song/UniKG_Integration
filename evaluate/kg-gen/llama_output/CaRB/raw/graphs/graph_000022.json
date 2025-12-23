@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "Pete",
+    "Alan"
+  ],
+  "relations": [
+    [
+      "Alan",
+      "begins to behave strangely",
+      null
+    ],
+    [
+      "Pete",
+      "suggests",
+      "taking a blood sample to check"
+    ]
+  ],
+  "edges": [
+    "suggests",
+    "begins to behave strangely"
+  ]
+}

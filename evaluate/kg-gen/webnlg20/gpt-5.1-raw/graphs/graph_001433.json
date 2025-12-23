@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "1777539",
+    "population density",
+    "1604",
+    "population"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "population",
+      "has value",
+      "1777539"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population",
+      "1777539"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "has population density",
+    "has value"
+  ]
+}

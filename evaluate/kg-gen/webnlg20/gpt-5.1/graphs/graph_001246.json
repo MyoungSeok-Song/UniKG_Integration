@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "AmeriGas",
+    "January 1st, 1959",
+    "8,500 employees"
+  ],
+  "relations": [
+    [
+      "AmeriGas",
+      "has",
+      "8,500 employees"
+    ],
+    [
+      "AmeriGas",
+      "was founded on",
+      "January 1st, 1959"
+    ]
+  ],
+  "edges": [
+    "has",
+    "was founded on"
+  ]
+}

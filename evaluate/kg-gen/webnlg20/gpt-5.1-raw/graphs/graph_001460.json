@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "July 28th, 1944",
+    "1944",
+    "Nicholas Brodszky",
+    "movie",
+    "editor",
+    "Alan Jaggs",
+    "89 minute",
+    "music composer",
+    "English without Tears"
+  ],
+  "relations": [
+    [
+      "English without Tears",
+      "was released on",
+      "July 28th, 1944"
+    ],
+    [
+      "English without Tears",
+      "has music composer",
+      "Nicholas Brodszky"
+    ],
+    [
+      "July 28th, 1944",
+      "is in year",
+      "1944"
+    ],
+    [
+      "Alan Jaggs",
+      "is",
+      "editor"
+    ],
+    [
+      "English without Tears",
+      "is a",
+      "movie"
+    ],
+    [
+      "Nicholas Brodszky",
+      "is",
+      "music composer"
+    ],
+    [
+      "English without Tears",
+      "has editor",
+      "Alan Jaggs"
+    ],
+    [
+      "English without Tears",
+      "has runtime",
+      "89 minute"
+    ]
+  ],
+  "edges": [
+    "is in year",
+    "has runtime",
+    "is a",
+    "was released on",
+    "has music composer",
+    "is",
+    "has editor"
+  ]
+}

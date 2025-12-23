@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Berkeley Plantation",
+    "England",
+    "three-story brick mansions",
+    "1726",
+    "Virginia",
+    "Berkeley Company of England",
+    "Berkeley Hundred",
+    "estate",
+    "Benjamin Harrison IV"
+  ],
+  "relations": [
+    [
+      "Benjamin Harrison IV",
+      "built in",
+      "1726"
+    ],
+    [
+      "Berkeley Company of England",
+      "is associated with",
+      "England"
+    ],
+    [
+      "Berkeley Plantation",
+      "was named after",
+      "Berkeley Company of England"
+    ],
+    [
+      "Benjamin Harrison IV",
+      "built in",
+      "three-story brick mansions"
+    ],
+    [
+      "Benjamin Harrison IV",
+      "built on",
+      "estate"
+    ],
+    [
+      "Berkeley Plantation",
+      "was originally called",
+      "Berkeley Hundred"
+    ],
+    [
+      "three-story brick mansions",
+      "are located in",
+      "Virginia"
+    ]
+  ],
+  "edges": [
+    "are located in",
+    "built on",
+    "was named after",
+    "is associated with",
+    "was originally called"
+  ]
+}

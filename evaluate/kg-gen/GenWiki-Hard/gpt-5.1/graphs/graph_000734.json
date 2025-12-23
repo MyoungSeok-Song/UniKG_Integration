@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "American rock band",
+    "1974",
+    "1968",
+    "Ten Wheel Drive"
+  ],
+  "relations": [
+    [
+      "Ten Wheel Drive",
+      "is a",
+      "American rock band"
+    ],
+    [
+      "Ten Wheel Drive",
+      "existed from",
+      "1968"
+    ],
+    [
+      "Ten Wheel Drive",
+      "existed until",
+      "1974"
+    ],
+    [
+      "1974",
+      "is the year Ten Wheel Drive stopped existing",
+      "Ten Wheel Drive"
+    ],
+    [
+      "1968",
+      "is the year Ten Wheel Drive started existing",
+      "Ten Wheel Drive"
+    ]
+  ],
+  "edges": [
+    "is the year Ten Wheel Drive started existing",
+    "is the year Ten Wheel Drive stopped existing",
+    "is a",
+    "existed from",
+    "existed until"
+  ]
+}

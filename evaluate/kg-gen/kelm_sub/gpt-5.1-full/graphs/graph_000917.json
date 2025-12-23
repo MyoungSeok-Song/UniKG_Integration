@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Neighborhood Playhouse School of the Theatre",
+    "New York University",
+    "Matthew Carnahan",
+    "human being",
+    "Tisch School of the Arts",
+    "New York University Tisch School of the Arts",
+    "student"
+  ],
+  "relations": [
+    [
+      "Matthew Carnahan",
+      "is a",
+      "student"
+    ],
+    [
+      "Matthew Carnahan",
+      "graduated from",
+      "New York University Tisch School of the Arts"
+    ],
+    [
+      "Matthew Carnahan",
+      "was a student at",
+      "Neighborhood Playhouse School of the Theatre"
+    ],
+    [
+      "Matthew Carnahan",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "was a student at",
+    "is a",
+    "graduated from"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "entities": [
+    "its current name",
+    "Uzbekistan",
+    "30 March",
+    "Tashkent Institute of Irrigation and Melioration",
+    "Tashkent",
+    "Cabinet of Ministers of Uzbekistan",
+    "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+    "2004",
+    "edict",
+    "the institute"
+  ],
+  "relations": [
+    [
+      "the institute",
+      "obtained",
+      "its current name"
+    ],
+    [
+      "edict",
+      "was_issued_by",
+      "Cabinet of Ministers of Uzbekistan"
+    ],
+    [
+      "the institute",
+      "was_renamed_by",
+      "edict"
+    ],
+    [
+      "the institute",
+      "obtained_its_current_name_in_year",
+      "2004"
+    ],
+    [
+      "Tashkent Institute of Irrigation and Melioration",
+      "is_associated_with",
+      "Tashkent"
+    ],
+    [
+      "Cabinet of Ministers of Uzbekistan",
+      "is_in",
+      "Uzbekistan"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "was_renamed_to",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "the institute",
+      "had_former_name",
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization"
+    ],
+    [
+      "edict",
+      "was_issued_in_year",
+      "2004"
+    ],
+    [
+      "its current name",
+      "refers_to",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "the institute",
+      "has_current_name",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "the institute",
+      "obtained_its_current_name_on_date",
+      "30 March"
+    ],
+    [
+      "edict",
+      "was_issued_on_date",
+      "30 March"
+    ]
+  ],
+  "edges": [
+    "had_former_name",
+    "was_renamed_to",
+    "was_issued_in_year",
+    "is_in",
+    "was_renamed_by",
+    "was_issued_on_date",
+    "refers_to",
+    "obtained",
+    "obtained_its_current_name_in_year",
+    "was_issued_by",
+    "has_current_name",
+    "is_associated_with",
+    "obtained_its_current_name_on_date"
+  ]
+}

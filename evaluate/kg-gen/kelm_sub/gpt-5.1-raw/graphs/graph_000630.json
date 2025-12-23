@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Aramaic",
+    "Book of Enoch",
+    "manuscript",
+    "translation",
+    "Aramaic Enoch Scroll"
+  ],
+  "relations": [
+    [
+      "Aramaic Enoch Scroll",
+      "is written in",
+      "Aramaic"
+    ],
+    [
+      "Aramaic Enoch Scroll",
+      "is a",
+      "translation"
+    ],
+    [
+      "translation",
+      "is of",
+      "Book of Enoch"
+    ],
+    [
+      "Aramaic Enoch Scroll",
+      "is translation of",
+      "Book of Enoch"
+    ],
+    [
+      "Aramaic Enoch Scroll",
+      "is a",
+      "manuscript"
+    ]
+  ],
+  "edges": [
+    "is translation of",
+    "is written in",
+    "is of",
+    "is a"
+  ]
+}

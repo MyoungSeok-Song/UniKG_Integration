@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Quezon City",
+    "Philippine Entertainment Portal",
+    "web sites",
+    "GMA New Media"
+  ],
+  "relations": [
+    [
+      "Philippine Entertainment Portal",
+      "is a subsidiary of",
+      "GMA New Media"
+    ],
+    [
+      "GMA New Media",
+      "has headquarters in",
+      "Quezon City"
+    ],
+    [
+      "GMA New Media",
+      "makes",
+      "web sites"
+    ]
+  ],
+  "edges": [
+    "is a subsidiary of",
+    "makes",
+    "has headquarters in"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "entities": [
+    "image understanding",
+    "robustness requirement",
+    "semantically meaningful parts",
+    "combined approach",
+    "color",
+    "probabilistic shape knowledge",
+    "feature distributions",
+    "framework of Bayesian statistics",
+    "automated segmentation",
+    "texture",
+    "images",
+    "shape constrained image segmentation",
+    "novel method",
+    "low-level feature analysis",
+    "ambiguous segmentations",
+    "semantically meaningful segments",
+    "Bayesian statistics",
+    "mixtures of feature distributions",
+    "shape information",
+    "experimental evidence",
+    "image data"
+  ],
+  "relations": [
+    [
+      "mixtures of feature distributions",
+      "consist of",
+      "feature distributions"
+    ],
+    [
+      "automated segmentation",
+      "requires",
+      "shape information"
+    ],
+    [
+      "semantically meaningful segments",
+      "contrast with",
+      "ambiguous segmentations"
+    ],
+    [
+      "low-level feature analysis",
+      "fails to achieve",
+      "semantically meaningful parts"
+    ],
+    [
+      "framework of Bayesian statistics",
+      "is a framework of",
+      "Bayesian statistics"
+    ],
+    [
+      "combined approach",
+      "is formulated in",
+      "framework of Bayesian statistics"
+    ],
+    [
+      "novel method",
+      "is a method of",
+      "shape constrained image segmentation"
+    ],
+    [
+      "shape constrained image segmentation",
+      "is based on",
+      "mixtures of feature distributions"
+    ],
+    [
+      "automated segmentation",
+      "produces",
+      "semantically meaningful parts"
+    ],
+    [
+      "shape constrained image segmentation",
+      "uses",
+      "probabilistic shape knowledge"
+    ],
+    [
+      "robustness requirement",
+      "appears in",
+      "image understanding"
+    ],
+    [
+      "combined approach",
+      "is used for",
+      "image understanding"
+    ],
+    [
+      "novel method",
+      "is based on",
+      "mixtures of feature distributions"
+    ],
+    [
+      "novel method",
+      "uses",
+      "probabilistic shape knowledge"
+    ],
+    [
+      "experimental evidence",
+      "concerns",
+      "ambiguous segmentations"
+    ],
+    [
+      "experimental evidence",
+      "shows",
+      "semantically meaningful segments"
+    ],
+    [
+      "image data",
+      "gives rise to",
+      "ambiguous segmentations"
+    ],
+    [
+      "experimental evidence",
+      "concerns",
+      "image data"
+    ],
+    [
+      "combined approach",
+      "corresponds to",
+      "novel method"
+    ],
+    [
+      "feature distributions",
+      "are for",
+      "texture"
+    ],
+    [
+      "feature distributions",
+      "are for",
+      "color"
+    ],
+    [
+      "combined approach",
+      "accounts for",
+      "robustness requirement"
+    ],
+    [
+      "automated segmentation",
+      "operates on",
+      "images"
+    ]
+  ],
+  "edges": [
+    "gives rise to",
+    "concerns",
+    "is based on",
+    "contrast with",
+    "are for",
+    "shows",
+    "is a framework of",
+    "corresponds to",
+    "appears in",
+    "consist of",
+    "requires",
+    "fails to achieve",
+    "is a method of",
+    "is formulated in",
+    "is used for",
+    "uses",
+    "accounts for",
+    "operates on",
+    "produces"
+  ]
+}

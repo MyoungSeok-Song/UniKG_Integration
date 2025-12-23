@@ -1,0 +1,109 @@
+{
+  "entities": [
+    "paper",
+    "translation accuracy",
+    "proposed method",
+    "maximization of translation accuracy",
+    "training data",
+    "experimental results",
+    "beam-search decoder",
+    "phrases with gaps",
+    "non-contiguous phrases",
+    "training method",
+    "translations",
+    "NIST evaluation metric",
+    "word-aligned corpora",
+    "statistical translation model",
+    "phrase-based statistical machine translation method",
+    "method for producing such phrases"
+  ],
+  "relations": [
+    [
+      "maximization of translation accuracy",
+      "of",
+      "translation accuracy"
+    ],
+    [
+      "phrase-based statistical machine translation method",
+      "based on",
+      "non-contiguous phrases"
+    ],
+    [
+      "non-contiguous phrases",
+      "i.e.",
+      "phrases with gaps"
+    ],
+    [
+      "proposed method",
+      "generalize from",
+      "training data"
+    ],
+    [
+      "paper",
+      "presents",
+      "training method"
+    ],
+    [
+      "paper",
+      "presents",
+      "statistical translation model"
+    ],
+    [
+      "training method",
+      "based on",
+      "maximization of translation accuracy"
+    ],
+    [
+      "paper",
+      "presents",
+      "phrase-based statistical machine translation method"
+    ],
+    [
+      "paper",
+      "presents",
+      "method for producing such phrases"
+    ],
+    [
+      "experimental results",
+      "demonstrate",
+      "proposed method"
+    ],
+    [
+      "statistical translation model",
+      "deals with",
+      "non-contiguous phrases"
+    ],
+    [
+      "paper",
+      "presents",
+      "experimental results"
+    ],
+    [
+      "translation accuracy",
+      "measured with",
+      "NIST evaluation metric"
+    ],
+    [
+      "translations",
+      "produced by means of",
+      "beam-search decoder"
+    ],
+    [
+      "method for producing such phrases",
+      "from",
+      "word-aligned corpora"
+    ]
+  ],
+  "edges": [
+    "generalize from",
+    "measured with",
+    "i.e.",
+    "based on",
+    "of",
+    "from",
+    "deals with",
+    "demonstrate",
+    "presents",
+    "produced by means of"
+  ]
+}

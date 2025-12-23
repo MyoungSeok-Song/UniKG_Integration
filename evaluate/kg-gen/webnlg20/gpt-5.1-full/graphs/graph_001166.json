@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "Oberbürgermeister",
+    "Karlsruhe"
+  ],
+  "relations": [
+    [
+      "Oberbürgermeister",
+      "is",
+      "Oberbürgermeister"
+    ],
+    [
+      "Oberbürgermeister",
+      "is leader of",
+      "Karlsruhe"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is leader of"
+  ]
+}

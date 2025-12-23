@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "musical genre",
+    "pianist",
+    "Julian Gargiulo",
+    "November 10, 1972",
+    "United States",
+    "male"
+  ],
+  "relations": [
+    [
+      "Julian Gargiulo",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Julian Gargiulo",
+      "was born in",
+      "November 10, 1972"
+    ],
+    [
+      "Julian Gargiulo",
+      "is",
+      "pianist"
+    ],
+    [
+      "musical genre",
+      "is",
+      "male"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born in"
+  ]
+}

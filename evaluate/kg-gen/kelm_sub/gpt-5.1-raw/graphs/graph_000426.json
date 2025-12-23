@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Gauteng",
+    "Bryanston",
+    "business",
+    "Tiger Brands"
+  ],
+  "relations": [
+    [
+      "Tiger Brands",
+      "is a",
+      "business"
+    ],
+    [
+      "Tiger Brands",
+      "is located in",
+      "Gauteng"
+    ],
+    [
+      "Bryanston",
+      "is located in",
+      "Gauteng"
+    ],
+    [
+      "Tiger Brands",
+      "is located in",
+      "Bryanston"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

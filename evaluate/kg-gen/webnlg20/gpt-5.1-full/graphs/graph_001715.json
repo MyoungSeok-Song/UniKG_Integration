@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Brandon Carter",
+    "University of Cambridge",
+    "Leszek Borysiewicz",
+    "vice chancellor",
+    "England"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ],
+    [
+      "Leszek Borysiewicz",
+      "is vice chancellor of",
+      "University of Cambridge"
+    ],
+    [
+      "Brandon Carter",
+      "attended",
+      "University of Cambridge"
+    ],
+    [
+      "Leszek Borysiewicz",
+      "is",
+      "vice chancellor"
+    ],
+    [
+      "University of Cambridge",
+      "has vice chancellor",
+      "Leszek Borysiewicz"
+    ]
+  ],
+  "edges": [
+    "is vice chancellor of",
+    "was born in",
+    "is",
+    "has vice chancellor",
+    "attended"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "54 houses",
+    "total population of 263 persons",
+    "2011",
+    "report",
+    "Census India",
+    "146 male",
+    "Dhak Plahi",
+    "117 females"
+  ],
+  "relations": [
+    [
+      "report",
+      "was published by",
+      "Census India"
+    ],
+    [
+      "report",
+      "was published by",
+      "2011"
+    ],
+    [
+      "Dhak Plahi",
+      "has",
+      "54 houses"
+    ],
+    [
+      "total population of 263 persons",
+      "includes",
+      "117 females"
+    ],
+    [
+      "Dhak Plahi",
+      "has",
+      "total population of 263 persons"
+    ],
+    [
+      "total population of 263 persons",
+      "includes",
+      "146 male"
+    ]
+  ],
+  "edges": [
+    "was published by",
+    "has",
+    "includes"
+  ]
+}

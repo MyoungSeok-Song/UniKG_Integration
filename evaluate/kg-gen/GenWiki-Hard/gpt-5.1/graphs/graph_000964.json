@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Ukraine",
+    "airport",
+    "Kharkiv Sokilnyky Airport",
+    "Kharkiv",
+    "ICAO: UKHV",
+    "Kharkiv North Airport",
+    "UKHV"
+  ],
+  "relations": [
+    [
+      "Kharkiv Sokilnyky Airport",
+      "is in",
+      "Ukraine"
+    ],
+    [
+      "Kharkiv North Airport",
+      "also known as",
+      "Kharkiv Sokilnyky Airport"
+    ],
+    [
+      "Kharkiv North Airport",
+      "is north of",
+      "Kharkiv"
+    ],
+    [
+      "Kharkiv North Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Kharkiv North Airport",
+      "has ICAO code",
+      "ICAO: UKHV"
+    ],
+    [
+      "Kharkiv Sokilnyky Airport",
+      "also known as",
+      "Kharkiv North Airport"
+    ],
+    [
+      "Kharkiv North Airport",
+      "is in",
+      "Ukraine"
+    ],
+    [
+      "Kharkiv North Airport",
+      "has ICAO code",
+      "UKHV"
+    ],
+    [
+      "Kharkiv Sokilnyky Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Kharkiv Sokilnyky Airport",
+      "is north of",
+      "Kharkiv"
+    ]
+  ],
+  "edges": [
+    "is north of",
+    "has ICAO code",
+    "is a",
+    "also known as",
+    "is in"
+  ]
+}

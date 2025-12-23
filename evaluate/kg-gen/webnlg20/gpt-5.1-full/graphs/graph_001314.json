@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "dessert",
+    "food",
+    "Bionico",
+    "Mexico",
+    "cake"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is served at",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "dessert",
+      "has variation",
+      "cake"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "cake",
+      "is a variation on",
+      "dessert"
+    ],
+    [
+      "dessert",
+      "is a course of",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "is a variation on",
+    "is a course of",
+    "has variation",
+    "is served at",
+    "is found in",
+    "is a"
+  ]
+}

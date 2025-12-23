@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "north",
+    "Western Australia",
+    "Kalgoorlie",
+    "Shire of Menzies",
+    "local government area",
+    "Goldfields-Esperance region"
+  ],
+  "relations": [
+    [
+      "Shire of Menzies",
+      "is north of",
+      "Kalgoorlie"
+    ],
+    [
+      "north",
+      "is direction from",
+      "Kalgoorlie"
+    ],
+    [
+      "Goldfields-Esperance region",
+      "is in",
+      "Western Australia"
+    ],
+    [
+      "Shire of Menzies",
+      "is in",
+      "Western Australia"
+    ],
+    [
+      "Shire of Menzies",
+      "is a",
+      "local government area"
+    ],
+    [
+      "Shire of Menzies",
+      "is in",
+      "Goldfields-Esperance region"
+    ]
+  ],
+  "edges": [
+    "is direction from",
+    "is north of",
+    "is a",
+    "is in"
+  ]
+}

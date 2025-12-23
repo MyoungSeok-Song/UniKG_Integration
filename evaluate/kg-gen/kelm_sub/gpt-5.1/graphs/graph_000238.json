@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "human condition",
+    "Heidi Mottram",
+    "work"
+  ],
+  "relations": [
+    [
+      "Heidi Mottram",
+      "has",
+      "work"
+    ],
+    [
+      "work",
+      "is concerned with",
+      "human condition"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is concerned with"
+  ]
+}

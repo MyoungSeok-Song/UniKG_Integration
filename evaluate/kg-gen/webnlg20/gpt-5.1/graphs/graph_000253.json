@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Alabama",
+    "Super Capers",
+    "Jasper, Alabama",
+    "Jasper",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "starred",
+      "Michael Rooker"
+    ],
+    [
+      "Michael Rooker",
+      "was born in",
+      "Jasper, Alabama"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "was born in"
+  ]
+}

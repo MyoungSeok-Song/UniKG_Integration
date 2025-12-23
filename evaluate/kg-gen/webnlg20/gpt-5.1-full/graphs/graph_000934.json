@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "operating organization",
+    "Bedford Aerodrome",
+    "MotorSport Vision"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has operating organization",
+      "MotorSport Vision"
+    ],
+    [
+      "operating organization",
+      "is called",
+      "MotorSport Vision"
+    ],
+    [
+      "MotorSport Vision",
+      "is called",
+      "MotorSport Vision"
+    ]
+  ],
+  "edges": [
+    "has operating organization",
+    "is called"
+  ]
+}

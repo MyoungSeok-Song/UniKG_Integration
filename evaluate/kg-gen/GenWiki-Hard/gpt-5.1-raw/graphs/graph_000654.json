@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "soldier",
+    "March 16, 1811",
+    "Ohio",
+    "attorney",
+    "U.S. Representative",
+    "October 6, 1891",
+    "U.S. Representative from Ohio",
+    "John Thomas Wilson"
+  ],
+  "relations": [
+    [
+      "John Thomas Wilson",
+      "was a",
+      "attorney"
+    ],
+    [
+      "John Thomas Wilson",
+      "died on",
+      "October 6, 1891"
+    ],
+    [
+      "John Thomas Wilson",
+      "was born on",
+      "March 16, 1811"
+    ],
+    [
+      "John Thomas Wilson",
+      "was a",
+      "soldier"
+    ],
+    [
+      "U.S. Representative from Ohio",
+      "from",
+      "Ohio"
+    ],
+    [
+      "John Thomas Wilson",
+      "was a",
+      "U.S. Representative from Ohio"
+    ]
+  ],
+  "edges": [
+    "from",
+    "was born on",
+    "was a",
+    "died on"
+  ]
+}

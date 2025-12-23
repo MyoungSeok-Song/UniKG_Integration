@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "English",
+    "John and John",
+    "thriller film",
+    "2017",
+    "Ghanaian"
+  ],
+  "relations": [
+    [
+      "John and John",
+      "release year",
+      "2017"
+    ],
+    [
+      "John and John",
+      "is a",
+      "thriller film"
+    ],
+    [
+      "John and John",
+      "nationality",
+      "Ghanaian"
+    ],
+    [
+      "John and John",
+      "original language",
+      "English"
+    ]
+  ],
+  "edges": [
+    "release year",
+    "is a",
+    "original language",
+    "nationality"
+  ]
+}

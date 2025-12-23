@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "610.0 metres above sea level",
+    "Madrid",
+    "ENAIRE",
+    "sea level",
+    "Adolfo Suarez Madrid-Barajas Airport"
+  ],
+  "relations": [
+    [
+      "ENAIRE",
+      "operates",
+      "Adolfo Suarez Madrid-Barajas Airport"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "has elevation",
+      "610.0 metres above sea level"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "610.0 metres above sea level",
+      "is measured relative to",
+      "sea level"
+    ],
+    [
+      "610.0 metres above sea level",
+      "is elevation of",
+      "Adolfo Suarez Madrid-Barajas Airport"
+    ]
+  ],
+  "edges": [
+    "operates",
+    "has elevation",
+    "is operated by",
+    "is elevation of",
+    "is located in",
+    "is measured relative to"
+  ]
+}

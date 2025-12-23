@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Sangrampur tehsil",
+    "Warwat Khanderao",
+    "Buldhana district",
+    "India",
+    "Maharashtra State"
+  ],
+  "relations": [
+    [
+      "Warwat Khanderao",
+      "is in",
+      "Maharashtra State"
+    ],
+    [
+      "Warwat Khanderao",
+      "is in",
+      "India"
+    ],
+    [
+      "Warwat Khanderao",
+      "is in",
+      "Buldhana district"
+    ],
+    [
+      "Buldhana district",
+      "is in",
+      "Maharashtra State"
+    ],
+    [
+      "Maharashtra State",
+      "is in",
+      "India"
+    ],
+    [
+      "Warwat Khanderao",
+      "is in",
+      "Sangrampur tehsil"
+    ],
+    [
+      "Sangrampur tehsil",
+      "is in",
+      "Buldhana district"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

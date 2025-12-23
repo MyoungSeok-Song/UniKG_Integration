@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Bionico",
+    "Guadalajara",
+    "food",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Guadalajara",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Guadalajara"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is found in",
+    "is located in"
+  ]
+}

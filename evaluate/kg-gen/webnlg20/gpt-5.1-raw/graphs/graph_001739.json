@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "twilight",
+    "post-metal",
+    "Aaron Turner",
+    "band twilight",
+    "singer",
+    "music",
+    "Boston"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "played with",
+      "band twilight"
+    ],
+    [
+      "band twilight",
+      "is called",
+      "twilight"
+    ],
+    [
+      "Aaron Turner",
+      "was born in",
+      "Boston"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "singer"
+    ],
+    [
+      "music",
+      "has genre",
+      "post-metal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "was born in",
+    "is called",
+    "played with"
+  ]
+}

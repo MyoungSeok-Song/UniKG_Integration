@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "1982",
+    "North Korea",
+    "Pyongyang Department Store No.1",
+    "Pyongyang"
+  ],
+  "relations": [
+    [
+      "Pyongyang Department Store No.1",
+      "is located in",
+      "Pyongyang"
+    ],
+    [
+      "Pyongyang Department Store No.1",
+      "was opened in",
+      "1982"
+    ],
+    [
+      "Pyongyang",
+      "is located in",
+      "North Korea"
+    ],
+    [
+      "Pyongyang Department Store No.1",
+      "is located in",
+      "North Korea"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was opened in"
+  ]
+}

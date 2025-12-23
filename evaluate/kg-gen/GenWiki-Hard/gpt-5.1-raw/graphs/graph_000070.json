@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Les Martys",
+    "Aude department",
+    "France",
+    "southern France",
+    "commune"
+  ],
+  "relations": [
+    [
+      "southern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Les Martys",
+      "is in",
+      "France"
+    ],
+    [
+      "Les Martys",
+      "is a",
+      "commune"
+    ],
+    [
+      "Les Martys",
+      "is in",
+      "Aude department"
+    ],
+    [
+      "Les Martys",
+      "is in",
+      "southern France"
+    ],
+    [
+      "Aude department",
+      "is in",
+      "France"
+    ],
+    [
+      "Aude department",
+      "is in",
+      "southern France"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Little Rock",
+    "National Register of Historic Places",
+    "The First Hotze House",
+    "United States",
+    "Arkansas"
+  ],
+  "relations": [
+    [
+      "The First Hotze House",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Little Rock",
+      "is located in",
+      "Arkansas"
+    ],
+    [
+      "The First Hotze House",
+      "is located in",
+      "Arkansas"
+    ],
+    [
+      "Arkansas",
+      "is located in",
+      "United States"
+    ],
+    [
+      "The First Hotze House",
+      "is listed on",
+      "National Register of Historic Places"
+    ],
+    [
+      "The First Hotze House",
+      "is located in",
+      "Little Rock"
+    ],
+    [
+      "Little Rock",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is listed on",
+    "is located in"
+  ]
+}

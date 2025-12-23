@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Lionsgate",
+    "Super Capers",
+    "budget",
+    "$2,000,000",
+    "Roadside Attractions",
+    "film",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "is distributed by",
+      "Lionsgate"
+    ],
+    [
+      "budget",
+      "is for",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has budget",
+      "$2,000,000"
+    ],
+    [
+      "Super Capers",
+      "has",
+      "budget"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "budget",
+      "equals",
+      "$2,000,000"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "has budget",
+    "stars",
+    "has",
+    "equals",
+    "is distributed by",
+    "is for",
+    "is a"
+  ]
+}

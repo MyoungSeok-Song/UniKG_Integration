@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Bunbury",
+    "Old Bunbury railway station",
+    "1894",
+    "1996",
+    "main railway station"
+  ],
+  "relations": [
+    [
+      "main railway station",
+      "served",
+      "Bunbury"
+    ],
+    [
+      "Old Bunbury railway station",
+      "served",
+      "1996"
+    ],
+    [
+      "Old Bunbury railway station",
+      "is also known as",
+      "Old Bunbury railway station"
+    ],
+    [
+      "Old Bunbury railway station",
+      "served",
+      "1894"
+    ],
+    [
+      "Old Bunbury railway station",
+      "was",
+      "main railway station"
+    ]
+  ],
+  "edges": [
+    "served",
+    "was",
+    "is also known as"
+  ]
+}

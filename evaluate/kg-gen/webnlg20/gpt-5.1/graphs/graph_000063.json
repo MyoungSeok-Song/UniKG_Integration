@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "champions",
+    "Vila Nova Futebol Clube",
+    "Campeonato Brasileiro Série C",
+    "17000 members",
+    "Agremiação Sportiva Arapiraquense"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "play in",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "are",
+      "champions"
+    ],
+    [
+      "champions",
+      "of",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "have been champions of",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ]
+  ],
+  "edges": [
+    "of",
+    "are",
+    "have been champions of",
+    "has",
+    "play in"
+  ]
+}

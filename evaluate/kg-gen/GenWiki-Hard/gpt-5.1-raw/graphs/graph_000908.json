@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "block party",
+    "August 2013",
+    "Right coast Music",
+    "independent record label",
+    "March 2014",
+    "Right Coast Music",
+    "Kicking Sunrise"
+  ],
+  "relations": [
+    [
+      "Kicking Sunrise",
+      "performed in",
+      "August 2013"
+    ],
+    [
+      "March 2014",
+      "is date of signing to",
+      "Right coast Music"
+    ],
+    [
+      "Kicking Sunrise",
+      "signed in",
+      "March 2014"
+    ],
+    [
+      "Right Coast Music",
+      "is an",
+      "independent record label"
+    ],
+    [
+      "Kicking Sunrise",
+      "performed at",
+      "block party"
+    ],
+    [
+      "Kicking Sunrise",
+      "signed to",
+      "Right coast Music"
+    ],
+    [
+      "block party",
+      "took place in",
+      "August 2013"
+    ],
+    [
+      "block party",
+      "was for",
+      "Right Coast Music"
+    ]
+  ],
+  "edges": [
+    "took place in",
+    "signed to",
+    "performed in",
+    "performed at",
+    "was for",
+    "is an",
+    "is date of signing to",
+    "signed in"
+  ]
+}

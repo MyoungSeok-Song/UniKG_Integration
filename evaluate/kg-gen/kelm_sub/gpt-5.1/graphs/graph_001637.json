@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "point guard",
+    "3 June 2000",
+    "Manhattan",
+    "Jalen Lecque",
+    "US citizen",
+    "member of the men's national basketball team",
+    "men's national basketball team",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Manhattan",
+      "is in",
+      "United States"
+    ],
+    [
+      "member of the men's national basketball team",
+      "refers to",
+      "men's national basketball team"
+    ],
+    [
+      "Jalen Lecque",
+      "is",
+      "member of the men's national basketball team"
+    ],
+    [
+      "Jalen Lecque",
+      "is",
+      "US citizen"
+    ],
+    [
+      "Jalen Lecque",
+      "is a member of",
+      "men's national basketball team"
+    ],
+    [
+      "Jalen Lecque",
+      "was born on",
+      "3 June 2000"
+    ],
+    [
+      "Jalen Lecque",
+      "was born on",
+      "Manhattan"
+    ],
+    [
+      "Jalen Lecque",
+      "is",
+      "point guard"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born on",
+    "is a member of",
+    "refers to",
+    "is in"
+  ]
+}

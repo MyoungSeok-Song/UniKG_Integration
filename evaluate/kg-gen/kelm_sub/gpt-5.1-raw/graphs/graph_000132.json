@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Milium effusum",
+    "host",
+    "Erebia medusa"
+  ],
+  "relations": [
+    [
+      "Erebia medusa",
+      "has host",
+      "Milium effusum"
+    ],
+    [
+      "Milium effusum",
+      "is host of",
+      "Erebia medusa"
+    ]
+  ],
+  "edges": [
+    "is host of",
+    "has host"
+  ]
+}

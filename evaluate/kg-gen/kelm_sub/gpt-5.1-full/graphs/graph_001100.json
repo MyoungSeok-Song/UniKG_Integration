@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "type species",
+    "Pternozyga haeretica",
+    "taxon",
+    "Pternozyga",
+    "Tortricidae"
+  ],
+  "relations": [
+    [
+      "Pternozyga haeretica",
+      "is a",
+      "type species"
+    ],
+    [
+      "Pternozyga haeretica",
+      "is the type species of",
+      "Pternozyga"
+    ],
+    [
+      "Pternozyga",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Pternozyga",
+      "belongs to",
+      "Tortricidae"
+    ],
+    [
+      "type species",
+      "of",
+      "Pternozyga"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "belongs to",
+    "is the type species of"
+  ]
+}

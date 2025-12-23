@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "1929",
+    "June 11, 1929",
+    "418476000000.0",
+    "apoapsis",
+    "1147 Stavropolis",
+    "asteroid"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "is a",
+      "asteroid"
+    ],
+    [
+      "June 11, 1929",
+      "is in year",
+      "1929"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0"
+    ]
+  ],
+  "edges": [
+    "was discovered on",
+    "has apoapsis",
+    "has value",
+    "is in year",
+    "is a"
+  ]
+}

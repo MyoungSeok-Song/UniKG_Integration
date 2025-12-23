@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Cardiff University",
+    "Brian Duerden",
+    "Commander of the Order of the British Empire",
+    "human being",
+    "professor",
+    "Order of the British Empire",
+    "University of Edinburgh"
+  ],
+  "relations": [
+    [
+      "Brian Duerden",
+      "was awarded",
+      "Commander of the Order of the British Empire"
+    ],
+    [
+      "Commander of the Order of the British Empire",
+      "of",
+      "Order of the British Empire"
+    ],
+    [
+      "Brian Duerden",
+      "is employed at",
+      "Cardiff University"
+    ],
+    [
+      "Brian Duerden",
+      "is a",
+      "human being"
+    ],
+    [
+      "Brian Duerden",
+      "is a",
+      "professor"
+    ],
+    [
+      "Brian Duerden",
+      "is a professor at",
+      "University of Edinburgh"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was awarded",
+    "is employed at",
+    "of",
+    "is a professor at"
+  ]
+}

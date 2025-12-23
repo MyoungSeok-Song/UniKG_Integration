@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "University of Cambridge",
+    "League of European Research Universities",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "University of Cambridge",
+      "is affiliated with",
+      "League of European Research Universities"
+    ],
+    [
+      "Brandon Carter",
+      "has alma mater",
+      "University of Cambridge"
+    ]
+  ],
+  "edges": [
+    "has alma mater",
+    "is affiliated with"
+  ]
+}

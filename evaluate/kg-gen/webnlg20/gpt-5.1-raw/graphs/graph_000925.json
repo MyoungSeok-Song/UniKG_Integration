@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "band",
+    "Train",
+    "Pop rock",
+    "genre"
+  ],
+  "relations": [
+    [
+      "Pop rock",
+      "is genre of",
+      "Train"
+    ],
+    [
+      "Train",
+      "is a",
+      "band"
+    ],
+    [
+      "band",
+      "has genre",
+      "Pop rock"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "is genre of"
+  ]
+}

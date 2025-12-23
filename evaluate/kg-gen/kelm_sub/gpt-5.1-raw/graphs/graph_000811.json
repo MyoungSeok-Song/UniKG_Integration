@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "South Africa",
+    "Modimolle Local Municipality",
+    "country",
+    "Vaalwater",
+    "town"
+  ],
+  "relations": [
+    [
+      "Vaalwater",
+      "is in",
+      "Modimolle Local Municipality"
+    ],
+    [
+      "Vaalwater",
+      "is a",
+      "town"
+    ],
+    [
+      "South Africa",
+      "is a",
+      "country"
+    ],
+    [
+      "Modimolle Local Municipality",
+      "is in",
+      "South Africa"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

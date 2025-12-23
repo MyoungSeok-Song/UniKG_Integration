@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Delerium",
+    "1994 song",
+    "Kristy Thirsk",
+    "Flowers Become Screens",
+    "Canada",
+    "1994 album",
+    "Canadian electronic music group"
+  ],
+  "relations": [
+    [
+      "Flowers Become Screens",
+      "features",
+      "Kristy Thirsk"
+    ],
+    [
+      "Delerium",
+      "has type",
+      "Canadian electronic music group"
+    ],
+    [
+      "Delerium",
+      "is from",
+      "Canada"
+    ],
+    [
+      "Flowers Become Screens",
+      "is by",
+      "Delerium"
+    ],
+    [
+      "Canadian electronic music group",
+      "is from",
+      "Canada"
+    ],
+    [
+      "Flowers Become Screens",
+      "has type",
+      "1994 song"
+    ],
+    [
+      "Flowers Become Screens",
+      "is from",
+      "1994 album"
+    ]
+  ],
+  "edges": [
+    "has type",
+    "features",
+    "is from",
+    "is by"
+  ]
+}

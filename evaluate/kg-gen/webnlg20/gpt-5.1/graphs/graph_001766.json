@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "leader",
+    "President of the Chamber of Deputies",
+    "Chamber of Deputies",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "President of the Chamber of Deputies",
+      "is president of",
+      "Chamber of Deputies"
+    ],
+    [
+      "leader",
+      "is called",
+      "President of the Chamber of Deputies"
+    ],
+    [
+      "leader",
+      "is a leader of",
+      "Mexico"
+    ],
+    [
+      "President of the Chamber of Deputies",
+      "is a leader of",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is president of",
+    "is called",
+    "is a leader of"
+  ]
+}

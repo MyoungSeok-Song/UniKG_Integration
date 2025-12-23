@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Thompson",
+    "surname",
+    "Lee Thompson"
+  ],
+  "relations": [
+    [
+      "Lee Thompson",
+      "has surname",
+      "Thompson"
+    ],
+    [
+      "Thompson",
+      "is surname of",
+      "Lee Thompson"
+    ]
+  ],
+  "edges": [
+    "has surname",
+    "is surname of"
+  ]
+}

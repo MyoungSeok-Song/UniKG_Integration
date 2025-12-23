@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "species",
+    "Mordellidae",
+    "Mordellistena insignata",
+    "beetle",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "taxon",
+      "is of",
+      "Mordellistena insignata"
+    ],
+    [
+      "beetle",
+      "is in family",
+      "Mordellidae"
+    ],
+    [
+      "Mordellidae",
+      "has name",
+      "Mordellidae"
+    ],
+    [
+      "Mordellistena insignata",
+      "is a",
+      "beetle"
+    ],
+    [
+      "Mordellistena insignata",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Mordellistena insignata",
+      "is a",
+      "species"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "is in family",
+    "is of",
+    "is a"
+  ]
+}

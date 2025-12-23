@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Trechus pallens",
+    "species",
+    "Trechus",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "Trechus pallens",
+      "is a species of",
+      "Trechus"
+    ],
+    [
+      "Trechus pallens",
+      "is the parent taxon of",
+      "Trechus pallens"
+    ],
+    [
+      "Trechus pallens",
+      "is a",
+      "parent taxon"
+    ],
+    [
+      "Trechus pallens",
+      "is a",
+      "species"
+    ]
+  ],
+  "edges": [
+    "is the parent taxon of",
+    "is a species of",
+    "is a"
+  ]
+}

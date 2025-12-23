@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Joseph Goebbels",
+    "Third Reich",
+    "Hitler"
+  ],
+  "relations": [
+    [
+      "Joseph Goebbels",
+      "declared",
+      "total war"
+    ],
+    [
+      "Hitler",
+      "target of",
+      "assassinate"
+    ],
+    [
+      "the work",
+      "not allowed",
+      "public staging"
+    ],
+    [
+      "Joseph Goebbels",
+      "closed",
+      "theatres"
+    ],
+    [
+      "theatres",
+      "located within",
+      "Third Reich"
+    ]
+  ],
+  "edges": [
+    "closed",
+    "located within",
+    "target of",
+    "declared",
+    "not allowed"
+  ]
+}

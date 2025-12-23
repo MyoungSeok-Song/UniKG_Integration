@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "weightlifting",
+    "1972 Summer Olympics",
+    "Olympic weightlifter",
+    "Mike Karchut",
+    "human being",
+    "Case Western Reserve University"
+  ],
+  "relations": [
+    [
+      "Mike Karchut",
+      "is",
+      "Olympic weightlifter"
+    ],
+    [
+      "Mike Karchut",
+      "competed in",
+      "weightlifting"
+    ],
+    [
+      "Mike Karchut",
+      "competed in",
+      "1972 Summer Olympics"
+    ],
+    [
+      "Mike Karchut",
+      "is a",
+      "human being"
+    ],
+    [
+      "Mike Karchut",
+      "was born in",
+      "Case Western Reserve University"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was born in",
+    "is a",
+    "is"
+  ]
+}

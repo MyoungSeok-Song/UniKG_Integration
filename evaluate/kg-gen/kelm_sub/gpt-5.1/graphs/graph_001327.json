@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "India",
+    "railway station of Mahasamund",
+    "Mahasamund, India",
+    "Mahasamund",
+    "Indian Railways",
+    "surface",
+    "1931"
+  ],
+  "relations": [
+    [
+      "Mahasamund, India",
+      "is located in",
+      "India"
+    ],
+    [
+      "railway station of Mahasamund",
+      "is located in",
+      "Mahasamund, India"
+    ],
+    [
+      "railway station of Mahasamund",
+      "was opened in",
+      "1931"
+    ],
+    [
+      "railway station of Mahasamund",
+      "is owned by",
+      "Indian Railways"
+    ],
+    [
+      "railway station of Mahasamund",
+      "is located in",
+      "surface"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was opened in",
+    "is owned by"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Yamakita Station",
+    "Higashi-Yamakita Station",
+    "The station",
+    "1956"
+  ],
+  "relations": [
+    [
+      "Higashi-Yamakita Station",
+      "was opened in",
+      "1956"
+    ],
+    [
+      "The station",
+      "is adjacent to",
+      "Yamakita Station"
+    ],
+    [
+      "The station",
+      "was opened in",
+      "1956"
+    ],
+    [
+      "Higashi-Yamakita Station",
+      "is adjacent to",
+      "Yamakita Station"
+    ],
+    [
+      "The station",
+      "is called",
+      "Higashi-Yamakita Station"
+    ]
+  ],
+  "edges": [
+    "is adjacent to",
+    "was opened in",
+    "is called"
+  ]
+}

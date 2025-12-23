@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "leader of Mexico",
+    "food",
+    "dessert course",
+    "Bionico",
+    "Silvano Aureoles Conejo",
+    "currency of Mexico",
+    "peso",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "currency of Mexico",
+      "is",
+      "peso"
+    ],
+    [
+      "leader of Mexico",
+      "is",
+      "Silvano Aureoles Conejo"
+    ],
+    [
+      "leader of Mexico",
+      "of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "currency of Mexico",
+      "of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "served at",
+      "dessert course"
+    ],
+    [
+      "Mexico",
+      "has leader",
+      "Silvano Aureoles Conejo"
+    ]
+  ],
+  "edges": [
+    "found in",
+    "has leader",
+    "is a",
+    "is",
+    "has currency",
+    "of",
+    "served at",
+    "is currency of"
+  ]
+}

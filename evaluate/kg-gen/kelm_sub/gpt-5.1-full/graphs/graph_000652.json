@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "SF Anytime",
+    "business",
+    "Stockholm",
+    "2002"
+  ],
+  "relations": [
+    [
+      "SF Anytime",
+      "is a",
+      "business"
+    ],
+    [
+      "SF Anytime",
+      "founded in year",
+      "2002"
+    ],
+    [
+      "SF Anytime",
+      "founded in city",
+      "Stockholm"
+    ]
+  ],
+  "edges": [
+    "founded in year",
+    "is a",
+    "founded in city"
+  ]
+}

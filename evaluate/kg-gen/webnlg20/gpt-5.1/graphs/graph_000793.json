@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Turn Me On",
+    "Let It Breed",
+    "The album Turn Me On",
+    "Wharton Tiers",
+    "the album Let It Breed"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "was preceded by",
+      "the album Let It Breed"
+    ],
+    [
+      "The album Turn Me On",
+      "was preceded by",
+      "the album Let It Breed"
+    ],
+    [
+      "The album Turn Me On",
+      "was produced by",
+      "Wharton Tiers"
+    ],
+    [
+      "Turn Me On",
+      "was produced by",
+      "Wharton Tiers"
+    ],
+    [
+      "The album Turn Me On",
+      "was preceded by",
+      "Let It Breed"
+    ],
+    [
+      "Turn Me On",
+      "was preceded by",
+      "Let It Breed"
+    ]
+  ],
+  "edges": [
+    "was preceded by",
+    "was produced by"
+  ]
+}

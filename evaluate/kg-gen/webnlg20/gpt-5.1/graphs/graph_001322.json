@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Monarch",
+    "band",
+    "Year of No Light"
+  ],
+  "relations": [
+    [
+      "Monarch",
+      "is associated with",
+      "Year of No Light"
+    ],
+    [
+      "Monarch",
+      "is a",
+      "band"
+    ]
+  ],
+  "edges": [
+    "is associated with",
+    "is a"
+  ]
+}

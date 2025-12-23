@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "846",
+    "Burkina Faso",
+    "Bam Province",
+    "population",
+    "northern Burkina Faso",
+    "Dargouma",
+    "Tikare Department",
+    "village"
+  ],
+  "relations": [
+    [
+      "Dargouma",
+      "is in",
+      "Burkina Faso"
+    ],
+    [
+      "Bam Province",
+      "is in",
+      "northern Burkina Faso"
+    ],
+    [
+      "Dargouma",
+      "has",
+      "population"
+    ],
+    [
+      "Dargouma",
+      "is in",
+      "northern Burkina Faso"
+    ],
+    [
+      "population",
+      "has value",
+      "846"
+    ],
+    [
+      "Dargouma",
+      "is a",
+      "village"
+    ],
+    [
+      "Dargouma",
+      "is in",
+      "Bam Province"
+    ],
+    [
+      "Tikare Department",
+      "is in",
+      "Bam Province"
+    ],
+    [
+      "Dargouma",
+      "has population of",
+      "846"
+    ],
+    [
+      "Dargouma",
+      "is in",
+      "Tikare Department"
+    ],
+    [
+      "northern Burkina Faso",
+      "is part of",
+      "Burkina Faso"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has",
+    "has population of",
+    "is a",
+    "is part of",
+    "is in"
+  ]
+}

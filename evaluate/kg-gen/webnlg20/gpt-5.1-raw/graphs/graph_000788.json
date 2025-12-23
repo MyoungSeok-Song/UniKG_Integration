@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "Cookies",
+    "Mexicans",
+    "Bionico",
+    "Peso",
+    "Guadalajara",
+    "currency",
+    "dessert",
+    "type of dessert",
+    "Guadalajara, Mexico",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "can be found in",
+      "Guadalajara"
+    ],
+    [
+      "Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexicans",
+      "are in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "can be found in",
+      "Guadalajara, Mexico"
+    ],
+    [
+      "Peso",
+      "is used in",
+      "Mexico"
+    ],
+    [
+      "type of dessert",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Cookies",
+      "are",
+      "type of dessert"
+    ],
+    [
+      "Bionico",
+      "is",
+      "dessert"
+    ],
+    [
+      "Peso",
+      "is",
+      "currency"
+    ],
+    [
+      "Peso",
+      "is used by",
+      "Mexicans"
+    ]
+  ],
+  "edges": [
+    "are in",
+    "is used in",
+    "is in",
+    "is a",
+    "is used by",
+    "is",
+    "can be found in",
+    "are"
+  ]
+}

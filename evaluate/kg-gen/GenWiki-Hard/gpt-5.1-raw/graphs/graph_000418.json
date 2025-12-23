@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "municipality",
+    "Mexico",
+    "town",
+    "south-western Mexico",
+    "area",
+    "Santiago Llano Grande",
+    "Oaxaca"
+  ],
+  "relations": [
+    [
+      "Oaxaca",
+      "is in",
+      "south-western Mexico"
+    ],
+    [
+      "south-western Mexico",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "municipality",
+      "covers",
+      "area"
+    ],
+    [
+      "Santiago Llano Grande",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Santiago Llano Grande",
+      "is in",
+      "Oaxaca"
+    ],
+    [
+      "Santiago Llano Grande",
+      "is a",
+      "town"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "covers",
+    "is a"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "American",
+    "demonym",
+    "United States",
+    "people",
+    "people from the United States"
+  ],
+  "relations": [
+    [
+      "people from the United States",
+      "have demonym",
+      "American"
+    ],
+    [
+      "demonym",
+      "is the term for",
+      "people from the United States"
+    ]
+  ],
+  "edges": [
+    "is the term for",
+    "have demonym"
+  ]
+}

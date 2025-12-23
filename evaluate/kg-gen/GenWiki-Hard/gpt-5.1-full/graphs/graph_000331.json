@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Nord-Kivu Province",
+    "airport",
+    "ICAO",
+    "Democratic Republic of the Congo",
+    "Rwindi",
+    "Rwindi Airport",
+    "FZNR"
+  ],
+  "relations": [
+    [
+      "Rwindi Airport",
+      "has ICAO code",
+      "FZNR"
+    ],
+    [
+      "Rwindi Airport",
+      "serves",
+      "Rwindi"
+    ],
+    [
+      "Rwindi",
+      "is",
+      "Rwindi"
+    ],
+    [
+      "Rwindi Airport",
+      "is",
+      "airport"
+    ],
+    [
+      "Rwindi",
+      "is located in",
+      "Nord-Kivu Province"
+    ],
+    [
+      "Nord-Kivu Province",
+      "is located in",
+      "Democratic Republic of the Congo"
+    ]
+  ],
+  "edges": [
+    "is",
+    "serves",
+    "has ICAO code",
+    "is located in"
+  ]
+}

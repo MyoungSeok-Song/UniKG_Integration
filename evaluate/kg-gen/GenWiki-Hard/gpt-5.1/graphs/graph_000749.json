@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Mongolia",
+    "Dadal",
+    "Dadal Airport",
+    "province",
+    "capital",
+    "airport",
+    "Khentii"
+  ],
+  "relations": [
+    [
+      "airport",
+      "is in",
+      "Mongolia"
+    ],
+    [
+      "Dadal",
+      "is capital of",
+      "Khentii"
+    ],
+    [
+      "Dadal Airport",
+      "is in",
+      "Mongolia"
+    ],
+    [
+      "Dadal Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "province",
+      "of",
+      "Khentii"
+    ],
+    [
+      "airport",
+      "is in",
+      "Dadal"
+    ],
+    [
+      "Dadal",
+      "is a",
+      "capital"
+    ],
+    [
+      "capital",
+      "of",
+      "province"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "is capital of",
+    "is in"
+  ]
+}

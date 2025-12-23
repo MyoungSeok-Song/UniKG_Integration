@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "2011",
+    "DAU project",
+    "film",
+    "2019",
+    "cinematography project",
+    "anthropology",
+    "France"
+  ],
+  "relations": [
+    [
+      "DAU project",
+      "is",
+      "film"
+    ],
+    [
+      "DAU project",
+      "is",
+      "cinematography project"
+    ],
+    [
+      "film",
+      "was released in",
+      "2019"
+    ],
+    [
+      "DAU project",
+      "comes from",
+      "France"
+    ],
+    [
+      "DAU project",
+      "has genre",
+      "anthropology"
+    ],
+    [
+      "DAU project",
+      "was created in",
+      "2011"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "was released in",
+    "comes from",
+    "was created in",
+    "is"
+  ]
+}

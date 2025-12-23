@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Birmingham",
+    "United Kingdom",
+    "Curzon Gate"
+  ],
+  "relations": [
+    [
+      "Curzon Gate",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "Birmingham",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "Curzon Gate",
+      "is located in",
+      "Birmingham"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

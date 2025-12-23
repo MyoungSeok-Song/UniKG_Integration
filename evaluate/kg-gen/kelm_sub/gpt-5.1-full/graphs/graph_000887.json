@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "taxon",
+    "Aulonothroscus",
+    "genus",
+    "throscidae"
+  ],
+  "relations": [
+    [
+      "throscidae",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Aulonothroscus",
+      "is a",
+      "genus"
+    ],
+    [
+      "genus",
+      "of",
+      "throscidae"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "total area",
+    "Liselotte Grschebina",
+    "Karlsruhe",
+    "173.46 square kilometres"
+  ],
+  "relations": [
+    [
+      "Karlsruhe",
+      "has",
+      "total area"
+    ],
+    [
+      "total area",
+      "of",
+      "Karlsruhe"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe"
+    ],
+    [
+      "Karlsruhe",
+      "has total area",
+      "173.46 square kilometres"
+    ],
+    [
+      "173.46 square kilometres",
+      "is total area of",
+      "Karlsruhe"
+    ]
+  ],
+  "edges": [
+    "has total area",
+    "has",
+    "was born in",
+    "is total area of",
+    "of"
+  ]
+}

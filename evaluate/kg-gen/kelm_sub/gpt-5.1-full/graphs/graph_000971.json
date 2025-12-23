@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Texas",
+    "Victory Grill",
+    "United States",
+    "National Register of Historic Places"
+  ],
+  "relations": [
+    [
+      "Victory Grill",
+      "was built in",
+      "Texas"
+    ],
+    [
+      "Victory Grill",
+      "is in",
+      "United States"
+    ],
+    [
+      "Victory Grill",
+      "was listed on",
+      "National Register of Historic Places"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was listed on",
+    "was built in"
+  ]
+}

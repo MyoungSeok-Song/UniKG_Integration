@@ -1,0 +1,90 @@
+{
+  "entities": [
+    "artist",
+    "Nord",
+    "producer",
+    "label Crucial Blast",
+    "Crucial Blast",
+    "Year of No Light's next album",
+    "album Nord",
+    "Year of No Light",
+    "Live at Roadburn 2008",
+    "album",
+    "label"
+  ],
+  "relations": [
+    [
+      "album",
+      "was released on",
+      "label Crucial Blast"
+    ],
+    [
+      "Year of No Light",
+      "is artist of",
+      "album Nord"
+    ],
+    [
+      "Year of No Light",
+      "is producer of",
+      "album Nord"
+    ],
+    [
+      "Nord",
+      "is",
+      "album"
+    ],
+    [
+      "label Crucial Blast",
+      "is",
+      "Crucial Blast"
+    ],
+    [
+      "producer",
+      "of",
+      "album Nord"
+    ],
+    [
+      "label Crucial Blast",
+      "is",
+      "label"
+    ],
+    [
+      "Year of No Light",
+      "is",
+      "producer"
+    ],
+    [
+      "Year of No Light's next album",
+      "was",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Year of No Light",
+      "is",
+      "artist"
+    ],
+    [
+      "Year of No Light",
+      "is artist of",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "is producer of",
+      "Nord"
+    ],
+    [
+      "artist",
+      "of",
+      "album Nord"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of",
+    "was",
+    "was released on",
+    "is artist of",
+    "is producer of"
+  ]
+}

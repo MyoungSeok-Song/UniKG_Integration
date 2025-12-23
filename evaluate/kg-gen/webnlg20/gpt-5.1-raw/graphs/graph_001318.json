@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "BBC",
+    "Bananaman",
+    "the BBC",
+    "London",
+    "April 15th, 1986",
+    "the Broadcasting House",
+    "Broadcasting House",
+    "October 3rd, 1983"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "is broadcast by",
+      "the BBC"
+    ],
+    [
+      "Bananaman",
+      "last aired on",
+      "October 3rd, 1983"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "Broadcasting House",
+      "is same as",
+      "the Broadcasting House"
+    ],
+    [
+      "the BBC",
+      "is located in",
+      "London"
+    ],
+    [
+      "the Broadcasting House",
+      "is located in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "is broadcast by",
+      "BBC"
+    ],
+    [
+      "Broadcasting House",
+      "is located in",
+      "London"
+    ],
+    [
+      "BBC",
+      "is same as",
+      "the BBC"
+    ],
+    [
+      "the BBC",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "first aired on",
+      "April 15th, 1986"
+    ]
+  ],
+  "edges": [
+    "is same as",
+    "last aired on",
+    "is located in",
+    "is broadcast by",
+    "first aired on"
+  ]
+}

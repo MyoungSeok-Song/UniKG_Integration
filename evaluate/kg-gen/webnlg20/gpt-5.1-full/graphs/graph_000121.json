@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Super Capers",
+    "Ray Griggs",
+    "Danielle Harris",
+    "movie",
+    "98 minutes"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "movie",
+      "was written by",
+      "Ray Griggs"
+    ],
+    [
+      "movie",
+      "refers to",
+      "Super Capers"
+    ],
+    [
+      "movie",
+      "has runtime",
+      "98 minutes"
+    ],
+    [
+      "movie",
+      "had star",
+      "Danielle Harris"
+    ],
+    [
+      "Super Capers",
+      "has runtime",
+      "98 minutes"
+    ],
+    [
+      "Danielle Harris",
+      "starred in",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "was written by",
+      "Ray Griggs"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "refers to",
+    "starred in",
+    "was written by",
+    "is a"
+  ]
+}

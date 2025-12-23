@@ -1,0 +1,85 @@
+{
+  "entities": [
+    "Spain",
+    "small town",
+    "Ripollès",
+    "comarca of Ripollès",
+    "Camprodon",
+    "Catalonia",
+    "Latin",
+    "Pyrenees",
+    "French border",
+    "Round Field",
+    "France",
+    "Girona"
+  ],
+  "relations": [
+    [
+      "Camprodon",
+      "is in",
+      "comarca of Ripollès"
+    ],
+    [
+      "comarca of Ripollès",
+      "is in",
+      "Girona"
+    ],
+    [
+      "Camprodon",
+      "is near",
+      "French border"
+    ],
+    [
+      "Camprodon",
+      "is in",
+      "Pyrenees"
+    ],
+    [
+      "Camprodon",
+      "is in",
+      "Catalonia"
+    ],
+    [
+      "Girona",
+      "is in",
+      "Catalonia"
+    ],
+    [
+      "Catalonia",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Camprodon",
+      "name derived from",
+      "Round Field"
+    ],
+    [
+      "Camprodon",
+      "is in",
+      "Girona"
+    ],
+    [
+      "Camprodon",
+      "is a",
+      "small town"
+    ],
+    [
+      "Camprodon",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Round Field",
+      "ultimately from",
+      "Latin"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "name derived from",
+    "ultimately from",
+    "is near",
+    "is in"
+  ]
+}

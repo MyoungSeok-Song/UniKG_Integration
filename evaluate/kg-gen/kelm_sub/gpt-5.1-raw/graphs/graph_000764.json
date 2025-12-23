@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "December 25, 1905",
+    "Henry Blossom",
+    "Mlle Modiste",
+    "English",
+    "libretto"
+  ],
+  "relations": [
+    [
+      "Mlle Modiste",
+      "has",
+      "libretto"
+    ],
+    [
+      "Mlle Modiste",
+      "has libretto by",
+      "Henry Blossom"
+    ],
+    [
+      "libretto",
+      "is by",
+      "Henry Blossom"
+    ],
+    [
+      "Mlle Modiste",
+      "was first performed on",
+      "December 25, 1905"
+    ],
+    [
+      "Mlle Modiste",
+      "is written in",
+      "English"
+    ]
+  ],
+  "edges": [
+    "is written in",
+    "is by",
+    "has",
+    "has libretto by",
+    "was first performed on"
+  ]
+}

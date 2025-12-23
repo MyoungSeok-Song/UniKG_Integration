@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "journalist",
+    "29 April 1979",
+    "writer",
+    "screenwriter",
+    "Tati Bernardi",
+    "Sao Paulo",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Tati Bernardi",
+      "is a",
+      "screenwriter"
+    ],
+    [
+      "Tati Bernardi",
+      "is a",
+      "journalist"
+    ],
+    [
+      "Tati Bernardi",
+      "was born on",
+      "29 April 1979"
+    ],
+    [
+      "Tati Bernardi",
+      "was born on",
+      "Sao Paulo"
+    ],
+    [
+      "Tati Bernardi",
+      "is a",
+      "writer"
+    ],
+    [
+      "Sao Paulo",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Tati Bernardi",
+      "was born on",
+      "Brazil"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was born on"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Jura department",
+    "commune",
+    "France",
+    "Rogna",
+    "Franche-Comté",
+    "eastern France",
+    "Jura"
+  ],
+  "relations": [
+    [
+      "Rogna",
+      "located in",
+      "Jura department"
+    ],
+    [
+      "Franche-Comté",
+      "located in",
+      "Franche-Comté"
+    ],
+    [
+      "Rogna",
+      "located in",
+      "eastern France"
+    ],
+    [
+      "Rogna",
+      "located in",
+      "Franche-Comté"
+    ],
+    [
+      "Rogna",
+      "is a",
+      "commune"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "entities": [
+    "Steve Bright",
+    "Bananaman",
+    "the home of the BBC",
+    "the BBC",
+    "Bill Oddie",
+    "a story",
+    "London",
+    "Lancashire",
+    "Lancashire native",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "Bill Oddie",
+      "starred in",
+      "Bananaman"
+    ],
+    [
+      "Lancashire native",
+      "of",
+      "Lancashire"
+    ],
+    [
+      "Bill Oddie",
+      "is",
+      "Lancashire native"
+    ],
+    [
+      "Bananaman",
+      "filmed at",
+      "Broadcasting House"
+    ],
+    [
+      "Broadcasting House",
+      "is",
+      "the home of the BBC"
+    ],
+    [
+      "the BBC",
+      "broadcast",
+      "Bananaman"
+    ],
+    [
+      "Bananaman",
+      "created by",
+      "Steve Bright"
+    ],
+    [
+      "Bananaman",
+      "is",
+      "a story"
+    ],
+    [
+      "Broadcasting House",
+      "home of",
+      "the BBC"
+    ],
+    [
+      "a story",
+      "created by",
+      "Steve Bright"
+    ],
+    [
+      "the home of the BBC",
+      "of",
+      "the BBC"
+    ],
+    [
+      "Bananaman",
+      "filmed in",
+      "London"
+    ]
+  ],
+  "edges": [
+    "filmed in",
+    "starred in",
+    "created by",
+    "broadcast",
+    "home of",
+    "is",
+    "of",
+    "filmed at"
+  ]
+}

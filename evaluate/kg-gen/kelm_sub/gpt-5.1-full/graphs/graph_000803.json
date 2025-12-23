@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Georges Bizet",
+    "The Car Man (Bourne)",
+    "ballet",
+    "Bourne",
+    "Carmen",
+    "music"
+  ],
+  "relations": [
+    [
+      "The Car Man (Bourne)",
+      "is a",
+      "ballet"
+    ],
+    [
+      "music",
+      "is by",
+      "Georges Bizet"
+    ],
+    [
+      "The Car Man (Bourne)",
+      "is based on",
+      "Carmen"
+    ]
+  ],
+  "edges": [
+    "is by",
+    "is a",
+    "is based on"
+  ]
+}

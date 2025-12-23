@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Zaporizhia Raion",
+    "village",
+    "Baburka",
+    "Dolynske Rural Council",
+    "Ukraine",
+    "1785"
+  ],
+  "relations": [
+    [
+      "village",
+      "located in",
+      "Zaporizhia Raion"
+    ],
+    [
+      "Zaporizhia Raion",
+      "located in",
+      "Ukraine"
+    ],
+    [
+      "Baburka",
+      "member of",
+      "Dolynske Rural Council"
+    ],
+    [
+      "Baburka",
+      "is a",
+      "village"
+    ],
+    [
+      "Baburka",
+      "established in",
+      "1785"
+    ],
+    [
+      "Baburka",
+      "located in",
+      "Ukraine"
+    ],
+    [
+      "village",
+      "located in",
+      "Ukraine"
+    ],
+    [
+      "Baburka",
+      "located in",
+      "Zaporizhia Raion"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "member of",
+    "established in",
+    "located in"
+  ]
+}

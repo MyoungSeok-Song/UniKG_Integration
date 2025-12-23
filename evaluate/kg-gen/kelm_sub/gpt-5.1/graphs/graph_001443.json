@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Beni Department",
+    "Bolivia",
+    "transport hub of Huacaraje",
+    "Huacaraje Airport",
+    "Huacaraje"
+  ],
+  "relations": [
+    [
+      "Huacaraje Airport",
+      "serves",
+      "transport hub of Huacaraje"
+    ],
+    [
+      "transport hub of Huacaraje",
+      "is transport hub of",
+      "Huacaraje"
+    ],
+    [
+      "Beni Department",
+      "is located in",
+      "Bolivia"
+    ],
+    [
+      "Huacaraje Airport",
+      "is located in",
+      "Beni Department"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "serves",
+    "is transport hub of"
+  ]
+}

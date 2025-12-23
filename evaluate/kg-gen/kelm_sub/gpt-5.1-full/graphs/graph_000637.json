@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "road",
+    "Nebraska",
+    "United States",
+    "Fontenelle Boulevard"
+  ],
+  "relations": [
+    [
+      "Fontenelle Boulevard",
+      "is a",
+      "road"
+    ],
+    [
+      "Fontenelle Boulevard",
+      "is in",
+      "United States"
+    ],
+    [
+      "Fontenelle Boulevard",
+      "is in",
+      "Nebraska"
+    ],
+    [
+      "Nebraska",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

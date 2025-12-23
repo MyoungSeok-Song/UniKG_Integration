@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "0004319",
+    "Harry Carey",
+    "Cyril Bruce",
+    "McVeagh of the South Seas",
+    "movie",
+    "1878",
+    "IMDb"
+  ],
+  "relations": [
+    [
+      "Harry Carey",
+      "starred in",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "movie"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is registered in",
+      "IMDb"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "was directed by",
+      "Cyril Bruce"
+    ],
+    [
+      "Harry Carey",
+      "wrote",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "has IMDb ID",
+      "0004319"
+    ],
+    [
+      "IMDb",
+      "contains entry with ID",
+      "0004319"
+    ],
+    [
+      "Harry Carey",
+      "was born in",
+      "1878"
+    ],
+    [
+      "Harry Carey",
+      "directed",
+      "McVeagh of the South Seas"
+    ]
+  ],
+  "edges": [
+    "directed",
+    "starred in",
+    "is a",
+    "is registered in",
+    "wrote",
+    "was born in",
+    "contains entry with ID",
+    "was directed by",
+    "has IMDb ID"
+  ]
+}

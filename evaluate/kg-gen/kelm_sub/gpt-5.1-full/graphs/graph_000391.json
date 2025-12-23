@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Diego de Argumosa",
+    "Natalia Argumosa",
+    "child",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Diego de Argumosa",
+      "has child",
+      "Natalia Argumosa"
+    ],
+    [
+      "Natalia Argumosa",
+      "is child of",
+      "Diego de Argumosa"
+    ],
+    [
+      "Diego de Argumosa",
+      "is",
+      "human being"
+    ],
+    [
+      "Natalia Argumosa",
+      "is",
+      "child"
+    ]
+  ],
+  "edges": [
+    "has child",
+    "is",
+    "is child of"
+  ]
+}

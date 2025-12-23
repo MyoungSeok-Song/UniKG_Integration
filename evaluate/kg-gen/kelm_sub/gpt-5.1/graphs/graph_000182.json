@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Rene Magritte",
+    "works",
+    "Minneapolis Institute of Art",
+    "collection"
+  ],
+  "relations": [
+    [
+      "Rene Magritte",
+      "has",
+      "works"
+    ],
+    [
+      "works",
+      "are in",
+      "collection"
+    ],
+    [
+      "collection",
+      "belongs to",
+      "Minneapolis Institute of Art"
+    ],
+    [
+      "works",
+      "are in the collection of",
+      "Minneapolis Institute of Art"
+    ]
+  ],
+  "edges": [
+    "are in the collection of",
+    "are in",
+    "has",
+    "belongs to"
+  ]
+}

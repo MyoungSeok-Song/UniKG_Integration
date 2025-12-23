@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Lenzerheide",
+    "Switzerland",
+    "Piz Scalottas",
+    "Plessur Alps",
+    "Graubünden",
+    "mountain",
+    "canton of Graubünden"
+  ],
+  "relations": [
+    [
+      "Piz Scalottas",
+      "is located near",
+      "Lenzerheide"
+    ],
+    [
+      "canton of Graubünden",
+      "is a",
+      "Graubünden"
+    ],
+    [
+      "Piz Scalottas",
+      "is a mountain of",
+      "Plessur Alps"
+    ],
+    [
+      "Piz Scalottas",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Piz Scalottas",
+      "is located in",
+      "canton of Graubünden"
+    ],
+    [
+      "Lenzerheide",
+      "is located in",
+      "canton of Graubünden"
+    ],
+    [
+      "canton of Graubünden",
+      "is located in",
+      "Switzerland"
+    ],
+    [
+      "Piz Scalottas",
+      "is located in",
+      "Switzerland"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a mountain of",
+    "is a",
+    "is located near"
+  ]
+}

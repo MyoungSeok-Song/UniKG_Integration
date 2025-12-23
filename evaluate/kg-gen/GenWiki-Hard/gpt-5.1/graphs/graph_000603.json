@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Manipur state",
+    "Manipur",
+    "Ningchou",
+    "Ukhrul",
+    "Ukhrul district",
+    "India",
+    "village"
+  ],
+  "relations": [
+    [
+      "Ningchou",
+      "is located south of",
+      "Ukhrul"
+    ],
+    [
+      "Manipur state",
+      "is in",
+      "India"
+    ],
+    [
+      "Ningchou",
+      "is in",
+      "Ukhrul district"
+    ],
+    [
+      "Ukhrul district",
+      "is in",
+      "Manipur state"
+    ],
+    [
+      "Ningchou",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is located south of",
+    "is a",
+    "is in"
+  ]
+}

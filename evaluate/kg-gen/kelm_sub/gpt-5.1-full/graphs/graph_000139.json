@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "nominal GDP of Eswatini",
+    "nominal GDP",
+    "70278594.4281114",
+    "GDP",
+    "Eswatini",
+    "United States dollar"
+  ],
+  "relations": [
+    [
+      "nominal GDP of Eswatini",
+      "denominated in",
+      "United States dollar"
+    ],
+    [
+      "Eswatini",
+      "has nominal GDP",
+      "nominal GDP of Eswatini"
+    ],
+    [
+      "nominal GDP of Eswatini",
+      "has value",
+      "70278594.4281114"
+    ],
+    [
+      "70278594.4281114",
+      "has unit",
+      "United States dollar"
+    ]
+  ],
+  "edges": [
+    "has nominal GDP",
+    "has value",
+    "has unit",
+    "denominated in"
+  ]
+}

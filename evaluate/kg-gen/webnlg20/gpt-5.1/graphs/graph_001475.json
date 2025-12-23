@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "General Motors",
+    "Pontiac",
+    "parent company"
+  ],
+  "relations": [
+    [
+      "Pontiac",
+      "has parent company",
+      "General Motors"
+    ],
+    [
+      "General Motors",
+      "is",
+      "parent company"
+    ],
+    [
+      "General Motors",
+      "is parent company of",
+      "Pontiac"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is parent company of",
+    "has parent company"
+  ]
+}

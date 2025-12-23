@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "the Hobbit",
+    "September 21, 1937",
+    "The Fellowship of the Ring"
+  ],
+  "relations": [
+    [
+      "the Hobbit",
+      "was released on",
+      "September 21, 1937"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was preceded by",
+      "the Hobbit"
+    ]
+  ],
+  "edges": [
+    "was released on",
+    "was preceded by"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Filipino actress",
+    "1954",
+    "actress",
+    "March 6, 1954",
+    "Chanda Romero",
+    "Filipino"
+  ],
+  "relations": [
+    [
+      "Chanda Romero",
+      "occupation",
+      "actress"
+    ],
+    [
+      "Chanda Romero",
+      "born in year",
+      "1954"
+    ],
+    [
+      "Chanda Romero",
+      "born on",
+      "March 6, 1954"
+    ],
+    [
+      "March 6, 1954",
+      "has year",
+      "1954"
+    ],
+    [
+      "Chanda Romero",
+      "is a",
+      "Filipino actress"
+    ],
+    [
+      "Chanda Romero",
+      "has nationality",
+      "Filipino"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "born on",
+    "born in year",
+    "is a",
+    "occupation",
+    "has year"
+  ]
+}

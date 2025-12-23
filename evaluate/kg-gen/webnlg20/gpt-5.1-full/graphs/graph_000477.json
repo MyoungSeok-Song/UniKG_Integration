@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Time Warner",
+    "owner",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Time Warner",
+      "is",
+      "Time Warner"
+    ],
+    [
+      "HBO",
+      "is owned by",
+      "Time Warner"
+    ],
+    [
+      "Time Warner",
+      "is owner of",
+      "HBO"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is owned by",
+    "is owner of"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Russian Federation",
+    "piano",
+    "Pavel Nersessian",
+    "Pavel",
+    "Merited Artist of the Russian Federation award",
+    "human being"
+  ],
+  "relations": [
+    [
+      "human being",
+      "plays",
+      "piano"
+    ],
+    [
+      "Pavel Nersessian",
+      "has given name",
+      "Pavel"
+    ],
+    [
+      "Merited Artist of the Russian Federation award",
+      "is of",
+      "Russian Federation"
+    ],
+    [
+      "Pavel Nersessian",
+      "plays",
+      "piano"
+    ],
+    [
+      "Pavel Nersessian",
+      "is a",
+      "human being"
+    ],
+    [
+      "Pavel Nersessian",
+      "has won",
+      "Merited Artist of the Russian Federation award"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "plays",
+    "has won",
+    "has given name",
+    "is of"
+  ]
+}

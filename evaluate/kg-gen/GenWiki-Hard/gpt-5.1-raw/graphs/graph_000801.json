@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Germany",
+    "Saxony",
+    "mountain",
+    "Klunst",
+    "southeastern Germany"
+  ],
+  "relations": [
+    [
+      "Klunst",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Saxony",
+      "is in",
+      "southeastern Germany"
+    ],
+    [
+      "Klunst",
+      "is in",
+      "Saxony"
+    ],
+    [
+      "Klunst",
+      "is in",
+      "southeastern Germany"
+    ],
+    [
+      "Saxony",
+      "is in",
+      "Germany"
+    ],
+    [
+      "southeastern Germany",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Klunst",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

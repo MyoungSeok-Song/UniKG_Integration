@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Pas-de-Calais department",
+    "Pas-de-Calais",
+    "Hauts-de-France",
+    "Hauts-de-France region",
+    "France",
+    "Beutin",
+    "northern France",
+    "commune"
+  ],
+  "relations": [
+    [
+      "Hauts-de-France region",
+      "is in",
+      "northern France"
+    ],
+    [
+      "Hauts-de-France region",
+      "refers to",
+      "Hauts-de-France"
+    ],
+    [
+      "northern France",
+      "is in",
+      "France"
+    ],
+    [
+      "Pas-de-Calais department",
+      "is in",
+      "Hauts-de-France region"
+    ],
+    [
+      "Beutin",
+      "is a",
+      "commune"
+    ],
+    [
+      "Pas-de-Calais department",
+      "refers to",
+      "Pas-de-Calais"
+    ],
+    [
+      "Beutin",
+      "is in",
+      "Pas-de-Calais department"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "refers to",
+    "is a"
+  ]
+}

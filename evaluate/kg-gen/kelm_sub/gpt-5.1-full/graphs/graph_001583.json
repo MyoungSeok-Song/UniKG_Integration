@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "United Kingdom",
+    "October 11th 1965",
+    "Nottingham",
+    "Lennie James",
+    "playwright",
+    "screenwriter",
+    "film actor"
+  ],
+  "relations": [
+    [
+      "Lennie James",
+      "was born on",
+      "United Kingdom"
+    ],
+    [
+      "Lennie James",
+      "is a",
+      "film actor"
+    ],
+    [
+      "Lennie James",
+      "is a",
+      "playwright"
+    ],
+    [
+      "Lennie James",
+      "was born on",
+      "Nottingham"
+    ],
+    [
+      "Lennie James",
+      "was born on",
+      "October 11th 1965"
+    ],
+    [
+      "Lennie James",
+      "is a",
+      "screenwriter"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on"
+  ]
+}

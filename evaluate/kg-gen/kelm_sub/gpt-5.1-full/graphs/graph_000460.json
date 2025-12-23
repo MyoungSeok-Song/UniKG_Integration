@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Canary Wharf Group",
+    "main contractor",
+    "40 Bank Street",
+    "architect",
+    "César Pelli"
+  ],
+  "relations": [
+    [
+      "main contractor",
+      "is",
+      "Canary Wharf Group"
+    ],
+    [
+      "40 Bank Street",
+      "has architect",
+      "César Pelli"
+    ],
+    [
+      "40 Bank Street",
+      "has main contractor",
+      "Canary Wharf Group"
+    ],
+    [
+      "architect",
+      "is",
+      "César Pelli"
+    ]
+  ],
+  "edges": [
+    "has main contractor",
+    "has architect",
+    "is"
+  ]
+}

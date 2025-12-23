@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "commune",
+    "France",
+    "Corse-du-Sud department",
+    "Palneca",
+    "Corsica"
+  ],
+  "relations": [
+    [
+      "Palneca",
+      "is in",
+      "Corse-du-Sud department"
+    ],
+    [
+      "Palneca",
+      "is a",
+      "commune"
+    ],
+    [
+      "Palneca",
+      "is in",
+      "France"
+    ],
+    [
+      "Palneca",
+      "is on",
+      "Corsica"
+    ],
+    [
+      "Corsica",
+      "refers to",
+      "Corsica"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "is on",
+    "is in"
+  ]
+}

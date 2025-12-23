@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Keitrace FC",
+    "football club",
+    "Monrovia",
+    "Liberia"
+  ],
+  "relations": [
+    [
+      "Keitrace FC",
+      "is a",
+      "football club"
+    ],
+    [
+      "Keitrace FC",
+      "is based in",
+      "Liberia"
+    ],
+    [
+      "Keitrace FC",
+      "is based in",
+      "Monrovia"
+    ],
+    [
+      "Monrovia",
+      "is in",
+      "Liberia"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "is a",
+    "is in"
+  ]
+}

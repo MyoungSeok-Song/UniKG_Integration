@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Mike Love",
+    "album",
+    "Bertelsmann Music Group",
+    "Reason for the Season"
+  ],
+  "relations": [
+    [
+      "Reason for the Season",
+      "is a",
+      "album"
+    ],
+    [
+      "Reason for the Season",
+      "was released by",
+      "Bertelsmann Music Group"
+    ],
+    [
+      "Mike Love",
+      "is performer of",
+      "Reason for the Season"
+    ]
+  ],
+  "edges": [
+    "is performer of",
+    "was released by",
+    "is a"
+  ]
+}

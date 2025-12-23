@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "human being",
+    "Joseph Hellegouarc'h",
+    "French",
+    "Joseph"
+  ],
+  "relations": [
+    [
+      "human being",
+      "includes",
+      "Joseph Hellegouarc'h"
+    ],
+    [
+      "Joseph Hellegouarc'h",
+      "has given name",
+      "Joseph"
+    ],
+    [
+      "Joseph Hellegouarc'h",
+      "speaks",
+      "French"
+    ],
+    [
+      "Joseph",
+      "is given name of",
+      "Joseph Hellegouarc'h"
+    ],
+    [
+      "French",
+      "is language spoken by",
+      "Joseph Hellegouarc'h"
+    ],
+    [
+      "Joseph Hellegouarc'h",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "is given name of",
+    "is language spoken by",
+    "has given name",
+    "is a",
+    "speaks"
+  ]
+}

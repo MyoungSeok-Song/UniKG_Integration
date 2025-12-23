@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "station",
+    "Norton Canon",
+    "Moorhampton railway station",
+    "1862",
+    "31 December 1962",
+    "24 October 1862",
+    "Herefordshire",
+    "England",
+    "1962",
+    "east"
+  ],
+  "relations": [
+    [
+      "Moorhampton railway station",
+      "is in",
+      "Herefordshire"
+    ],
+    [
+      "Moorhampton railway station",
+      "is a",
+      "station"
+    ],
+    [
+      "Moorhampton railway station",
+      "is in",
+      "England"
+    ],
+    [
+      "31 December 1962",
+      "is in year",
+      "1962"
+    ],
+    [
+      "Moorhampton railway station",
+      "is east of",
+      "Norton Canon"
+    ],
+    [
+      "Herefordshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Moorhampton railway station",
+      "opened on",
+      "24 October 1862"
+    ],
+    [
+      "24 October 1862",
+      "is in year",
+      "1862"
+    ],
+    [
+      "Norton Canon",
+      "is in",
+      "Herefordshire"
+    ],
+    [
+      "Moorhampton railway station",
+      "closed on",
+      "31 December 1962"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in year",
+    "opened on",
+    "is east of",
+    "is in",
+    "closed on"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "composer",
+    "Brian Kelly",
+    "pianist",
+    "Expect a Miracle",
+    "Artist"
+  ],
+  "relations": [
+    [
+      "Brian Kelly",
+      "is a",
+      "composer"
+    ],
+    [
+      "Brian Kelly",
+      "produced",
+      "Expect a Miracle"
+    ],
+    [
+      "Brian Kelly",
+      "is an",
+      "Artist"
+    ],
+    [
+      "Brian Kelly",
+      "created",
+      "Expect a Miracle"
+    ],
+    [
+      "Brian Kelly",
+      "is a",
+      "pianist"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "produced",
+    "created",
+    "is an"
+  ]
+}

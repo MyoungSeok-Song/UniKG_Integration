@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "UTC offset",
+    "governator",
+    "Ciudad Ayala",
+    "1604.0",
+    "population density",
+    "leader",
+    "-6"
+  ],
+  "relations": [
+    [
+      "leader",
+      "is called",
+      "governator"
+    ],
+    [
+      "UTC offset",
+      "is",
+      "-6"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "-6"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "population density",
+      "is",
+      "1604.0"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has population density",
+    "has UTC offset",
+    "is called",
+    "has leader"
+  ]
+}

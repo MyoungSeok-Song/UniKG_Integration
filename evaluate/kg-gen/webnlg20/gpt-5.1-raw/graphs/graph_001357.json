@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "city of Dijon",
+    "sea level",
+    "27400 students",
+    "Dijon",
+    "University of Burgundy",
+    "elevation 245.0"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "27400 students"
+    ],
+    [
+      "Dijon",
+      "has",
+      "elevation 245.0"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "city of Dijon"
+    ],
+    [
+      "elevation 245.0",
+      "is above",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "is above",
+    "has",
+    "is located in"
+  ]
+}

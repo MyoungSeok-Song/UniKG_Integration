@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Humboldt University",
+    "Darinka Dentcheva",
+    "New Jersey"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is a graduate of",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "resides in",
+      "New Jersey"
+    ],
+    [
+      "Humboldt University",
+      "has graduate",
+      "Darinka Dentcheva"
+    ]
+  ],
+  "edges": [
+    "resides in",
+    "is a graduate of",
+    "has graduate"
+  ]
+}

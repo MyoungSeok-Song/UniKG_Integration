@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "list of Sites of Special Scientific Interest in Swansea, United Kingdom",
+    "Sites of Special Scientific Interest",
+    "United Kingdom",
+    "Swansea"
+  ],
+  "relations": [
+    [
+      "Swansea",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Sites of Special Scientific Interest",
+      "are in",
+      "Swansea"
+    ],
+    [
+      "list of Sites of Special Scientific Interest in Swansea, United Kingdom",
+      "is a list of",
+      "Sites of Special Scientific Interest"
+    ],
+    [
+      "Sites of Special Scientific Interest",
+      "are in",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "are in",
+    "is a list of"
+  ]
+}

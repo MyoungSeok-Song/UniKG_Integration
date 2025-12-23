@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Lionsgate",
+    "Justin Whalin",
+    "Super Capers",
+    "$30,955"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "grossed",
+      "$30,955"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "refers to",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "starred",
+      "Justin Whalin"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "grossed",
+    "refers to",
+    "was distributed by"
+  ]
+}

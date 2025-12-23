@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "American Football",
+    "May 15th, 1958",
+    "American football player",
+    "USA",
+    "Louis Oubre",
+    "men's American Football",
+    "New Orleans"
+  ],
+  "relations": [
+    [
+      "Louis Oubre",
+      "was born on",
+      "USA"
+    ],
+    [
+      "Louis Oubre",
+      "is a",
+      "American football player"
+    ],
+    [
+      "Louis Oubre",
+      "was born on",
+      "New Orleans"
+    ],
+    [
+      "Louis Oubre",
+      "competed in",
+      "men's American Football"
+    ],
+    [
+      "men's American Football",
+      "is a type of",
+      "American Football"
+    ],
+    [
+      "Louis Oubre",
+      "was born on",
+      "May 15th, 1958"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a type of",
+    "competed in",
+    "is a"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "VF-82",
+    "VF-742",
+    "15 April 1959",
+    "2 February 1951",
+    "World War II",
+    "4 February 1953"
+  ],
+  "relations": [
+    [
+      "VF-742",
+      "was redesignated on",
+      "4 February 1953"
+    ],
+    [
+      "VF-742",
+      "was redesignated on",
+      "VF-82"
+    ],
+    [
+      "VF-742",
+      "was disestablished on",
+      "15 April 1959"
+    ],
+    [
+      "VF-742",
+      "was called to active duty during",
+      "World War II"
+    ],
+    [
+      "VF-742",
+      "was recalled on",
+      "2 February 1951"
+    ]
+  ],
+  "edges": [
+    "was recalled on",
+    "was disestablished on",
+    "was redesignated on",
+    "was called to active duty during"
+  ]
+}

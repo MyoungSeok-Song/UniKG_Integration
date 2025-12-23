@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Bananaman",
+    "Tim Brooke-Taylor",
+    "BBC",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "Tim Brooke-Taylor",
+      "was a star of",
+      "Bananaman the TV series"
+    ],
+    [
+      "Bananaman the TV series",
+      "was shown on",
+      "BBC"
+    ],
+    [
+      "BBC",
+      "has headquarters at",
+      "Broadcasting House"
+    ]
+  ],
+  "edges": [
+    "has headquarters at",
+    "was a star of",
+    "was shown on"
+  ]
+}

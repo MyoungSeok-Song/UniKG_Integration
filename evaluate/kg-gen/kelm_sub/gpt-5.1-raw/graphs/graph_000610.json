@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "human settlement",
+    "Chilanko Forks",
+    "Canada",
+    "British Columbia"
+  ],
+  "relations": [
+    [
+      "Chilanko Forks",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Chilanko Forks",
+      "is in",
+      "British Columbia"
+    ],
+    [
+      "Chilanko Forks",
+      "is in",
+      "Canada"
+    ],
+    [
+      "British Columbia",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

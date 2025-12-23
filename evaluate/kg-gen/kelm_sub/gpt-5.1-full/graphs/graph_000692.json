@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "hamlet",
+    "United Kingdom",
+    "Buckinghamshire",
+    "World's End"
+  ],
+  "relations": [
+    [
+      "World's End",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Buckinghamshire",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "World's End",
+      "is in",
+      "Buckinghamshire"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

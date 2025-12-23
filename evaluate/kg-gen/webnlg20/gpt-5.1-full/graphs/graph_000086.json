@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "The Velvet Underground",
+    "Squeeze",
+    "album",
+    "1969: The Velvet Underground Live"
+  ],
+  "relations": [
+    [
+      "1969: The Velvet Underground Live",
+      "is",
+      "album"
+    ],
+    [
+      "Squeeze",
+      "was followed by",
+      "1969: The Velvet Underground Live"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is"
+  ]
+}

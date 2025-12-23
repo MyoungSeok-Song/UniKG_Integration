@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "86° 55 ' 20 '' E longitude",
+    "27° 53 ' 55 '' N latitude",
+    "Dudh Koshi sub-basin",
+    "Nepal",
+    "Everest region of Nepal",
+    "altitude of 5010 m",
+    "Imja Tsho",
+    "northeastern part of the Dudh Koshi sub-basin",
+    "catchment of Imja Tsho",
+    "Dudh Koshi",
+    "Everest region"
+  ],
+  "relations": [
+    [
+      "catchment of Imja Tsho",
+      "is catchment of",
+      "Imja Tsho"
+    ],
+    [
+      "Dudh Koshi sub-basin",
+      "is part of",
+      "Dudh Koshi"
+    ],
+    [
+      "northeastern part of the Dudh Koshi sub-basin",
+      "is part of",
+      "Dudh Koshi sub-basin"
+    ],
+    [
+      "catchment of Imja Tsho",
+      "occupies",
+      "northeastern part of the Dudh Koshi sub-basin"
+    ],
+    [
+      "Everest region",
+      "is part of",
+      "Nepal"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is catchment of",
+    "occupies"
+  ]
+}

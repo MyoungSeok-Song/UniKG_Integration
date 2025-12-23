@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "China",
+    "golf tournament",
+    "2014 WGC-HSBC Champions",
+    "6–9 November 2014",
+    "Shanghai",
+    "Sheshan Golf Club"
+  ],
+  "relations": [
+    [
+      "Shanghai",
+      "is located in",
+      "China"
+    ],
+    [
+      "2014 WGC-HSBC Champions",
+      "was played in",
+      "China"
+    ],
+    [
+      "2014 WGC-HSBC Champions",
+      "was played at",
+      "Sheshan Golf Club"
+    ],
+    [
+      "2014 WGC-HSBC Champions",
+      "was played in",
+      "Shanghai"
+    ],
+    [
+      "2014 WGC-HSBC Champions",
+      "was played in",
+      "6–9 November 2014"
+    ],
+    [
+      "2014 WGC-HSBC Champions",
+      "is a",
+      "golf tournament"
+    ],
+    [
+      "Sheshan Golf Club",
+      "is located in",
+      "Shanghai"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was played at",
+    "is located in"
+  ]
+}

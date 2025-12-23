@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "thoroughfares",
+    "list of A104 roads",
+    "A104 roads",
+    "list of thoroughfares"
+  ],
+  "relations": [
+    [
+      "list of A104 roads",
+      "is",
+      "list of thoroughfares"
+    ],
+    [
+      "A104 roads",
+      "are",
+      "thoroughfares"
+    ]
+  ],
+  "edges": [
+    "is",
+    "are"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Pagny-lès-Goin",
+    "Louvigny",
+    "Moselle"
+  ],
+  "relations": [
+    [
+      "Louvigny",
+      "is in",
+      "Moselle"
+    ],
+    [
+      "Pagny-lès-Goin",
+      "is neighbouring town of",
+      "Louvigny"
+    ]
+  ],
+  "edges": [
+    "is neighbouring town of",
+    "is in"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "entities": [
+    "village",
+    "Digovdərə",
+    "municipality",
+    "Pirəsora",
+    "Qələbın",
+    "population of 430",
+    "Digov",
+    "Lerik Rayon",
+    "Azerbaijan",
+    "Mistan",
+    "Xəlfəlikənd",
+    "villages"
+  ],
+  "relations": [
+    [
+      "villages",
+      "include",
+      "Qələbın"
+    ],
+    [
+      "Mistan",
+      "is in",
+      "Lerik Rayon"
+    ],
+    [
+      "villages",
+      "include",
+      "Mistan"
+    ],
+    [
+      "Mistan",
+      "is a",
+      "village"
+    ],
+    [
+      "Lerik Rayon",
+      "is in",
+      "Azerbaijan"
+    ],
+    [
+      "villages",
+      "include",
+      "Digovdərə"
+    ],
+    [
+      "villages",
+      "include",
+      "Xəlfəlikənd"
+    ],
+    [
+      "municipality",
+      "consists of",
+      "villages"
+    ],
+    [
+      "villages",
+      "include",
+      "Pirəsora"
+    ],
+    [
+      "Mistan",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Mistan",
+      "has",
+      "population of 430"
+    ],
+    [
+      "villages",
+      "include",
+      "Digov"
+    ]
+  ],
+  "edges": [
+    "include",
+    "has",
+    "consists of",
+    "is in",
+    "is a"
+  ]
+}

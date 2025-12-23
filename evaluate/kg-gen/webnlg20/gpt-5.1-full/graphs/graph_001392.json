@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "Let It Breed",
+    "Love American Style"
+  ],
+  "relations": [
+    [
+      "Love American Style",
+      "refers to",
+      "Love American Style"
+    ],
+    [
+      "Love American Style",
+      "involves",
+      "Love American Style"
+    ],
+    [
+      "Let It Breed",
+      "refers to",
+      "Let It Breed"
+    ],
+    [
+      "Let It Breed",
+      "is preceded by",
+      "Love American Style"
+    ]
+  ],
+  "edges": [
+    "involves",
+    "refers to",
+    "is preceded by"
+  ]
+}

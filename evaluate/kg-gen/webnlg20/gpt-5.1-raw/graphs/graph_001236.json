@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "students",
+    "city of Dijon",
+    "1299 doctoral students",
+    "doctoral students",
+    "27400 students",
+    "Dijon",
+    "University of Burgundy"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "1299 doctoral students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "27400 students"
+    ],
+    [
+      "27400 students",
+      "are",
+      "students"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "1299 doctoral students",
+      "are",
+      "doctoral students"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "city of Dijon"
+    ]
+  ],
+  "edges": [
+    "has",
+    "are",
+    "is located in"
+  ]
+}

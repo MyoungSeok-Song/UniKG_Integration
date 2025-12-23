@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Eugent Bushpepa",
+    "song Mall",
+    "Mall"
+  ],
+  "relations": [
+    [
+      "Eugent Bushpepa",
+      "produced",
+      "song Mall"
+    ],
+    [
+      "Mall",
+      "was produced by",
+      "Eugent Bushpepa"
+    ],
+    [
+      "Eugent Bushpepa",
+      "wrote",
+      "Mall"
+    ],
+    [
+      "Eugent Bushpepa",
+      "wrote",
+      "song Mall"
+    ],
+    [
+      "song Mall",
+      "was written by",
+      "Eugent Bushpepa"
+    ],
+    [
+      "song Mall",
+      "was produced by",
+      "Eugent Bushpepa"
+    ],
+    [
+      "Mall",
+      "was written by",
+      "Eugent Bushpepa"
+    ],
+    [
+      "Eugent Bushpepa",
+      "produced",
+      "Mall"
+    ]
+  ],
+  "edges": [
+    "was produced by",
+    "was written by",
+    "produced",
+    "wrote"
+  ]
+}

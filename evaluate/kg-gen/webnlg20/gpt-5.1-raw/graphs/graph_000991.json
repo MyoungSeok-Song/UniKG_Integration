@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "FC Amkar Perm",
+    "FC Spartak, Moscow",
+    "Gadzhi Gadzhiyev",
+    "Moscow",
+    "youth football club",
+    "Aleksandr Prudnikov",
+    "Perm",
+    "24th February 1989",
+    "team"
+  ],
+  "relations": [
+    [
+      "Gadzhi Gadzhiyev",
+      "manages",
+      "FC Amkar Perm"
+    ],
+    [
+      "FC Amkar Perm",
+      "is a",
+      "team"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "trained with",
+      "FC Spartak, Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "trained with",
+      "youth football club"
+    ],
+    [
+      "FC Spartak, Moscow",
+      "is a",
+      "youth football club"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "24th February 1989"
+    ],
+    [
+      "FC Amkar Perm",
+      "is managed by",
+      "Gadzhi Gadzhiyev"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "is managed by",
+    "is a",
+    "was born on",
+    "manages",
+    "trained with"
+  ]
+}

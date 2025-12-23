@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "road",
+    "South Africa",
+    "Ben Schoeman Freeway"
+  ],
+  "relations": [
+    [
+      "road",
+      "is in",
+      "South Africa"
+    ],
+    [
+      "Ben Schoeman Freeway",
+      "is in",
+      "South Africa"
+    ],
+    [
+      "Ben Schoeman Freeway",
+      "is a",
+      "road"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

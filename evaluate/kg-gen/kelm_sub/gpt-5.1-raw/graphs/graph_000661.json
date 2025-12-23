@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Chlorophorus",
+    "cichlid",
+    "Chlorophorus aritai"
+  ],
+  "relations": [
+    [
+      "Chlorophorus aritai",
+      "is a species of",
+      "cichlid"
+    ],
+    [
+      "Chlorophorus aritai",
+      "has parent",
+      "Chlorophorus"
+    ]
+  ],
+  "edges": [
+    "is a species of",
+    "has parent"
+  ]
+}

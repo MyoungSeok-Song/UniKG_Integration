@@ -1,0 +1,105 @@
+{
+  "entities": [
+    "currency",
+    "Mexicans",
+    "Mexico",
+    "Jalisco",
+    "people",
+    "Mexican peso",
+    "food",
+    "region",
+    "current leader of Mexico",
+    "dessert",
+    "Silvano Aureoles Conejo",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "Mexican peso"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "current leader of Mexico",
+      "is leader of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "food",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "Silvano Aureoles Conejo",
+      "is",
+      "current leader of Mexico"
+    ],
+    [
+      "Bionico",
+      "is",
+      "food"
+    ],
+    [
+      "currency",
+      "is",
+      "Mexican peso"
+    ],
+    [
+      "Jalisco",
+      "is",
+      "region"
+    ],
+    [
+      "Mexicans",
+      "are",
+      "people"
+    ],
+    [
+      "Bionico",
+      "is from",
+      "Jalisco"
+    ],
+    [
+      "Mexican peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "Mexicans",
+      "are from",
+      "Mexico"
+    ],
+    [
+      "region",
+      "includes",
+      "Jalisco"
+    ],
+    [
+      "people",
+      "are from",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is from",
+    "includes",
+    "is currency of",
+    "is found in",
+    "are",
+    "is served for",
+    "has currency",
+    "are from",
+    "is leader of"
+  ]
+}

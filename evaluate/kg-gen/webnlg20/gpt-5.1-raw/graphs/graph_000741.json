@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "98 minute",
+    "Super Capers",
+    "Lionsgate",
+    "Stacy Katzman",
+    "$2,000,000",
+    "English",
+    "Ray Griggs",
+    "budget",
+    "movie",
+    "Roadside Attractions",
+    "distribution"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "has type",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "has budget",
+      "$2,000,000"
+    ],
+    [
+      "Super Capers",
+      "involves",
+      "distribution"
+    ],
+    [
+      "distribution",
+      "for",
+      "Super Capers"
+    ],
+    [
+      "budget",
+      "amount",
+      "$2,000,000"
+    ],
+    [
+      "distribution",
+      "includes distributor",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "was directed by",
+      "Ray Griggs"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "has language",
+      "English"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "has runtime",
+      "98 minute"
+    ],
+    [
+      "Super Capers",
+      "was edited by",
+      "Stacy Katzman"
+    ],
+    [
+      "budget",
+      "belongs to",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has",
+      "budget"
+    ],
+    [
+      "distribution",
+      "includes distributor",
+      "Roadside Attractions"
+    ]
+  ],
+  "edges": [
+    "includes distributor",
+    "has runtime",
+    "belongs to",
+    "has budget",
+    "for",
+    "was edited by",
+    "has",
+    "was directed by",
+    "has type",
+    "was distributed by",
+    "involves",
+    "has language",
+    "amount"
+  ]
+}

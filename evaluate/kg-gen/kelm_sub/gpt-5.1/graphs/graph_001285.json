@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "woman",
+    "human being",
+    "Catholic",
+    "Manuel Estrada Cabrera",
+    "Joaquina",
+    "her son",
+    "name Joaquina",
+    "son",
+    "Joaquina Cabrera"
+  ],
+  "relations": [
+    [
+      "Manuel Estrada Cabrera",
+      "is son of",
+      "Joaquina Cabrera"
+    ],
+    [
+      "Manuel Estrada Cabrera",
+      "is a",
+      "her son"
+    ],
+    [
+      "Joaquina Cabrera",
+      "is a",
+      "Catholic"
+    ],
+    [
+      "Joaquina Cabrera",
+      "is a",
+      "human being"
+    ],
+    [
+      "Joaquina Cabrera",
+      "is a",
+      "woman"
+    ],
+    [
+      "Joaquina Cabrera",
+      "was given",
+      "name Joaquina"
+    ]
+  ],
+  "edges": [
+    "was given",
+    "is son of",
+    "is a"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "English Without Tears",
+    "89 minutes",
+    "Harold French"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "has duration",
+      "89 minutes"
+    ],
+    [
+      "Harold French",
+      "directed",
+      "English Without Tears"
+    ]
+  ],
+  "edges": [
+    "directed",
+    "has duration"
+  ]
+}

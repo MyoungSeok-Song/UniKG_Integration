@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Hishiryo: Piano Solo",
+    "Live",
+    "Randori",
+    "Nik Bärtsch",
+    "2006",
+    "album"
+  ],
+  "relations": [
+    [
+      "Hishiryo: Piano Solo",
+      "is sequel to",
+      "Randori"
+    ],
+    [
+      "Hishiryo: Piano Solo",
+      "was released in",
+      "2006"
+    ],
+    [
+      "Randori",
+      "is a",
+      "album"
+    ],
+    [
+      "Live",
+      "is by",
+      "Nik Bärtsch"
+    ],
+    [
+      "Live",
+      "follows",
+      "Hishiryo: Piano Solo"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is sequel to",
+    "is by",
+    "is a",
+    "follows"
+  ]
+}

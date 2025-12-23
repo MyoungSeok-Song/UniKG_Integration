@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "album",
+    "Andean music",
+    "Hart voor Chili",
+    "protest song",
+    "1977"
+  ],
+  "relations": [
+    [
+      "Hart voor Chili",
+      "is considered",
+      "protest song"
+    ],
+    [
+      "Hart voor Chili",
+      "is",
+      "album"
+    ],
+    [
+      "Hart voor Chili",
+      "is",
+      "1977"
+    ],
+    [
+      "Hart voor Chili",
+      "is",
+      "Andean music"
+    ]
+  ],
+  "edges": [
+    "is considered",
+    "is"
+  ]
+}

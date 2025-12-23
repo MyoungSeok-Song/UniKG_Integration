@@ -1,0 +1,94 @@
+{
+  "entities": [
+    "Sony Music",
+    "September 1, 2009",
+    "RCA Records",
+    "album",
+    "Mayra Andrade",
+    "Funana genre album",
+    "Funana",
+    "Stória, stória...",
+    "record labels"
+  ],
+  "relations": [
+    [
+      "RCA Records",
+      "is record label of",
+      "Stória, stória..."
+    ],
+    [
+      "Stória, stória...",
+      "is",
+      "album"
+    ],
+    [
+      "album",
+      "is by",
+      "Mayra Andrade"
+    ],
+    [
+      "RCA Records",
+      "is record label of",
+      "album"
+    ],
+    [
+      "Sony Music",
+      "is record label of",
+      "album"
+    ],
+    [
+      "Sony Music",
+      "is record label of",
+      "Stória, stória..."
+    ],
+    [
+      "record labels",
+      "for",
+      "album"
+    ],
+    [
+      "Stória, stória...",
+      "was released on",
+      "September 1, 2009"
+    ],
+    [
+      "Funana genre album",
+      "is of genre",
+      "Funana"
+    ],
+    [
+      "Stória, stória...",
+      "is by",
+      "Mayra Andrade"
+    ],
+    [
+      "album",
+      "was released on",
+      "September 1, 2009"
+    ],
+    [
+      "Sony Music",
+      "is one of",
+      "record labels"
+    ],
+    [
+      "Stória, stória...",
+      "is",
+      "Funana genre album"
+    ],
+    [
+      "RCA Records",
+      "is one of",
+      "record labels"
+    ]
+  ],
+  "edges": [
+    "is of genre",
+    "is",
+    "is by",
+    "was released on",
+    "is record label of",
+    "for",
+    "is one of"
+  ]
+}

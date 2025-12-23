@@ -1,0 +1,90 @@
+{
+  "entities": [
+    "Imagine",
+    "Train",
+    "War is Over",
+    "pop music",
+    "Lennon",
+    "song Mermaid",
+    "Happy Xmas (War is Over)",
+    "pop music genre",
+    "reggae music",
+    "John Lennon",
+    "original version of Imagine",
+    "Mermaid",
+    "reggae music genre",
+    "song Imagine",
+    "hit Happy Xmas (War is Over)",
+    "band’s cover of the John Lennon song Imagine"
+  ],
+  "relations": [
+    [
+      "song Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "original version of Imagine",
+      "is",
+      "Imagine"
+    ],
+    [
+      "original version of Imagine",
+      "was followed by",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "hit Happy Xmas (War is Over)",
+      "is",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "band’s cover of the John Lennon song Imagine",
+      "is a cover of",
+      "song Imagine"
+    ],
+    [
+      "song Mermaid",
+      "was followed by",
+      "band’s cover of the John Lennon song Imagine"
+    ],
+    [
+      "song Mermaid",
+      "is written in",
+      "reggae music genre"
+    ],
+    [
+      "original version of Imagine",
+      "is in",
+      "pop music genre"
+    ],
+    [
+      "original version of Imagine",
+      "is",
+      "song Imagine"
+    ],
+    [
+      "Lennon",
+      "is",
+      "John Lennon"
+    ],
+    [
+      "original version of Imagine",
+      "was followed by",
+      "hit Happy Xmas (War is Over)"
+    ],
+    [
+      "band’s cover of the John Lennon song Imagine",
+      "is a cover of",
+      "Imagine"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was followed by",
+    "is by",
+    "is a cover of",
+    "is in",
+    "is written in"
+  ]
+}

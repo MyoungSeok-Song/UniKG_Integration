@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Carlton",
+    "Oxford",
+    "Edmonton",
+    "Carlton, Edmonton",
+    "Canada",
+    "neighbourhood"
+  ],
+  "relations": [
+    [
+      "Carlton, Edmonton",
+      "borders",
+      "Oxford"
+    ],
+    [
+      "Oxford",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Oxford",
+      "is a",
+      "neighbourhood"
+    ],
+    [
+      "Oxford",
+      "is in",
+      "Edmonton"
+    ],
+    [
+      "Oxford",
+      "is bordered by",
+      "Carlton, Edmonton"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in",
+    "is bordered by",
+    "borders"
+  ]
+}

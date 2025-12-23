@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Hamburg",
+    "Bruni",
+    "art",
+    "human beings",
+    "artist",
+    "man",
+    "Bruno Bruni"
+  ],
+  "relations": [
+    [
+      "Bruno Bruni",
+      "creates",
+      "art"
+    ],
+    [
+      "art",
+      "involves",
+      "human beings"
+    ],
+    [
+      "Bruno Bruni",
+      "is",
+      "artist"
+    ],
+    [
+      "Bruno Bruni",
+      "is a",
+      "man"
+    ],
+    [
+      "Bruno Bruni",
+      "is in",
+      "Hamburg"
+    ],
+    [
+      "Bruno Bruni",
+      "has surname",
+      "Bruni"
+    ],
+    [
+      "Bruno Bruni",
+      "creates art that involves",
+      "human beings"
+    ]
+  ],
+  "edges": [
+    "has surname",
+    "involves",
+    "creates",
+    "creates art that involves",
+    "is a",
+    "is in",
+    "is"
+  ]
+}

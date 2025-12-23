@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "village",
+    "Serbia",
+    "municipality of Veliko Gradište",
+    "Veliko Gradište",
+    "Desine",
+    "717 people",
+    "2002 census",
+    "population of 717 people"
+  ],
+  "relations": [
+    [
+      "2002 census",
+      "reports",
+      "population of 717 people"
+    ],
+    [
+      "population of 717 people",
+      "equals",
+      "717 people"
+    ],
+    [
+      "municipality of Veliko Gradište",
+      "is located in",
+      "Serbia"
+    ],
+    [
+      "Desine",
+      "is a",
+      "village"
+    ],
+    [
+      "Desine",
+      "has",
+      "population of 717 people"
+    ],
+    [
+      "Desine",
+      "is located in",
+      "municipality of Veliko Gradište"
+    ],
+    [
+      "Desine",
+      "is located in",
+      "Serbia"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "has",
+    "is a",
+    "is located in",
+    "reports"
+  ]
+}

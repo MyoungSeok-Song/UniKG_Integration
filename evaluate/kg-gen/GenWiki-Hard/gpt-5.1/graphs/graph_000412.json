@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "castle",
+    "Styria",
+    "Ruine Raabeck",
+    "Austria"
+  ],
+  "relations": [
+    [
+      "Ruine Raabeck",
+      "located in",
+      "Austria"
+    ],
+    [
+      "Ruine Raabeck",
+      "located in",
+      "Styria"
+    ],
+    [
+      "Styria",
+      "located in",
+      "Austria"
+    ],
+    [
+      "Ruine Raabeck",
+      "is a",
+      "castle"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

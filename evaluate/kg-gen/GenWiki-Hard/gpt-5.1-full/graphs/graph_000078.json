@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Kenya",
+    "settlement",
+    "Kwa Bechombo",
+    "Coast Province"
+  ],
+  "relations": [
+    [
+      "Kwa Bechombo",
+      "is in",
+      "Kenya"
+    ],
+    [
+      "Coast Province",
+      "is in",
+      "Kenya"
+    ],
+    [
+      "Kwa Bechombo",
+      "is in",
+      "Coast Province"
+    ],
+    [
+      "Kwa Bechombo",
+      "is a",
+      "settlement"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

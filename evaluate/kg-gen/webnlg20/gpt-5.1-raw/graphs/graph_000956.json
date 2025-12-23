@@ -1,0 +1,100 @@
+{
+  "entities": [
+    "granola",
+    "sour cream",
+    "leader",
+    "condensed milk",
+    "shredded coconut",
+    "Bionico",
+    "Silvano Aureoles Conejo",
+    "Mexicans",
+    "inhabitants",
+    "chopped Fruits",
+    "raisins",
+    "dessert",
+    "currency",
+    "peso",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "inhabitants",
+      "are",
+      "Mexicans"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "dessert",
+      "made of",
+      "condensed milk"
+    ],
+    [
+      "Mexicans",
+      "use",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "dessert",
+      "made of",
+      "shredded coconut"
+    ],
+    [
+      "dessert",
+      "made of",
+      "raisins"
+    ],
+    [
+      "dessert",
+      "made of",
+      "chopped Fruits"
+    ],
+    [
+      "dessert",
+      "made of",
+      "sour cream"
+    ],
+    [
+      "Mexico",
+      "leader is",
+      "Silvano Aureoles Conejo"
+    ],
+    [
+      "dessert",
+      "made of",
+      "granola"
+    ],
+    [
+      "leader",
+      "is",
+      "Silvano Aureoles Conejo"
+    ],
+    [
+      "peso",
+      "is",
+      "currency"
+    ],
+    [
+      "Bionico",
+      "is",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "found in",
+    "leader is",
+    "made of",
+    "use",
+    "is",
+    "has currency",
+    "are"
+  ]
+}

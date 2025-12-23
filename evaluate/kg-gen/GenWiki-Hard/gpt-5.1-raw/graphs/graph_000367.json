@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "Sweden",
+    "each country",
+    "Norway",
+    "one company",
+    "long period of time",
+    "2012",
+    "Iceland",
+    "three Nordic countries",
+    "Advania AB",
+    "Advania"
+  ],
+  "relations": [
+    [
+      "three Nordic countries",
+      "include",
+      "Sweden"
+    ],
+    [
+      "Advania AB",
+      "was formed in",
+      "2012"
+    ],
+    [
+      "each country",
+      "generated a component of",
+      "one company"
+    ],
+    [
+      "Advania",
+      "has roots in",
+      "Norway"
+    ],
+    [
+      "one company",
+      "is",
+      "Advania AB"
+    ],
+    [
+      "each country",
+      "generated a component over",
+      "long period of time"
+    ],
+    [
+      "three Nordic countries",
+      "include",
+      "Norway"
+    ],
+    [
+      "Advania",
+      "has roots in",
+      "Iceland"
+    ],
+    [
+      "three Nordic countries",
+      "include",
+      "Iceland"
+    ],
+    [
+      "Advania",
+      "has roots in",
+      "three Nordic countries"
+    ],
+    [
+      "one company",
+      "was formed in",
+      "2012"
+    ],
+    [
+      "Advania",
+      "has roots in",
+      "Sweden"
+    ]
+  ],
+  "edges": [
+    "has roots in",
+    "is",
+    "include",
+    "was formed in",
+    "generated a component over",
+    "generated a component of"
+  ]
+}

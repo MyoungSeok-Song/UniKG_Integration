@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "human being",
+    "Darius",
+    "music executive",
+    "Gonzaga College High School",
+    "Pennsylvania",
+    "Darius Van Arman"
+  ],
+  "relations": [
+    [
+      "Darius Van Arman",
+      "has name",
+      "Darius"
+    ],
+    [
+      "Darius Van Arman",
+      "is a",
+      "music executive"
+    ],
+    [
+      "Darius Van Arman",
+      "attended",
+      "Gonzaga College High School"
+    ],
+    [
+      "Darius Van Arman",
+      "is a",
+      "human being"
+    ],
+    [
+      "Darius Van Arman",
+      "was born in",
+      "Pennsylvania"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "was born in",
+    "attended",
+    "is a"
+  ]
+}

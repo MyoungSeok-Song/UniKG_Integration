@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "1976",
+    "RCA Records",
+    "compilation album",
+    "David Bowie",
+    "Changesonebowie",
+    "rock music",
+    "Station to Station"
+  ],
+  "relations": [
+    [
+      "Changesonebowie",
+      "was released in",
+      "1976"
+    ],
+    [
+      "Changesonebowie",
+      "is of genre",
+      "rock music"
+    ],
+    [
+      "Changesonebowie",
+      "is the follow up to",
+      "Station to Station"
+    ],
+    [
+      "Changesonebowie",
+      "is a",
+      "compilation album"
+    ],
+    [
+      "David Bowie",
+      "is the artist of",
+      "Changesonebowie"
+    ],
+    [
+      "Changesonebowie",
+      "was released in",
+      "RCA Records"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is the follow up to",
+    "is of genre",
+    "was released in",
+    "is the artist of"
+  ]
+}

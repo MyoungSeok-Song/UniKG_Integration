@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "North Island",
+    "New Zealand",
+    "volcano",
+    "Mount Richmond",
+    "Auckland Region"
+  ],
+  "relations": [
+    [
+      "Mount Richmond",
+      "is a",
+      "volcano"
+    ],
+    [
+      "Mount Richmond",
+      "is on",
+      "North Island"
+    ],
+    [
+      "Mount Richmond",
+      "is located in",
+      "Auckland Region"
+    ],
+    [
+      "North Island",
+      "is part of",
+      "New Zealand"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "is part of",
+    "is on"
+  ]
+}

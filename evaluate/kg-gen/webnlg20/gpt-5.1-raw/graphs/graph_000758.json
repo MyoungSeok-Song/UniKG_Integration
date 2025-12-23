@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "absolute magnitude",
+    "11.5",
+    "418476000000.0",
+    "1147 Stavropolis",
+    "apoapsis"
+  ],
+  "relations": [
+    [
+      "absolute magnitude",
+      "is a property of",
+      "1147 Stavropolis"
+    ],
+    [
+      "apoapsis",
+      "is a property of",
+      "1147 Stavropolis"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ],
+    [
+      "absolute magnitude",
+      "has value",
+      "11.5"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has absolute magnitude",
+      "11.5"
+    ]
+  ],
+  "edges": [
+    "has absolute magnitude",
+    "has apoapsis",
+    "is a property of",
+    "has value"
+  ]
+}

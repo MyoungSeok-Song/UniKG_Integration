@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Juan Nolasco",
+    "Ciudad Ayala",
+    "leader"
+  ],
+  "relations": [
+    [
+      "Juan Nolasco",
+      "is leader of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "Juan Nolasco"
+    ]
+  ],
+  "edges": [
+    "has leader",
+    "is leader of"
+  ]
+}

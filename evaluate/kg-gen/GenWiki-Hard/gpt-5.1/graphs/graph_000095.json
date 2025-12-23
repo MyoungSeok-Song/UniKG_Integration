@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "German",
+    "west-northwest",
+    "ICAO",
+    "private use airport",
+    "LOAB",
+    "2 kilometres (1.2 mi)",
+    "Dobersberg Airport",
+    "Lower Austria",
+    "Dobersberg",
+    "Austria"
+  ],
+  "relations": [
+    [
+      "Dobersberg Airport",
+      "is located in",
+      "Lower Austria"
+    ],
+    [
+      "Dobersberg Airport",
+      "has ICAO code",
+      "LOAB"
+    ],
+    [
+      "Dobersberg Airport",
+      "is located in",
+      "Austria"
+    ],
+    [
+      "Dobersberg Airport",
+      "is a",
+      "private use airport"
+    ],
+    [
+      "Dobersberg Airport",
+      "is located in",
+      "Dobersberg"
+    ],
+    [
+      "Dobersberg Airport",
+      "is 2 kilometres (1.2 mi) west-northwest of",
+      "Dobersberg"
+    ],
+    [
+      "Dobersberg",
+      "is located in",
+      "Lower Austria"
+    ],
+    [
+      "Dobersberg Airport",
+      "is located in",
+      "2 kilometres (1.2 mi)"
+    ],
+    [
+      "Dobersberg Airport",
+      "has language",
+      "German"
+    ],
+    [
+      "Lower Austria",
+      "is located in",
+      "Austria"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is located in",
+    "is a",
+    "has language",
+    "is 2 kilometres (1.2 mi) west-northwest of"
+  ]
+}

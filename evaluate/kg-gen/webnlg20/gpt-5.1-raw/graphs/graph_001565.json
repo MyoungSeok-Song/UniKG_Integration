@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Train",
+    "Train's hit Mermaid",
+    "Sony Music Entertainment record label",
+    "Espen Lind",
+    "Sony Music Entertainment",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Train's hit Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Train's hit Mermaid",
+      "is titled",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Train's hit Mermaid",
+      "is a hit by",
+      "Train"
+    ],
+    [
+      "Train's hit Mermaid",
+      "was put out by",
+      "Sony Music Entertainment record label"
+    ],
+    [
+      "Mermaid",
+      "is a hit by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was put out by",
+      "Sony Music Entertainment record label"
+    ]
+  ],
+  "edges": [
+    "was put out by",
+    "is a hit by",
+    "was written by",
+    "is titled"
+  ]
+}

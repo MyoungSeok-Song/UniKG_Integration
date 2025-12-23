@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "Mexico",
+    "dessert",
+    "dessert course",
+    "Mexican region of Guadalajara",
+    "cookies",
+    "Bionico",
+    "Guadalajara",
+    "currency",
+    "raisins",
+    "Mexican people",
+    "peso"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "is served much like",
+      "cookies"
+    ],
+    [
+      "Mexican people",
+      "inhabit",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexican people"
+    ],
+    [
+      "raisins",
+      "are from",
+      "Mexican region of Guadalajara"
+    ],
+    [
+      "currency",
+      "is",
+      "peso"
+    ],
+    [
+      "dessert course",
+      "is like",
+      "cookies"
+    ],
+    [
+      "Bionico",
+      "is served as",
+      "dessert course"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "raisins"
+    ],
+    [
+      "peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "inhabit",
+    "is served much like",
+    "is served as",
+    "is inhabited by",
+    "is",
+    "has currency",
+    "are from",
+    "is like",
+    "is currency of"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "PlayStation Link Cable",
+    "PlayStation console",
+    "PlayStation",
+    "electrical cable"
+  ],
+  "relations": [
+    [
+      "PlayStation Link Cable",
+      "connects",
+      "PlayStation console"
+    ],
+    [
+      "PlayStation Link Cable",
+      "is a",
+      "electrical cable"
+    ]
+  ],
+  "edges": [
+    "connects",
+    "is a"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Shenzhou 6 mission",
+    "Shenzhou 10",
+    "Nie Haisheng",
+    "People's Republic of China"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "is from",
+      "People's Republic of China"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 10"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was part of",
+    "took part in"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "entities": [
+    "priors",
+    "part-of-speech tagger",
+    "97.24 % accuracy",
+    "dependency network representation",
+    "preceding tag contexts",
+    "Penn Treebank WSJ",
+    "unknown word features",
+    "conditional loglinear models",
+    "multiple consecutive words",
+    "lexical features",
+    "following tag contexts",
+    "best previous single automatically learned tagging result",
+    "error reduction of 4.4 %",
+    "fine-grained modeling"
+  ],
+  "relations": [
+    [
+      "priors",
+      "uses",
+      "conditional loglinear models"
+    ],
+    [
+      "fine-grained modeling",
+      "is applied to",
+      "unknown word features"
+    ],
+    [
+      "part-of-speech tagger",
+      "is evaluated on",
+      "Penn Treebank WSJ"
+    ],
+    [
+      "error reduction of 4.4 %",
+      "is relative to",
+      "best previous single automatically learned tagging result"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "preceding tag contexts"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "fine-grained modeling"
+    ],
+    [
+      "part-of-speech tagger",
+      "achieves",
+      "97.24 % accuracy"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "following tag contexts"
+    ],
+    [
+      "part-of-speech tagger",
+      "jointly conditions on",
+      "multiple consecutive words"
+    ],
+    [
+      "97.24 % accuracy",
+      "is evaluated on",
+      "Penn Treebank WSJ"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "yields",
+      "error reduction of 4.4 %"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "conditional loglinear models"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "priors"
+    ],
+    [
+      "following tag contexts",
+      "are represented via",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "models",
+      "unknown word features"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "lexical features"
+    ],
+    [
+      "preceding tag contexts",
+      "are represented via",
+      "dependency network representation"
+    ],
+    [
+      "lexical features",
+      "include",
+      "multiple consecutive words"
+    ]
+  ],
+  "edges": [
+    "jointly conditions on",
+    "models",
+    "is evaluated on",
+    "uses",
+    "is applied to",
+    "is relative to",
+    "are represented via",
+    "yields",
+    "include",
+    "achieves"
+  ]
+}

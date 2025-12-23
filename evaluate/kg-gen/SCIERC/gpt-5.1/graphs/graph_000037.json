@@ -1,0 +1,157 @@
+{
+  "entities": [
+    "translation errors",
+    "statistical machine translation",
+    "source language sentences",
+    "specific loss functions",
+    "statistical MT performance",
+    "syntactic structure",
+    "loss functions",
+    "MBR decoders",
+    "hierarchy of loss functions",
+    "Minimum Bayes-Risk decoding",
+    "MT system",
+    "translation performance",
+    "Chinese-to-English translation task",
+    "statistical approach",
+    "word-to-word alignments",
+    "MBR decoding",
+    "parse-trees",
+    "target language sentences",
+    "word strings",
+    "levels of linguistic information",
+    "expected loss of translation errors"
+  ],
+  "relations": [
+    [
+      "word-to-word alignments",
+      "come from",
+      "MT system"
+    ],
+    [
+      "statistical MT performance",
+      "is optimized for",
+      "specific loss functions"
+    ],
+    [
+      "Chinese-to-English translation task",
+      "is a type of",
+      "statistical machine translation"
+    ],
+    [
+      "hierarchy of loss functions",
+      "incorporates",
+      "levels of linguistic information"
+    ],
+    [
+      "Minimum Bayes-Risk decoding",
+      "is used for",
+      "statistical machine translation"
+    ],
+    [
+      "hierarchy of loss functions",
+      "organizes",
+      "loss functions"
+    ],
+    [
+      "MBR decoding",
+      "is used for",
+      "statistical machine translation"
+    ],
+    [
+      "Minimum Bayes-Risk decoding",
+      "is abbreviated as",
+      "MBR decoding"
+    ],
+    [
+      "loss functions",
+      "measure",
+      "translation performance"
+    ],
+    [
+      "expected loss of translation errors",
+      "is defined over",
+      "translation errors"
+    ],
+    [
+      "parse-trees",
+      "are of",
+      "target language sentences"
+    ],
+    [
+      "levels of linguistic information",
+      "are derived from",
+      "word strings"
+    ],
+    [
+      "levels of linguistic information",
+      "are derived from",
+      "word-to-word alignments"
+    ],
+    [
+      "syntactic structure",
+      "is represented by",
+      "parse-trees"
+    ],
+    [
+      "levels of linguistic information",
+      "are derived from",
+      "syntactic structure"
+    ],
+    [
+      "MBR decoders",
+      "implement",
+      "MBR decoding"
+    ],
+    [
+      "MBR decoding",
+      "is",
+      "statistical approach"
+    ],
+    [
+      "parse-trees",
+      "are of",
+      "source language sentences"
+    ],
+    [
+      "MBR decoding",
+      "is used to tune",
+      "statistical MT performance"
+    ],
+    [
+      "statistical approach",
+      "aims to minimize",
+      "expected loss of translation errors"
+    ],
+    [
+      "statistical MT performance",
+      "is performance of",
+      "statistical machine translation"
+    ],
+    [
+      "MBR decoders",
+      "are evaluated on",
+      "Chinese-to-English translation task"
+    ]
+  ],
+  "edges": [
+    "aims to minimize",
+    "is optimized for",
+    "is abbreviated as",
+    "is used to tune",
+    "is performance of",
+    "are of",
+    "implement",
+    "are derived from",
+    "organizes",
+    "measure",
+    "come from",
+    "is defined over",
+    "is",
+    "is used for",
+    "incorporates",
+    "is represented by",
+    "are evaluated on",
+    "is a type of"
+  ]
+}

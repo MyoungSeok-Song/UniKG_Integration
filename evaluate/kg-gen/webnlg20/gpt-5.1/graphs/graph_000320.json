@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "HBO",
+    "HBO West",
+    "HBO East",
+    "timeshift services"
+  ],
+  "relations": [
+    [
+      "HBO",
+      "has timeshift service",
+      "HBO West"
+    ],
+    [
+      "timeshift services",
+      "include",
+      "HBO East"
+    ],
+    [
+      "HBO",
+      "has",
+      "timeshift services"
+    ],
+    [
+      "HBO",
+      "has timeshift service",
+      "HBO East"
+    ],
+    [
+      "timeshift services",
+      "include",
+      "HBO West"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has timeshift service",
+    "include"
+  ]
+}

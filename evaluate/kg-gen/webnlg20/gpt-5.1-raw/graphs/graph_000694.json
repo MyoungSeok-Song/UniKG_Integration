@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "noise rock",
+    "Turn Me On",
+    "punk blues",
+    "Turn It On",
+    "Let It Breed",
+    "album",
+    "35.1 minutes"
+  ],
+  "relations": [
+    [
+      "Turn It On",
+      "was preceded by",
+      "Let It Breed"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "punk blues"
+    ],
+    [
+      "Turn Me On",
+      "runs",
+      "35.1 minutes"
+    ],
+    [
+      "Let It Breed",
+      "is an",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "is an",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "noise rock"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "runs",
+    "was preceded by",
+    "is an"
+  ]
+}

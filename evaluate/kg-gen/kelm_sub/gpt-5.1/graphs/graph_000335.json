@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "last season",
+    "HNK Hajduk Split",
+    "2004-05 season",
+    "2003-04 season",
+    "2005-06 season",
+    "next season"
+  ],
+  "relations": [
+    [
+      "2005-06 season",
+      "was",
+      "next season"
+    ],
+    [
+      "2004-05 season",
+      "was followed by",
+      "2003-04 season"
+    ],
+    [
+      "2004-05 season",
+      "was",
+      "last season"
+    ],
+    [
+      "next season",
+      "of",
+      "HNK Hajduk Split"
+    ],
+    [
+      "last season",
+      "of",
+      "HNK Hajduk Split"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "was",
+    "of"
+  ]
+}

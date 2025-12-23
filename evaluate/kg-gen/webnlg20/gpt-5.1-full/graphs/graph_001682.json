@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "-6",
+    "Mexico",
+    "country",
+    "Ciudad Ayala",
+    "UTC offset"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is in country",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "is a",
+      "country"
+    ],
+    [
+      "UTC offset",
+      "has value",
+      "-6"
+    ],
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "-6"
+    ]
+  ],
+  "edges": [
+    "has UTC offset",
+    "is in country",
+    "has value",
+    "is a"
+  ]
+}

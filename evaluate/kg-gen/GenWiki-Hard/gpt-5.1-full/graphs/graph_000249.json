@@ -1,0 +1,91 @@
+{
+  "entities": [
+    "Mesotheriidae",
+    "Archaeopithecidae",
+    "Oldfieldthomasiidae",
+    "Campanorcidae",
+    "five families",
+    "suborder",
+    "Notoungulata",
+    "Typotheria",
+    "Interatheriidae"
+  ],
+  "relations": [
+    [
+      "Notoungulata",
+      "has name",
+      "Notoungulata"
+    ],
+    [
+      "five families",
+      "includes",
+      "Campanorcidae"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "Interatheriidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Archaeopithecidae"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "Campanorcidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Mesotheriidae"
+    ],
+    [
+      "Typotheria",
+      "is a",
+      "suborder"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "Archaeopithecidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Oldfieldthomasiidae"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "Mesotheriidae"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "five families"
+    ],
+    [
+      "Typotheria",
+      "is a suborder of",
+      "Notoungulata"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "Oldfieldthomasiidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Interatheriidae"
+    ]
+  ],
+  "edges": [
+    "is a suborder of",
+    "includes",
+    "is a",
+    "has name"
+  ]
+}

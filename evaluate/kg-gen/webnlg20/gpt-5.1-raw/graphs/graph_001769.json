@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "the lead",
+    "John Mills",
+    "1956",
+    "the movie It's Great to Be Young",
+    "It's Great to Be Young"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "John Mills",
+      "is playing in",
+      "It's Great to Be Young"
+    ],
+    [
+      "the lead",
+      "is a role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "the movie It's Great to Be Young",
+      "is also titled",
+      "It's Great to Be Young"
+    ],
+    [
+      "the movie It's Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "John Mills",
+      "is playing",
+      "the lead"
+    ],
+    [
+      "John Mills",
+      "is playing in",
+      "the movie It's Great to Be Young"
+    ],
+    [
+      "the lead",
+      "is a role in",
+      "the movie It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "is playing",
+    "was released in",
+    "is a role in",
+    "is playing in",
+    "is also titled"
+  ]
+}

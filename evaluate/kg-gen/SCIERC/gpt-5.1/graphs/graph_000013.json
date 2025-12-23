@@ -1,0 +1,215 @@
+{
+  "entities": [
+    "practical feasibility",
+    "perception of transparent objects",
+    "high accuracy",
+    "single image",
+    "refractive indices",
+    "known motion",
+    "algorithm",
+    "multiple layers",
+    "images",
+    "scene",
+    "simulations",
+    "problem in vision",
+    "transparent objects",
+    "poses of transparent objects",
+    "shapes of transparent objects",
+    "model-based approach",
+    "moving observer",
+    "presence of transparent objects",
+    "objects",
+    "features",
+    "real scenes",
+    "paper",
+    "rigidly attached features"
+  ],
+  "relations": [
+    [
+      "simulations",
+      "verify",
+      "practical feasibility"
+    ],
+    [
+      "simulations",
+      "evaluate",
+      "algorithm"
+    ],
+    [
+      "rigidly attached features",
+      "are attached to",
+      "scene"
+    ],
+    [
+      "poses of transparent objects",
+      "belong to",
+      "transparent objects"
+    ],
+    [
+      "problem in vision",
+      "concerns",
+      "perception of transparent objects"
+    ],
+    [
+      "multiple layers",
+      "have",
+      "refractive indices"
+    ],
+    [
+      "poses of transparent objects",
+      "are recovered from",
+      "known motion"
+    ],
+    [
+      "features",
+      "behave differently from",
+      "rigidly attached features"
+    ],
+    [
+      "features",
+      "are imaged through",
+      "transparent objects"
+    ],
+    [
+      "objects",
+      "have",
+      "refractive indices"
+    ],
+    [
+      "shapes of transparent objects",
+      "are recovered from",
+      "high accuracy"
+    ],
+    [
+      "transparent objects",
+      "presents",
+      "scene"
+    ],
+    [
+      "perception of transparent objects",
+      "is from",
+      "images"
+    ],
+    [
+      "objects",
+      "may be composed of",
+      "multiple layers"
+    ],
+    [
+      "perception of transparent objects",
+      "involves",
+      "transparent objects"
+    ],
+    [
+      "presence of transparent objects",
+      "is in",
+      "scene"
+    ],
+    [
+      "moving observer",
+      "observes",
+      "transparent objects"
+    ],
+    [
+      "algorithm",
+      "has",
+      "practical feasibility"
+    ],
+    [
+      "shapes of transparent objects",
+      "are recovered from",
+      "known motion"
+    ],
+    [
+      "model-based approach",
+      "recovers",
+      "poses of transparent objects"
+    ],
+    [
+      "real scenes",
+      "include",
+      "transparent objects"
+    ],
+    [
+      "practical feasibility",
+      "concerns",
+      "algorithm"
+    ],
+    [
+      "shapes of transparent objects",
+      "belong to",
+      "transparent objects"
+    ],
+    [
+      "model-based approach",
+      "recovers",
+      "shapes of transparent objects"
+    ],
+    [
+      "paper",
+      "presents",
+      "model-based approach"
+    ],
+    [
+      "algorithm",
+      "recovers",
+      "shapes of transparent objects"
+    ],
+    [
+      "single image",
+      "is used to detect",
+      "presence of transparent objects"
+    ],
+    [
+      "algorithm",
+      "is applied to",
+      "real scenes"
+    ],
+    [
+      "paper",
+      "explores",
+      "transparent objects"
+    ],
+    [
+      "algorithm",
+      "achieves",
+      "high accuracy"
+    ],
+    [
+      "model-based approach",
+      "uses",
+      "known motion"
+    ],
+    [
+      "perception of transparent objects",
+      "is",
+      "problem in vision"
+    ]
+  ],
+  "edges": [
+    "recovers",
+    "are recovered from",
+    "verify",
+    "achieves",
+    "observes",
+    "is in",
+    "explores",
+    "is from",
+    "is",
+    "belong to",
+    "are attached to",
+    "behave differently from",
+    "evaluate",
+    "is used to detect",
+    "is applied to",
+    "are imaged through",
+    "have",
+    "presents",
+    "involves",
+    "may be composed of",
+    "concerns",
+    "uses",
+    "include",
+    "has"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Dorrite",
+    "grey",
+    "IMA approved mineral",
+    "streak color",
+    "John A Dorr",
+    "IMA",
+    "mineral",
+    "rhonite group"
+  ],
+  "relations": [
+    [
+      "Dorrite",
+      "belongs to",
+      "rhonite group"
+    ],
+    [
+      "streak color",
+      "is",
+      "grey"
+    ],
+    [
+      "Dorrite",
+      "is named after",
+      "John A Dorr"
+    ],
+    [
+      "Dorrite",
+      "has streak color",
+      "grey"
+    ],
+    [
+      "streak color",
+      "is property of",
+      "Dorrite"
+    ],
+    [
+      "IMA approved mineral",
+      "is approved by",
+      "IMA"
+    ],
+    [
+      "Dorrite",
+      "is",
+      "IMA approved mineral"
+    ],
+    [
+      "Dorrite",
+      "is a",
+      "mineral"
+    ]
+  ],
+  "edges": [
+    "is named after",
+    "is approved by",
+    "is property of",
+    "belongs to",
+    "is a",
+    "is",
+    "has streak color"
+  ]
+}

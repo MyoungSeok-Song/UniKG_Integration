@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "United States of America",
+    "Abraham A. Ribicoff",
+    "Casey Ribicoff"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "has spouse",
+      "Casey Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "died in",
+      "United States of America"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "United States of America"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has spouse",
+    "died in"
+  ]
+}

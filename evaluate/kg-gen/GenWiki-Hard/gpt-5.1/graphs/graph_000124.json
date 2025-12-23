@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "town of Shirdi",
+    "SAG",
+    "Shirdi Airport",
+    "VASD",
+    "ICAO",
+    "IATA",
+    "Maharashtra",
+    "Shirdi",
+    "Kakadi village",
+    "India"
+  ],
+  "relations": [
+    [
+      "Shirdi Airport",
+      "has IATA code",
+      "SAG"
+    ],
+    [
+      "town of Shirdi",
+      "is in",
+      "Maharashtra"
+    ],
+    [
+      "town of Shirdi",
+      "is in",
+      "India"
+    ],
+    [
+      "Shirdi Airport",
+      "has ICAO code",
+      "VASD"
+    ],
+    [
+      "Shirdi Airport",
+      "is about 14 km south-west of",
+      "town of Shirdi"
+    ],
+    [
+      "Maharashtra",
+      "is in",
+      "India"
+    ],
+    [
+      "Shirdi Airport",
+      "is located at",
+      "Kakadi village"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is located at",
+    "has IATA code",
+    "is about 14 km south-west of",
+    "is in"
+  ]
+}

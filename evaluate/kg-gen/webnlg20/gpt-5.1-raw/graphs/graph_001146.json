@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "city of Dijon",
+    "undergraduate students",
+    "21000",
+    "16,800 undergraduate students",
+    "staff members",
+    "postal code 21000",
+    "Dijon",
+    "University of Burgundy",
+    "2,900 staff members"
+  ],
+  "relations": [
+    [
+      "Dijon",
+      "has postal code",
+      "postal code 21000"
+    ],
+    [
+      "2,900 staff members",
+      "is a count of",
+      "staff members"
+    ],
+    [
+      "16,800 undergraduate students",
+      "is a count of",
+      "undergraduate students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "16,800 undergraduate students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "2,900 staff members"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "city of Dijon",
+      "has postal code",
+      "postal code 21000"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "undergraduate students"
+    ],
+    [
+      "postal code 21000",
+      "equals",
+      "21000"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "staff members"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "city of Dijon"
+    ]
+  ],
+  "edges": [
+    "has postal code",
+    "has",
+    "is a count of",
+    "is located in",
+    "equals"
+  ]
+}

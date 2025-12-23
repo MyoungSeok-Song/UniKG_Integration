@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "budget",
+    "Super Capers",
+    "$30,955",
+    "2,000,000",
+    "film",
+    "98 minutes",
+    "gross income"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "has gross income",
+      "$30,955"
+    ],
+    [
+      "film",
+      "has runtime",
+      "98 minutes"
+    ],
+    [
+      "budget",
+      "equals",
+      "2,000,000"
+    ],
+    [
+      "gross income",
+      "equals",
+      "$30,955"
+    ],
+    [
+      "film",
+      "has gross income",
+      "$30,955"
+    ],
+    [
+      "Super Capers",
+      "has runtime",
+      "98 minutes"
+    ],
+    [
+      "film",
+      "has budget",
+      "2,000,000"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "has budget",
+      "2,000,000"
+    ]
+  ],
+  "edges": [
+    "has budget",
+    "has runtime",
+    "equals",
+    "has gross income",
+    "is a"
+  ]
+}

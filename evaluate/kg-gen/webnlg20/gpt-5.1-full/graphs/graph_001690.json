@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "record label",
+    "Polydor Records",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "Squeeze",
+    "rock album",
+    "San Francisco"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded under",
+      "Polydor Records"
+    ],
+    [
+      "Squeeze album",
+      "is by",
+      "The Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is a",
+      "rock album"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "Squeeze album",
+      "was succeeded by",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "was recorded under",
+    "is by",
+    "was recorded in",
+    "was succeeded by",
+    "is a"
+  ]
+}

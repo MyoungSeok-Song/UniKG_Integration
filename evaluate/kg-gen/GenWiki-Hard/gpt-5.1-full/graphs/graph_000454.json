@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Kent",
+    "Maidstone",
+    "south-east",
+    "parish",
+    "East Sutton",
+    "6 miles",
+    "England"
+  ],
+  "relations": [
+    [
+      "Kent",
+      "is located in",
+      "England"
+    ],
+    [
+      "East Sutton",
+      "is a",
+      "parish"
+    ],
+    [
+      "East Sutton",
+      "is located in",
+      "England"
+    ],
+    [
+      "Maidstone",
+      "is located in",
+      "Kent"
+    ],
+    [
+      "East Sutton",
+      "is located in",
+      "Kent"
+    ],
+    [
+      "East Sutton",
+      "is approximately 6 miles south-east of",
+      "Maidstone"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is approximately 6 miles south-east of",
+    "is located in"
+  ]
+}

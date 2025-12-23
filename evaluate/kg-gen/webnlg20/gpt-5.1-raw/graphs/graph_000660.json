@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "religion",
+    "Turkish people",
+    "irreligion",
+    "some Turkish people"
+  ],
+  "relations": [
+    [
+      "religion",
+      "of",
+      "some Turkish people"
+    ],
+    [
+      "religion",
+      "could be defined as",
+      "irreligion"
+    ],
+    [
+      "some Turkish people",
+      "are",
+      "Turkish people"
+    ]
+  ],
+  "edges": [
+    "could be defined as",
+    "are",
+    "of"
+  ]
+}

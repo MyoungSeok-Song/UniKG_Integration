@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Cyril Leonard",
+    "business",
+    "Mayfair"
+  ],
+  "relations": [
+    [
+      "business",
+      "is located in",
+      "Mayfair"
+    ],
+    [
+      "Cyril Leonard",
+      "is a",
+      "business"
+    ],
+    [
+      "Cyril Leonard",
+      "is located in",
+      "Mayfair"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

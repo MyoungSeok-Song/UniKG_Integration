@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Gymnogaster",
+    "fungus",
+    "taxon Gymnogaster"
+  ],
+  "relations": [
+    [
+      "Gymnogaster",
+      "belongs to",
+      "taxon Gymnogaster"
+    ],
+    [
+      "Gymnogaster",
+      "is a",
+      "fungus"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is a"
+  ]
+}

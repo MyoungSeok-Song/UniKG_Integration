@@ -1,0 +1,200 @@
+{
+  "entities": [
+    "automatic evaluation",
+    "LFG",
+    "system",
+    "stochastic disambiguation techniques",
+    "experimental evaluation",
+    "sentence condensation systems",
+    "transfer component",
+    "maximum-entropy model",
+    "sentence condensation",
+    "manual evaluation",
+    "overall summarization quality",
+    "stochastic output selection",
+    "Lexical-Functional Grammars",
+    "standard parser evaluation methods",
+    "proposed system",
+    "parse reduction",
+    "summarization quality",
+    "linguistic parser/generator",
+    "constraint-based parser/generator",
+    "automatic parse-based evaluation",
+    "generated strings",
+    "ambiguity packing",
+    "packed parse forests",
+    "state-of-the-art",
+    "parser/generator for LFG",
+    "guaranteed grammaticality"
+  ],
+  "relations": [
+    [
+      "proposed system",
+      "uses",
+      "constraint-based parser/generator"
+    ],
+    [
+      "system",
+      "incorporates",
+      "linguistic parser/generator"
+    ],
+    [
+      "LFG",
+      "is used for",
+      "sentence condensation"
+    ],
+    [
+      "system",
+      "incorporates",
+      "transfer component"
+    ],
+    [
+      "stochastic disambiguation techniques",
+      "are for",
+      "Lexical-Functional Grammars"
+    ],
+    [
+      "ambiguity packing",
+      "is for",
+      "Lexical-Functional Grammars"
+    ],
+    [
+      "ambiguity packing",
+      "is applied to",
+      "sentence condensation"
+    ],
+    [
+      "overall summarization quality",
+      "is",
+      "summarization quality"
+    ],
+    [
+      "linguistic parser/generator",
+      "is",
+      "parser/generator for LFG"
+    ],
+    [
+      "automatic evaluation",
+      "evaluates",
+      "summarization quality"
+    ],
+    [
+      "maximum-entropy model",
+      "is for",
+      "stochastic output selection"
+    ],
+    [
+      "Lexical-Functional Grammars",
+      "is abbreviated as",
+      "LFG"
+    ],
+    [
+      "system",
+      "incorporates",
+      "maximum-entropy model"
+    ],
+    [
+      "experimental evaluation",
+      "shows correlation between",
+      "automatic parse-based evaluation"
+    ],
+    [
+      "overall summarization quality",
+      "is",
+      "state-of-the-art"
+    ],
+    [
+      "transfer component",
+      "is for",
+      "parse reduction"
+    ],
+    [
+      "stochastic disambiguation techniques",
+      "are applied to",
+      "sentence condensation"
+    ],
+    [
+      "proposed system",
+      "is",
+      "system"
+    ],
+    [
+      "guaranteed grammaticality",
+      "is due to",
+      "constraint-based parser/generator"
+    ],
+    [
+      "standard parser evaluation methods",
+      "are for",
+      "automatic evaluation"
+    ],
+    [
+      "manual evaluation",
+      "is of",
+      "generated strings"
+    ],
+    [
+      "parse reduction",
+      "operates on",
+      "packed parse forests"
+    ],
+    [
+      "overall summarization quality",
+      "is of",
+      "proposed system"
+    ],
+    [
+      "proposed system",
+      "has",
+      "guaranteed grammaticality"
+    ],
+    [
+      "automatic evaluation",
+      "is for",
+      "sentence condensation systems"
+    ],
+    [
+      "automatic parse-based evaluation",
+      "is a type of",
+      "automatic evaluation"
+    ],
+    [
+      "summarization quality",
+      "is of",
+      "sentence condensation systems"
+    ],
+    [
+      "experimental evaluation",
+      "is of",
+      "summarization quality"
+    ],
+    [
+      "parser/generator for LFG",
+      "is for",
+      "LFG"
+    ],
+    [
+      "experimental evaluation",
+      "shows correlation between",
+      "manual evaluation"
+    ]
+  ],
+  "edges": [
+    "is due to",
+    "is applied to",
+    "operates on",
+    "are applied to",
+    "is of",
+    "is a type of",
+    "is",
+    "is for",
+    "shows correlation between",
+    "is abbreviated as",
+    "are for",
+    "is used for",
+    "has",
+    "evaluates",
+    "incorporates",
+    "uses"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "England",
+    "Doomsday argument",
+    "University of Cambridge",
+    "Brandon Carter",
+    "January 1st, 1942",
+    "Dennis William Sciama",
+    "Anthropic Principle"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "graduated from",
+      "University of Cambridge"
+    ],
+    [
+      "Brandon Carter",
+      "was born in",
+      "January 1st, 1942"
+    ],
+    [
+      "Brandon Carter",
+      "worked on",
+      "Anthropic Principle"
+    ],
+    [
+      "Dennis William Sciama",
+      "was doctoral advisor of",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "is known for",
+      "Anthropic Principle"
+    ],
+    [
+      "Brandon Carter",
+      "is known for",
+      "Doomsday argument"
+    ],
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ]
+  ],
+  "edges": [
+    "worked on",
+    "had doctoral advisor",
+    "was doctoral advisor of",
+    "is known for",
+    "graduated from",
+    "was born in"
+  ]
+}

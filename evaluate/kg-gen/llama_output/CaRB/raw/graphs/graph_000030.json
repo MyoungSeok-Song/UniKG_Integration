@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "villages",
+    "sites",
+    "environments",
+    "housing",
+    "community"
+  ],
+  "relations": [
+    [
+      "villages",
+      "had",
+      "integrated community amenities"
+    ],
+    [
+      "villages",
+      "had",
+      "attractive physical environments"
+    ],
+    [
+      "villages",
+      "were located close to",
+      "industrial sites"
+    ],
+    [
+      "villages",
+      "were generally physically separated from",
+      "industrial sites"
+    ],
+    [
+      "villages",
+      "consisted of",
+      "high quality housing"
+    ]
+  ],
+  "edges": [
+    "were generally physically separated from",
+    "were located close to",
+    "had",
+    "consisted of"
+  ]
+}

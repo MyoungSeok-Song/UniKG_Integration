@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "city",
+    "population density",
+    "1604",
+    "Juan Nolasco",
+    "Pacific Standard Time Zone",
+    "leaders"
+  ],
+  "relations": [
+    [
+      "Juan Nolasco",
+      "is leader of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has attribute",
+      "population density"
+    ],
+    [
+      "Ciudad Ayala",
+      "is situated in time zone",
+      "Pacific Standard Time Zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604"
+    ],
+    [
+      "Juan Nolasco",
+      "is one of the",
+      "leaders"
+    ]
+  ],
+  "edges": [
+    "is one of the",
+    "is a",
+    "has attribute",
+    "is leader of",
+    "has population density",
+    "has value",
+    "is situated in time zone"
+  ]
+}

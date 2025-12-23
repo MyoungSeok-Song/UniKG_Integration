@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "species",
+    "taxon",
+    "Cochylimorpha nuristana",
+    "Cochylimorpha"
+  ],
+  "relations": [
+    [
+      "Cochylimorpha nuristana",
+      "is a taxon",
+      "taxon"
+    ],
+    [
+      "Cochylimorpha nuristana",
+      "is a",
+      "species"
+    ],
+    [
+      "species",
+      "of",
+      "Cochylimorpha"
+    ],
+    [
+      "Cochylimorpha nuristana",
+      "is a species of",
+      "Cochylimorpha"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "is a species of",
+    "is a taxon"
+  ]
+}

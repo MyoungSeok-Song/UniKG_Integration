@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Mermaid",
+    "Michael Jackson",
+    "Train",
+    "Stargate",
+    "Michael Jackson's production team",
+    "Espen Lind",
+    "Benny Blanco"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is song by",
+      "Train"
+    ],
+    [
+      "Benny Blanco",
+      "is",
+      "Benny Blanco"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Stargate",
+      "is",
+      "Michael Jackson's production team"
+    ],
+    [
+      "Stargate",
+      "is associated with",
+      "Benny Blanco"
+    ],
+    [
+      "Stargate",
+      "is production team of",
+      "Michael Jackson"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Stargate"
+    ],
+    [
+      "Michael Jackson's production team",
+      "is associated with",
+      "Benny Blanco"
+    ]
+  ],
+  "edges": [
+    "is song by",
+    "is production team of",
+    "is",
+    "was written by",
+    "is associated with"
+  ]
+}

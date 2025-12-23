@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "total population",
+    "Darinka Dentcheva",
+    "22,591.38",
+    "New Jersey"
+  ],
+  "relations": [
+    [
+      "total population",
+      "is",
+      "22,591.38"
+    ],
+    [
+      "New Jersey",
+      "has a total population of",
+      "22,591.38"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was born in",
+      "New Jersey"
+    ],
+    [
+      "New Jersey",
+      "has",
+      "total population"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has",
+    "is",
+    "has a total population of"
+  ]
+}

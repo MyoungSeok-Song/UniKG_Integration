@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "posyolok",
+    "Astrakhan Oblast",
+    "Sennoy",
+    "Russia"
+  ],
+  "relations": [
+    [
+      "Sennoy",
+      "is a",
+      "posyolok"
+    ],
+    [
+      "Sennoy",
+      "is in",
+      "Astrakhan Oblast"
+    ],
+    [
+      "Sennoy",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Astrakhan Oblast",
+      "is in",
+      "Russia"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

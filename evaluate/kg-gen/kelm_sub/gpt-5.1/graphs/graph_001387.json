@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "1983",
+    "Wax",
+    "band Wax",
+    "RCA Records",
+    "Andrew Gold",
+    "United States"
+  ],
+  "relations": [
+    [
+      "band Wax",
+      "was formed in year",
+      "1983"
+    ],
+    [
+      "Wax",
+      "is same as",
+      "band Wax"
+    ],
+    [
+      "band Wax",
+      "is signed to",
+      "RCA Records"
+    ],
+    [
+      "Andrew Gold",
+      "is member of",
+      "band Wax"
+    ],
+    [
+      "band Wax",
+      "was formed in country",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is member of",
+    "is signed to",
+    "was formed in year",
+    "was formed in country",
+    "is same as"
+  ]
+}

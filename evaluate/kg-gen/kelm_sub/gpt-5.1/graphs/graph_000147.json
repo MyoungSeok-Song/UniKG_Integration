@@ -1,0 +1,26 @@
+{
+  "entities": [
+    "sea level",
+    "1113 metres",
+    "Sjenica",
+    "Kijevci, Sjenica",
+    "1113 metres above sea level",
+    "Kijevci"
+  ],
+  "relations": [
+    [
+      "Kijevci, Sjenica",
+      "is elevated",
+      "1113 metres above sea level"
+    ],
+    [
+      "1113 metres",
+      "above",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "above",
+    "is elevated"
+  ]
+}

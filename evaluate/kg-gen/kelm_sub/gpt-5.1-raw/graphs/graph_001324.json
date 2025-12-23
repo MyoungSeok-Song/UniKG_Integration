@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "association football",
+    "Jaroslav",
+    "1968 Summer Olympics",
+    "Bohemians 1905",
+    "Jaroslav Findejs",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Jaroslav Findejs",
+      "competed at",
+      "1968 Summer Olympics"
+    ],
+    [
+      "Jaroslav Findejs",
+      "born as",
+      "Jaroslav"
+    ],
+    [
+      "Jaroslav Findejs",
+      "is a",
+      "human being"
+    ],
+    [
+      "Jaroslav Findejs",
+      "played for",
+      "Bohemians 1905"
+    ],
+    [
+      "Jaroslav Findejs",
+      "played",
+      "association football"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "played",
+    "is a",
+    "competed at",
+    "born as"
+  ]
+}

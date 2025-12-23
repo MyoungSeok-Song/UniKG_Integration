@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Barford St. John",
+    "Royal Air Force station",
+    "Oxfordshire",
+    "Royal Air Force",
+    "Royal Air Force Barford St John",
+    "England"
+  ],
+  "relations": [
+    [
+      "Barford St. John",
+      "is",
+      "Barford St. John"
+    ],
+    [
+      "Royal Air Force Barford St John",
+      "also known as",
+      "Royal Air Force Barford St John"
+    ],
+    [
+      "Royal Air Force Barford St John",
+      "located north of",
+      "Barford St. John"
+    ],
+    [
+      "Royal Air Force station",
+      "operated by",
+      "Royal Air Force"
+    ],
+    [
+      "Oxfordshire",
+      "located in",
+      "England"
+    ],
+    [
+      "Royal Air Force Barford St John",
+      "is",
+      "Royal Air Force station"
+    ],
+    [
+      "Barford St. John",
+      "located in",
+      "Oxfordshire"
+    ]
+  ],
+  "edges": [
+    "operated by",
+    "also known as",
+    "is",
+    "located north of",
+    "located in"
+  ]
+}

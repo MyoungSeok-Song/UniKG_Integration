@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Aerostatics",
+    "Fluid mechanics",
+    "main category of Aerostatics"
+  ],
+  "relations": [
+    [
+      "main category of Aerostatics",
+      "is",
+      "Fluid mechanics"
+    ],
+    [
+      "Aerostatics",
+      "has main category",
+      "Fluid mechanics"
+    ]
+  ],
+  "edges": [
+    "has main category",
+    "is"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "William R. Cruse",
+    "William"
+  ],
+  "relations": [
+    [
+      "William R. Cruse",
+      "has given name",
+      "William"
+    ],
+    [
+      "William",
+      "is given name of",
+      "William R. Cruse"
+    ],
+    [
+      "William R. Cruse",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is given name of",
+    "has given name",
+    "is a"
+  ]
+}

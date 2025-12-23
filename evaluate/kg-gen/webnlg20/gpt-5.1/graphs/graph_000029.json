@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "Stuttgart",
+    "Karlsruhe, Germany",
+    "Germany",
+    "Israel",
+    "Israeli",
+    "school of Applied Arts in Stuttgart",
+    "Karlsruhe",
+    "Israel's national language",
+    "Modern Hebrew",
+    "school of Applied Arts"
+  ],
+  "relations": [
+    [
+      "Israel",
+      "has national language",
+      "Modern Hebrew"
+    ],
+    [
+      "Israel",
+      "has national language",
+      "Israel's national language"
+    ],
+    [
+      "Karlsruhe",
+      "is in",
+      "Germany"
+    ],
+    [
+      "school of Applied Arts in Stuttgart",
+      "is located in",
+      "Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe, Germany"
+    ],
+    [
+      "Israel's national language",
+      "is",
+      "Modern Hebrew"
+    ],
+    [
+      "Liselotte Grschebina",
+      "attended",
+      "school of Applied Arts in Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "is an",
+      "Israeli"
+    ],
+    [
+      "Karlsruhe, Germany",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has national language",
+    "attended",
+    "is located in",
+    "was born in",
+    "is an",
+    "is in"
+  ]
+}

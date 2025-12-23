@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "2010 baseball season",
+    "United States",
+    "Detroit Tigers"
+  ],
+  "relations": [
+    [
+      "Detroit Tigers",
+      "is based in",
+      "United States"
+    ],
+    [
+      "Detroit Tigers",
+      "played in",
+      "2010 baseball season"
+    ],
+    [
+      "2010 baseball season",
+      "included team",
+      "Detroit Tigers"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "played in",
+    "included team"
+  ]
+}

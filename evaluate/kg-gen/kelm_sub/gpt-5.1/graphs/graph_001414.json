@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Jöns Jacob Berzelius",
+    "halogen",
+    "main group element halogen",
+    "periodic table"
+  ],
+  "relations": [
+    [
+      "main group element halogen",
+      "is part of",
+      "periodic table"
+    ],
+    [
+      "halogen",
+      "is part of",
+      "periodic table"
+    ],
+    [
+      "main group element halogen",
+      "was discovered by",
+      "Jöns Jacob Berzelius"
+    ],
+    [
+      "halogen",
+      "was discovered by",
+      "Jöns Jacob Berzelius"
+    ]
+  ],
+  "edges": [
+    "was discovered by",
+    "is part of"
+  ]
+}

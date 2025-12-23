@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "3 June 1963",
+    "1992 Summer Olympics",
+    "Jose Luiz Aguiar e Ramalho",
+    "athlete",
+    "men's 100 metres",
+    "human being"
+  ],
+  "relations": [
+    [
+      "1992 Summer Olympics",
+      "includes event",
+      "men's 100 metres"
+    ],
+    [
+      "Jose Luiz Aguiar e Ramalho",
+      "competed in",
+      "men's 100 metres"
+    ],
+    [
+      "Jose Luiz Aguiar e Ramalho",
+      "is a",
+      "human being"
+    ],
+    [
+      "Jose Luiz Aguiar e Ramalho",
+      "was born on",
+      "3 June 1963"
+    ],
+    [
+      "Jose Luiz Aguiar e Ramalho",
+      "is an",
+      "athlete"
+    ],
+    [
+      "Jose Luiz Aguiar e Ramalho",
+      "competed in",
+      "1992 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "includes event",
+    "is an",
+    "is a",
+    "was born on"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "bass guitar",
+    "Human being",
+    "jazz musician",
+    "Osama Afifi"
+  ],
+  "relations": [
+    [
+      "Osama Afifi",
+      "is a",
+      "Human being"
+    ],
+    [
+      "Osama Afifi",
+      "is a",
+      "jazz musician"
+    ],
+    [
+      "Osama Afifi",
+      "plays",
+      "bass guitar"
+    ],
+    [
+      "jazz musician",
+      "plays",
+      "bass guitar"
+    ]
+  ],
+  "edges": [
+    "plays",
+    "is a"
+  ]
+}

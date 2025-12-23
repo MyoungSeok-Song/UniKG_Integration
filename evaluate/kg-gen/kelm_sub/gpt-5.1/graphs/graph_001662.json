@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "The Lady in the Water",
+    "films",
+    "costume designer",
+    "July 7, 1949",
+    "The Girl in the Coffin",
+    "New York City",
+    "Ellen Mirojnick",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Ellen Mirojnick",
+      "worked on",
+      "The Lady in the Water"
+    ],
+    [
+      "Ellen Mirojnick",
+      "was born on",
+      "July 7, 1949"
+    ],
+    [
+      "Ellen Mirojnick",
+      "worked on",
+      "films"
+    ],
+    [
+      "films",
+      "include",
+      "The Lady in the Water"
+    ],
+    [
+      "New York City",
+      "is in",
+      "United States"
+    ],
+    [
+      "Ellen Mirojnick",
+      "is a",
+      "costume designer"
+    ],
+    [
+      "Ellen Mirojnick",
+      "worked on",
+      "The Girl in the Coffin"
+    ],
+    [
+      "films",
+      "include",
+      "The Girl in the Coffin"
+    ],
+    [
+      "Ellen Mirojnick",
+      "was born on",
+      "New York City"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "include",
+    "is a",
+    "worked on",
+    "is in"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "noise rock",
+    "Turn Me On",
+    "Wharton Tiers",
+    "noise rock genre",
+    "punk blues album",
+    "35 minutes 10 seconds",
+    "run time of 35 minutes 10 seconds",
+    "producer"
+  ],
+  "relations": [
+    [
+      "run time of 35 minutes 10 seconds",
+      "equals",
+      "35 minutes 10 seconds"
+    ],
+    [
+      "Turn Me On",
+      "has producer",
+      "Wharton Tiers"
+    ],
+    [
+      "Turn Me On",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "punk blues album"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "noise rock genre"
+    ],
+    [
+      "producer",
+      "is",
+      "Wharton Tiers"
+    ],
+    [
+      "Turn Me On",
+      "has",
+      "run time of 35 minutes 10 seconds"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "has",
+    "equals",
+    "is",
+    "has producer"
+  ]
+}

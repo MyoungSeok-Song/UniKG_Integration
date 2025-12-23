@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "song",
+    "3 minutes 16 seconds",
+    "this'll be My Year",
+    "Train",
+    "twenty seventh of December 2012",
+    "December 27, 2012",
+    "Espen Lind",
+    "release date",
+    "writer",
+    "total runtime",
+    "three minutes and sixteen seconds",
+    "Mermaid",
+    "band train"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "has",
+      "total runtime"
+    ],
+    [
+      "release date",
+      "is",
+      "twenty seventh of December 2012"
+    ],
+    [
+      "total runtime",
+      "is",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "Espen Lind",
+      "is writer of",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "has",
+      "release date"
+    ],
+    [
+      "Mermaid",
+      "was preceded by",
+      "this'll be My Year"
+    ],
+    [
+      "Mermaid",
+      "has",
+      "writer"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "band train"
+    ],
+    [
+      "writer",
+      "is",
+      "Espen Lind"
+    ]
+  ],
+  "edges": [
+    "was preceded by",
+    "is a",
+    "has",
+    "is by",
+    "is",
+    "is writer of"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "total population",
+    "Lady Anne Monson",
+    "country’s demonym",
+    "January 1, 1726",
+    "botany",
+    "India",
+    "study of botany",
+    "1,293,057,000",
+    "Indian"
+  ],
+  "relations": [
+    [
+      "India",
+      "has country’s demonym",
+      "Indian"
+    ],
+    [
+      "India",
+      "has total population",
+      "1,293,057,000"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born on",
+      "January 1, 1726"
+    ],
+    [
+      "Lady Anne Monson",
+      "is known for",
+      "study of botany"
+    ],
+    [
+      "Lady Anne Monson",
+      "resided in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is known for",
+    "was born on",
+    "resided in",
+    "has country’s demonym",
+    "has total population"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Myanmar",
+    "education",
+    "Tamils who settled there 200 years ago",
+    "Tamil language",
+    "Tamils",
+    "establishments of Tamil medium schools",
+    "Tamil medium schools"
+  ],
+  "relations": [
+    [
+      "Tamils who settled there 200 years ago",
+      "are",
+      "Myanmar"
+    ],
+    [
+      "education",
+      "is provided by",
+      "Tamils who settled there 200 years ago"
+    ],
+    [
+      "education",
+      "is in",
+      "Tamil language"
+    ],
+    [
+      "establishments of Tamil medium schools",
+      "are for",
+      "Tamil medium schools"
+    ],
+    [
+      "establishments of Tamil medium schools",
+      "are",
+      "Myanmar"
+    ],
+    [
+      "Tamils",
+      "are",
+      "Tamils who settled there 200 years ago"
+    ],
+    [
+      "Tamil medium schools",
+      "provide",
+      "education"
+    ]
+  ],
+  "edges": [
+    "are",
+    "are for",
+    "provide",
+    "is provided by",
+    "is in"
+  ]
+}

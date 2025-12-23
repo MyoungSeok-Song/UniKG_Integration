@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Arapiraca",
+    "Estádio Municipal Coaracy da Mata Fonseca",
+    "Campeonato Brasileiro Série C",
+    "full name of the club is \"Agremiação Sportiva Arapiraquense\"",
+    "17000 members"
+  ],
+  "relations": [
+    [
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\"",
+      "plays in league",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\"",
+      "has full name expression",
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\""
+    ],
+    [
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\"",
+      "refers to club",
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\""
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is ground of",
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\""
+    ],
+    [
+      "full name of the club is \"Agremiação Sportiva Arapiraquense\"",
+      "has",
+      "17000 members"
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is located in",
+      "Arapiraca"
+    ]
+  ],
+  "edges": [
+    "has full name expression",
+    "plays in league",
+    "refers to club",
+    "is ground of",
+    "is located in",
+    "has"
+  ]
+}

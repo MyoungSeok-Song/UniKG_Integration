@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "pianist",
+    "piano",
+    "1997",
+    "human being",
+    "Toby Hession"
+  ],
+  "relations": [
+    [
+      "Toby Hession",
+      "plays the",
+      "piano"
+    ],
+    [
+      "Toby Hession",
+      "is a",
+      "pianist"
+    ],
+    [
+      "Toby Hession",
+      "is a",
+      "human being"
+    ],
+    [
+      "Toby Hession",
+      "was born in",
+      "1997"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "plays the"
+  ]
+}

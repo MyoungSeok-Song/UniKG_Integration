@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Patiala",
+    "40 kilometers from Patiala",
+    "Sangrur",
+    "village",
+    "India",
+    "Punjab",
+    "NH-7",
+    "19 kilometers east of the city of Sangrur",
+    "district of Sangrur",
+    "Phaguwala"
+  ],
+  "relations": [
+    [
+      "Phaguwala",
+      "is located",
+      "19 kilometers east of the city of Sangrur"
+    ],
+    [
+      "Phaguwala",
+      "is located",
+      "NH-7"
+    ],
+    [
+      "Phaguwala",
+      "is located",
+      "district of Sangrur"
+    ],
+    [
+      "Phaguwala",
+      "is located",
+      "40 kilometers from Patiala"
+    ],
+    [
+      "Phaguwala",
+      "is located",
+      "Punjab"
+    ],
+    [
+      "Punjab",
+      "is in",
+      "India"
+    ],
+    [
+      "Phaguwala",
+      "is a",
+      "village"
+    ],
+    [
+      "Punjab",
+      "is also known as",
+      "Punjab"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located",
+    "is also known as",
+    "is in"
+  ]
+}

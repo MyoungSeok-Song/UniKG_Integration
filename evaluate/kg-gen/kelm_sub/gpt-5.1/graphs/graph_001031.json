@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "taxon Rohana",
+    "Apaturinae",
+    "Rohana parisatis",
+    "Apaturinae subfamily",
+    "type of Rohana parisatis",
+    "Rohana"
+  ],
+  "relations": [
+    [
+      "Apaturinae subfamily",
+      "is",
+      "Apaturinae"
+    ],
+    [
+      "Rohana",
+      "is taxon",
+      "taxon Rohana"
+    ],
+    [
+      "type of Rohana parisatis",
+      "refers to",
+      "Rohana parisatis"
+    ],
+    [
+      "taxon Rohana",
+      "belongs to",
+      "Apaturinae subfamily"
+    ],
+    [
+      "taxon Rohana",
+      "belongs to",
+      "Apaturinae"
+    ],
+    [
+      "taxon Rohana",
+      "has type",
+      "type of Rohana parisatis"
+    ],
+    [
+      "taxon Rohana",
+      "has type",
+      "Rohana parisatis"
+    ]
+  ],
+  "edges": [
+    "is",
+    "belongs to",
+    "refers to",
+    "is taxon",
+    "has type"
+  ]
+}

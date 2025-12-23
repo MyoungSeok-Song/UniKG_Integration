@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "village",
+    "Balampally",
+    "India",
+    "Telangana",
+    "Yadadri Bhuvanagiri district"
+  ],
+  "relations": [
+    [
+      "Balampally",
+      "is a",
+      "village"
+    ],
+    [
+      "Balampally",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Yadadri Bhuvanagiri district",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Balampally",
+      "is in",
+      "Yadadri Bhuvanagiri district"
+    ],
+    [
+      "Balampally",
+      "is in",
+      "India"
+    ],
+    [
+      "Telangana",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

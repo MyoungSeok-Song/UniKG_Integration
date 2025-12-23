@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "sludge metal genre",
+    "Nord",
+    "subgenres of sludge metal",
+    "sludge metal",
+    "album Nord",
+    "Stoner sludge",
+    "Southern sludge",
+    "Year of No Light",
+    "post metal"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is",
+      "album Nord"
+    ],
+    [
+      "Stoner sludge",
+      "is one of",
+      "subgenres of sludge metal"
+    ],
+    [
+      "Stoner sludge",
+      "is subgenre of",
+      "sludge metal"
+    ],
+    [
+      "album Nord",
+      "is",
+      "sludge metal"
+    ],
+    [
+      "Southern sludge",
+      "is one of",
+      "subgenres of sludge metal"
+    ],
+    [
+      "album Nord",
+      "is by",
+      "Year of No Light"
+    ],
+    [
+      "Southern sludge",
+      "is subgenre of",
+      "sludge metal"
+    ],
+    [
+      "album Nord",
+      "is",
+      "post metal"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is subgenre of",
+    "is by",
+    "is one of"
+  ]
+}

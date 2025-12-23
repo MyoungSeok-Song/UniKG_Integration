@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "twenty districts",
+    "Yendi Municipal District",
+    "Yendi",
+    "capital",
+    "north Ghana",
+    "Northern Region",
+    "Ghana"
+  ],
+  "relations": [
+    [
+      "twenty districts",
+      "is in",
+      "Northern Region"
+    ],
+    [
+      "capital",
+      "is",
+      "Yendi"
+    ],
+    [
+      "north Ghana",
+      "is in",
+      "Ghana"
+    ],
+    [
+      "Yendi Municipal District",
+      "is in",
+      "twenty districts"
+    ],
+    [
+      "Northern Region",
+      "is in",
+      "north Ghana"
+    ],
+    [
+      "Yendi Municipal District",
+      "has capital",
+      "Yendi"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has capital",
+    "is in"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Peloponnese",
+    "limestone",
+    "Mount Erymanthos",
+    "Achaea",
+    "Greece"
+  ],
+  "relations": [
+    [
+      "Mount Erymanthos",
+      "refers to",
+      "Mount Erymanthos"
+    ],
+    [
+      "Mount Erymanthos",
+      "is located in",
+      "Greece"
+    ],
+    [
+      "Achaea",
+      "refers to",
+      "Achaea"
+    ],
+    [
+      "Achaea",
+      "is part of",
+      "Peloponnese"
+    ],
+    [
+      "Mount Erymanthos",
+      "is made of",
+      "limestone"
+    ],
+    [
+      "Mount Erymanthos",
+      "is located in",
+      "Achaea"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is made of",
+    "is located in",
+    "is part of"
+  ]
+}

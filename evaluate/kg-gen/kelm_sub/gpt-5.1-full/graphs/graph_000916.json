@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Taiwan",
+    "TV show",
+    "Variety Big Brother",
+    "language of the TV show",
+    "China Television",
+    "Standard Chinese"
+  ],
+  "relations": [
+    [
+      "Standard Chinese",
+      "is",
+      "language of the TV show"
+    ],
+    [
+      "Variety Big Brother",
+      "is shown on",
+      "China Television"
+    ],
+    [
+      "Variety Big Brother",
+      "originates in",
+      "Taiwan"
+    ],
+    [
+      "Variety Big Brother",
+      "is",
+      "Variety Big Brother"
+    ],
+    [
+      "Variety Big Brother",
+      "is",
+      "TV show"
+    ]
+  ],
+  "edges": [
+    "is shown on",
+    "is",
+    "originates in"
+  ]
+}

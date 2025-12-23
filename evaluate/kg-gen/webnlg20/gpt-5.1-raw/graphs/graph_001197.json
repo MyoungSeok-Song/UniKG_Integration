@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Hubei Province",
+    "October 13th 1964",
+    "People's Republic of China",
+    "Zaoyang",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Zaoyang",
+      "is in",
+      "Hubei Province"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Hubei Province"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ],
+    [
+      "Nie Haisheng",
+      "is from",
+      "People's Republic of China"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13th 1964"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is from",
+    "was born on",
+    "is in"
+  ]
+}

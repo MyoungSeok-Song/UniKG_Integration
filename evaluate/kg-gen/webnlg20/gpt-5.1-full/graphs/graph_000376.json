@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "India",
+    "leaders of India",
+    "nationality",
+    "Chief Justice",
+    "Lady Anne Monson",
+    "3,287,590 km^2",
+    "total area",
+    "English"
+  ],
+  "relations": [
+    [
+      "India",
+      "has total area",
+      "3,287,590 km^2"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality",
+      "English"
+    ],
+    [
+      "Chief Justice",
+      "is one of",
+      "leaders of India"
+    ]
+  ],
+  "edges": [
+    "is one of",
+    "has nationality",
+    "has total area"
+  ]
+}

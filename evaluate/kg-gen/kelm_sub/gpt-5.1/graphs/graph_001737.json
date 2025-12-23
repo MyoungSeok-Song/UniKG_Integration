@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "FC Strogino Moscow",
+    "male",
+    "Russia",
+    "association football player",
+    "Ruslan Muradov",
+    "football",
+    "5 February 1993"
+  ],
+  "relations": [
+    [
+      "Ruslan Muradov",
+      "plays",
+      "football"
+    ],
+    [
+      "Ruslan Muradov",
+      "was born on",
+      "Russia"
+    ],
+    [
+      "Ruslan Muradov",
+      "has gender",
+      "male"
+    ],
+    [
+      "Ruslan Muradov",
+      "has occupation",
+      "association football player"
+    ],
+    [
+      "Ruslan Muradov",
+      "plays",
+      "FC Strogino Moscow"
+    ],
+    [
+      "Ruslan Muradov",
+      "was born on",
+      "5 February 1993"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has occupation",
+    "has gender",
+    "plays"
+  ]
+}

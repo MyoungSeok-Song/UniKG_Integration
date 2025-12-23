@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Nie Haisheng",
+    "2005-040A",
+    "Shenzhou 6 mission",
+    "COSPAR ID",
+    "Shenzhou 6"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Shenzhou 6 mission",
+      "has COSPAR ID",
+      "2005-040A"
+    ],
+    [
+      "COSPAR ID",
+      "has value",
+      "2005-040A"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has COSPAR ID",
+    "took part in"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "year",
+    "events",
+    "1943 in sports",
+    "1944 in sports",
+    "football",
+    "1945 in sports"
+  ],
+  "relations": [
+    [
+      "events",
+      "include",
+      "1943 in sports"
+    ],
+    [
+      "year",
+      "has",
+      "events"
+    ],
+    [
+      "events",
+      "include",
+      "1945 in sports"
+    ],
+    [
+      "1944 in sports",
+      "is",
+      "year"
+    ],
+    [
+      "1944 in sports",
+      "include",
+      "football"
+    ],
+    [
+      "events",
+      "include",
+      "1944 in sports"
+    ],
+    [
+      "1944 in sports",
+      "is followed by",
+      "1945 in sports"
+    ]
+  ],
+  "edges": [
+    "include",
+    "is",
+    "has",
+    "is followed by"
+  ]
+}

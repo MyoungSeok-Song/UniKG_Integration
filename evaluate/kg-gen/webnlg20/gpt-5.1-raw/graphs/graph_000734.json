@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "1299 doctorate students",
+    "2900 staff members",
+    "27400 students",
+    "The University of Burgundy",
+    "doctorate degrees"
+  ],
+  "relations": [
+    [
+      "1299 doctorate students",
+      "are working on",
+      "doctorate degrees"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "2900 staff members"
+    ],
+    [
+      "1299 doctorate students",
+      "are part of",
+      "27400 students"
+    ],
+    [
+      "The University of Burgundy",
+      "services",
+      "27400 students"
+    ]
+  ],
+  "edges": [
+    "has",
+    "are working on",
+    "are part of",
+    "services"
+  ]
+}

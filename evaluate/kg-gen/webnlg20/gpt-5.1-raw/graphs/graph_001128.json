@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "orbital period",
+    "418476000000.0",
+    "Grigory Neujmin",
+    "1147 Stavropolis",
+    "apoapsis",
+    "1249.6 days"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "Grigory Neujmin"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6 days"
+    ]
+  ],
+  "edges": [
+    "was discovered by",
+    "has apoapsis",
+    "has orbital period"
+  ]
+}

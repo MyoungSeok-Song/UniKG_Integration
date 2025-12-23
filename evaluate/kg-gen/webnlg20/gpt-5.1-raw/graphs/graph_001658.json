@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "director",
+    "Death on a Factory Farm",
+    "Tom Simon"
+  ],
+  "relations": [
+    [
+      "Tom Simon",
+      "is director of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has director",
+      "Tom Simon"
+    ]
+  ],
+  "edges": [
+    "is director of",
+    "has director"
+  ]
+}

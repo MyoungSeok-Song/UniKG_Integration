@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "San Francisco's leaders",
+    "San Francisco",
+    "politician",
+    "Ed Lee"
+  ],
+  "relations": [
+    [
+      "Ed Lee",
+      "is a",
+      "politician"
+    ],
+    [
+      "San Francisco's leaders",
+      "are leaders of",
+      "San Francisco"
+    ],
+    [
+      "Ed Lee",
+      "is one of",
+      "San Francisco's leaders"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is one of",
+    "are leaders of"
+  ]
+}

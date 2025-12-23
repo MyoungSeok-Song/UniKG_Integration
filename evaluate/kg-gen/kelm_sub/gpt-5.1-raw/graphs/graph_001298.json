@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Human Powered Vehicles",
+    "motorcycle racer",
+    "Leif Gustafsson",
+    "October 7, 1951",
+    "man in a hat",
+    "hat"
+  ],
+  "relations": [
+    [
+      "Leif Gustafsson",
+      "was born on",
+      "October 7, 1951"
+    ],
+    [
+      "Leif Gustafsson",
+      "was also known as",
+      "man in a hat"
+    ],
+    [
+      "Leif Gustafsson",
+      "competed in",
+      "Human Powered Vehicles"
+    ],
+    [
+      "Leif Gustafsson",
+      "is a",
+      "motorcycle racer"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was born on",
+    "was also known as",
+    "is a"
+  ]
+}

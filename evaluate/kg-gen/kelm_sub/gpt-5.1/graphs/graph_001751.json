@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "United Kingdom",
+    "football player",
+    "6 June 1961",
+    "Paul Compton",
+    "manager",
+    "Stroud"
+  ],
+  "relations": [
+    [
+      "Paul Compton",
+      "was born on",
+      "6 June 1961"
+    ],
+    [
+      "Paul Compton",
+      "is from",
+      "United Kingdom"
+    ],
+    [
+      "Paul Compton",
+      "is a",
+      "manager"
+    ],
+    [
+      "Paul Compton",
+      "was born on",
+      "Stroud"
+    ],
+    [
+      "Paul Compton",
+      "is a",
+      "football player"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a",
+    "is from"
+  ]
+}

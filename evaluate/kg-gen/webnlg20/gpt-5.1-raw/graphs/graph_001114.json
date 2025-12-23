@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "City Manager",
+    "city",
+    "council-manager type government",
+    "metropolitan area of 1,777,539",
+    "1,777,539",
+    "leaders"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "uses",
+      "council-manager type government"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "metropolitan area of 1,777,539"
+    ],
+    [
+      "metropolitan area of 1,777,539",
+      "has population",
+      "1,777,539"
+    ],
+    [
+      "council-manager type government",
+      "employs",
+      "City Manager"
+    ],
+    [
+      "City Manager",
+      "is one of the",
+      "leaders"
+    ]
+  ],
+  "edges": [
+    "is one of the",
+    "employs",
+    "is a",
+    "has",
+    "has population",
+    "uses"
+  ]
+}

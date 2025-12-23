@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Monoplacophora",
+    "paleozoic molluscs",
+    "Gastropoda",
+    "Archinacelloidea",
+    "superfamily"
+  ],
+  "relations": [
+    [
+      "Archinacelloidea",
+      "has uncertain position in",
+      "Gastropoda"
+    ],
+    [
+      "Archinacelloidea",
+      "is superfamily of",
+      "paleozoic molluscs"
+    ],
+    [
+      "Archinacelloidea",
+      "is a",
+      "superfamily"
+    ],
+    [
+      "Archinacelloidea",
+      "has uncertain position in",
+      "Monoplacophora"
+    ],
+    [
+      "superfamily",
+      "is of",
+      "paleozoic molluscs"
+    ]
+  ],
+  "edges": [
+    "has uncertain position in",
+    "is of",
+    "is superfamily of",
+    "is a"
+  ]
+}

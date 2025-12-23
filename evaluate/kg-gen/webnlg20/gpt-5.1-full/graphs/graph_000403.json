@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Mexico",
+    "population density",
+    "Ciudad Ayala",
+    "city",
+    "1604"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "is a",
+      "Mexico"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has population density",
+    "has value",
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "figure skating",
+    "Ice Follies",
+    "company",
+    "ice show",
+    "Ellenton, Florida",
+    "Ellenton",
+    "Florida",
+    "United States"
+  ],
+  "relations": [
+    [
+      "company",
+      "is located in",
+      "Florida"
+    ],
+    [
+      "Ice Follies",
+      "is",
+      "company"
+    ],
+    [
+      "Ice Follies",
+      "is for",
+      "figure skating"
+    ],
+    [
+      "company",
+      "is located in",
+      "Ellenton"
+    ],
+    [
+      "Ice Follies",
+      "is",
+      "ice show"
+    ],
+    [
+      "company",
+      "is located in",
+      "United States"
+    ],
+    [
+      "company",
+      "is located in",
+      "Ellenton, Florida"
+    ],
+    [
+      "ice show",
+      "is for",
+      "figure skating"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "is located in",
+    "is"
+  ]
+}

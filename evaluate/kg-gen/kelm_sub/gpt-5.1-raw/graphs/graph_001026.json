@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Horace Wilson",
+    "human",
+    "English",
+    "politician",
+    "Horace"
+  ],
+  "relations": [
+    [
+      "Horace Wilson",
+      "is",
+      "human"
+    ],
+    [
+      "Horace Wilson",
+      "speaks",
+      "English"
+    ],
+    [
+      "Horace Wilson",
+      "is known as",
+      "Horace"
+    ],
+    [
+      "Horace Wilson",
+      "is a",
+      "politician"
+    ],
+    [
+      "politician",
+      "is",
+      "human"
+    ]
+  ],
+  "edges": [
+    "speaks",
+    "is",
+    "is a",
+    "is known as"
+  ]
+}

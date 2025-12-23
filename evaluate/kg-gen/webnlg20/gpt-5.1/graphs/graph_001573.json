@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "Petah Tikva",
+    "Israel",
+    "Karlsruhe",
+    "June 14, 1994"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "June 14, 1994"
+    ],
+    [
+      "Petah Tikva",
+      "is in",
+      "Israel"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Petah Tikva"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "died in",
+    "was born in"
+  ]
+}

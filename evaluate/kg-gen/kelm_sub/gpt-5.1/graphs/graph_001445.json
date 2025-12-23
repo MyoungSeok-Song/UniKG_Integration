@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "alternative rock band",
+    "Medicine",
+    "Creation Records",
+    "record label",
+    "Brad Laner",
+    "band",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Medicine",
+      "is from",
+      "United States"
+    ],
+    [
+      "Medicine",
+      "is an",
+      "alternative rock band"
+    ],
+    [
+      "band",
+      "is from",
+      "United States"
+    ],
+    [
+      "Creation Records",
+      "is a",
+      "record label"
+    ],
+    [
+      "Medicine",
+      "is a",
+      "band"
+    ],
+    [
+      "Medicine",
+      "has member",
+      "Brad Laner"
+    ],
+    [
+      "alternative rock band",
+      "is from",
+      "United States"
+    ],
+    [
+      "Medicine",
+      "is signed to",
+      "Creation Records"
+    ],
+    [
+      "band",
+      "is signed to",
+      "Creation Records"
+    ],
+    [
+      "band",
+      "has member",
+      "Brad Laner"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is from",
+    "is signed to",
+    "is a",
+    "has member"
+  ]
+}

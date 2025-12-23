@@ -1,0 +1,157 @@
+{
+  "entities": [
+    "robustness requirement",
+    "image data",
+    "images",
+    "Bayesian statistics",
+    "novel method",
+    "shape information",
+    "texture",
+    "ambiguous segmentations",
+    "experimental evidence",
+    "automated segmentation",
+    "low-level feature analysis",
+    "shape constrained image segmentation",
+    "combined approach",
+    "probabilistic shape knowledge",
+    "feature distributions",
+    "mixtures of feature distributions",
+    "image understanding",
+    "color",
+    "semantically meaningful segments"
+  ],
+  "relations": [
+    [
+      "automated segmentation",
+      "produces",
+      "semantically meaningful segments"
+    ],
+    [
+      "image data",
+      "produces",
+      "ambiguous segmentations"
+    ],
+    [
+      "automated segmentation",
+      "requires",
+      "shape information"
+    ],
+    [
+      "experimental evidence",
+      "shows",
+      "semantically meaningful segments"
+    ],
+    [
+      "combined approach",
+      "is formulated in",
+      "Bayesian statistics"
+    ],
+    [
+      "novel method",
+      "is based on",
+      "mixtures of feature distributions"
+    ],
+    [
+      "shape constrained image segmentation",
+      "uses",
+      "probabilistic shape knowledge"
+    ],
+    [
+      "combined approach",
+      "uses",
+      "image understanding"
+    ],
+    [
+      "semantically meaningful segments",
+      "contrast with",
+      "ambiguous segmentations"
+    ],
+    [
+      "combined approach",
+      "accounts for",
+      "robustness requirement"
+    ],
+    [
+      "combined approach",
+      "corresponds to",
+      "novel method"
+    ],
+    [
+      "feature distributions",
+      "uses",
+      "color"
+    ],
+    [
+      "novel method",
+      "is a method of",
+      "shape constrained image segmentation"
+    ],
+    [
+      "experimental evidence",
+      "concerns",
+      "ambiguous segmentations"
+    ],
+    [
+      "Bayesian statistics",
+      "is a framework of",
+      "Bayesian statistics"
+    ],
+    [
+      "low-level feature analysis",
+      "fails to achieve",
+      "semantically meaningful segments"
+    ],
+    [
+      "feature distributions",
+      "uses",
+      "texture"
+    ],
+    [
+      "experimental evidence",
+      "concerns",
+      "image data"
+    ],
+    [
+      "mixtures of feature distributions",
+      "consist of",
+      "feature distributions"
+    ],
+    [
+      "robustness requirement",
+      "appears in",
+      "image understanding"
+    ],
+    [
+      "novel method",
+      "uses",
+      "probabilistic shape knowledge"
+    ],
+    [
+      "shape constrained image segmentation",
+      "is based on",
+      "mixtures of feature distributions"
+    ],
+    [
+      "automated segmentation",
+      "operates on",
+      "images"
+    ]
+  ],
+  "edges": [
+    "produces",
+    "is a method of",
+    "fails to achieve",
+    "consist of",
+    "is a framework of",
+    "appears in",
+    "uses",
+    "is based on",
+    "corresponds to",
+    "is formulated in",
+    "concerns",
+    "requires",
+    "accounts for",
+    "shows",
+    "contrast with"
+  ]
+}

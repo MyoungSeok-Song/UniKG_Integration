@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Ki Su U Ma I (Kiss Your Mind)",
+    "Ai no Beat",
+    "My Resistance (Tashika na Mono)",
+    "S.O.S. (Smile on Smile)",
+    "Unmei Girl",
+    "The book"
+  ],
+  "relations": [
+    [
+      "My Resistance (Tashika na Mono)",
+      "is sequel to",
+      "Ki Su U Ma I (Kiss Your Mind)"
+    ],
+    [
+      "Unmei Girl",
+      "is sequel to",
+      "S.O.S. (Smile on Smile)"
+    ],
+    [
+      "My Resistance (Tashika na Mono)",
+      "is sequel to",
+      "S.O.S. (Smile on Smile)"
+    ],
+    [
+      "The book",
+      "is sequel to",
+      "Ai no Beat"
+    ],
+    [
+      "Unmei Girl",
+      "is sequel to",
+      "Ki Su U Ma I (Kiss Your Mind)"
+    ],
+    [
+      "Ki Su U Ma I (Kiss Your Mind)",
+      "is paired with",
+      "S.O.S. (Smile on Smile)"
+    ]
+  ],
+  "edges": [
+    "is paired with",
+    "is sequel to"
+  ]
+}

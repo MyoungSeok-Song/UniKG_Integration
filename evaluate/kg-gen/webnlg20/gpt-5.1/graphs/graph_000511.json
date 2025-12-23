@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Universal Music Group",
+    "Polydor Records",
+    "record label",
+    "The Bootleg Series Volume 1: The Quine Tapes",
+    "San Francisco",
+    "Squeeze",
+    "album"
+  ],
+  "relations": [
+    [
+      "Universal Music Group",
+      "is a",
+      "record label"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Polydor Records"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "Squeeze",
+      "is an",
+      "album"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded under",
+      "Universal Music Group"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was preceded by",
+      "Squeeze"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was released by",
+    "is an",
+    "was recorded in",
+    "was recorded under",
+    "was preceded by"
+  ]
+}

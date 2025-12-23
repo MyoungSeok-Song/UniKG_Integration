@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Alexander & James",
+    "2013",
+    "Diageo",
+    "drink industry company",
+    "UK"
+  ],
+  "relations": [
+    [
+      "Alexander & James",
+      "is located in",
+      "UK"
+    ],
+    [
+      "Alexander & James",
+      "was founded in",
+      "2013"
+    ],
+    [
+      "Alexander & James",
+      "is owned by",
+      "Diageo"
+    ],
+    [
+      "Diageo",
+      "owns",
+      "Alexander & James"
+    ],
+    [
+      "Alexander & James",
+      "is a",
+      "drink industry company"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "was founded in",
+    "is a",
+    "owns",
+    "is located in"
+  ]
+}

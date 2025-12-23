@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "genre",
+    "Turn Me On",
+    "punk blues",
+    "garage rock",
+    "album"
+  ],
+  "relations": [
+    [
+      "punk blues",
+      "originated from",
+      "garage rock"
+    ],
+    [
+      "garage rock",
+      "is",
+      "garage rock"
+    ],
+    [
+      "punk blues",
+      "is",
+      "genre"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "punk blues"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "originated from"
+  ]
+}

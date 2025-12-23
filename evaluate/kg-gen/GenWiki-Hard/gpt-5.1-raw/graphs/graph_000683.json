@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "El Estrecho",
+    "town of El Estrecho",
+    "SPEE",
+    "ICAO",
+    "Loreto Region",
+    "El Estrecho Airport",
+    "Peru"
+  ],
+  "relations": [
+    [
+      "El Estrecho Airport",
+      "has ICAO code",
+      "SPEE"
+    ],
+    [
+      "Loreto Region",
+      "is in",
+      "Peru"
+    ],
+    [
+      "SPEE",
+      "is ICAO code of",
+      "El Estrecho Airport"
+    ],
+    [
+      "El Estrecho Airport",
+      "serves",
+      "town of El Estrecho"
+    ],
+    [
+      "town of El Estrecho",
+      "refers to",
+      "El Estrecho"
+    ],
+    [
+      "town of El Estrecho",
+      "is in",
+      "Loreto Region"
+    ],
+    [
+      "SPEE",
+      "is code type",
+      "ICAO"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "refers to",
+    "is code type",
+    "is in",
+    "is ICAO code of",
+    "serves"
+  ]
+}

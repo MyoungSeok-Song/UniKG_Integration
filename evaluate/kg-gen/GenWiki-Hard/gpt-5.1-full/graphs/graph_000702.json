@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "stately home",
+    "Elvaston",
+    "Derbyshire",
+    "Elvaston Castle",
+    "England"
+  ],
+  "relations": [
+    [
+      "Elvaston Castle",
+      "is in",
+      "Derbyshire"
+    ],
+    [
+      "Elvaston",
+      "is in",
+      "England"
+    ],
+    [
+      "Elvaston",
+      "is in",
+      "Derbyshire"
+    ],
+    [
+      "Elvaston Castle",
+      "is a",
+      "stately home"
+    ],
+    [
+      "Elvaston Castle",
+      "is in",
+      "Elvaston"
+    ],
+    [
+      "Derbyshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Elvaston Castle",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "race car driver",
+    "Nathan Antunes",
+    "23 April 1988",
+    "Australia",
+    "Australian race car driver",
+    "Sydney",
+    "Australian"
+  ],
+  "relations": [
+    [
+      "Nathan Antunes",
+      "has occupation",
+      "race car driver"
+    ],
+    [
+      "Nathan Antunes",
+      "was born on",
+      "23 April 1988"
+    ],
+    [
+      "Nathan Antunes",
+      "was born in",
+      "Sydney"
+    ],
+    [
+      "Sydney",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Nathan Antunes",
+      "has nationality",
+      "Australian"
+    ],
+    [
+      "Nathan Antunes",
+      "is a",
+      "Australian race car driver"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has occupation",
+    "has nationality",
+    "is a",
+    "was born in",
+    "is located in"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "15,100,000,000",
+    "Chinabank",
+    "workers",
+    "5594",
+    "total",
+    "net income"
+  ],
+  "relations": [
+    [
+      "workers",
+      "total",
+      "5594"
+    ],
+    [
+      "Chinabank",
+      "net income",
+      "15,100,000,000"
+    ],
+    [
+      "Chinabank",
+      "has",
+      "workers"
+    ],
+    [
+      "Chinabank",
+      "has",
+      "net income"
+    ],
+    [
+      "Chinabank",
+      "has total workers",
+      "5594"
+    ],
+    [
+      "net income",
+      "total",
+      "15,100,000,000"
+    ]
+  ],
+  "edges": [
+    "total",
+    "has",
+    "net income",
+    "has total workers"
+  ]
+}

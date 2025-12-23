@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "January 1, 2014",
+    "Hunan Television",
+    "I Am a Singer",
+    "Chinese TV series",
+    "second season of I Am a Singer"
+  ],
+  "relations": [
+    [
+      "I Am a Singer",
+      "is a",
+      "Chinese TV series"
+    ],
+    [
+      "second season of I Am a Singer",
+      "is season of",
+      "I Am a Singer"
+    ],
+    [
+      "second season of I Am a Singer",
+      "was released on",
+      "January 1, 2014"
+    ],
+    [
+      "second season of I Am a Singer",
+      "was broadcast on",
+      "Hunan Television"
+    ]
+  ],
+  "edges": [
+    "is season of",
+    "is a",
+    "was released on",
+    "was broadcast on"
+  ]
+}

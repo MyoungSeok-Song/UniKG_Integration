@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Belgaum district",
+    "village",
+    "Warkhadpatye",
+    "India",
+    "Karnataka"
+  ],
+  "relations": [
+    [
+      "Belgaum district",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Karnataka",
+      "is",
+      "Karnataka"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Belgaum district",
+      "is in",
+      "India"
+    ],
+    [
+      "Warkhadpatye",
+      "is in",
+      "Belgaum district"
+    ],
+    [
+      "Warkhadpatye",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Warkhadpatye",
+      "is",
+      "village"
+    ],
+    [
+      "Warkhadpatye",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

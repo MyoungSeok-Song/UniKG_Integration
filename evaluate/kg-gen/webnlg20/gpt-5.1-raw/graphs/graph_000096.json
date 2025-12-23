@@ -1,0 +1,97 @@
+{
+  "entities": [
+    "granola",
+    "Sour cream",
+    "main ingredients",
+    "dessert",
+    "condensed milk",
+    "Bionico",
+    "chopped fruits",
+    "local currency",
+    "raisins",
+    "shredded coconut",
+    "peso",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "raisins",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "peso",
+      "is the",
+      "local currency"
+    ],
+    [
+      "Bionico",
+      "is served in",
+      "Mexico"
+    ],
+    [
+      "condensed milk",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "local currency",
+      "is the",
+      "peso"
+    ],
+    [
+      "Sour cream",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "Mexico",
+      "has local currency",
+      "peso"
+    ],
+    [
+      "chopped fruits",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "shredded coconut",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "dessert",
+      "is served in",
+      "Mexico"
+    ],
+    [
+      "local currency",
+      "of",
+      "Mexico"
+    ],
+    [
+      "main ingredients",
+      "are of",
+      "Bionico"
+    ],
+    [
+      "granola",
+      "is one of",
+      "main ingredients"
+    ]
+  ],
+  "edges": [
+    "is one of",
+    "has local currency",
+    "is a",
+    "are of",
+    "of",
+    "is served in",
+    "is the"
+  ]
+}

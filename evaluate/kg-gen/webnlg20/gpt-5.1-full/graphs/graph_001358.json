@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "J.R.R. Tolkien",
+    "George Allen & Unwin",
+    "The Two Towers",
+    "Fantasy"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "The Two Towers",
+      "is sequel of",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "has genre",
+      "Fantasy"
+    ]
+  ],
+  "edges": [
+    "was published by",
+    "is sequel of",
+    "was written by",
+    "has genre"
+  ]
+}

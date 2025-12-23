@@ -1,0 +1,16 @@
+{
+  "entities": [
+    "CEO",
+    "Hypermarcas"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is managed by",
+      "CEO"
+    ]
+  ],
+  "edges": [
+    "is managed by"
+  ]
+}

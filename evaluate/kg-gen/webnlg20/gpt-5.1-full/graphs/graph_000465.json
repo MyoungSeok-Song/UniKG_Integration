@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Afterplay",
+    "Expect a Miracle",
+    "instrumental song",
+    "easy listening song",
+    "54:56",
+    "Brian Kelly"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "was recorded by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "has a runtime of",
+      "54:56"
+    ],
+    [
+      "Expect a Miracle",
+      "was followed by",
+      "Afterplay"
+    ],
+    [
+      "Afterplay",
+      "was recorded by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "easy listening song"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "instrumental song"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "has a runtime of",
+    "was recorded by",
+    "is a"
+  ]
+}

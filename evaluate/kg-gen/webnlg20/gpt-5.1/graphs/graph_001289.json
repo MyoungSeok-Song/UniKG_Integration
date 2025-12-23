@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "English",
+    "Eric Flint",
+    "1634: The Bavarian Crisis"
+  ],
+  "relations": [
+    [
+      "1634: The Bavarian Crisis",
+      "was written in",
+      "Eric Flint"
+    ],
+    [
+      "Eric Flint",
+      "wrote",
+      "1634: The Bavarian Crisis"
+    ],
+    [
+      "1634: The Bavarian Crisis",
+      "was written in",
+      "English"
+    ],
+    [
+      "English",
+      "is the language of",
+      "1634: The Bavarian Crisis"
+    ]
+  ],
+  "edges": [
+    "is the language of",
+    "wrote",
+    "was written in"
+  ]
+}

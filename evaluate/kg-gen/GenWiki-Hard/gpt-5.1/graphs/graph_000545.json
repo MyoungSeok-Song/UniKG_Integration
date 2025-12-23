@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Sweden",
+    "cassette",
+    "Lund",
+    "demo A Camp songs",
+    "gig",
+    "Persson",
+    "Linkous",
+    "Sparklehorse",
+    "A Camp"
+  ],
+  "relations": [
+    [
+      "Persson",
+      "is fan of",
+      "Sparklehorse"
+    ],
+    [
+      "Persson",
+      "after",
+      "gig"
+    ],
+    [
+      "Persson",
+      "gave to",
+      "Linkous"
+    ],
+    [
+      "Persson",
+      "gave to",
+      "cassette"
+    ],
+    [
+      "gig",
+      "took place in",
+      "Lund"
+    ],
+    [
+      "demo A Camp songs",
+      "are by",
+      "A Camp"
+    ],
+    [
+      "Lund",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "cassette",
+      "contained",
+      "demo A Camp songs"
+    ],
+    [
+      "Persson",
+      "referred as best ever heard",
+      "Sparklehorse"
+    ]
+  ],
+  "edges": [
+    "contained",
+    "took place in",
+    "gave to",
+    "is fan of",
+    "after",
+    "referred as best ever heard",
+    "are by",
+    "is in"
+  ]
+}

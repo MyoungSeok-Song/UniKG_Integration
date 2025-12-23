@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "M.A.",
+    "California",
+    "1957",
+    "Alan Shepard",
+    "NWC"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "graduated from",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "earned degree",
+      "M.A."
+    ],
+    [
+      "Alan Shepard",
+      "graduated in year",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "graduated in year",
+    "graduated from",
+    "died in",
+    "earned degree"
+  ]
+}

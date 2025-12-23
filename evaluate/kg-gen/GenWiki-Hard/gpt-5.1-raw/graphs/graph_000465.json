@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Sweden",
+    "Persbo",
+    "locality",
+    "Ludvika Municipality",
+    "344 inhabitants",
+    "2010",
+    "Dalarna County"
+  ],
+  "relations": [
+    [
+      "344 inhabitants",
+      "in year",
+      "2010"
+    ],
+    [
+      "Ludvika Municipality",
+      "is located in",
+      "Dalarna County"
+    ],
+    [
+      "Persbo",
+      "is a",
+      "locality"
+    ],
+    [
+      "Persbo",
+      "is situated in",
+      "Ludvika Municipality"
+    ],
+    [
+      "Dalarna County",
+      "is located in",
+      "Sweden"
+    ],
+    [
+      "Persbo",
+      "had a population of",
+      "344 inhabitants"
+    ]
+  ],
+  "edges": [
+    "had a population of",
+    "is a",
+    "is situated in",
+    "is located in",
+    "in year"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Dreamworld",
+    "1993",
+    "Australia",
+    "Ocean Parade",
+    "Queensland"
+  ],
+  "relations": [
+    [
+      "Ocean Parade",
+      "is located in",
+      "Queensland"
+    ],
+    [
+      "Queensland",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Dreamworld",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Ocean Parade",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Ocean Parade",
+      "was opened in",
+      "1993"
+    ],
+    [
+      "Dreamworld",
+      "is located in",
+      "Queensland"
+    ],
+    [
+      "Ocean Parade",
+      "is located in",
+      "Dreamworld"
+    ]
+  ],
+  "edges": [
+    "was opened in",
+    "is located in"
+  ]
+}

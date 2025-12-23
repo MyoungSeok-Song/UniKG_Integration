@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Belippa",
+    "type species",
+    "Belippa horrida"
+  ],
+  "relations": [
+    [
+      "Belippa horrida",
+      "is type species of",
+      "Belippa"
+    ],
+    [
+      "Belippa",
+      "has type species",
+      "Belippa horrida"
+    ]
+  ],
+  "edges": [
+    "has type species",
+    "is type species of"
+  ]
+}

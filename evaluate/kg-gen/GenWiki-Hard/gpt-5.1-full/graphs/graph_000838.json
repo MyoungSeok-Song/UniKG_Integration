@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "French",
+    "Saint-Gaudens",
+    "25 March 1842",
+    "29 June 1932",
+    "Jean Marie Charles Abadie",
+    "ophthalmologist"
+  ],
+  "relations": [
+    [
+      "Jean Marie Charles Abadie",
+      "was born on",
+      "25 March 1842"
+    ],
+    [
+      "Jean Marie Charles Abadie",
+      "was a native of",
+      "Saint-Gaudens"
+    ],
+    [
+      "Jean Marie Charles Abadie",
+      "had nationality",
+      "French"
+    ],
+    [
+      "Jean Marie Charles Abadie",
+      "was an",
+      "ophthalmologist"
+    ],
+    [
+      "Jean Marie Charles Abadie",
+      "died on",
+      "29 June 1932"
+    ],
+    [
+      "Saint-Gaudens",
+      "was a native of",
+      "Jean Marie Charles Abadie"
+    ],
+    [
+      "ophthalmologist",
+      "was the profession of",
+      "Jean Marie Charles Abadie"
+    ],
+    [
+      "French",
+      "had nationality",
+      "Jean Marie Charles Abadie"
+    ]
+  ],
+  "edges": [
+    "was an",
+    "was a native of",
+    "had nationality",
+    "was the profession of",
+    "died on",
+    "was born on"
+  ]
+}

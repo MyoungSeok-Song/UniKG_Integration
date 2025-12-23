@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "main category of Hadrosauroidea",
+    "Hadrosauroidea",
+    "Hadrosauriformes family",
+    "fossil taxa",
+    "superfamily"
+  ],
+  "relations": [
+    [
+      "Hadrosauroidea",
+      "belongs to",
+      "Hadrosauriformes family"
+    ],
+    [
+      "Hadrosauroidea",
+      "has main category",
+      "main category of Hadrosauroidea"
+    ],
+    [
+      "superfamily",
+      "of",
+      "fossil taxa"
+    ],
+    [
+      "main category of Hadrosauroidea",
+      "is",
+      "Hadrosauroidea"
+    ],
+    [
+      "Hadrosauroidea",
+      "is",
+      "superfamily"
+    ]
+  ],
+  "edges": [
+    "is",
+    "belongs to",
+    "of",
+    "has main category"
+  ]
+}

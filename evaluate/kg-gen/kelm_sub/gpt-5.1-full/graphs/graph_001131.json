@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "2016 in country music",
+    "2017 in country music",
+    "the year's events in country music",
+    "country music"
+  ],
+  "relations": [
+    [
+      "2016 in country music",
+      "preceded",
+      "2017 in country music"
+    ],
+    [
+      "2017 in country music",
+      "is",
+      "the year's events in country music"
+    ],
+    [
+      "2017 in country music",
+      "is in the genre",
+      "country music"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in the genre",
+    "preceded"
+  ]
+}

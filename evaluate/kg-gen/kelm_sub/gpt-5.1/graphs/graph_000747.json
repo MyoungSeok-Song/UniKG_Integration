@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "company",
+    "air traffic control services",
+    "Atlanta based company AirWatch",
+    "2003",
+    "AirWatch",
+    "Atlanta",
+    "The company's main business"
+  ],
+  "relations": [
+    [
+      "Atlanta based company AirWatch",
+      "was founded in",
+      "2003"
+    ],
+    [
+      "company",
+      "provides",
+      "air traffic control services"
+    ],
+    [
+      "The company's main business",
+      "is main business of",
+      "AirWatch"
+    ],
+    [
+      "The company's main business",
+      "is main business of",
+      "company"
+    ],
+    [
+      "AirWatch",
+      "was founded in",
+      "2003"
+    ],
+    [
+      "AirWatch",
+      "is",
+      "company"
+    ],
+    [
+      "Atlanta based company AirWatch",
+      "provides",
+      "air traffic control services"
+    ],
+    [
+      "Atlanta based company AirWatch",
+      "is",
+      "company"
+    ],
+    [
+      "AirWatch",
+      "is based in",
+      "Atlanta"
+    ],
+    [
+      "Atlanta based company AirWatch",
+      "is based in",
+      "Atlanta"
+    ],
+    [
+      "The company's main business",
+      "is",
+      "air traffic control services"
+    ],
+    [
+      "The company's main business",
+      "is main business of",
+      "Atlanta based company AirWatch"
+    ],
+    [
+      "AirWatch",
+      "provides",
+      "air traffic control services"
+    ],
+    [
+      "company",
+      "refers to",
+      "Atlanta based company AirWatch"
+    ],
+    [
+      "company",
+      "is based in",
+      "Atlanta"
+    ],
+    [
+      "company",
+      "was founded in",
+      "2003"
+    ],
+    [
+      "Atlanta based company AirWatch",
+      "is also known as",
+      "AirWatch"
+    ]
+  ],
+  "edges": [
+    "is main business of",
+    "is",
+    "was founded in",
+    "is based in",
+    "refers to",
+    "provides",
+    "is also known as"
+  ]
+}

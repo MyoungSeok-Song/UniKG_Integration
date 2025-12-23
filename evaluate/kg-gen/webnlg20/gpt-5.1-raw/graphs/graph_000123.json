@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "John Mills",
+    "1956",
+    "Gilbert Taylor",
+    "cinematography",
+    "It’s Great to Be Young",
+    "film"
+  ],
+  "relations": [
+    [
+      "cinematography",
+      "by",
+      "Gilbert Taylor"
+    ],
+    [
+      "It’s Great to Be Young",
+      "featured",
+      "cinematography"
+    ],
+    [
+      "It’s Great to Be Young",
+      "is from year",
+      "1956"
+    ],
+    [
+      "It’s Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "John Mills",
+      "starred in",
+      "It’s Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "featured",
+    "starred in",
+    "is a",
+    "is from year",
+    "by"
+  ]
+}

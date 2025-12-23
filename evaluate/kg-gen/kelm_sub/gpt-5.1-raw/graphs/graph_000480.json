@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "football league",
+    "Engy Sayed",
+    "forward"
+  ],
+  "relations": [
+    [
+      "Engy Sayed",
+      "is a",
+      "forward"
+    ],
+    [
+      "Engy Sayed",
+      "plays in",
+      "football league"
+    ],
+    [
+      "Engy Sayed",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "is a"
+  ]
+}

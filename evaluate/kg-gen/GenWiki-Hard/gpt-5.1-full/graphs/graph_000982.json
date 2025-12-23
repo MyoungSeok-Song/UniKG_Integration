@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "28 January 1930",
+    "12 March 1993",
+    "Egypt",
+    "actor",
+    "Arab",
+    "Abdullah Gaith"
+  ],
+  "relations": [
+    [
+      "Abdullah Gaith",
+      "is",
+      "actor"
+    ],
+    [
+      "Abdullah Gaith",
+      "is",
+      "Arab"
+    ],
+    [
+      "Abdullah Gaith",
+      "has death date",
+      "12 March 1993"
+    ],
+    [
+      "Abdullah Gaith",
+      "is from",
+      "Egypt"
+    ],
+    [
+      "Abdullah Gaith",
+      "has birth date",
+      "28 January 1930"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has death date",
+    "is from",
+    "has birth date"
+  ]
+}

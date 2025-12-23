@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "John Mills",
+    "Cyril Frankel",
+    "It's Great to Be Young",
+    "£282,838",
+    "1956",
+    "movie"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "received",
+      "£282,838"
+    ],
+    [
+      "It's Great to Be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "movie",
+      "has release year",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "has release year",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "It's Great to Be Young",
+      "has runtime",
+      "movie"
+    ],
+    [
+      "John Mills",
+      "plays the lead in",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "was directed by",
+    "received",
+    "has runtime",
+    "plays the lead in",
+    "has release year",
+    "is a"
+  ]
+}

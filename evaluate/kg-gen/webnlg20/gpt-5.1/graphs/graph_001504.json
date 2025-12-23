@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Dijon",
+    "campus of the University of Burgundy",
+    "University of Burgundy",
+    "1299 doctoral students",
+    "doctoral students"
+  ],
+  "relations": [
+    [
+      "campus of the University of Burgundy",
+      "has",
+      "1299 doctoral students"
+    ],
+    [
+      "campus of the University of Burgundy",
+      "is located in",
+      "Dijon"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is located in"
+  ]
+}

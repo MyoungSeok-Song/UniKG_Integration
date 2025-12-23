@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "population",
+    "population density",
+    "metropolitan area",
+    "leader",
+    "Pacific Daylight time zone",
+    "1604",
+    "Governator",
+    "1777539"
+  ],
+  "relations": [
+    [
+      "population density",
+      "in",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Pacific Daylight time zone"
+    ],
+    [
+      "leader",
+      "is called",
+      "Governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "Governator"
+    ],
+    [
+      "population",
+      "of",
+      "metropolitan area"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "metropolitan area",
+      "has population",
+      "1777539"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "of",
+    "in",
+    "has population density",
+    "is located in",
+    "is called",
+    "has leader"
+  ]
+}

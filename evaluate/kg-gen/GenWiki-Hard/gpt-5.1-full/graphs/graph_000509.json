@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Hillsboro Cemetery",
+    "Ohio",
+    "Hillsboro",
+    "John Armstrong Smith",
+    "Gravestone of John Armstrong Smith",
+    "Gravestone"
+  ],
+  "relations": [
+    [
+      "Gravestone of John Armstrong Smith",
+      "is gravestone of",
+      "John Armstrong Smith"
+    ],
+    [
+      "Gravestone of John Armstrong Smith",
+      "is located at",
+      "Hillsboro Cemetery"
+    ],
+    [
+      "Hillsboro Cemetery",
+      "is located at",
+      "Hillsboro"
+    ],
+    [
+      "Hillsboro",
+      "is located at",
+      "Ohio"
+    ],
+    [
+      "Gravestone of John Armstrong Smith",
+      "is a",
+      "Gravestone"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is gravestone of",
+    "is located at"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "1997",
+    "Michigan",
+    "coupe body style",
+    "production",
+    "Detroit",
+    "Pontiac",
+    "car"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "is a",
+      "car"
+    ],
+    [
+      "Pontiac Rageous",
+      "assembled in",
+      "Michigan"
+    ],
+    [
+      "Pontiac Rageous",
+      "has body style",
+      "coupe body style"
+    ],
+    [
+      "production",
+      "ended in",
+      "1997"
+    ],
+    [
+      "Pontiac Rageous",
+      "assembled in",
+      "Detroit"
+    ],
+    [
+      "Pontiac Rageous",
+      "went into production in",
+      "1997"
+    ],
+    [
+      "Pontiac Rageous",
+      "manufactured by",
+      "Pontiac"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "manufactured by",
+    "went into production in",
+    "ended in",
+    "has body style",
+    "assembled in"
+  ]
+}

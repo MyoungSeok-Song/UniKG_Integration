@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "the Japanese",
+    "the island",
+    "World War II",
+    "Kiribati",
+    "Butaritari Atoll Airport",
+    "United States"
+  ],
+  "relations": [
+    [
+      "United States",
+      "seized",
+      "the island"
+    ],
+    [
+      "United States",
+      "built",
+      "Butaritari Atoll Airport"
+    ],
+    [
+      "the Japanese",
+      "held",
+      "the island"
+    ],
+    [
+      "Butaritari Atoll Airport",
+      "was built during",
+      "World War II"
+    ],
+    [
+      "Butaritari Atoll Airport",
+      "was built in",
+      "Kiribati"
+    ],
+    [
+      "United States",
+      "seized from",
+      "the Japanese"
+    ]
+  ],
+  "edges": [
+    "was built during",
+    "seized",
+    "held",
+    "was built in",
+    "seized from",
+    "built"
+  ]
+}

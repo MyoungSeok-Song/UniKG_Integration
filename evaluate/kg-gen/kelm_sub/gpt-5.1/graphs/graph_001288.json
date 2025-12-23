@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "arcade video game",
+    "PlayStation 4",
+    "Big Buck Hunter",
+    "Raw Thrills",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Big Buck Hunter",
+      "is a",
+      "arcade video game"
+    ],
+    [
+      "Big Buck Hunter",
+      "released for",
+      "PlayStation 4"
+    ],
+    [
+      "Big Buck Hunter",
+      "originated in",
+      "United States"
+    ],
+    [
+      "Big Buck Hunter",
+      "published by",
+      "Raw Thrills"
+    ]
+  ],
+  "edges": [
+    "originated in",
+    "published by",
+    "is a",
+    "released for"
+  ]
+}

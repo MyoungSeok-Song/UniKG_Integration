@@ -1,0 +1,83 @@
+{
+  "entities": [
+    "17",
+    "Estonia",
+    "Mustvee Parish",
+    "2011",
+    "village",
+    "Jõgeva County",
+    "eastern Estonia",
+    "population",
+    "Nautrasi"
+  ],
+  "relations": [
+    [
+      "population",
+      "has value",
+      "17"
+    ],
+    [
+      "Nautrasi",
+      "is in",
+      "Jõgeva County"
+    ],
+    [
+      "Nautrasi",
+      "has population",
+      "17"
+    ],
+    [
+      "Nautrasi",
+      "is a",
+      "village"
+    ],
+    [
+      "Jõgeva County",
+      "is in",
+      "eastern Estonia"
+    ],
+    [
+      "Nautrasi",
+      "is in",
+      "Estonia"
+    ],
+    [
+      "eastern Estonia",
+      "is in",
+      "Estonia"
+    ],
+    [
+      "population",
+      "as of",
+      "2011"
+    ],
+    [
+      "Mustvee Parish",
+      "is in",
+      "Jõgeva County"
+    ],
+    [
+      "Nautrasi",
+      "population as of 2011",
+      "17"
+    ],
+    [
+      "Nautrasi",
+      "is in",
+      "eastern Estonia"
+    ],
+    [
+      "Nautrasi",
+      "is in",
+      "Mustvee Parish"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "population as of 2011",
+    "as of",
+    "has value",
+    "is in",
+    "has population"
+  ]
+}

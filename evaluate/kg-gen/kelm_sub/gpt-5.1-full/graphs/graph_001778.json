@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Neha Bamb",
+    "actor",
+    "Mumbai",
+    "female",
+    "India",
+    "May 9, 1985"
+  ],
+  "relations": [
+    [
+      "Neha Bamb",
+      "was born in",
+      "May 9, 1985"
+    ],
+    [
+      "Neha Bamb",
+      "is a",
+      "actor"
+    ],
+    [
+      "Neha Bamb",
+      "was born in",
+      "Mumbai"
+    ],
+    [
+      "Neha Bamb",
+      "was born in",
+      "India"
+    ],
+    [
+      "Mumbai",
+      "is in",
+      "India"
+    ],
+    [
+      "Neha Bamb",
+      "has gender",
+      "female"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "has gender",
+    "was born in"
+  ]
+}

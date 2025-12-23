@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "2016",
+    "private railway operator",
+    "train type",
+    "Hankyu Corporation",
+    "1964",
+    "electric multiple unit",
+    "Hankyu 3100 series",
+    "EMU",
+    "Japan"
+  ],
+  "relations": [
+    [
+      "Hankyu 3100 series",
+      "operated until",
+      "2016"
+    ],
+    [
+      "Hankyu 3100 series",
+      "is",
+      "EMU"
+    ],
+    [
+      "Hankyu 3100 series",
+      "is",
+      "train type"
+    ],
+    [
+      "Hankyu 3100 series",
+      "operated in",
+      "Japan"
+    ],
+    [
+      "Hankyu Corporation",
+      "is",
+      "private railway operator"
+    ],
+    [
+      "Hankyu 3100 series",
+      "operated by",
+      "Hankyu Corporation"
+    ],
+    [
+      "Hankyu 3100 series",
+      "is",
+      "electric multiple unit"
+    ],
+    [
+      "Hankyu 3100 series",
+      "operated from",
+      "1964"
+    ]
+  ],
+  "edges": [
+    "is",
+    "operated by",
+    "operated in",
+    "operated from",
+    "operated until"
+  ]
+}

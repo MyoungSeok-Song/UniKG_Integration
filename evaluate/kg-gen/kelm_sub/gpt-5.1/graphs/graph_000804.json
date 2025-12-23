@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "human being",
+    "Chelsea FC",
+    "1970 FIFA World Cup",
+    "Peter Bonetti"
+  ],
+  "relations": [
+    [
+      "Peter Bonetti",
+      "is a",
+      "human being"
+    ],
+    [
+      "Peter Bonetti",
+      "played for",
+      "Chelsea FC"
+    ],
+    [
+      "Peter Bonetti",
+      "was a player in",
+      "1970 FIFA World Cup"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "was a player in",
+    "is a"
+  ]
+}

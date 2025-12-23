@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Female",
+    "musical genre",
+    "singer",
+    "Mary Nomura",
+    "September 29, 1925",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Female",
+      "is a",
+      "musical genre"
+    ],
+    [
+      "Mary Nomura",
+      "was born on",
+      "September 29, 1925"
+    ],
+    [
+      "Mary Nomura",
+      "is a",
+      "singer"
+    ],
+    [
+      "Mary Nomura",
+      "is singer of",
+      "Female"
+    ],
+    [
+      "Mary Nomura",
+      "was born on",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is singer of",
+    "is a",
+    "was born on"
+  ]
+}

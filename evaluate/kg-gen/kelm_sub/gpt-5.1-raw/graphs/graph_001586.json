@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "association football player",
+    "Japan",
+    "men's tournament",
+    "December 4, 1987",
+    "Tokushima",
+    "Shoki Hirai"
+  ],
+  "relations": [
+    [
+      "Shoki Hirai",
+      "competed in",
+      "men's tournament"
+    ],
+    [
+      "Shoki Hirai",
+      "was born on",
+      "December 4, 1987"
+    ],
+    [
+      "Shoki Hirai",
+      "is",
+      "association football player"
+    ],
+    [
+      "Shoki Hirai",
+      "was born in",
+      "Tokushima"
+    ],
+    [
+      "Shoki Hirai",
+      "was born in",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was born on",
+    "was born in",
+    "is"
+  ]
+}

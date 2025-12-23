@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Haute-Saône department",
+    "commune",
+    "France",
+    "Bourgogne-Franche-Comté",
+    "Genevreuille",
+    "eastern France"
+  ],
+  "relations": [
+    [
+      "Genevreuille",
+      "is located in",
+      "Bourgogne-Franche-Comté"
+    ],
+    [
+      "Genevreuille",
+      "is located in",
+      "eastern France"
+    ],
+    [
+      "Genevreuille",
+      "is located in",
+      "France"
+    ],
+    [
+      "eastern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Bourgogne-Franche-Comté",
+      "is located in",
+      "eastern France"
+    ],
+    [
+      "Genevreuille",
+      "is a",
+      "commune"
+    ],
+    [
+      "Haute-Saône department",
+      "is located in",
+      "Bourgogne-Franche-Comté"
+    ],
+    [
+      "Genevreuille",
+      "is located in",
+      "Haute-Saône department"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is part of",
+    "is located in"
+  ]
+}

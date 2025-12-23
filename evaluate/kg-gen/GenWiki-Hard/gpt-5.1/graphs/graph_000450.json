@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "district of Dahme-Spreewald",
+    "Unterspreewald",
+    "municipality",
+    "Germany",
+    "Brandenburg"
+  ],
+  "relations": [
+    [
+      "Brandenburg",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Unterspreewald",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Unterspreewald",
+      "is in",
+      "Germany"
+    ],
+    [
+      "district of Dahme-Spreewald",
+      "has name",
+      "district of Dahme-Spreewald"
+    ],
+    [
+      "Unterspreewald",
+      "is in",
+      "district of Dahme-Spreewald"
+    ],
+    [
+      "Unterspreewald",
+      "is in",
+      "Brandenburg"
+    ],
+    [
+      "district of Dahme-Spreewald",
+      "is in",
+      "Brandenburg"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "is a",
+    "is in"
+  ]
+}

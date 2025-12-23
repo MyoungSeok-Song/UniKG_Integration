@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "175.26 cm",
+    "70.308 kg",
+    "Gdynia",
+    "Piotr Hallmann",
+    "Poland",
+    "25th of August 1987"
+  ],
+  "relations": [
+    [
+      "Gdynia",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "has height",
+      "175.26 cm"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "Gdynia"
+    ],
+    [
+      "Piotr Hallmann",
+      "weighs",
+      "70.308 kg"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "25th of August 1987"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "weighs",
+    "has height",
+    "was born on"
+  ]
+}

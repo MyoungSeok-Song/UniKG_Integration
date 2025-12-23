@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Andhra Pradesh",
+    "village",
+    "India",
+    "Chalampalli"
+  ],
+  "relations": [
+    [
+      "Chalampalli",
+      "is a",
+      "village"
+    ],
+    [
+      "Chalampalli",
+      "is in",
+      "India"
+    ],
+    [
+      "Chalampalli",
+      "is in",
+      "Andhra Pradesh"
+    ],
+    [
+      "Andhra Pradesh",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

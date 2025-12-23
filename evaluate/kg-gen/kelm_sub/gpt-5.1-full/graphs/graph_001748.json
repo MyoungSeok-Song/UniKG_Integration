@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Sony Music",
+    "The Strokes",
+    "garage rock band",
+    "1998",
+    "American"
+  ],
+  "relations": [
+    [
+      "The Strokes",
+      "is a",
+      "American"
+    ],
+    [
+      "The Strokes",
+      "is a",
+      "garage rock band"
+    ],
+    [
+      "The Strokes",
+      "was formed in",
+      "1998"
+    ],
+    [
+      "The Strokes",
+      "is signed to",
+      "Sony Music"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was formed in",
+    "is signed to"
+  ]
+}

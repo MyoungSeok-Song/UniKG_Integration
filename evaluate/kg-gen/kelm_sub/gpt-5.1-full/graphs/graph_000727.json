@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Fire Burning in Snow",
+    "2013",
+    "Charlotte Bray",
+    "musical composer"
+  ],
+  "relations": [
+    [
+      "Fire Burning in Snow",
+      "published in",
+      "2013"
+    ],
+    [
+      "Charlotte Bray",
+      "is",
+      "musical composer"
+    ],
+    [
+      "Charlotte Bray",
+      "is musical composer of",
+      "Fire Burning in Snow"
+    ]
+  ],
+  "edges": [
+    "published in",
+    "is",
+    "is musical composer of"
+  ]
+}

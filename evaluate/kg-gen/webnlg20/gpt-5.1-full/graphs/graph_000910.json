@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "May 1950",
+    "V12 engine",
+    "length",
+    "August 1956",
+    "17068.8 (millimetres)",
+    "ALCO RS-3"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "was produced starting",
+      "May 1950"
+    ],
+    [
+      "length",
+      "is",
+      "17068.8 (millimetres)"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 (millimetres)"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced until",
+      "August 1956"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was produced starting",
+    "has length",
+    "was produced until"
+  ]
+}

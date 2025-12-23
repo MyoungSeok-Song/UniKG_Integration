@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Steve Bright",
+    "Bananaman",
+    "April 15th 1986",
+    "the BBC"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "was last broadcast by",
+      "the BBC"
+    ],
+    [
+      "the BBC",
+      "is also known as",
+      "the BBC"
+    ],
+    [
+      "Bananaman",
+      "was last broadcast by",
+      "April 15th 1986"
+    ],
+    [
+      "Steve Bright",
+      "is creator of",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "was last broadcast by",
+    "is creator of",
+    "is also known as"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Nie Haisheng",
+    "Hubei",
+    "People's Republic of China",
+    "Shenzhou 6 mission",
+    "Zaoyang"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ],
+    [
+      "Zaoyang",
+      "is in",
+      "Hubei"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "is from",
+      "People's Republic of China"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was born in",
+    "was part of",
+    "is in",
+    "took part in"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "February 18th, 1776",
+    "botanist",
+    "George Monson",
+    "Lady Anne Monson",
+    "England"
+  ],
+  "relations": [
+    [
+      "George Monson",
+      "was married to",
+      "Lady Anne Monson"
+    ],
+    [
+      "England",
+      "was born in",
+      "Lady Anne Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was a",
+      "botanist"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "February 18th, 1776"
+    ],
+    [
+      "Lady Anne Monson",
+      "was married to",
+      "George Monson"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "died on",
+    "was a",
+    "was married to"
+  ]
+}

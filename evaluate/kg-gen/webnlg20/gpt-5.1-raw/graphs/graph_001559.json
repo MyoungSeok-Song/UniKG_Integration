@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "professional photographer",
+    "school of Applied Arts in Stuttgart",
+    "June 14, 1994",
+    "May 2, 1908",
+    "Liselotte Grschebina",
+    "Stuttgart",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "school of Applied Arts in Stuttgart",
+      "is located in",
+      "Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "May 2, 1908"
+    ],
+    [
+      "Liselotte Grschebina",
+      "became",
+      "professional photographer"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died on",
+      "June 14, 1994"
+    ],
+    [
+      "Liselotte Grschebina",
+      "attended",
+      "school of Applied Arts in Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Israel"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "became",
+    "was born on",
+    "was born in",
+    "is located in",
+    "attended"
+  ]
+}

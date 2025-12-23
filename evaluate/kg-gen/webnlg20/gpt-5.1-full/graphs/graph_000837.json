@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Lionsgate",
+    "Super Capers",
+    "Tom Sizemore",
+    "Roadside Attractions",
+    "Michael Rooker",
+    "movie"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "is distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Tom Sizemore",
+      "stars",
+      "Super Capers"
+    ],
+    [
+      "Michael Rooker",
+      "stars",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "is distributed by",
+    "is a"
+  ]
+}

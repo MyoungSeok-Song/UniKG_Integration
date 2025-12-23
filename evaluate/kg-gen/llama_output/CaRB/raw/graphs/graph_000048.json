@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "statement",
+    "appointment",
+    "Attorney General",
+    "Blackburne"
+  ],
+  "relations": [
+    [
+      "a strong Attorney General",
+      "could wield",
+      "the influence"
+    ],
+    [
+      "Blackburne",
+      "would not tolerate",
+      "refusal to ratify the appointment"
+    ],
+    [
+      "Blackburne's statement",
+      "is an indication of",
+      "the influence which could then be wielded by a strong Attorney General"
+    ],
+    [
+      "Blackburne",
+      "made",
+      "statement"
+    ],
+    [
+      "Blackburne",
+      "said",
+      "would not tolerate a refusal to ratify the appointment"
+    ]
+  ],
+  "edges": [
+    "said",
+    "made",
+    "would not tolerate",
+    "could wield",
+    "is an indication of"
+  ]
+}

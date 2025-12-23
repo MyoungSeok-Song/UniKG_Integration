@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Finland",
+    "Hanko Airfield",
+    "8 kilometres (5 mi)",
+    "Hanko city centre",
+    "southernmost airfield",
+    "Hanko"
+  ],
+  "relations": [
+    [
+      "Hanko Airfield",
+      "is located 8 kilometres (5 mi) east of",
+      "Hanko city centre"
+    ],
+    [
+      "Hanko Airfield",
+      "is",
+      "southernmost airfield"
+    ],
+    [
+      "8 kilometres (5 mi)",
+      "is the distance between",
+      "Hanko Airfield"
+    ],
+    [
+      "Hanko Airfield",
+      "is located in",
+      "Hanko"
+    ],
+    [
+      "southernmost airfield",
+      "is in",
+      "Finland"
+    ],
+    [
+      "8 kilometres (5 mi)",
+      "is the distance east of",
+      "Hanko city centre"
+    ],
+    [
+      "Hanko Airfield",
+      "is the southernmost airfield in",
+      "Finland"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "is the distance between",
+    "is the southernmost airfield in",
+    "is located 8 kilometres (5 mi) east of",
+    "is the distance east of",
+    "is located in"
+  ]
+}

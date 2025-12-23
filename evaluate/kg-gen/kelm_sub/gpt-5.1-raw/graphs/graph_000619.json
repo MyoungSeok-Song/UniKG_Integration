@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "United States",
+    "Ice Hockey team",
+    "The Rat Trick",
+    "Ice Hockey"
+  ],
+  "relations": [
+    [
+      "The Rat Trick",
+      "is a",
+      "Ice Hockey team"
+    ],
+    [
+      "The Rat Trick",
+      "is based in",
+      "United States"
+    ],
+    [
+      "Ice Hockey team",
+      "is related to",
+      "Ice Hockey"
+    ]
+  ],
+  "edges": [
+    "is related to",
+    "is based in",
+    "is a"
+  ]
+}

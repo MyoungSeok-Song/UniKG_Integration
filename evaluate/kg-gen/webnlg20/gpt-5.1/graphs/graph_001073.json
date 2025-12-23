@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "MotorSport Vision",
+    "Kent",
+    "Longfield",
+    "city of Longfield, Kent"
+  ],
+  "relations": [
+    [
+      "Longfield",
+      "is in",
+      "Kent"
+    ],
+    [
+      "MotorSport Vision",
+      "is based in",
+      "city of Longfield, Kent"
+    ],
+    [
+      "city of Longfield, Kent",
+      "is in",
+      "Kent"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is based in"
+  ]
+}

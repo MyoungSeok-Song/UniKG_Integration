@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Pays de la Loire region",
+    "commune",
+    "France",
+    "western France",
+    "Vendée department",
+    "Le Langon"
+  ],
+  "relations": [
+    [
+      "Le Langon",
+      "is in",
+      "Pays de la Loire region"
+    ],
+    [
+      "Vendée department",
+      "is in",
+      "Pays de la Loire region"
+    ],
+    [
+      "Pays de la Loire region",
+      "is in",
+      "western France"
+    ],
+    [
+      "Le Langon",
+      "is a",
+      "commune"
+    ],
+    [
+      "Le Langon",
+      "is in",
+      "Vendée department"
+    ],
+    [
+      "Le Langon",
+      "is in",
+      "western France"
+    ],
+    [
+      "western France",
+      "is in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

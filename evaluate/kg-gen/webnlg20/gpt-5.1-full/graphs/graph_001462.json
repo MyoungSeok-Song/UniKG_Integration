@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Abraham A. Ribicoff",
+    "John F. Kennedy",
+    "office",
+    "Ruth Ribicoff",
+    "American citizen",
+    "United States Secretary of Health, Education and Welfare",
+    "John N Dempsey",
+    "president"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "worked as",
+      "United States Secretary of Health, Education and Welfare"
+    ],
+    [
+      "John F. Kennedy",
+      "was",
+      "president"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "office"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "had spouse",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was an",
+      "American citizen"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was in office while",
+      "John F. Kennedy"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was succeeded in office by",
+      "John N Dempsey"
+    ]
+  ],
+  "edges": [
+    "had spouse",
+    "worked as",
+    "was an",
+    "was succeeded in office by",
+    "was in office while"
+  ]
+}

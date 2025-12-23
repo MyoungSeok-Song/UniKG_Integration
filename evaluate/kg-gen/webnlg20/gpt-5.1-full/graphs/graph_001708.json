@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Dr. G. P. Prabhukumar",
+    "India",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "director"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "India"
+    ],
+    [
+      "Dr. G. P. Prabhukumar",
+      "is director of",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "Dr. G. P. Prabhukumar",
+      "has role",
+      "director"
+    ]
+  ],
+  "edges": [
+    "is director of",
+    "is affiliated with",
+    "is located in",
+    "has role"
+  ]
+}

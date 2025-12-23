@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "chef",
+    "human being",
+    "Australian",
+    "11 August 1967",
+    "Guillaume Brahimi",
+    "man"
+  ],
+  "relations": [
+    [
+      "Guillaume Brahimi",
+      "was born on",
+      "11 August 1967"
+    ],
+    [
+      "Guillaume Brahimi",
+      "is",
+      "human being"
+    ],
+    [
+      "Guillaume Brahimi",
+      "is",
+      "Australian"
+    ],
+    [
+      "Guillaume Brahimi",
+      "is",
+      "man"
+    ],
+    [
+      "Guillaume Brahimi",
+      "is",
+      "chef"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is"
+  ]
+}

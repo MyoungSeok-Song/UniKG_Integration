@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "NGC 1313",
+    "radial velocity",
+    "465 kilometres per second"
+  ],
+  "relations": [
+    [
+      "NGC 1313",
+      "has radial velocity",
+      "465 kilometres per second"
+    ],
+    [
+      "NGC 1313",
+      "has property",
+      "radial velocity"
+    ],
+    [
+      "radial velocity",
+      "has value",
+      "465 kilometres per second"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has property",
+    "has radial velocity"
+  ]
+}

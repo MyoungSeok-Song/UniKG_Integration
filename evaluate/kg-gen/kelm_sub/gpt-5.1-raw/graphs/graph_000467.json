@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "James Naismith",
+    "basketball",
+    "December 1891"
+  ],
+  "relations": [
+    [
+      "James Naismith",
+      "invented basketball in",
+      "December 1891"
+    ],
+    [
+      "James Naismith",
+      "invented",
+      "basketball"
+    ],
+    [
+      "basketball",
+      "was invented in",
+      "December 1891"
+    ]
+  ],
+  "edges": [
+    "invented",
+    "invented basketball in",
+    "was invented in"
+  ]
+}

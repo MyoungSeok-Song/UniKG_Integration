@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "4–3",
+    "St. Louis Cardinals",
+    "N.L.",
+    "World Series",
+    "National League",
+    "1934 World Series",
+    "Detroit Tigers",
+    "American League",
+    "A.L."
+  ],
+  "relations": [
+    [
+      "Detroit Tigers",
+      "lost",
+      "1934 World Series"
+    ],
+    [
+      "St. Louis Cardinals",
+      "won",
+      "1934 World Series"
+    ],
+    [
+      "Detroit Tigers",
+      "participated in",
+      "1934 World Series"
+    ],
+    [
+      "1934 World Series",
+      "series score",
+      "4–3"
+    ],
+    [
+      "1934 World Series",
+      "is a",
+      "World Series"
+    ],
+    [
+      "St. Louis Cardinals",
+      "is member of",
+      "N.L."
+    ],
+    [
+      "Detroit Tigers",
+      "is member of",
+      "A.L."
+    ],
+    [
+      "St. Louis Cardinals",
+      "defeated",
+      "Detroit Tigers"
+    ],
+    [
+      "St. Louis Cardinals",
+      "participated in",
+      "1934 World Series"
+    ]
+  ],
+  "edges": [
+    "series score",
+    "won",
+    "participated in",
+    "defeated",
+    "is a",
+    "lost",
+    "is member of"
+  ]
+}

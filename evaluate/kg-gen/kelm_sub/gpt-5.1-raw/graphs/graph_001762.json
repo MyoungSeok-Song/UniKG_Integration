@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Japan",
+    "1976 Summer Olympics",
+    "June 6, 1949",
+    "retired amateur wrestler",
+    "Men's Freestyle 57 kg",
+    "Masao Arai"
+  ],
+  "relations": [
+    [
+      "Masao Arai",
+      "competed in",
+      "Men's Freestyle 57 kg"
+    ],
+    [
+      "Men's Freestyle 57 kg",
+      "was an event at",
+      "1976 Summer Olympics"
+    ],
+    [
+      "Masao Arai",
+      "is a",
+      "retired amateur wrestler"
+    ],
+    [
+      "Masao Arai",
+      "date of birth",
+      "June 6, 1949"
+    ],
+    [
+      "Masao Arai",
+      "competed in",
+      "1976 Summer Olympics"
+    ],
+    [
+      "Masao Arai",
+      "place of birth",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was an event at",
+    "place of birth",
+    "date of birth",
+    "is a"
+  ]
+}

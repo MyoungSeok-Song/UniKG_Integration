@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Mexico",
+    "President of the Senate",
+    "Ciudad Ayala",
+    "leader title"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "includes",
+      "Ciudad Ayala"
+    ],
+    [
+      "Mexico",
+      "has leader title",
+      "President of the Senate"
+    ],
+    [
+      "leader title",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "President of the Senate",
+      "is",
+      "leader title"
+    ],
+    [
+      "President of the Senate",
+      "is leader title in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has leader title",
+    "is",
+    "includes"
+  ]
+}

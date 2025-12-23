@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "human being",
+    "blogger",
+    "US",
+    "Toronto",
+    "Gord Stellick",
+    "May 26th 1957"
+  ],
+  "relations": [
+    [
+      "Gord Stellick",
+      "is a",
+      "blogger"
+    ],
+    [
+      "Gord Stellick",
+      "is a",
+      "human being"
+    ],
+    [
+      "Gord Stellick",
+      "was born on",
+      "May 26th 1957"
+    ],
+    [
+      "Gord Stellick",
+      "was born on",
+      "Toronto"
+    ],
+    [
+      "Gord Stellick",
+      "was born on",
+      "US"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

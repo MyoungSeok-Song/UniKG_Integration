@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "stylistic origin",
+    "rhythm and blues",
+    "Reggae"
+  ],
+  "relations": [
+    [
+      "Reggae",
+      "has stylistic origin",
+      "rhythm and blues"
+    ],
+    [
+      "stylistic origin",
+      "is",
+      "rhythm and blues"
+    ],
+    [
+      "stylistic origin",
+      "of",
+      "Reggae"
+    ]
+  ],
+  "edges": [
+    "has stylistic origin",
+    "is",
+    "of"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "DeMarce short stories",
+    "Grantville Gazettes",
+    "1634: The Bavarian Crisis",
+    "Eric Flint"
+  ],
+  "relations": [
+    [
+      "DeMarce short stories",
+      "preceded",
+      "1634: The Bavarian Crisis"
+    ],
+    [
+      "1634: The Bavarian Crisis",
+      "has author",
+      "Eric Flint"
+    ],
+    [
+      "DeMarce short stories",
+      "are in",
+      "Grantville Gazettes"
+    ]
+  ],
+  "edges": [
+    "has author",
+    "preceded",
+    "are in"
+  ]
+}

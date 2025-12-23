@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "the Velvet Underground's Squeeze",
+    "Missouri",
+    "230.05 minutes",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Squeeze",
+    "United States",
+    "The Velvet Underground",
+    "St. Louis"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "United States"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St. Louis"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was preceded by",
+      "the Velvet Underground's Squeeze"
+    ],
+    [
+      "Squeeze",
+      "is by",
+      "The Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "Missouri"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has runtime",
+      "230.05 minutes"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was recorded in",
+    "was preceded by",
+    "is by"
+  ]
+}

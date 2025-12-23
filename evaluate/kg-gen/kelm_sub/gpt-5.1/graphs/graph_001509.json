@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "hard rock album",
+    "second album",
+    "Krokus",
+    "Ariola Records",
+    "Metal Rendez-vous",
+    "Hardware",
+    "1981",
+    "hard rock",
+    "Krokus band"
+  ],
+  "relations": [
+    [
+      "Hardware",
+      "was released by",
+      "1981"
+    ],
+    [
+      "Hardware",
+      "is",
+      "hard rock album"
+    ],
+    [
+      "Hardware",
+      "was released by",
+      "Ariola Records"
+    ],
+    [
+      "second album",
+      "is by",
+      "Krokus band"
+    ],
+    [
+      "hard rock album",
+      "has genre",
+      "hard rock"
+    ],
+    [
+      "Hardware",
+      "followed",
+      "Metal Rendez-vous"
+    ],
+    [
+      "Hardware",
+      "is by",
+      "Krokus band"
+    ],
+    [
+      "Hardware",
+      "is",
+      "second album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was released by",
+    "has genre",
+    "is by",
+    "followed"
+  ]
+}

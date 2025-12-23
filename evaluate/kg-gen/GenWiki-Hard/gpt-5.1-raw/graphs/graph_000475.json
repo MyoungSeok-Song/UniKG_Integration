@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Taunton",
+    "UK",
+    "Durell Software",
+    "software developer",
+    "Somerset",
+    "United Kingdom"
+  ],
+  "relations": [
+    [
+      "Durell Software",
+      "based in",
+      "Somerset"
+    ],
+    [
+      "Durell Software",
+      "is a",
+      "UK"
+    ],
+    [
+      "Taunton",
+      "located in",
+      "Somerset"
+    ],
+    [
+      "Durell Software",
+      "based in",
+      "United Kingdom"
+    ],
+    [
+      "Taunton",
+      "located in",
+      "United Kingdom"
+    ],
+    [
+      "Durell Software",
+      "based in",
+      "Taunton"
+    ],
+    [
+      "Somerset",
+      "located in",
+      "United Kingdom"
+    ],
+    [
+      "Durell Software",
+      "is a",
+      "software developer"
+    ]
+  ],
+  "edges": [
+    "based in",
+    "is a",
+    "located in"
+  ]
+}

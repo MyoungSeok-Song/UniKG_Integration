@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "screenwriter",
+    "20 films",
+    "1970",
+    "film director",
+    "producer",
+    "Jacques Fansten",
+    "French",
+    "1946"
+  ],
+  "relations": [
+    [
+      "Jacques Fansten",
+      "was born in",
+      "1946"
+    ],
+    [
+      "Jacques Fansten",
+      "is a",
+      "French"
+    ],
+    [
+      "Jacques Fansten",
+      "is a",
+      "producer"
+    ],
+    [
+      "20 films",
+      "have been directed since",
+      "1970"
+    ],
+    [
+      "Jacques Fansten",
+      "is a",
+      "film director"
+    ],
+    [
+      "Jacques Fansten",
+      "has directed",
+      "20 films"
+    ],
+    [
+      "Jacques Fansten",
+      "has directed films since",
+      "1970"
+    ],
+    [
+      "Jacques Fansten",
+      "is a",
+      "screenwriter"
+    ]
+  ],
+  "edges": [
+    "have been directed since",
+    "was born in",
+    "has directed films since",
+    "has directed",
+    "is a"
+  ]
+}

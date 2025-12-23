@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human",
+    "jazz musician",
+    "Damion Reid",
+    "drums"
+  ],
+  "relations": [
+    [
+      "Damion Reid",
+      "plays",
+      "drums"
+    ],
+    [
+      "Damion Reid",
+      "is a",
+      "jazz musician"
+    ],
+    [
+      "Damion Reid",
+      "is a",
+      "human"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "plays"
+  ]
+}

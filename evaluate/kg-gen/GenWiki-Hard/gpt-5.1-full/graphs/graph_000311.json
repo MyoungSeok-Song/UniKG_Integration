@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Tuticorin",
+    "60 kilometres (37 mi)",
+    "far south India",
+    "Manapad",
+    "coastal village",
+    "India",
+    "Tiruchendur",
+    "18 km (11 mi)"
+  ],
+  "relations": [
+    [
+      "Manapad",
+      "is 60 kilometres (37 mi) from",
+      "Tuticorin"
+    ],
+    [
+      "Manapad",
+      "is 18 km (11 mi) south of",
+      "Tiruchendur"
+    ],
+    [
+      "Manapad",
+      "is located in",
+      "far south India"
+    ],
+    [
+      "Manapad",
+      "is a",
+      "coastal village"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is 18 km (11 mi) south of",
+    "is 60 kilometres (37 mi) from",
+    "is located in"
+  ]
+}

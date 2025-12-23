@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Corybiaceae",
+    "Corybas despectans",
+    "species",
+    "Corybas",
+    "taxon",
+    "flowering plant"
+  ],
+  "relations": [
+    [
+      "Corybas despectans",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "Corybas despectans",
+      "is in family",
+      "Corybiaceae"
+    ],
+    [
+      "Corybas despectans",
+      "is a taxon of",
+      "Corybas"
+    ],
+    [
+      "Corybas despectans",
+      "is in",
+      "Corybiaceae"
+    ],
+    [
+      "Corybas",
+      "has taxon",
+      "Corybas despectans"
+    ],
+    [
+      "Corybas despectans",
+      "is a",
+      "species"
+    ],
+    [
+      "Corybas despectans",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has taxon",
+    "is a"
+  ]
+}

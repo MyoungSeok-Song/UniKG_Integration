@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Armbro Dallas",
+    "1982",
+    "horse racing",
+    "horse racing competitor"
+  ],
+  "relations": [
+    [
+      "horse racing competitor",
+      "in sport",
+      "horse racing"
+    ],
+    [
+      "Armbro Dallas",
+      "was born in",
+      "1982"
+    ],
+    [
+      "Armbro Dallas",
+      "is a",
+      "horse racing competitor"
+    ]
+  ],
+  "edges": [
+    "in sport",
+    "is a",
+    "was born in"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Rangareddy district",
+    "Bandangpet Nagar Panchayath",
+    "Telangana state",
+    "Nadergul",
+    "India"
+  ],
+  "relations": [
+    [
+      "Telangana state",
+      "is in",
+      "India"
+    ],
+    [
+      "Nadergul",
+      "is part of",
+      "Bandangpet Nagar Panchayath"
+    ],
+    [
+      "Rangareddy district",
+      "is in",
+      "Telangana state"
+    ],
+    [
+      "Bandangpet Nagar Panchayath",
+      "is in",
+      "Rangareddy district"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is in"
+  ]
+}

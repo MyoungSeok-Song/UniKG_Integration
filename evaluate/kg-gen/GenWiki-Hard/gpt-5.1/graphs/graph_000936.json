@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "initial testing",
+    "Catrigroup",
+    "Catri 25",
+    "foiled trimaran",
+    "2013-2014",
+    "Latvia"
+  ],
+  "relations": [
+    [
+      "Catri 25",
+      "underwent",
+      "initial testing"
+    ],
+    [
+      "Catri 25",
+      "is marketed by",
+      "Catrigroup"
+    ],
+    [
+      "Catri 25",
+      "is a",
+      "foiled trimaran"
+    ],
+    [
+      "Catrigroup",
+      "is based in",
+      "Latvia"
+    ],
+    [
+      "initial testing",
+      "occurred in",
+      "2013-2014"
+    ]
+  ],
+  "edges": [
+    "underwent",
+    "is based in",
+    "is marketed by",
+    "is a",
+    "occurred in"
+  ]
+}

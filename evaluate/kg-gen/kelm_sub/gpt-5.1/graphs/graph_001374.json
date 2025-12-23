@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "The Covington News",
+    "newspaper",
+    "Georgia",
+    "Covington",
+    "1865",
+    "United States",
+    "Morris Multimedia"
+  ],
+  "relations": [
+    [
+      "The Covington News",
+      "published in",
+      "Georgia"
+    ],
+    [
+      "The Covington News",
+      "founded in",
+      "1865"
+    ],
+    [
+      "The Covington News",
+      "is a",
+      "newspaper"
+    ],
+    [
+      "Georgia",
+      "located in",
+      "United States"
+    ],
+    [
+      "The Covington News",
+      "published in",
+      "Covington"
+    ],
+    [
+      "The Covington News",
+      "owned by",
+      "Morris Multimedia"
+    ],
+    [
+      "The Covington News",
+      "published in",
+      "United States"
+    ],
+    [
+      "Covington",
+      "located in",
+      "Georgia"
+    ]
+  ],
+  "edges": [
+    "published in",
+    "owned by",
+    "founded in",
+    "located in",
+    "is a"
+  ]
+}

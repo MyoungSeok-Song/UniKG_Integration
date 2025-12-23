@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "harp",
+    "people",
+    "harpist"
+  ],
+  "relations": [
+    [
+      "harpist",
+      "is a list of",
+      "people"
+    ],
+    [
+      "people",
+      "play",
+      "harp"
+    ]
+  ],
+  "edges": [
+    "is a list of",
+    "play"
+  ]
+}

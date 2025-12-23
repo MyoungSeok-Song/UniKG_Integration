@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "type taxon",
+    "Veloporphyrellus",
+    "Veloporphyrellus pantoleucus",
+    "genus of plants",
+    "Boletaceae family"
+  ],
+  "relations": [
+    [
+      "Veloporphyrellus",
+      "is in",
+      "Boletaceae family"
+    ],
+    [
+      "Veloporphyrellus",
+      "is type taxon for",
+      "Veloporphyrellus pantoleucus"
+    ],
+    [
+      "Veloporphyrellus",
+      "is",
+      "type taxon"
+    ],
+    [
+      "type taxon",
+      "is for",
+      "Veloporphyrellus pantoleucus"
+    ],
+    [
+      "Veloporphyrellus",
+      "is",
+      "genus of plants"
+    ]
+  ],
+  "edges": [
+    "is type taxon for",
+    "is in",
+    "is",
+    "is for"
+  ]
+}

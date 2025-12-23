@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human settlement",
+    "Um Al Sahek",
+    "Saudi Arabia"
+  ],
+  "relations": [
+    [
+      "Saudi Arabia",
+      "contains",
+      "Um Al Sahek"
+    ],
+    [
+      "Um Al Sahek",
+      "is in",
+      "Saudi Arabia"
+    ],
+    [
+      "Um Al Sahek",
+      "is a",
+      "human settlement"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "is in",
+    "is a"
+  ]
+}

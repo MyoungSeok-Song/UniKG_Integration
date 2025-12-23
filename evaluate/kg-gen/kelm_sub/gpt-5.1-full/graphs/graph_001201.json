@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Greenstone, Ontario",
+    "Canada",
+    "Nakina station",
+    "Via Rail",
+    "Heritage Railway Station of Canada",
+    "Ontario",
+    "train station"
+  ],
+  "relations": [
+    [
+      "Nakina station",
+      "is located in",
+      "Greenstone, Ontario"
+    ],
+    [
+      "Nakina station",
+      "is owned by",
+      "Via Rail"
+    ],
+    [
+      "Heritage Railway Station of Canada",
+      "is designation given to",
+      "Nakina station"
+    ],
+    [
+      "Nakina station",
+      "is a",
+      "train station"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is a",
+    "is located in",
+    "is designation given to"
+  ]
+}

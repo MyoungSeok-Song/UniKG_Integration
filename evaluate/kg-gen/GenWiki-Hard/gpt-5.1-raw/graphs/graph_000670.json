@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Gay Woods",
+    "Terry Woods",
+    "1970",
+    "Steeleye Span",
+    "The Woods Band"
+  ],
+  "relations": [
+    [
+      "Gay Woods",
+      "was a member of",
+      "Steeleye Span"
+    ],
+    [
+      "Gay Woods",
+      "formed",
+      "The Woods Band"
+    ],
+    [
+      "The Woods Band",
+      "was formed in",
+      "1970"
+    ],
+    [
+      "Terry Woods",
+      "was a member of",
+      "Steeleye Span"
+    ],
+    [
+      "Terry Woods",
+      "formed",
+      "The Woods Band"
+    ]
+  ],
+  "edges": [
+    "was a member of",
+    "formed",
+    "was formed in"
+  ]
+}

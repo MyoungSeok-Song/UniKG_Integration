@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "August 4, 2009",
+    "album",
+    "The Nightmare of You",
+    "This is Hell/Nightmare of You",
+    "Infomaniac"
+  ],
+  "relations": [
+    [
+      "album",
+      "is sequel to",
+      "This is Hell/Nightmare of You"
+    ],
+    [
+      "album",
+      "was released on",
+      "August 4, 2009"
+    ],
+    [
+      "Infomaniac",
+      "was released on",
+      "August 4, 2009"
+    ],
+    [
+      "The Nightmare of You",
+      "performs",
+      "Infomaniac"
+    ],
+    [
+      "Infomaniac",
+      "is",
+      "album"
+    ],
+    [
+      "Infomaniac",
+      "is sequel to",
+      "This is Hell/Nightmare of You"
+    ]
+  ],
+  "edges": [
+    "performs",
+    "is",
+    "was released on",
+    "is sequel to"
+  ]
+}

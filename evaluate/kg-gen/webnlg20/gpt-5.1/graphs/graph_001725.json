@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "runtime",
+    "pop rock",
+    "Train",
+    "Espen Lind",
+    "3 minutes and 16 seconds",
+    "December 27, 2012",
+    "song",
+    "genre",
+    "This'll be my year",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "pop rock",
+      "is a",
+      "genre"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "belongs to genre",
+      "pop rock"
+    ],
+    [
+      "Mermaid",
+      "has runtime",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "Mermaid",
+      "was released on",
+      "December 27, 2012"
+    ],
+    [
+      "3 minutes and 16 seconds",
+      "is a",
+      "runtime"
+    ],
+    [
+      "Mermaid",
+      "is preceded by",
+      "This'll be my year"
+    ]
+  ],
+  "edges": [
+    "is preceded by",
+    "is a",
+    "is by",
+    "has runtime",
+    "was released on",
+    "belongs to genre",
+    "was written by"
+  ]
+}

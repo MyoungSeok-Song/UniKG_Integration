@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Perugia",
+    "writer",
+    "Italy",
+    "27 February 1974",
+    "stage actor",
+    "Filippo Timi"
+  ],
+  "relations": [
+    [
+      "Filippo Timi",
+      "is a",
+      "writer"
+    ],
+    [
+      "Filippo Timi",
+      "was born on",
+      "27 February 1974"
+    ],
+    [
+      "Filippo Timi",
+      "was born in",
+      "Perugia"
+    ],
+    [
+      "Perugia",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Filippo Timi",
+      "is a",
+      "stage actor"
+    ],
+    [
+      "Filippo Timi",
+      "was born in",
+      "Italy"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

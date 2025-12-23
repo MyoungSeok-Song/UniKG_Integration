@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Turkey",
+    "area total",
+    "783,356.0 km^2",
+    "country",
+    "Nurhan Atasoy"
+  ],
+  "relations": [
+    [
+      "area total",
+      "is",
+      "783,356.0 km^2"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Turkey"
+    ],
+    [
+      "Turkey",
+      "has",
+      "area total"
+    ],
+    [
+      "Turkey",
+      "is",
+      "country"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is",
+    "has"
+  ]
+}

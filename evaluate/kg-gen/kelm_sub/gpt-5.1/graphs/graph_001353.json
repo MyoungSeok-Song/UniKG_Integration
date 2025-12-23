@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "spiral of silence",
+    "Elisabeth Noelle-Neumann",
+    "1974",
+    "cognitive bias theory"
+  ],
+  "relations": [
+    [
+      "Elisabeth Noelle-Neumann",
+      "discovered",
+      "spiral of silence"
+    ],
+    [
+      "spiral of silence",
+      "is a",
+      "cognitive bias theory"
+    ],
+    [
+      "spiral of silence",
+      "was discovered by",
+      "1974"
+    ],
+    [
+      "1974",
+      "is discovery year of",
+      "spiral of silence"
+    ],
+    [
+      "spiral of silence",
+      "was discovered by",
+      "Elisabeth Noelle-Neumann"
+    ]
+  ],
+  "edges": [
+    "was discovered by",
+    "discovered",
+    "is a",
+    "is discovery year of"
+  ]
+}

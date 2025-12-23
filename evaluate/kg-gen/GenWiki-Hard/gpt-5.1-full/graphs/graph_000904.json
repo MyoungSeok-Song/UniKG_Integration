@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "American",
+    "Lil Mama",
+    "hip hop recording artist",
+    "debut single",
+    "Lip Gloss"
+  ],
+  "relations": [
+    [
+      "Lip Gloss",
+      "is debut single of",
+      "Lil Mama"
+    ],
+    [
+      "Lil Mama",
+      "is",
+      "American"
+    ],
+    [
+      "Lip Gloss",
+      "is",
+      "debut single"
+    ],
+    [
+      "Lil Mama",
+      "is",
+      "hip hop recording artist"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is debut single of"
+  ]
+}

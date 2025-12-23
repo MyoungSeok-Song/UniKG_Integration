@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "municipality",
+    "Schnorbach",
+    "Germany",
+    "Rhein-Hunsrück-Kreis"
+  ],
+  "relations": [
+    [
+      "Schnorbach",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Schnorbach",
+      "is in",
+      "Rhein-Hunsrück-Kreis"
+    ],
+    [
+      "Rhein-Hunsrück-Kreis",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Schnorbach",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

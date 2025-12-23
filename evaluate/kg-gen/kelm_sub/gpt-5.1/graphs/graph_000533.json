@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "constellation Virgo",
+    "star SDSS J12291122",
+    "Virgo"
+  ],
+  "relations": [
+    [
+      "Virgo",
+      "is",
+      "constellation Virgo"
+    ],
+    [
+      "star SDSS J12291122",
+      "is located in",
+      "constellation Virgo"
+    ],
+    [
+      "star SDSS J12291122",
+      "is",
+      "star SDSS J12291122"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is"
+  ]
+}

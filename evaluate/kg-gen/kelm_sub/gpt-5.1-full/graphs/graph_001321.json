@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "English",
+    "novel",
+    "Allegra Goodman",
+    "1996",
+    "The Family Markowitz"
+  ],
+  "relations": [
+    [
+      "The Family Markowitz",
+      "was published in",
+      "1996"
+    ],
+    [
+      "The Family Markowitz",
+      "is a",
+      "novel"
+    ],
+    [
+      "The Family Markowitz",
+      "was written in",
+      "Allegra Goodman"
+    ],
+    [
+      "The Family Markowitz",
+      "was written in",
+      "English"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was written in",
+    "was published in"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "airport",
+    "ICAO",
+    "Barreirinha Airport",
+    "Barreirinha",
+    "Brazil",
+    "SWBI"
+  ],
+  "relations": [
+    [
+      "Barreirinha Airport",
+      "serves",
+      "Barreirinha"
+    ],
+    [
+      "Barreirinha",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Barreirinha Airport",
+      "has ICAO code",
+      "SWBI"
+    ],
+    [
+      "Barreirinha Airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "SWBI",
+      "is ICAO code for",
+      "Barreirinha Airport"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "serves",
+    "is ICAO code for",
+    "is a",
+    "is in"
+  ]
+}

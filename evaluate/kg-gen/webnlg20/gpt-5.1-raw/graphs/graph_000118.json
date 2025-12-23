@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Spartak Moscow's youth team",
+    "Otkrytiye Arena",
+    "1989-02-24",
+    "Aleksandr Prudnikov",
+    "FC Spartak Moscow"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "1989-02-24"
+    ],
+    [
+      "FC Spartak Moscow",
+      "has team grounds at",
+      "Otkrytiye Arena"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "Spartak Moscow's youth team"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "played for",
+    "has team grounds at"
+  ]
+}

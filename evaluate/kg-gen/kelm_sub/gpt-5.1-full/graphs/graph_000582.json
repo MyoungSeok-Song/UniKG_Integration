@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Respirometer",
+    "measuring instrument",
+    "Respirometry"
+  ],
+  "relations": [
+    [
+      "Respirometer",
+      "is used in",
+      "Respirometry"
+    ],
+    [
+      "Respirometer",
+      "is a",
+      "measuring instrument"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is used in"
+  ]
+}

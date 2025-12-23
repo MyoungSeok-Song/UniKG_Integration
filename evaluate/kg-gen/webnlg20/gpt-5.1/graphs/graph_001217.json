@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Adolfo Suarez",
+    "3500",
+    "runway length of 3500",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "Madrid-Barajas",
+    "ENAIRE",
+    "San Sebastian de los Reyes"
+  ],
+  "relations": [
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "has",
+      "runway length of 3500"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is located at",
+      "San Sebastian de los Reyes"
+    ],
+    [
+      "runway length of 3500",
+      "has value",
+      "3500"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has value",
+    "is operated by",
+    "is located at"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "FC Spartak Moscow",
+    "Gadzhi Gadzhiyev",
+    "FC Amkar Perm",
+    "185 cm",
+    "FC Spartak Moscow's youth team",
+    "Aleksandr Prudnikov"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "has height",
+      "185 cm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Spartak Moscow's youth team"
+    ],
+    [
+      "FC Spartak Moscow's youth team",
+      "is youth team of",
+      "FC Spartak Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "FC Amkar Perm",
+      "is managed by",
+      "Gadzhi Gadzhiyev"
+    ]
+  ],
+  "edges": [
+    "has height",
+    "is youth team of",
+    "played for",
+    "is managed by",
+    "plays for"
+  ]
+}

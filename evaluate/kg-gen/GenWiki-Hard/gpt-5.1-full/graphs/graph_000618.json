@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "co-founder",
+    "American",
+    "Charles Edward Merrill",
+    "Merrill Lynch",
+    "Edmund C. Lynch",
+    "stockbroker",
+    "October 19, 1885",
+    "philanthropist",
+    "Charles E. Merrill & Co.",
+    "October 6, 1956"
+  ],
+  "relations": [
+    [
+      "Charles Edward Merrill",
+      "has nationality",
+      "American"
+    ],
+    [
+      "Charles Edward Merrill",
+      "is a",
+      "philanthropist"
+    ],
+    [
+      "Charles Edward Merrill",
+      "died on",
+      "October 6, 1956"
+    ],
+    [
+      "Charles Edward Merrill",
+      "co-founded with",
+      "Merrill Lynch"
+    ],
+    [
+      "Charles Edward Merrill",
+      "was born on",
+      "October 19, 1885"
+    ],
+    [
+      "Charles Edward Merrill",
+      "co-founded with",
+      "Edmund C. Lynch"
+    ],
+    [
+      "Charles Edward Merrill",
+      "is a",
+      "stockbroker"
+    ],
+    [
+      "Charles Edward Merrill",
+      "is a",
+      "co-founder"
+    ],
+    [
+      "Merrill Lynch",
+      "was previously called",
+      "Charles E. Merrill & Co."
+    ]
+  ],
+  "edges": [
+    "is a",
+    "co-founded with",
+    "has nationality",
+    "was previously called",
+    "died on",
+    "was born on"
+  ]
+}

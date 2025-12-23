@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Grainger plc",
+    "Nicholson",
+    "Employment Appeal Tribunal",
+    "legal case",
+    "Grainger plc v Nicholson"
+  ],
+  "relations": [
+    [
+      "Grainger plc v Nicholson",
+      "is",
+      "legal case"
+    ],
+    [
+      "Grainger plc v Nicholson",
+      "is decided by",
+      "Employment Appeal Tribunal"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is decided by"
+  ]
+}

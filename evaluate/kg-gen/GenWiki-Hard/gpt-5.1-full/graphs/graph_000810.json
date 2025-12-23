@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Oregon",
+    "Port Orford",
+    "state highway",
+    "Port Orford Heads State Park",
+    "Oregon state highway",
+    "Oregon Route 251"
+  ],
+  "relations": [
+    [
+      "Oregon Route 251",
+      "runs from",
+      "Port Orford"
+    ],
+    [
+      "Oregon Route 251",
+      "runs from",
+      "Port Orford Heads State Park"
+    ],
+    [
+      "Oregon Route 251",
+      "is",
+      "Oregon state highway"
+    ],
+    [
+      "Oregon Route 251",
+      "is in",
+      "Oregon"
+    ]
+  ],
+  "edges": [
+    "is",
+    "runs from",
+    "is in"
+  ]
+}

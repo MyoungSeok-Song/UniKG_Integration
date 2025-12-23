@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "members",
+    "musical and artistic group",
+    "55 albums",
+    "murals",
+    "Komba BAKH",
+    "Russian",
+    "2000",
+    "Kostroma",
+    "Lyceum 34"
+  ],
+  "relations": [
+    [
+      "members",
+      "attended",
+      "Lyceum 34"
+    ],
+    [
+      "Komba BAKH",
+      "is a",
+      "musical and artistic group"
+    ],
+    [
+      "musical and artistic group",
+      "is a",
+      "musical and artistic group"
+    ],
+    [
+      "members",
+      "formed",
+      "musical and artistic group"
+    ],
+    [
+      "Lyceum 34",
+      "is in",
+      "Kostroma"
+    ],
+    [
+      "Komba BAKH",
+      "is a",
+      "Russian"
+    ],
+    [
+      "Komba BAKH",
+      "has created",
+      "murals"
+    ],
+    [
+      "Komba BAKH",
+      "has released",
+      "55 albums"
+    ],
+    [
+      "musical and artistic group",
+      "formed",
+      "2000"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has released",
+    "formed",
+    "is in",
+    "has created",
+    "attended"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Lotus Eaters",
+    "electric guitar",
+    "Lotus Eaters band",
+    "1995",
+    "Aaron Turner",
+    "genre performer",
+    "band",
+    "Post metal"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "is a",
+      "genre performer"
+    ],
+    [
+      "Aaron Turner",
+      "started playing electric guitar in",
+      "1995"
+    ],
+    [
+      "Aaron Turner",
+      "played in",
+      "Lotus Eaters"
+    ],
+    [
+      "Lotus Eaters",
+      "refers to",
+      "Lotus Eaters band"
+    ],
+    [
+      "Aaron Turner",
+      "started playing electric guitar in",
+      "Lotus Eaters band"
+    ],
+    [
+      "Aaron Turner",
+      "started playing",
+      "electric guitar"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "Post metal"
+    ],
+    [
+      "Aaron Turner",
+      "played in",
+      "Lotus Eaters band"
+    ],
+    [
+      "Lotus Eaters band",
+      "is a",
+      "band"
+    ]
+  ],
+  "edges": [
+    "played in",
+    "is a",
+    "started playing electric guitar in",
+    "refers to",
+    "started playing"
+  ]
+}

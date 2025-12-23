@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Progressive Motion Picture Company",
+    "Alliance Films Corporation",
+    "Cyril Bruce",
+    "McVeagh of the South Seas",
+    "1878",
+    "Harry Carey"
+  ],
+  "relations": [
+    [
+      "Cyril Bruce",
+      "directed",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Progressive Motion Picture Company",
+      "produced",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Alliance Films Corporation",
+      "distributed",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "acted in",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "wrote",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "was born in",
+      "1878"
+    ],
+    [
+      "Harry Carey",
+      "directed",
+      "McVeagh of the South Seas"
+    ]
+  ],
+  "edges": [
+    "distributed",
+    "directed",
+    "acted in",
+    "was born in",
+    "produced",
+    "wrote"
+  ]
+}

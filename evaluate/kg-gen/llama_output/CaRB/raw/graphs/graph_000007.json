@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "gravestone",
+    "death"
+  ],
+  "relations": [
+    [
+      "gravestone",
+      "after",
+      "his death"
+    ],
+    [
+      "gravestone",
+      "erected",
+      "1866"
+    ],
+    [
+      "gravestone",
+      "after",
+      "death"
+    ],
+    [
+      "death",
+      "after",
+      "1866"
+    ],
+    [
+      "gravestone",
+      "over",
+      "100 years"
+    ]
+  ],
+  "edges": [
+    "over",
+    "after",
+    "erected"
+  ]
+}

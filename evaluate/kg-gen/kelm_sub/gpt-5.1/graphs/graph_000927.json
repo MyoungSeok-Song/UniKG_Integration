@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Antarctica",
+    "Ross Sea",
+    "Coulman Island",
+    "Antarctic Treaty area"
+  ],
+  "relations": [
+    [
+      "Coulman Island",
+      "is located in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Ross Sea",
+      "is located in",
+      "Antarctica"
+    ],
+    [
+      "Ross Sea",
+      "is located in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Antarctic Treaty area",
+      "is within",
+      "Antarctica"
+    ],
+    [
+      "Coulman Island",
+      "is located in",
+      "Ross Sea"
+    ],
+    [
+      "Coulman Island",
+      "is located in",
+      "Antarctica"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is within"
+  ]
+}

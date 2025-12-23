@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "leader",
+    "Karlsruhe",
+    "Oberbürgermeister"
+  ],
+  "relations": [
+    [
+      "Oberbürgermeister",
+      "is a",
+      "leader"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe"
+    ],
+    [
+      "Karlsruhe",
+      "is known for having",
+      "Oberbürgermeister"
+    ]
+  ],
+  "edges": [
+    "is known for having",
+    "is a",
+    "was born in"
+  ]
+}

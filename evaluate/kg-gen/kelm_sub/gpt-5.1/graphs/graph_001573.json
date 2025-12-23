@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "men's light welterweight event",
+    "July 24, 1935",
+    "Finland",
+    "Paavo Roininen",
+    "1960 Summer Olympics",
+    "Utajärvi"
+  ],
+  "relations": [
+    [
+      "Paavo Roininen",
+      "was born on",
+      "Finland"
+    ],
+    [
+      "Paavo Roininen",
+      "was born on",
+      "Utajärvi"
+    ],
+    [
+      "men's light welterweight event",
+      "was held at",
+      "1960 Summer Olympics"
+    ],
+    [
+      "Paavo Roininen",
+      "competed at",
+      "1960 Summer Olympics"
+    ],
+    [
+      "Paavo Roininen",
+      "competed at",
+      "men's light welterweight event"
+    ],
+    [
+      "Paavo Roininen",
+      "was born on",
+      "July 24, 1935"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "competed at",
+    "was held at"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Turn Me On",
+    "Let It Breed",
+    "album"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "is an",
+      "album"
+    ],
+    [
+      "Let It Breed",
+      "was followed by",
+      "Turn Me On"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is an"
+  ]
+}

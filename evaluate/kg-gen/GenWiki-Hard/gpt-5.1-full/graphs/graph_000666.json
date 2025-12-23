@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "northern France",
+    "Aisne department",
+    "commune",
+    "France",
+    "Hauts-de-France",
+    "Étreux"
+  ],
+  "relations": [
+    [
+      "northern France",
+      "is in",
+      "France"
+    ],
+    [
+      "Étreux",
+      "is in",
+      "Aisne department"
+    ],
+    [
+      "Étreux",
+      "is in",
+      "France"
+    ],
+    [
+      "Étreux",
+      "is a",
+      "commune"
+    ],
+    [
+      "Aisne department",
+      "is in",
+      "Hauts-de-France"
+    ],
+    [
+      "Hauts-de-France",
+      "is in",
+      "northern France"
+    ],
+    [
+      "Étreux",
+      "is in",
+      "Hauts-de-France"
+    ],
+    [
+      "Étreux",
+      "is in",
+      "northern France"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

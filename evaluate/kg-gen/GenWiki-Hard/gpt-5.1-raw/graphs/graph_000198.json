@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Belarus",
+    "large mine",
+    "Okulovsky mine",
+    "south of Belarus",
+    "Gomel Region"
+  ],
+  "relations": [
+    [
+      "south of Belarus",
+      "is part of",
+      "Belarus"
+    ],
+    [
+      "Okulovsky mine",
+      "is a",
+      "large mine"
+    ],
+    [
+      "Okulovsky mine",
+      "is located in",
+      "south of Belarus"
+    ],
+    [
+      "Okulovsky mine",
+      "is located in",
+      "Gomel Region"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is part of",
+    "is a"
+  ]
+}

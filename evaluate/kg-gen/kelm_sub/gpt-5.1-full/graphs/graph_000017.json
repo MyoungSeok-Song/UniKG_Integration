@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "time zone",
+    "UTC 01:00 time zone",
+    "Montreuil-en-Caux"
+  ],
+  "relations": [
+    [
+      "Montreuil-en-Caux",
+      "is located in",
+      "UTC 01:00 time zone"
+    ],
+    [
+      "UTC 01:00 time zone",
+      "is a",
+      "time zone"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

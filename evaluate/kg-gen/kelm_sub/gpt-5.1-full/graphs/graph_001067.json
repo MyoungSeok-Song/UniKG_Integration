@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "English",
+    "John Harwood",
+    "University of Tasmania",
+    "human being"
+  ],
+  "relations": [
+    [
+      "John Harwood",
+      "wrote in",
+      "English"
+    ],
+    [
+      "John Harwood",
+      "is name of",
+      "human being"
+    ],
+    [
+      "human being",
+      "attended",
+      "University of Tasmania"
+    ],
+    [
+      "human being",
+      "wrote in",
+      "English"
+    ],
+    [
+      "John Harwood",
+      "attended",
+      "University of Tasmania"
+    ]
+  ],
+  "edges": [
+    "attended",
+    "wrote in",
+    "is name of"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Australia",
+    "The Seven Guide",
+    "Seven Network",
+    "digital television viewers",
+    "datacast channel"
+  ],
+  "relations": [
+    [
+      "digital television viewers",
+      "were in",
+      "Australia"
+    ],
+    [
+      "The Seven Guide",
+      "was provided in",
+      "digital television viewers"
+    ],
+    [
+      "The Seven Guide",
+      "was provided in",
+      "Australia"
+    ],
+    [
+      "The Seven Guide",
+      "was provided in",
+      "Seven Network"
+    ],
+    [
+      "Seven Network",
+      "provided",
+      "The Seven Guide"
+    ],
+    [
+      "The Seven Guide",
+      "was",
+      "datacast channel"
+    ]
+  ],
+  "edges": [
+    "were in",
+    "was provided in",
+    "was",
+    "provided"
+  ]
+}

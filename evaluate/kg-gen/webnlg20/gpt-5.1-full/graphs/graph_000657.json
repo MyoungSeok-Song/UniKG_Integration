@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "94 minutes",
+    "John Mills",
+    "Louis Levy",
+    "It's Great to Be Young",
+    "Ted Willis",
+    "film",
+    "Cecil Parker",
+    "Max Benedict",
+    "1956"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "stars",
+      "John Mills"
+    ],
+    [
+      "It's Great to Be Young",
+      "written by",
+      "Ted Willis"
+    ],
+    [
+      "It's Great to Be Young",
+      "edited by",
+      "Max Benedict"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "It's Great to Be Young",
+      "running time",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "score composed by",
+      "Louis Levy"
+    ],
+    [
+      "It's Great to Be Young",
+      "release year",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "stars",
+      "Cecil Parker"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "running time",
+    "score composed by",
+    "written by",
+    "edited by",
+    "release year",
+    "is a"
+  ]
+}

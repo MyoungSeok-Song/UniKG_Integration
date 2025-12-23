@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "grass courts",
+    "London",
+    "World Series",
+    "Queen's Club",
+    "1992 Stella Artois Championships",
+    "men's tennis tournament",
+    "1992 ATP Tour",
+    "England"
+  ],
+  "relations": [
+    [
+      "London",
+      "is located in",
+      "England"
+    ],
+    [
+      "1992 Stella Artois Championships",
+      "was played at",
+      "grass courts"
+    ],
+    [
+      "1992 Stella Artois Championships",
+      "is part of",
+      "1992 ATP Tour"
+    ],
+    [
+      "1992 Stella Artois Championships",
+      "was",
+      "men's tennis tournament"
+    ],
+    [
+      "1992 Stella Artois Championships",
+      "is part of",
+      "World Series"
+    ],
+    [
+      "World Series",
+      "is part of",
+      "1992 ATP Tour"
+    ],
+    [
+      "Queen's Club",
+      "is located in",
+      "London"
+    ],
+    [
+      "1992 Stella Artois Championships",
+      "was played at",
+      "Queen's Club"
+    ]
+  ],
+  "edges": [
+    "was played at",
+    "was",
+    "is part of",
+    "is located in"
+  ]
+}

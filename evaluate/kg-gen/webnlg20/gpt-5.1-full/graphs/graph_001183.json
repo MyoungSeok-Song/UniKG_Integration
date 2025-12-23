@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Leningrad State University",
+    "Saint Petersburg",
+    "Bondareva-Shapley theorem",
+    "Olga Nikolaevna Bondareva"
+  ],
+  "relations": [
+    [
+      "Olga Nikolaevna Bondareva",
+      "was born as",
+      "Olga Nikolaevna Bondareva"
+    ],
+    [
+      "Olga Nikolaevna Bondareva",
+      "died in",
+      "Saint Petersburg"
+    ],
+    [
+      "Olga Nikolaevna Bondareva",
+      "was a student at",
+      "Leningrad State University"
+    ],
+    [
+      "Olga Nikolaevna Bondareva",
+      "was known for",
+      "Bondareva-Shapley theorem"
+    ]
+  ],
+  "edges": [
+    "was a student at",
+    "was known for",
+    "died in",
+    "was born as"
+  ]
+}

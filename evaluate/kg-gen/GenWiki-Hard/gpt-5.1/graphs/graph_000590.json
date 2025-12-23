@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Hoogeveen",
+    "Spier",
+    "municipality of Midden-Drenthe",
+    "Midden-Drenthe",
+    "Dutch province of Drenthe",
+    "Drenthe",
+    "town"
+  ],
+  "relations": [
+    [
+      "Spier",
+      "is in",
+      "Dutch province of Drenthe"
+    ],
+    [
+      "Dutch province of Drenthe",
+      "is a",
+      "Drenthe"
+    ],
+    [
+      "Spier",
+      "lies north of",
+      "Hoogeveen"
+    ],
+    [
+      "Spier",
+      "is part of",
+      "Midden-Drenthe"
+    ],
+    [
+      "Spier",
+      "is part of",
+      "municipality of Midden-Drenthe"
+    ],
+    [
+      "Spier",
+      "is in",
+      "Drenthe"
+    ],
+    [
+      "Spier",
+      "is a",
+      "town"
+    ],
+    [
+      "municipality of Midden-Drenthe",
+      "is a",
+      "Midden-Drenthe"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "lies north of",
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Citibank",
+    "Philippines",
+    "Citibank Philippines",
+    "Manila",
+    "International Banking Corporation",
+    "July 1902"
+  ],
+  "relations": [
+    [
+      "Citibank Philippines",
+      "is branch of",
+      "Citibank"
+    ],
+    [
+      "Citibank Philippines",
+      "is in",
+      "Philippines"
+    ],
+    [
+      "International Banking Corporation",
+      "opened first branch in",
+      "July 1902"
+    ],
+    [
+      "International Banking Corporation",
+      "is predecessor of",
+      "Citibank"
+    ],
+    [
+      "International Banking Corporation",
+      "opened first branch in",
+      "Manila"
+    ]
+  ],
+  "edges": [
+    "is branch of",
+    "opened first branch in",
+    "is in",
+    "is predecessor of"
+  ]
+}

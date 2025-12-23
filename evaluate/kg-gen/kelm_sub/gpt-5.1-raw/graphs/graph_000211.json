@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Tour Paradis",
+    "ground",
+    "below ground",
+    "floors",
+    "3 floors"
+  ],
+  "relations": [
+    [
+      "Tour Paradis",
+      "has",
+      "3 floors"
+    ],
+    [
+      "3 floors",
+      "are",
+      "below ground"
+    ],
+    [
+      "floors",
+      "are",
+      "below ground"
+    ],
+    [
+      "Tour Paradis",
+      "has",
+      "floors"
+    ],
+    [
+      "below ground",
+      "relates to",
+      "ground"
+    ]
+  ],
+  "edges": [
+    "has",
+    "relates to",
+    "are"
+  ]
+}

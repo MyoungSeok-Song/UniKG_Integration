@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "England",
+    "Brandon Carter",
+    "vice chancellor",
+    "David Sainsbury",
+    "The University of Cambridge",
+    "Baron Sainsbury of Turville",
+    "chancellor",
+    "Leszek Borysiewicz"
+  ],
+  "relations": [
+    [
+      "vice chancellor",
+      "is a position at",
+      "The University of Cambridge"
+    ],
+    [
+      "Leszek Borysiewicz",
+      "is vice chancellor of",
+      "The University of Cambridge"
+    ],
+    [
+      "The University of Cambridge",
+      "is alma mater of",
+      "Brandon Carter"
+    ],
+    [
+      "chancellor",
+      "is held by",
+      "David Sainsbury"
+    ],
+    [
+      "David Sainsbury",
+      "is also known as",
+      "Baron Sainsbury of Turville"
+    ],
+    [
+      "Leszek Borysiewicz",
+      "has role",
+      "vice chancellor"
+    ],
+    [
+      "chancellor",
+      "is a position at",
+      "The University of Cambridge"
+    ],
+    [
+      "David Sainsbury",
+      "has role",
+      "chancellor"
+    ],
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ],
+    [
+      "David Sainsbury",
+      "is chancellor of",
+      "The University of Cambridge"
+    ],
+    [
+      "vice chancellor",
+      "is held by",
+      "Leszek Borysiewicz"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is vice chancellor of",
+    "is alma mater of",
+    "is chancellor of",
+    "is a position at",
+    "was born in",
+    "has role",
+    "is held by"
+  ]
+}

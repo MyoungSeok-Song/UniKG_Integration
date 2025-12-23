@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "his career",
+    "1989",
+    "Tom Sizemore"
+  ],
+  "relations": [
+    [
+      "his career",
+      "began in",
+      "1989"
+    ],
+    [
+      "Tom Sizemore",
+      "began",
+      "his career"
+    ],
+    [
+      "Tom Sizemore",
+      "began his career in",
+      "1989"
+    ]
+  ],
+  "edges": [
+    "began his career in",
+    "began",
+    "began in"
+  ]
+}

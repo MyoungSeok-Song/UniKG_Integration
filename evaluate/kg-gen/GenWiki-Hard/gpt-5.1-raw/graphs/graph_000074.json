@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "hamlet",
+    "Cumbria",
+    "Walby",
+    "Carlisle District",
+    "England",
+    "county of Cumbria"
+  ],
+  "relations": [
+    [
+      "county of Cumbria",
+      "is",
+      "Cumbria"
+    ],
+    [
+      "Walby",
+      "is in",
+      "Carlisle District"
+    ],
+    [
+      "Carlisle District",
+      "is in",
+      "England"
+    ],
+    [
+      "Walby",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Cumbria",
+      "is in",
+      "England"
+    ],
+    [
+      "Walby",
+      "is in",
+      "county of Cumbria"
+    ],
+    [
+      "Carlisle District",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "county of Cumbria",
+      "is in",
+      "England"
+    ],
+    [
+      "Carlisle District",
+      "is in",
+      "county of Cumbria"
+    ],
+    [
+      "Walby",
+      "is in",
+      "England"
+    ],
+    [
+      "Walby",
+      "is a",
+      "hamlet"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a"
+  ]
+}

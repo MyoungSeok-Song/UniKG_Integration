@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "May 13, 1942",
+    "book",
+    "writer",
+    "Indiana",
+    "American",
+    "Vincennes, Indiana",
+    "Abigail Padgett",
+    "author",
+    "Vincennes",
+    "The Girl Who Loved to Die",
+    "novelist"
+  ],
+  "relations": [
+    [
+      "Vincennes",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Abigail Padgett",
+      "was born in",
+      "Vincennes, Indiana"
+    ],
+    [
+      "Abigail Padgett",
+      "is an",
+      "author"
+    ],
+    [
+      "Abigail Padgett",
+      "is a",
+      "novelist"
+    ],
+    [
+      "The Girl Who Loved to Die",
+      "is a",
+      "book"
+    ],
+    [
+      "Abigail Padgett",
+      "was born on",
+      "May 13, 1942"
+    ],
+    [
+      "Abigail Padgett",
+      "has nationality",
+      "American"
+    ],
+    [
+      "Abigail Padgett",
+      "is a",
+      "writer"
+    ],
+    [
+      "Abigail Padgett",
+      "is author of",
+      "The Girl Who Loved to Die"
+    ]
+  ],
+  "edges": [
+    "is author of",
+    "is an",
+    "is located in",
+    "has nationality",
+    "was born in",
+    "is a",
+    "was born on"
+  ]
+}

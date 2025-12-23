@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "village",
+    "Carlisle district",
+    "Cumbria",
+    "Kirklinton Middle",
+    "civil parish of Kirklinton Middle",
+    "population",
+    "2011 census",
+    "English county of Cumbria",
+    "Kirklinton",
+    "384"
+  ],
+  "relations": [
+    [
+      "Carlisle district",
+      "is in",
+      "English county of Cumbria"
+    ],
+    [
+      "civil parish of Kirklinton Middle",
+      "is also known as",
+      "Kirklinton Middle"
+    ],
+    [
+      "population",
+      "is population of",
+      "civil parish of Kirklinton Middle"
+    ],
+    [
+      "civil parish of Kirklinton Middle",
+      "has population",
+      "384"
+    ],
+    [
+      "Kirklinton",
+      "is a",
+      "village"
+    ],
+    [
+      "Kirklinton",
+      "is in",
+      "Carlisle district"
+    ],
+    [
+      "English county of Cumbria",
+      "refers to",
+      "Cumbria"
+    ],
+    [
+      "population",
+      "as of",
+      "2011 census"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is population of",
+    "is also known as",
+    "is in",
+    "has population",
+    "as of",
+    "is a"
+  ]
+}

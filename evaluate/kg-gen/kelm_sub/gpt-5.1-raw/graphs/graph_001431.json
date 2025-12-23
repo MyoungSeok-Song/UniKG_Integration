@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "1963",
+    "Colorado",
+    "Poudre School District",
+    "United States",
+    "Poudre High School"
+  ],
+  "relations": [
+    [
+      "Colorado",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Poudre High School",
+      "is part of",
+      "Poudre School District"
+    ],
+    [
+      "Poudre High School",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Poudre High School",
+      "is located in",
+      "Colorado"
+    ],
+    [
+      "Poudre High School",
+      "was founded in",
+      "1963"
+    ],
+    [
+      "Poudre School District",
+      "includes",
+      "Poudre High School"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "was founded in",
+    "includes",
+    "is located in"
+  ]
+}

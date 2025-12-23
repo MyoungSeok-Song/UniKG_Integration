@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Turn Me On",
+    "American band Honeymoon Killers",
+    "preceded by",
+    "Honeymoon Killers",
+    "run time",
+    "35.1 minutes",
+    "self-produced",
+    "Let It Breed",
+    "genre",
+    "Punk blues",
+    "album Turn Me On",
+    "Noise rock"
+  ],
+  "relations": [
+    [
+      "album Turn Me On",
+      "was preceded by",
+      "Let It Breed"
+    ],
+    [
+      "album Turn Me On",
+      "was self-produced by",
+      "Honeymoon Killers"
+    ],
+    [
+      "album Turn Me On",
+      "has run time",
+      "35.1 minutes"
+    ],
+    [
+      "Honeymoon Killers",
+      "is",
+      "American band Honeymoon Killers"
+    ],
+    [
+      "Punk blues",
+      "is genre of",
+      "album Turn Me On"
+    ],
+    [
+      "Noise rock",
+      "is genre of",
+      "album Turn Me On"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is genre of",
+    "has run time",
+    "was self-produced by",
+    "was preceded by"
+  ]
+}

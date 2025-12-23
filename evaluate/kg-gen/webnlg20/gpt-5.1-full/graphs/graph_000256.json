@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "June 11, 1929",
+    "rotation period of 20378.5",
+    "orbital period of 1249.6 days",
+    "periapsis of 260855000000.0",
+    "apoapsis of 418476000000.0",
+    "1147 Stavropolis",
+    "asteroid"
+  ],
+  "relations": [
+    [
+      "asteroid",
+      "has orbital period",
+      "orbital period of 1249.6 days"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "orbital period of 1249.6 days"
+    ],
+    [
+      "1147 Stavropolis",
+      "is",
+      "asteroid"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "periapsis of 260855000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "apoapsis of 418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has rotation period",
+      "rotation period of 20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ]
+  ],
+  "edges": [
+    "was discovered on",
+    "has rotation period",
+    "has apoapsis",
+    "has orbital period",
+    "has periapsis",
+    "is"
+  ]
+}

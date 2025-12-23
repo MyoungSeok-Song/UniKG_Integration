@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "professional photographer",
+    "Liselotte Grschebina",
+    "German Empire",
+    "Israeli national",
+    "January 1, 1871"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "became",
+      "professional photographer"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli national"
+    ],
+    [
+      "German Empire",
+      "was founded on",
+      "January 1, 1871"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "German Empire"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "was founded on",
+    "was born in",
+    "became"
+  ]
+}

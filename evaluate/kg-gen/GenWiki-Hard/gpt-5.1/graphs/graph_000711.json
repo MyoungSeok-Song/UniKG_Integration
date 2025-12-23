@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "16 November 1945",
+    "author-filmmaker",
+    "Harelbeke",
+    "Jan Bucquoy",
+    "Belgium",
+    "anarchist",
+    "theatre practitioner",
+    "cartoon-scriptwriter"
+  ],
+  "relations": [
+    [
+      "Jan Bucquoy",
+      "born in",
+      "16 November 1945"
+    ],
+    [
+      "Jan Bucquoy",
+      "born in",
+      "Harelbeke"
+    ],
+    [
+      "Jan Bucquoy",
+      "worked as",
+      "cartoon-scriptwriter"
+    ],
+    [
+      "Jan Bucquoy",
+      "is",
+      "author-filmmaker"
+    ],
+    [
+      "Jan Bucquoy",
+      "is",
+      "anarchist"
+    ],
+    [
+      "Harelbeke",
+      "located in",
+      "Belgium"
+    ],
+    [
+      "Jan Bucquoy",
+      "started as",
+      "theatre practitioner"
+    ]
+  ],
+  "edges": [
+    "started as",
+    "worked as",
+    "born in",
+    "located in",
+    "is"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    "Guadalajara",
+    "Mexicans",
+    "food",
+    "sandesh",
+    "peso",
+    "currency",
+    "sour cream",
+    "desserts",
+    "country",
+    "bionico",
+    "Mexico",
+    "ingredients",
+    "people"
+  ],
+  "relations": [
+    [
+      "currency",
+      "is",
+      "peso"
+    ],
+    [
+      "Mexico",
+      "has dessert",
+      "bionico"
+    ],
+    [
+      "Mexico",
+      "includes ingredient",
+      "peso"
+    ],
+    [
+      "Mexico",
+      "has",
+      "people"
+    ],
+    [
+      "Mexico",
+      "is",
+      "country"
+    ],
+    [
+      "Mexico",
+      "has",
+      "currency"
+    ],
+    [
+      "ingredients",
+      "includes ingredient",
+      "sour cream"
+    ],
+    [
+      "desserts",
+      "includes ingredient",
+      "bionico"
+    ],
+    [
+      "Mexico",
+      "has",
+      "desserts"
+    ],
+    [
+      "people",
+      "are called",
+      "Mexicans"
+    ],
+    [
+      "bionico",
+      "is made from",
+      "ingredients"
+    ],
+    [
+      "bionico",
+      "is",
+      "desserts"
+    ],
+    [
+      "bionico",
+      "can be found in",
+      "Mexico"
+    ],
+    [
+      "bionico",
+      "can be found in",
+      "Guadalajara"
+    ],
+    [
+      "sandesh",
+      "is",
+      "desserts"
+    ],
+    [
+      "bionico",
+      "includes ingredient",
+      "sour cream"
+    ]
+  ],
+  "edges": [
+    "is made from",
+    "can be found in",
+    "includes ingredient",
+    "is",
+    "has",
+    "are called",
+    "has dessert"
+  ]
+}

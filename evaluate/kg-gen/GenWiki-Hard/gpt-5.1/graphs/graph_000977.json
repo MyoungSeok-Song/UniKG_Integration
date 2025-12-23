@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "the age of six",
+    "England",
+    "China",
+    "Molly Hide",
+    "Shanghai"
+  ],
+  "relations": [
+    [
+      "Molly Hide",
+      "was born in",
+      "Shanghai"
+    ],
+    [
+      "Molly Hide",
+      "came to",
+      "England"
+    ],
+    [
+      "Molly Hide",
+      "came to England at",
+      "the age of six"
+    ],
+    [
+      "Molly Hide",
+      "was born in",
+      "China"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "came to",
+    "came to England at"
+  ]
+}

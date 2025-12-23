@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "French",
+    "Audrey Bruneau",
+    "21 September 1992",
+    "France",
+    "Clichy-la-Garenne",
+    "handball player"
+  ],
+  "relations": [
+    [
+      "Audrey Bruneau",
+      "was born on",
+      "21 September 1992"
+    ],
+    [
+      "Audrey Bruneau",
+      "is",
+      "handball player"
+    ],
+    [
+      "Audrey Bruneau",
+      "is",
+      "French"
+    ],
+    [
+      "Clichy-la-Garenne",
+      "is located in",
+      "France"
+    ],
+    [
+      "Audrey Bruneau",
+      "was born on",
+      "Clichy-la-Garenne"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born on",
+    "is located in"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "mass media industry",
+    "GMA",
+    "01-01-2000",
+    "GMA Network Center",
+    "entertainment industry",
+    "GMA New Media",
+    "Felipe Gozon",
+    "mobile applications",
+    "Philippines"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "founded on",
+      "01-01-2000"
+    ],
+    [
+      "GMA Network Center",
+      "is located in",
+      "Philippines"
+    ],
+    [
+      "GMA",
+      "makes",
+      "mobile applications"
+    ],
+    [
+      "GMA",
+      "is in industry",
+      "mass media industry"
+    ],
+    [
+      "Felipe Gozon",
+      "is key person in",
+      "GMA New Media"
+    ],
+    [
+      "GMA New Media",
+      "is in industry",
+      "entertainment industry"
+    ],
+    [
+      "GMA New Media",
+      "has headquarters in",
+      "GMA Network Center"
+    ]
+  ],
+  "edges": [
+    "has headquarters in",
+    "founded on",
+    "is key person in",
+    "is located in",
+    "makes",
+    "is in industry"
+  ]
+}

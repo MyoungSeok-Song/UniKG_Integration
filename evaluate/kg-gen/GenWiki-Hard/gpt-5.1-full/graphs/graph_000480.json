@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Auvergne-Rhône-Alpes",
+    "commune",
+    "France",
+    "Puy-de-Dôme",
+    "central France",
+    "Ceyssat"
+  ],
+  "relations": [
+    [
+      "Auvergne-Rhône-Alpes",
+      "is in",
+      "central France"
+    ],
+    [
+      "central France",
+      "is in",
+      "France"
+    ],
+    [
+      "Ceyssat",
+      "is in",
+      "Puy-de-Dôme"
+    ],
+    [
+      "Puy-de-Dôme",
+      "is in",
+      "Auvergne-Rhône-Alpes"
+    ],
+    [
+      "Ceyssat",
+      "is a",
+      "commune"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

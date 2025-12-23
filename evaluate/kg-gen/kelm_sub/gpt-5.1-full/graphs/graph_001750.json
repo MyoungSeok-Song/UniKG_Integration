@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Massachusetts Institute of Technology",
+    "22 January 1960",
+    "human being",
+    "California Institute of Technology",
+    "Harry Atwater",
+    "physicist"
+  ],
+  "relations": [
+    [
+      "Harry Atwater",
+      "was born on",
+      "22 January 1960"
+    ],
+    [
+      "Harry Atwater",
+      "graduated from",
+      "Massachusetts Institute of Technology"
+    ],
+    [
+      "Harry Atwater",
+      "is a",
+      "physicist"
+    ],
+    [
+      "Harry Atwater",
+      "works for",
+      "California Institute of Technology"
+    ],
+    [
+      "Harry Atwater",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "works for",
+    "is a",
+    "graduated from",
+    "was born on"
+  ]
+}

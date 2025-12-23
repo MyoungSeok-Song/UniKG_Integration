@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "four-stroke engine",
+    "engine",
+    "transmission",
+    "diesel-electric transmission",
+    "ALCO RS-3"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has engine",
+      "four-stroke engine"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "has transmission",
+      "diesel-electric transmission"
+    ],
+    [
+      "diesel-electric transmission",
+      "is a type of",
+      "transmission"
+    ],
+    [
+      "four-stroke engine",
+      "is a type of",
+      "engine"
+    ]
+  ],
+  "edges": [
+    "has transmission",
+    "has length",
+    "has engine",
+    "is a type of"
+  ]
+}

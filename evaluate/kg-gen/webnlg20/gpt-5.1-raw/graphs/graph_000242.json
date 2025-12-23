@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "motto of the United States",
+    "Andrzej Piotr Ruszczyński",
+    "United States",
+    "Darinka Dentcheva",
+    "theory in Mathematical Optimization",
+    "In God We Trust",
+    "Mathematical Optimization",
+    "United States citizen"
+  ],
+  "relations": [
+    [
+      "motto of the United States",
+      "applies to",
+      "United States"
+    ],
+    [
+      "United States citizen",
+      "of country",
+      "United States"
+    ],
+    [
+      "theory in Mathematical Optimization",
+      "is in the field of",
+      "Mathematical Optimization"
+    ],
+    [
+      "Darinka Dentcheva",
+      "developed",
+      "theory in Mathematical Optimization"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is a",
+      "United States citizen"
+    ],
+    [
+      "theory in Mathematical Optimization",
+      "was influenced by",
+      "Andrzej Piotr Ruszczyński"
+    ],
+    [
+      "In God We Trust",
+      "is",
+      "motto of the United States"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is a citizen of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a citizen of",
+    "is a",
+    "applies to",
+    "is",
+    "is in the field of",
+    "developed",
+    "was influenced by",
+    "of country"
+  ]
+}

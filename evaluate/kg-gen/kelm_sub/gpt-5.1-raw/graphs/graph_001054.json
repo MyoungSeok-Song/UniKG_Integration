@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "1967",
+    "United Kingdom",
+    "The Hyde Group",
+    "London"
+  ],
+  "relations": [
+    [
+      "The Hyde Group",
+      "was founded in (year)",
+      "1967"
+    ],
+    [
+      "The Hyde Group",
+      "is based in",
+      "United Kingdom"
+    ],
+    [
+      "London",
+      "is founding place of",
+      "The Hyde Group"
+    ],
+    [
+      "1967",
+      "is founding year of",
+      "The Hyde Group"
+    ],
+    [
+      "The Hyde Group",
+      "was founded in (place)",
+      "London"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "is founding year of",
+    "was founded in (year)",
+    "is founding place of",
+    "was founded in (place)"
+  ]
+}

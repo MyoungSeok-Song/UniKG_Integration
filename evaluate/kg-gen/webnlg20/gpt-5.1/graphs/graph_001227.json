@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "August 1956",
+    "May 1950",
+    "American Locomotive Company",
+    "ALCO RS-3"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "production_start_date",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "production_end_date",
+      "August 1956"
+    ],
+    [
+      "American Locomotive Company",
+      "made",
+      "ALCO RS-3"
+    ]
+  ],
+  "edges": [
+    "made",
+    "production_start_date",
+    "production_end_date"
+  ]
+}

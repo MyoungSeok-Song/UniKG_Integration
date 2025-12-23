@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "a song by John Lennon",
+    "Imagine",
+    "Pat Monahan",
+    "Train",
+    "Espionage",
+    "the production team Espionage",
+    "John Lennon",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "the production team Espionage",
+      "is",
+      "Espionage"
+    ],
+    [
+      "Imagine",
+      "was written by",
+      "Pat Monahan"
+    ],
+    [
+      "Imagine",
+      "was produced by",
+      "the production team Espionage"
+    ],
+    [
+      "Imagine",
+      "is",
+      "a song by John Lennon"
+    ],
+    [
+      "a song by John Lennon",
+      "is by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "was produced by",
+    "is by",
+    "is",
+    "followed Mermaid with"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "woman",
+    "American",
+    "Thorn",
+    "murderer",
+    "Rose Canton",
+    "Rose",
+    "scientist"
+  ],
+  "relations": [
+    [
+      "Rose",
+      "is",
+      "scientist"
+    ],
+    [
+      "Rose",
+      "is",
+      "murderer"
+    ],
+    [
+      "Thorn",
+      "is",
+      "murderer"
+    ],
+    [
+      "Thorn",
+      "is",
+      "scientist"
+    ],
+    [
+      "Rose",
+      "is",
+      "woman"
+    ],
+    [
+      "Rose Canton",
+      "is given name of",
+      "Thorn"
+    ],
+    [
+      "Rose",
+      "is",
+      "American"
+    ],
+    [
+      "Thorn",
+      "is",
+      "woman"
+    ],
+    [
+      "Rose Canton",
+      "is given name of",
+      "Rose"
+    ],
+    [
+      "Thorn",
+      "is",
+      "American"
+    ]
+  ],
+  "edges": [
+    "is given name of",
+    "is"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "citizen of turnkey",
+    "capital of Turkey",
+    "State Award for Superior Achievement",
+    "Nurhan Atasoy",
+    "turnkey",
+    "official language",
+    "Turkish",
+    "Turkey",
+    "January 1, 1934",
+    "Ankara"
+  ],
+  "relations": [
+    [
+      "official language",
+      "of",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has won",
+      "State Award for Superior Achievement"
+    ],
+    [
+      "official language",
+      "is",
+      "Turkish"
+    ],
+    [
+      "Turkey",
+      "has",
+      "official language"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is citizen of",
+      "turnkey"
+    ],
+    [
+      "Ankara",
+      "is",
+      "capital of Turkey"
+    ],
+    [
+      "citizen of turnkey",
+      "refers to",
+      "turnkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is",
+      "citizen of turnkey"
+    ],
+    [
+      "Ankara",
+      "is capital of",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "January 1, 1934"
+    ],
+    [
+      "Turkey",
+      "has official language",
+      "Turkish"
+    ]
+  ],
+  "edges": [
+    "has won",
+    "has official language",
+    "has",
+    "was born on",
+    "is",
+    "of",
+    "is capital of",
+    "refers to",
+    "is citizen of"
+  ]
+}

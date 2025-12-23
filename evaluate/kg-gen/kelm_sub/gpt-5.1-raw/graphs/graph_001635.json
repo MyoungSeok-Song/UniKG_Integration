@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "November 22nd 1975",
+    "Venice, Los Angeles",
+    "human music",
+    "Faye Driscoll",
+    "performer",
+    "choreographer",
+    "female music"
+  ],
+  "relations": [
+    [
+      "Faye Driscoll",
+      "is a",
+      "choreographer"
+    ],
+    [
+      "Faye Driscoll",
+      "was born on",
+      "November 22nd 1975"
+    ],
+    [
+      "Faye Driscoll",
+      "is a performer of",
+      "female music"
+    ],
+    [
+      "Faye Driscoll",
+      "is a",
+      "performer"
+    ],
+    [
+      "performer",
+      "of",
+      "female music"
+    ],
+    [
+      "Faye Driscoll",
+      "is a performer of",
+      "human music"
+    ],
+    [
+      "Faye Driscoll",
+      "was born in",
+      "Venice, Los Angeles"
+    ],
+    [
+      "performer",
+      "of",
+      "human music"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a performer of",
+    "was born in",
+    "is a",
+    "was born on"
+  ]
+}

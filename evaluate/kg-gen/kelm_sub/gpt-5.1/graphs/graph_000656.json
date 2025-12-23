@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Sergio Bonelli Editore",
+    "Italy",
+    "comic book series",
+    "Jonathan Steele"
+  ],
+  "relations": [
+    [
+      "Jonathan Steele",
+      "is a",
+      "comic book series"
+    ],
+    [
+      "Jonathan Steele",
+      "is published by",
+      "Sergio Bonelli Editore"
+    ],
+    [
+      "Jonathan Steele",
+      "is from",
+      "Italy"
+    ]
+  ],
+  "edges": [
+    "is published by",
+    "is a",
+    "is from"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Ruth Ocumárez",
+    "beauty pageant",
+    "competition",
+    "Miss Dominican Republic 2001",
+    "Dominican Republic"
+  ],
+  "relations": [
+    [
+      "Ruth Ocumárez",
+      "won",
+      "competition"
+    ],
+    [
+      "Miss Dominican Republic 2001",
+      "is first edition of",
+      "beauty pageant"
+    ],
+    [
+      "beauty pageant",
+      "takes place in",
+      "Dominican Republic"
+    ]
+  ],
+  "edges": [
+    "won",
+    "takes place in",
+    "is first edition of"
+  ]
+}

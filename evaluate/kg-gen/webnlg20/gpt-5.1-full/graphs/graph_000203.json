@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "1997",
+    "production",
+    "car",
+    "Pontiac"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "manufactured by",
+      "Pontiac"
+    ],
+    [
+      "Pontiac Rageous",
+      "ended production in",
+      "1997"
+    ],
+    [
+      "Pontiac Rageous",
+      "began production in",
+      "1997"
+    ],
+    [
+      "Pontiac Rageous",
+      "is a",
+      "car"
+    ]
+  ],
+  "edges": [
+    "began production in",
+    "ended production in",
+    "manufactured by",
+    "is a"
+  ]
+}

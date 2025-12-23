@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Madrid",
+    "3500",
+    "ENAIRE",
+    "Alcobendas",
+    "airport",
+    "runway length",
+    "Spain",
+    "Adolfo Suarez Madrid-Barajas Airport"
+  ],
+  "relations": [
+    [
+      "runway length",
+      "is of",
+      "Adolfo Suarez Madrid-Barajas Airport"
+    ],
+    [
+      "ENAIRE",
+      "is based in",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "is located in",
+      "Alcobendas"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "runway length",
+      "is",
+      "3500"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas Airport",
+      "is a",
+      "airport"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is a",
+    "is based in",
+    "is operated by",
+    "is located in",
+    "is"
+  ]
+}

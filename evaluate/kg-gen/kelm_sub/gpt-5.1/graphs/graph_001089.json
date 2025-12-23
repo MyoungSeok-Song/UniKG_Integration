@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "company",
+    "clothes",
+    "Hong Kong Stock Exchange",
+    "1952",
+    "Crocodile Garments",
+    "Hong Kong"
+  ],
+  "relations": [
+    [
+      "Crocodile Garments",
+      "is located in",
+      "Hong Kong"
+    ],
+    [
+      "Crocodile Garments",
+      "is traded on",
+      "Hong Kong Stock Exchange"
+    ],
+    [
+      "Crocodile Garments",
+      "makes",
+      "clothes"
+    ],
+    [
+      "Crocodile Garments",
+      "was founded in",
+      "1952"
+    ],
+    [
+      "Crocodile Garments",
+      "is a",
+      "company"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was founded in",
+    "is traded on",
+    "is a",
+    "makes"
+  ]
+}

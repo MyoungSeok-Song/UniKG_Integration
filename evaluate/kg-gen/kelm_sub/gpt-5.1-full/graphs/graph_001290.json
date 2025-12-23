@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Chinese",
+    "Central Academy of Drama",
+    "Ren Yexiang",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Ren Yexiang",
+      "graduated from",
+      "Central Academy of Drama"
+    ],
+    [
+      "Ren Yexiang",
+      "is a",
+      "human being"
+    ],
+    [
+      "Ren Yexiang",
+      "has surname",
+      "Ren Yexiang"
+    ],
+    [
+      "Ren Yexiang",
+      "speaks",
+      "Chinese"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "graduated from",
+    "speaks",
+    "has surname"
+  ]
+}

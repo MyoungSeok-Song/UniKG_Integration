@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "population density of 1604.0",
+    "governator",
+    "Ciudad Ayala",
+    "Mexico",
+    "elevation of 1147.0 above sea level",
+    "leader",
+    "Morelos",
+    "Pacific Daylight Time Zone"
+  ],
+  "relations": [
+    [
+      "leader",
+      "is called",
+      "governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "population density of 1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "follows time zone",
+      "Pacific Daylight Time Zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "elevation of 1147.0 above sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "leader"
+    ]
+  ],
+  "edges": [
+    "has population density",
+    "follows time zone",
+    "has",
+    "is part of",
+    "is called",
+    "has leader",
+    "is in"
+  ]
+}

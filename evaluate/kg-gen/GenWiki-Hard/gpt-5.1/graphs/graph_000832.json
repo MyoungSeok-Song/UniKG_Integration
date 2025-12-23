@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "arrondissement",
+    "Sô-Ava",
+    "administrative division",
+    "commune of Sô-Ava",
+    "Benin",
+    "jurisdiction",
+    "Vekky",
+    "town",
+    "southern Benin",
+    "Atlantique Department"
+  ],
+  "relations": [
+    [
+      "Vekky",
+      "is under the jurisdiction of",
+      "commune of Sô-Ava"
+    ],
+    [
+      "Vekky",
+      "is a",
+      "town"
+    ],
+    [
+      "Vekky",
+      "is an",
+      "arrondissement"
+    ],
+    [
+      "Vekky",
+      "is located in",
+      "Atlantique Department"
+    ],
+    [
+      "commune of Sô-Ava",
+      "refers to",
+      "Sô-Ava"
+    ],
+    [
+      "Atlantique Department",
+      "is located in",
+      "southern Benin"
+    ],
+    [
+      "southern Benin",
+      "is part of",
+      "Benin"
+    ],
+    [
+      "Vekky",
+      "is an",
+      "administrative division"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "refers to",
+    "is located in",
+    "is a",
+    "is under the jurisdiction of",
+    "is part of"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Turn Me On",
+    "Wharton Tiers",
+    "Take It Off!",
+    "Turn Me On album",
+    "Take It Off! album"
+  ],
+  "relations": [
+    [
+      "Turn Me On album",
+      "was followed by",
+      "Take It Off! album"
+    ],
+    [
+      "Wharton Tiers",
+      "produced",
+      "Turn Me On album"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "produced"
+  ]
+}

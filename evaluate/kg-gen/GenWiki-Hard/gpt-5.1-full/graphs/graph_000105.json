@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "political scene",
+    "2017 general election",
+    "Martha Karua",
+    "Kirinyaga County",
+    "Gubernatorial Seat",
+    "Kenya"
+  ],
+  "relations": [
+    [
+      "political scene",
+      "of",
+      "Kenya"
+    ],
+    [
+      "Gubernatorial Seat",
+      "in",
+      "Kirinyaga County"
+    ],
+    [
+      "Martha Karua",
+      "was seeking",
+      "Gubernatorial Seat"
+    ],
+    [
+      "Martha Karua",
+      "would make a come-back in",
+      "political scene"
+    ],
+    [
+      "Martha Karua",
+      "would make a come-back in",
+      "2017 general election"
+    ],
+    [
+      "Martha Karua",
+      "was seeking Gubernatorial Seat in",
+      "Kirinyaga County"
+    ]
+  ],
+  "edges": [
+    "was seeking",
+    "in",
+    "was seeking Gubernatorial Seat in",
+    "of",
+    "would make a come-back in"
+  ]
+}

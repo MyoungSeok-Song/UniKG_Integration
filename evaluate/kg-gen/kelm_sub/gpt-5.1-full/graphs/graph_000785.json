@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "United States",
+    "unincorporated community",
+    "Pine Creek",
+    "Idaho"
+  ],
+  "relations": [
+    [
+      "Pine Creek",
+      "is",
+      "unincorporated community"
+    ],
+    [
+      "Idaho",
+      "is",
+      "Idaho"
+    ],
+    [
+      "Pine Creek",
+      "located in",
+      "Idaho"
+    ],
+    [
+      "Idaho",
+      "located in",
+      "United States"
+    ],
+    [
+      "Idaho",
+      "part of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is",
+    "part of",
+    "located in"
+  ]
+}

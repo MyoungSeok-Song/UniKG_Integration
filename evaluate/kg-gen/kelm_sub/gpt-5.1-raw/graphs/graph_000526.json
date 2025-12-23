@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "dish",
+    "name",
+    "Chira (disambiguation)",
+    "Chira, a dish",
+    "places",
+    "Chira"
+  ],
+  "relations": [
+    [
+      "Chira",
+      "is a",
+      "name"
+    ],
+    [
+      "Chira, a dish",
+      "is included in",
+      "places"
+    ],
+    [
+      "name",
+      "can be found in",
+      "places"
+    ],
+    [
+      "Chira",
+      "can be found in",
+      "Chira, a dish"
+    ],
+    [
+      "Chira, a dish",
+      "is a",
+      "dish"
+    ],
+    [
+      "Chira (disambiguation)",
+      "is included in",
+      "places"
+    ],
+    [
+      "Chira",
+      "can be found in",
+      "Chira (disambiguation)"
+    ]
+  ],
+  "edges": [
+    "is included in",
+    "is a",
+    "can be found in"
+  ]
+}

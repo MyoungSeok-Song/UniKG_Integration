@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "English Without Tears",
+    "Bernard Knowles",
+    "Anatole de Grunwald",
+    "cinematographer"
+  ],
+  "relations": [
+    [
+      "Anatole de Grunwald",
+      "\"produced\"",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "wrote",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Bernard Knowles",
+      "has cinematographer",
+      "English Without Tears"
+    ],
+    [
+      "Bernard Knowles",
+      "is",
+      "cinematographer"
+    ],
+    [
+      "Anatole de Grunwald",
+      "wrote",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "has cinematographer",
+      "Bernard Knowles"
+    ],
+    [
+      "English Without Tears",
+      "\"produced\"",
+      "Anatole de Grunwald"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "\"produced\"",
+    "has cinematographer",
+    "is"
+  ]
+}

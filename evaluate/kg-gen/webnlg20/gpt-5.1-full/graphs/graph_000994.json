@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "cylinder count",
+    "17068.8 millimetres",
+    "May 1950",
+    "length",
+    "12",
+    "August 1956",
+    "American Locomotive Company",
+    "ALCO RS-3"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has cylinder count",
+      "12"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced starting in",
+      "May 1950"
+    ],
+    [
+      "American Locomotive Company",
+      "built",
+      "ALCO RS-3"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced until",
+      "August 1956"
+    ]
+  ],
+  "edges": [
+    "built",
+    "has length",
+    "was produced until",
+    "was produced starting in",
+    "has cylinder count"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Gdynia, Poland",
+    "70.308 kilograms",
+    "Piotr Hallmann",
+    "Central European Summer Time",
+    "Poland"
+  ],
+  "relations": [
+    [
+      "Central European Summer Time",
+      "is",
+      "Central European Summer Time"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Gdynia, Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "weighs",
+      "70.308 kilograms"
+    ],
+    [
+      "Gdynia, Poland",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Gdynia, Poland",
+      "includes city",
+      "Gdynia, Poland"
+    ],
+    [
+      "Gdynia, Poland",
+      "follows timezone",
+      "Central European Summer Time"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "follows timezone",
+    "is",
+    "weighs",
+    "is in",
+    "includes city"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Live at Roadburn 2008",
+    "Nord",
+    "Year of No Light",
+    "06-09-2006"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "was released on",
+      "06-09-2006"
+    ],
+    [
+      "Live at Roadburn 2008",
+      "follows",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "released",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "released",
+      "Live at Roadburn 2008"
+    ]
+  ],
+  "edges": [
+    "was released on",
+    "follows",
+    "released"
+  ]
+}

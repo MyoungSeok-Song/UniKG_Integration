@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Rock music genre",
+    "Squeeze",
+    "The Velvet Underground",
+    "The Quine Tapes",
+    "San Francisco",
+    "Rock music"
+  ],
+  "relations": [
+    [
+      "Squeeze",
+      "is by",
+      "The Velvet Underground"
+    ],
+    [
+      "Squeeze",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "Squeeze",
+      "fits into",
+      "Rock music genre"
+    ],
+    [
+      "The Quine Tapes",
+      "was preceded by",
+      "Squeeze"
+    ]
+  ],
+  "edges": [
+    "fits into",
+    "was recorded in",
+    "was preceded by",
+    "is by"
+  ]
+}

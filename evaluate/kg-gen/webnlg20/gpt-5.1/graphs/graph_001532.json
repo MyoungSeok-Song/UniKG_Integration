@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "revenue",
+    "Trane",
+    "operating income",
+    "USD",
+    "building materials company",
+    "$10,264,000,000 USD",
+    "875.4 million"
+  ],
+  "relations": [
+    [
+      "$10,264,000,000 USD",
+      "denominated in",
+      "USD"
+    ],
+    [
+      "operating income",
+      "has value",
+      "875.4 million"
+    ],
+    [
+      "Trane",
+      "has revenue",
+      "$10,264,000,000 USD"
+    ],
+    [
+      "Trane",
+      "has operating income",
+      "875.4 million"
+    ],
+    [
+      "Trane",
+      "is a",
+      "building materials company"
+    ],
+    [
+      "revenue",
+      "has value",
+      "$10,264,000,000 USD"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "denominated in",
+    "has operating income",
+    "has revenue",
+    "has value"
+  ]
+}

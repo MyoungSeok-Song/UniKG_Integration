@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "journalist",
+    "Michigan",
+    "Kalamazoo",
+    "Wm. Stage",
+    "June 30th, 1951",
+    "photographer",
+    "U.S.A."
+  ],
+  "relations": [
+    [
+      "Kalamazoo",
+      "is in",
+      "Michigan"
+    ],
+    [
+      "Wm. Stage",
+      "was born on",
+      "U.S.A."
+    ],
+    [
+      "Wm. Stage",
+      "is a",
+      "photographer"
+    ],
+    [
+      "Wm. Stage",
+      "was born on",
+      "Michigan"
+    ],
+    [
+      "Wm. Stage",
+      "was born on",
+      "June 30th, 1951"
+    ],
+    [
+      "Wm. Stage",
+      "was born on",
+      "Kalamazoo"
+    ],
+    [
+      "Wm. Stage",
+      "is a",
+      "journalist"
+    ],
+    [
+      "Michigan",
+      "is in",
+      "U.S.A."
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was born on"
+  ]
+}

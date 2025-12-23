@@ -1,0 +1,101 @@
+{
+  "entities": [
+    "Mumbai",
+    "Dr. G. P. Prabhukumar",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "campus address",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "Bangalore",
+    "Bangalore - 560090",
+    "Technical Campus",
+    "Hessarghatta Main Road",
+    "700 post graduate students",
+    "All India Council for Technical Education",
+    "Institute's director"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "700 post graduate students"
+    ],
+    [
+      "Technical Campus",
+      "has status of",
+      "All India Council for Technical Education"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "campus address",
+      "includes city and PIN",
+      "Bangalore - 560090"
+    ],
+    [
+      "campus address",
+      "includes road",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Institute's director",
+      "is",
+      "Dr. G. P. Prabhukumar"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "campus address",
+      "includes road",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "campus address",
+      "includes locality",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "Institute's director"
+    ],
+    [
+      "Bangalore - 560090",
+      "is in city",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "campus address"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has status of",
+      "Technical Campus"
+    ]
+  ],
+  "edges": [
+    "is in city",
+    "has status of",
+    "is affiliated with",
+    "includes road",
+    "is",
+    "has",
+    "is located in",
+    "includes locality",
+    "includes city and PIN"
+  ]
+}

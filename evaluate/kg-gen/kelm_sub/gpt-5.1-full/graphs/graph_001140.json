@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Michigan",
+    "1909",
+    "automobile manufacturer",
+    "The company",
+    "Dearborn",
+    "Detroit-Dearborn",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Detroit-Dearborn",
+      "is located in",
+      "Dearborn"
+    ],
+    [
+      "Detroit-Dearborn",
+      "was founded in",
+      "1909"
+    ],
+    [
+      "Michigan",
+      "is located in",
+      "United States"
+    ],
+    [
+      "The company",
+      "refers to",
+      "Detroit-Dearborn"
+    ],
+    [
+      "Detroit-Dearborn",
+      "is an",
+      "automobile manufacturer"
+    ],
+    [
+      "Dearborn",
+      "is located in",
+      "Michigan"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "was founded in",
+    "is located in",
+    "is an"
+  ]
+}

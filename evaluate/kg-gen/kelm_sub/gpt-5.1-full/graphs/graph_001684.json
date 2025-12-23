@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "football player",
+    "San Diego",
+    "28 March 1997",
+    "Sam Staab",
+    "Washington Spirit",
+    "US women's national football team",
+    "midfielder"
+  ],
+  "relations": [
+    [
+      "Sam Staab",
+      "was born on",
+      "28 March 1997"
+    ],
+    [
+      "Sam Staab",
+      "plays for",
+      "Washington Spirit"
+    ],
+    [
+      "Sam Staab",
+      "is a",
+      "midfielder"
+    ],
+    [
+      "Sam Staab",
+      "is a",
+      "football player"
+    ],
+    [
+      "Sam Staab",
+      "was born on",
+      "San Diego"
+    ],
+    [
+      "Sam Staab",
+      "plays for",
+      "US women's national football team"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a",
+    "plays for"
+  ]
+}

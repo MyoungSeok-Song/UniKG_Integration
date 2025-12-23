@@ -1,0 +1,122 @@
+{
+  "entities": [
+    "EGBF",
+    "runway surface",
+    "aerodrome",
+    "ICAO location identifier",
+    "Bedford Aerodrome",
+    "1095",
+    "runway name 08/26",
+    "08/26",
+    "sea level",
+    "83.2104 meters",
+    "runway",
+    "runway length 1095",
+    "concrete",
+    "83.2104 meters above sea level"
+  ],
+  "relations": [
+    [
+      "aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is a",
+      "aerodrome"
+    ],
+    [
+      "runway",
+      "has name code",
+      "08/26"
+    ],
+    [
+      "runway",
+      "has name",
+      "runway name 08/26"
+    ],
+    [
+      "runway surface",
+      "is made of",
+      "concrete"
+    ],
+    [
+      "ICAO location identifier",
+      "has code",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway",
+      "runway"
+    ],
+    [
+      "runway",
+      "has surface",
+      "runway surface"
+    ],
+    [
+      "runway length 1095",
+      "has value",
+      "1095"
+    ],
+    [
+      "runway",
+      "has length value",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2104 meters above sea level"
+    ],
+    [
+      "83.2104 meters above sea level",
+      "has value",
+      "83.2104 meters"
+    ],
+    [
+      "runway",
+      "has length",
+      "runway length 1095"
+    ],
+    [
+      "83.2104 meters above sea level",
+      "is relative to",
+      "sea level"
+    ],
+    [
+      "runway name 08/26",
+      "refers to",
+      "08/26"
+    ],
+    [
+      "ICAO location identifier",
+      "identifies",
+      "aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ]
+  ],
+  "edges": [
+    "has code",
+    "is a",
+    "has length",
+    "is made of",
+    "has surface",
+    "has name code",
+    "has ICAO location identifier",
+    "has value",
+    "refers to",
+    "identifies",
+    "has length value",
+    "is relative to",
+    "has elevation",
+    "has runway",
+    "has name"
+  ]
+}

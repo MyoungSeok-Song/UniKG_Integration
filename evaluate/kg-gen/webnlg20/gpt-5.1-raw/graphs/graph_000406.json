@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "It's Great to Be Young",
+    "cinematographer",
+    "Gilbert Taylor"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "had cinematographer",
+      "Gilbert Taylor"
+    ],
+    [
+      "Gilbert Taylor",
+      "was cinematographer of",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "had cinematographer",
+    "was cinematographer of"
+  ]
+}

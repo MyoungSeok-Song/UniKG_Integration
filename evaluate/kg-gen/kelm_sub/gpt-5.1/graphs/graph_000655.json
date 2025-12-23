@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Sybra bifuscoplagiata",
+    "species",
+    "Sybra",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Sybra bifuscoplagiata",
+      "is a species",
+      "Sybra"
+    ],
+    [
+      "Sybra bifuscoplagiata",
+      "is a species",
+      "species"
+    ],
+    [
+      "Sybra bifuscoplagiata",
+      "is a taxon",
+      "Sybra"
+    ],
+    [
+      "Sybra bifuscoplagiata",
+      "is a taxon",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a species",
+    "is a taxon"
+  ]
+}

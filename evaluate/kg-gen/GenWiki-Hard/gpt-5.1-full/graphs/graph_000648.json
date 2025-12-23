@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Peru",
+    "Pichigua District",
+    "Espinar Province"
+  ],
+  "relations": [
+    [
+      "Pichigua District",
+      "is located in",
+      "Peru"
+    ],
+    [
+      "Espinar Province",
+      "is located in",
+      "Peru"
+    ],
+    [
+      "Pichigua District",
+      "is a district of",
+      "Espinar Province"
+    ]
+  ],
+  "edges": [
+    "is a district of",
+    "is located in"
+  ]
+}

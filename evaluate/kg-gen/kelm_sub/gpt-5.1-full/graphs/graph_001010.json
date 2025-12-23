@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Antarctic Treaty area",
+    "Scallop Hill",
+    "mountain",
+    "Antarctica"
+  ],
+  "relations": [
+    [
+      "Scallop Hill",
+      "is in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Scallop Hill",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Scallop Hill",
+      "is in",
+      "Antarctica"
+    ],
+    [
+      "Antarctic Treaty area",
+      "is in",
+      "Antarctica"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

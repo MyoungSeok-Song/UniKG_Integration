@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Essex",
+    "Bicknacre",
+    "village",
+    "England"
+  ],
+  "relations": [
+    [
+      "Bicknacre",
+      "is a",
+      "village"
+    ],
+    [
+      "Bicknacre",
+      "is in",
+      "Essex"
+    ],
+    [
+      "Essex",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

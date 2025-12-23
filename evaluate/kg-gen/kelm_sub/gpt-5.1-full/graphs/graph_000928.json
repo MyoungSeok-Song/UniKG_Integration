@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Port-au-Prince",
+    "privately held company",
+    "GB Group",
+    "1972"
+  ],
+  "relations": [
+    [
+      "GB Group",
+      "is a",
+      "privately held company"
+    ],
+    [
+      "GB Group",
+      "is located in",
+      "Port-au-Prince"
+    ],
+    [
+      "GB Group",
+      "was founded in",
+      "1972"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is a",
+    "is located in"
+  ]
+}

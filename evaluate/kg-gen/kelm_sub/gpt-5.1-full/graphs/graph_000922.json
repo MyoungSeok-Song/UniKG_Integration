@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "North America",
+    "high school",
+    "Silver Grove",
+    "Silver Grove School",
+    "Kentucky",
+    "Silver Grove Independent Schools",
+    "United States"
+  ],
+  "relations": [
+    [
+      "United States",
+      "is located in",
+      "North America"
+    ],
+    [
+      "Silver Grove School",
+      "is located in",
+      "Silver Grove"
+    ],
+    [
+      "Silver Grove School",
+      "is a",
+      "high school"
+    ],
+    [
+      "Silver Grove School",
+      "is part of",
+      "Silver Grove Independent Schools"
+    ],
+    [
+      "Silver Grove School",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Kentucky",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Silver Grove School",
+      "is located in",
+      "North America"
+    ],
+    [
+      "Silver Grove",
+      "is located in",
+      "Kentucky"
+    ],
+    [
+      "Silver Grove School",
+      "is located in",
+      "Kentucky"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "is part of"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Bangkok railway station",
+    "Greater Bangkok Commuter rail",
+    "State Railway of Thailand",
+    "Bangkok",
+    "Lopburi Line"
+  ],
+  "relations": [
+    [
+      "Lopburi Line",
+      "is located in",
+      "Bangkok"
+    ],
+    [
+      "Lopburi Line",
+      "is part of",
+      "Greater Bangkok Commuter rail"
+    ],
+    [
+      "Lopburi Line",
+      "is owned by",
+      "State Railway of Thailand"
+    ],
+    [
+      "Lopburi Line",
+      "has terminus at",
+      "Bangkok railway station"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is owned by",
+    "has terminus at",
+    "is located in"
+  ]
+}

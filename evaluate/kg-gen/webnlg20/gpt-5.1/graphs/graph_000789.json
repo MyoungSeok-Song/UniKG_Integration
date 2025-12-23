@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "54:56",
+    "producer",
+    "runtime of 54:56",
+    "instrumental music",
+    "instrumental music genre",
+    "Expect a Miracle",
+    "Brian Kelly",
+    "album",
+    "author"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "has runtime of",
+      "runtime of 54:56"
+    ],
+    [
+      "Brian Kelly",
+      "is author of",
+      "Expect a Miracle"
+    ],
+    [
+      "Expect a Miracle",
+      "is of genre",
+      "instrumental music genre"
+    ],
+    [
+      "runtime of 54:56",
+      "equals",
+      "54:56"
+    ],
+    [
+      "instrumental music genre",
+      "is a",
+      "instrumental music"
+    ],
+    [
+      "Expect a Miracle",
+      "is an",
+      "album"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime of",
+      "54:56"
+    ],
+    [
+      "Brian Kelly",
+      "is producer of",
+      "Expect a Miracle"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is author of",
+    "is producer of",
+    "is of genre",
+    "has runtime of",
+    "is an",
+    "equals"
+  ]
+}

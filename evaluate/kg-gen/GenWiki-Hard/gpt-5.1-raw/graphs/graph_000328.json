@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "record company",
+    "Emanem Records",
+    "Madelaine Davidson",
+    "free improvisation",
+    "England",
+    "independent record label",
+    "Martin Davidson",
+    "London",
+    "1974"
+  ],
+  "relations": [
+    [
+      "Emanem Records",
+      "was founded in",
+      "1974"
+    ],
+    [
+      "Emanem Records",
+      "was founded by",
+      "Madelaine Davidson"
+    ],
+    [
+      "Emanem Records",
+      "was founded by",
+      "Martin Davidson"
+    ],
+    [
+      "Emanem Records",
+      "was founded in",
+      "England"
+    ],
+    [
+      "Emanem Records",
+      "was founded in",
+      "London"
+    ],
+    [
+      "London",
+      "is in",
+      "England"
+    ],
+    [
+      "Emanem Records",
+      "records",
+      "free improvisation"
+    ],
+    [
+      "Emanem Records",
+      "is a",
+      "record company"
+    ],
+    [
+      "Emanem Records",
+      "is an",
+      "independent record label"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is in",
+    "is an",
+    "is a",
+    "was founded by",
+    "records"
+  ]
+}

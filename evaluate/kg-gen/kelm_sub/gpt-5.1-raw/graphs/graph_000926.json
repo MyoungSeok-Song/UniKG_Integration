@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "woman",
+    "linguist",
+    "Felicity Meakins",
+    "Felicity",
+    "human"
+  ],
+  "relations": [
+    [
+      "Felicity Meakins",
+      "is a",
+      "linguist"
+    ],
+    [
+      "Felicity Meakins",
+      "is a",
+      "human"
+    ],
+    [
+      "Felicity",
+      "is a",
+      "woman"
+    ],
+    [
+      "Felicity Meakins",
+      "has given name",
+      "Felicity"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a"
+  ]
+}

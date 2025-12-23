@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Velvet Underground",
+    "rock album",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Squeeze",
+    "album Squeeze",
+    "the Velvet Underground",
+    "The Quine Tapes",
+    "Bootleg Series Volume 1"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is by",
+      "the Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is a",
+      "rock album"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was preceded by",
+      "Squeeze"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was preceded by",
+    "is by"
+  ]
+}

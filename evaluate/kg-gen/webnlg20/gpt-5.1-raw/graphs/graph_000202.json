@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "post-metal",
+    "Aaron Turner",
+    "1995",
+    "band Twilight",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "played with",
+      "band Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "played with",
+      "Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "performs under the genre of",
+      "post-metal"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "played with",
+    "performs under the genre of",
+    "started performing in"
+  ]
+}

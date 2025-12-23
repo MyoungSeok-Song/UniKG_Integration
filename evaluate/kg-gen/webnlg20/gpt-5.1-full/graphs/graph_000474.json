@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Pennsylvania",
+    "Franklin County",
+    "11th Mississippi Infantry Monument",
+    "Adams County"
+  ],
+  "relations": [
+    [
+      "Franklin County",
+      "is in",
+      "Pennsylvania"
+    ],
+    [
+      "Franklin County",
+      "is west of",
+      "Adams County"
+    ],
+    [
+      "Franklin County",
+      "refers to",
+      "Franklin County"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is in",
+      "Adams County"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is west of",
+    "refers to"
+  ]
+}

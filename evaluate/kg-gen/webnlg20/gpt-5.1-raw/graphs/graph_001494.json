@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "granola",
+    "Mexico",
+    "local people",
+    "bionico",
+    "Mexicans",
+    "ingredients",
+    "region",
+    "Jalisco",
+    "dessert",
+    "peso"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "Mexicans",
+      "is name for",
+      "local people"
+    ],
+    [
+      "granola",
+      "is ingredient of",
+      "bionico"
+    ],
+    [
+      "local people",
+      "are called",
+      "Mexicans"
+    ],
+    [
+      "dessert",
+      "called",
+      "bionico"
+    ],
+    [
+      "Jalisco",
+      "makes dessert",
+      "bionico"
+    ],
+    [
+      "Jalisco",
+      "is region of",
+      "Mexico"
+    ],
+    [
+      "ingredients",
+      "include",
+      "granola"
+    ],
+    [
+      "bionico",
+      "requires ingredient",
+      "granola"
+    ],
+    [
+      "peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "bionico",
+      "has",
+      "ingredients"
+    ],
+    [
+      "region",
+      "called",
+      "Jalisco"
+    ],
+    [
+      "Mexico",
+      "has region",
+      "Jalisco"
+    ]
+  ],
+  "edges": [
+    "requires ingredient",
+    "is name for",
+    "are called",
+    "has",
+    "called",
+    "makes dessert",
+    "is ingredient of",
+    "has currency",
+    "is region of",
+    "include",
+    "has region",
+    "is currency of"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "MS",
+    "Stockholm",
+    "MS Prinsessan",
+    "1971",
+    "DFDS",
+    "Birka Line",
+    "November 21",
+    "Mariehamn"
+  ],
+  "relations": [
+    [
+      "MS",
+      "was bought from",
+      "DFDS"
+    ],
+    [
+      "Birka Line",
+      "bought",
+      "MS"
+    ],
+    [
+      "Stockholm",
+      "is connected by first voyage to",
+      "Mariehamn"
+    ],
+    [
+      "MS Prinsessan",
+      "made first voyage on",
+      "November 21"
+    ],
+    [
+      "MS",
+      "was renamed",
+      "MS Prinsessan"
+    ],
+    [
+      "Birka Line",
+      "was founded in",
+      "1971"
+    ],
+    [
+      "MS Prinsessan",
+      "made first voyage from",
+      "Stockholm"
+    ],
+    [
+      "MS Prinsessan",
+      "made first voyage to",
+      "Mariehamn"
+    ]
+  ],
+  "edges": [
+    "was bought from",
+    "was founded in",
+    "bought",
+    "made first voyage on",
+    "made first voyage to",
+    "made first voyage from",
+    "is connected by first voyage to",
+    "was renamed"
+  ]
+}

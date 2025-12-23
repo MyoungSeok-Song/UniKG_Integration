@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Bromus ciliatus",
+    "taxon",
+    "flowering plant",
+    "bromus"
+  ],
+  "relations": [
+    [
+      "Bromus ciliatus",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Bromus ciliatus",
+      "is taxon of",
+      "bromus"
+    ],
+    [
+      "flowering plant",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "bromus",
+      "is a",
+      "flowering plant"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is taxon of"
+  ]
+}

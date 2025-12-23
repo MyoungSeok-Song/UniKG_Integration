@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "enzyme family",
+    "molecular function",
+    "scyllo-inosamine-4-phosphate amidinotransferase"
+  ],
+  "relations": [
+    [
+      "scyllo-inosamine-4-phosphate amidinotransferase",
+      "is",
+      "enzyme family"
+    ],
+    [
+      "scyllo-inosamine-4-phosphate amidinotransferase",
+      "has molecular function",
+      "scyllo-inosamine-4-phosphate amidinotransferase"
+    ],
+    [
+      "molecular function",
+      "is",
+      "scyllo-inosamine-4-phosphate amidinotransferase"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has molecular function"
+  ]
+}

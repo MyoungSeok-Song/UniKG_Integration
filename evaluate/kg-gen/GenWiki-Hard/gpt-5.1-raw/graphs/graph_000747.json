@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Eston",
+    "Canada",
+    "Saskatchewan",
+    "Eston College",
+    "private Christian post-secondary educational institution"
+  ],
+  "relations": [
+    [
+      "Eston College",
+      "located in",
+      "Eston"
+    ],
+    [
+      "Eston",
+      "located in",
+      "Saskatchewan"
+    ],
+    [
+      "Eston College",
+      "located in",
+      "Saskatchewan"
+    ],
+    [
+      "Saskatchewan",
+      "located in",
+      "Canada"
+    ],
+    [
+      "Eston College",
+      "located in",
+      "Canada"
+    ],
+    [
+      "Eston College",
+      "is a",
+      "private Christian post-secondary educational institution"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

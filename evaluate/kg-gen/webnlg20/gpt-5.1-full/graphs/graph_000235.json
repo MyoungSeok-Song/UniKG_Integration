@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Harry Carey",
+    "South Seas",
+    "Progressive Motion Picture Company",
+    "film",
+    "McVeagh of the South Seas",
+    "Cyril Bruce"
+  ],
+  "relations": [
+    [
+      "Cyril Bruce",
+      "directed",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Progressive Motion Picture Company",
+      "produced",
+      "film"
+    ],
+    [
+      "Progressive Motion Picture Company",
+      "produced",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "film"
+    ],
+    [
+      "Cyril Bruce",
+      "directed",
+      "Harry Carey"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "directed",
+    "is a"
+  ]
+}

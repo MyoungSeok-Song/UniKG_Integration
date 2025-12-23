@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "council-manager government",
+    "type of government",
+    "UTC offset -6 time zone",
+    "Ciudad Ayala",
+    "time zone",
+    "City Manager"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "refers to",
+      "Ciudad Ayala"
+    ],
+    [
+      "council-manager government",
+      "is a",
+      "type of government"
+    ],
+    [
+      "Ciudad Ayala",
+      "uses type of government",
+      "council-manager government"
+    ],
+    [
+      "Ciudad Ayala",
+      "falls into time zone",
+      "UTC offset -6 time zone"
+    ],
+    [
+      "UTC offset -6 time zone",
+      "is a",
+      "time zone"
+    ],
+    [
+      "City Manager",
+      "leads",
+      "Ciudad Ayala"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "uses type of government",
+    "leads",
+    "falls into time zone",
+    "is a"
+  ]
+}

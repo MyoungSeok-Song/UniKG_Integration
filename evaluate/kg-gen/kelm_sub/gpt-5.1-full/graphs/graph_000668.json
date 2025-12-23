@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "fungi",
+    "genus",
+    "Blastodinium",
+    "Blastodinidae family"
+  ],
+  "relations": [
+    [
+      "Blastodinium",
+      "is in",
+      "Blastodinidae family"
+    ],
+    [
+      "Blastodinium",
+      "is a",
+      "genus"
+    ],
+    [
+      "genus",
+      "is of",
+      "fungi"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is of"
+  ]
+}

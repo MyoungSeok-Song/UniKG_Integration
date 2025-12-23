@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "actress",
+    "French",
+    "Monique Chaumette",
+    "4 April 1927"
+  ],
+  "relations": [
+    [
+      "Monique Chaumette",
+      "occupation",
+      "actress"
+    ],
+    [
+      "Monique Chaumette",
+      "date of birth",
+      "4 April 1927"
+    ],
+    [
+      "Monique Chaumette",
+      "nationality",
+      "French"
+    ]
+  ],
+  "edges": [
+    "occupation",
+    "nationality",
+    "date of birth"
+  ]
+}

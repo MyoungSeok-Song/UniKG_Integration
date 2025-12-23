@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "17 May 1920",
+    "French actor",
+    "Comédie-Française",
+    "sociétaire",
+    "Jacques Clancy",
+    "19 May 2012"
+  ],
+  "relations": [
+    [
+      "Jacques Clancy",
+      "was a",
+      "French actor"
+    ],
+    [
+      "Jacques Clancy",
+      "was born on",
+      "17 May 1920"
+    ],
+    [
+      "Jacques Clancy",
+      "was a",
+      "sociétaire"
+    ],
+    [
+      "sociétaire",
+      "of",
+      "Comédie-Française"
+    ],
+    [
+      "Jacques Clancy",
+      "died on",
+      "19 May 2012"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "died on",
+    "of",
+    "was a"
+  ]
+}

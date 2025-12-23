@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Mermaid",
+    "music genre",
+    "This'll be my year",
+    "reggae",
+    "2012-12-27",
+    "Train",
+    "Espen Lind"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "was released on",
+      "2012-12-27"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "reggae"
+    ],
+    [
+      "Mermaid",
+      "is by artist",
+      "Train"
+    ],
+    [
+      "This'll be my year",
+      "has title",
+      "This'll be my year"
+    ],
+    [
+      "reggae",
+      "is a",
+      "music genre"
+    ],
+    [
+      "Mermaid",
+      "has title",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was preceded by",
+      "This'll be my year"
+    ]
+  ],
+  "edges": [
+    "is by artist",
+    "has genre",
+    "was released on",
+    "was preceded by",
+    "has title",
+    "was written by",
+    "is a"
+  ]
+}

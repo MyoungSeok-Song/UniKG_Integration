@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "brother",
+    "University of Tokyo",
+    "Akira Nozawa",
+    "human being",
+    "forward",
+    "Masao Nozawa"
+  ],
+  "relations": [
+    [
+      "Masao Nozawa",
+      "is a",
+      "human being"
+    ],
+    [
+      "Masao Nozawa",
+      "has brother",
+      "Akira Nozawa"
+    ],
+    [
+      "Masao Nozawa",
+      "attended",
+      "University of Tokyo"
+    ],
+    [
+      "Masao Nozawa",
+      "has position",
+      "forward"
+    ]
+  ],
+  "edges": [
+    "attended",
+    "has position",
+    "is a",
+    "has brother"
+  ]
+}

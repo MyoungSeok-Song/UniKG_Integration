@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Ardross",
+    "Anzum",
+    "April 6th 1991"
+  ],
+  "relations": [
+    [
+      "Anzum",
+      "was child of",
+      "Ardross"
+    ],
+    [
+      "Ardross",
+      "was father of",
+      "Anzum"
+    ],
+    [
+      "April 6th 1991",
+      "was birth date of",
+      "Anzum"
+    ],
+    [
+      "Anzum",
+      "was born on",
+      "April 6th 1991"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was father of",
+    "was birth date of",
+    "was child of"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "classical guitarists",
+    "Classical guitar technique"
+  ],
+  "relations": [
+    [
+      "classical guitarists",
+      "use",
+      "Classical guitar technique"
+    ],
+    [
+      "Classical guitar technique",
+      "is used by",
+      "classical guitarists"
+    ]
+  ],
+  "edges": [
+    "is used by",
+    "use"
+  ]
+}

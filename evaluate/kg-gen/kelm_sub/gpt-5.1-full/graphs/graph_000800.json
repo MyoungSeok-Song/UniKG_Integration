@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Bolivia",
+    "Mizque River",
+    "mouth",
+    "Julpe River"
+  ],
+  "relations": [
+    [
+      "Julpe River",
+      "has mouth on",
+      "Mizque River"
+    ],
+    [
+      "mouth",
+      "is on",
+      "Mizque River"
+    ],
+    [
+      "Julpe River",
+      "has",
+      "mouth"
+    ],
+    [
+      "Julpe River",
+      "is in",
+      "Bolivia"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has mouth on",
+    "has",
+    "is on"
+  ]
+}

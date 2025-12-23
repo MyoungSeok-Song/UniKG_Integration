@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Prince of Samos",
+    "1908",
+    "Ottoman",
+    "Samos",
+    "1912",
+    "Andreas Kopasis"
+  ],
+  "relations": [
+    [
+      "Andreas Kopasis",
+      "was",
+      "Prince of Samos"
+    ],
+    [
+      "Ottoman",
+      "appointed",
+      "Prince of Samos"
+    ],
+    [
+      "Andreas Kopasis",
+      "held office from",
+      "1908"
+    ],
+    [
+      "Prince of Samos",
+      "of",
+      "Samos"
+    ],
+    [
+      "Andreas Kopasis",
+      "held office until",
+      "1912"
+    ]
+  ],
+  "edges": [
+    "was",
+    "held office from",
+    "of",
+    "held office until",
+    "appointed"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "association football player",
+    "United Kingdom",
+    "national team",
+    "17 June 1994",
+    "Alfreton",
+    "Jonathan Wafula",
+    "men's team"
+  ],
+  "relations": [
+    [
+      "Jonathan Wafula",
+      "was born in",
+      "Alfreton"
+    ],
+    [
+      "Jonathan Wafula",
+      "plays for",
+      "men's team"
+    ],
+    [
+      "Jonathan Wafula",
+      "is a member of",
+      "national team"
+    ],
+    [
+      "Alfreton",
+      "is a member of",
+      "United Kingdom"
+    ],
+    [
+      "Jonathan Wafula",
+      "was born in",
+      "United Kingdom"
+    ],
+    [
+      "Jonathan Wafula",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Jonathan Wafula",
+      "was born in",
+      "17 June 1994"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a member of",
+    "was born in",
+    "plays for"
+  ]
+}

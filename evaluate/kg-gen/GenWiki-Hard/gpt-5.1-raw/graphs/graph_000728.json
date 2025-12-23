@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Kent",
+    "King Ethelbert School",
+    "Birchington-on-Sea",
+    "England",
+    "mixed secondary school"
+  ],
+  "relations": [
+    [
+      "Birchington-on-Sea",
+      "located in",
+      "Kent"
+    ],
+    [
+      "King Ethelbert School",
+      "located in",
+      "Kent"
+    ],
+    [
+      "King Ethelbert School",
+      "located in",
+      "England"
+    ],
+    [
+      "King Ethelbert School",
+      "located in",
+      "Birchington-on-Sea"
+    ],
+    [
+      "Kent",
+      "located in",
+      "England"
+    ],
+    [
+      "King Ethelbert School",
+      "is a",
+      "mixed secondary school"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

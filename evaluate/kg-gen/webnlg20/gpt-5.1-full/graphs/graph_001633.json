@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "the BBC",
+    "Steve Bright",
+    "Broadcasting House",
+    "Bananaman",
+    "London"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "was broadcast by",
+      "the BBC"
+    ],
+    [
+      "Steve Bright",
+      "created",
+      "Bananaman"
+    ],
+    [
+      "the BBC",
+      "is based at",
+      "Broadcasting House"
+    ],
+    [
+      "Broadcasting House",
+      "is located in",
+      "London"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "created",
+    "is based at",
+    "was broadcast by"
+  ]
+}

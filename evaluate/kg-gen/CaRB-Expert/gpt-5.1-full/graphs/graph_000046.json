@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "ship",
+    "Ballast tanks",
+    "trim",
+    "stability"
+  ],
+  "relations": [
+    [
+      "Ballast tanks",
+      "change",
+      "trim"
+    ],
+    [
+      "Ballast tanks",
+      "change",
+      "stability"
+    ]
+  ],
+  "edges": [
+    "change"
+  ]
+}

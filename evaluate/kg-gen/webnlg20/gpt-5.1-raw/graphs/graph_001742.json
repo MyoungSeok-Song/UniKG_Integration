@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "83 minutes",
+    "Death of a Factory Farm",
+    "HBO",
+    "Tom Simon"
+  ],
+  "relations": [
+    [
+      "Death of a Factory Farm",
+      "is",
+      "83 minutes"
+    ],
+    [
+      "Death of a Factory Farm",
+      "was produced and directed by",
+      "Tom Simon"
+    ],
+    [
+      "Death of a Factory Farm",
+      "was released by",
+      "HBO"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was released by",
+    "was produced and directed by"
+  ]
+}

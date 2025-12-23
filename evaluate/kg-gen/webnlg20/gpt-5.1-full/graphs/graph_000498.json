@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "South Seas",
+    "ID 0004319",
+    "IMdb",
+    "film",
+    "McVeagh of the South Seas",
+    "Cyril Bruce"
+  ],
+  "relations": [
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "film"
+    ],
+    [
+      "IMdb",
+      "has ID",
+      "ID 0004319"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is directed by",
+      "Cyril Bruce"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is located in",
+      "IMdb"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is directed by",
+    "has ID",
+    "is a"
+  ]
+}

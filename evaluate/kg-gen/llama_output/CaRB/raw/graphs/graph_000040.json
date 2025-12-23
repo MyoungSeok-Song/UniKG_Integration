@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Uzbek-Italian Joint Venture Roison-Candy",
+    "Candy Group",
+    "Roison Electronics",
+    "Uzbek Limited Liability Company"
+  ],
+  "relations": [
+    [
+      "Candy Group",
+      "partnered with",
+      "Uzbek-Italian Joint Venture Roison-Candy"
+    ],
+    [
+      "Uzbek-Italian Joint Venture Roison-Candy",
+      "with partnership of",
+      "Candy Group"
+    ],
+    [
+      "Uzbek Limited Liability Company Roison Electronics",
+      "established",
+      "Uzbek-Italian Joint Venture Roison-Candy"
+    ],
+    [
+      "Uzbek-Italian Joint Venture Roison-Candy",
+      "was established by",
+      "Uzbek Limited Liability Company Roison Electronics"
+    ]
+  ],
+  "edges": [
+    "was established by",
+    "with partnership of",
+    "established",
+    "partnered with"
+  ]
+}

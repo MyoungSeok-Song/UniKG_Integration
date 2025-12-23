@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "The Bedford Aerodrome",
+    "Bedford Autodrome",
+    "Thurleigh",
+    "United Kingdom",
+    "MK44"
+  ],
+  "relations": [
+    [
+      "The Bedford Aerodrome",
+      "has postal code",
+      "MK44"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Autodrome",
+      "is served by",
+      "The Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "has postal code",
+    "is served by",
+    "is located in"
+  ]
+}

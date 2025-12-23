@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "fossils",
+    "geologic formation",
+    "France",
+    "Cretaceous period",
+    "Podestat Formation"
+  ],
+  "relations": [
+    [
+      "Podestat Formation",
+      "is located in",
+      "France"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Cretaceous period"
+    ],
+    [
+      "Podestat Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Podestat Formation",
+      "preserves",
+      "fossils"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "preserves",
+    "is a",
+    "date back to"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Zaoyang",
+    "Nie Haisheng",
+    "2013-029A",
+    "COSPAR ID",
+    "Shenzhou 10",
+    "Xiangyang"
+  ],
+  "relations": [
+    [
+      "Shenzhou 10",
+      "is also known as",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of mission",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ],
+    [
+      "2013-029A",
+      "is a",
+      "COSPAR ID"
+    ],
+    [
+      "Shenzhou 10",
+      "has COSPAR ID",
+      "2013-029A"
+    ],
+    [
+      "Zaoyang",
+      "is part of",
+      "Xiangyang"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "has COSPAR ID",
+    "was born in",
+    "was part of mission",
+    "is part of",
+    "is a"
+  ]
+}

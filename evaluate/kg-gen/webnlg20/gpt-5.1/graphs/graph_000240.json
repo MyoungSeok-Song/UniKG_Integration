@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Darinka Dentcheva",
+    "United States",
+    "New Jersey",
+    "federalism"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is resident of",
+      "New Jersey"
+    ],
+    [
+      "New Jersey",
+      "is in",
+      "United States"
+    ],
+    [
+      "United States",
+      "uses governing system",
+      "federalism"
+    ]
+  ],
+  "edges": [
+    "uses governing system",
+    "is in",
+    "is resident of"
+  ]
+}

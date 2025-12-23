@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "postmodernist building",
+    "125 London Wall",
+    "Alban Gate",
+    "City of London",
+    "London Wall"
+  ],
+  "relations": [
+    [
+      "Alban Gate",
+      "is in",
+      "City of London"
+    ],
+    [
+      "London Wall",
+      "is in",
+      "City of London"
+    ],
+    [
+      "125 London Wall",
+      "is a",
+      "postmodernist building"
+    ],
+    [
+      "125 London Wall",
+      "also known as",
+      "Alban Gate"
+    ],
+    [
+      "125 London Wall",
+      "is on",
+      "London Wall"
+    ],
+    [
+      "125 London Wall",
+      "is in",
+      "City of London"
+    ],
+    [
+      "Alban Gate",
+      "is on",
+      "London Wall"
+    ],
+    [
+      "Alban Gate",
+      "is a",
+      "postmodernist building"
+    ]
+  ],
+  "edges": [
+    "is on",
+    "is in",
+    "is a",
+    "also known as"
+  ]
+}

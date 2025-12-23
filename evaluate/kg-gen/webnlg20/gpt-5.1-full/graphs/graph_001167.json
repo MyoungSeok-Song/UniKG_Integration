@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Cyril Frankel",
+    "It's Great to Be Young",
+    "television director",
+    "1956",
+    "movie"
+  ],
+  "relations": [
+    [
+      "Cyril Frankel",
+      "is a",
+      "television director"
+    ],
+    [
+      "television director",
+      "is occupation of",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "It's Great to Be Young"
+    ],
+    [
+      "Cyril Frankel",
+      "directed",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "It's Great to Be Young",
+      "has title",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "is occupation of",
+    "has title",
+    "was released in",
+    "directed",
+    "is a"
+  ]
+}

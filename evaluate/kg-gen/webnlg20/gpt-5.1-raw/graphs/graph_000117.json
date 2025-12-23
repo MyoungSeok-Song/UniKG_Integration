@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "10252 people",
+    "drug maker",
+    "S.A. corporation",
+    "January 1, 2001",
+    "Hypermarcas",
+    "pharmaceutical industry",
+    "CEO",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is a",
+      "drug maker"
+    ],
+    [
+      "Hypermarcas",
+      "was founded in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "is managed by",
+      "CEO"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "S.A. corporation"
+    ],
+    [
+      "Hypermarcas",
+      "employs",
+      "10252 people"
+    ],
+    [
+      "Hypermarcas",
+      "operates in",
+      "pharmaceutical industry"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "January 1, 2001"
+    ]
+  ],
+  "edges": [
+    "operates in",
+    "was founded in",
+    "is managed by",
+    "employs",
+    "is a",
+    "was founded on"
+  ]
+}

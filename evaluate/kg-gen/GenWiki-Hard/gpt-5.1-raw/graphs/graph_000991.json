@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "palace",
+    "Kolkata",
+    "Indian city of Kolkata",
+    "Shobhabazar Rajbari",
+    "India",
+    "Shobhabazar royal family",
+    "Shobhabazar Royal Palace"
+  ],
+  "relations": [
+    [
+      "Shobhabazar Rajbari",
+      "is the palace of",
+      "Shobhabazar royal family"
+    ],
+    [
+      "Shobhabazar Rajbari",
+      "is a",
+      "palace"
+    ],
+    [
+      "Indian city of Kolkata",
+      "is located in",
+      "India"
+    ],
+    [
+      "Indian city of Kolkata",
+      "refers to",
+      "Kolkata"
+    ],
+    [
+      "Shobhabazar Rajbari",
+      "is located in",
+      "Indian city of Kolkata"
+    ],
+    [
+      "Shobhabazar Royal Palace",
+      "is located in",
+      "Indian city of Kolkata"
+    ],
+    [
+      "Shobhabazar Rajbari",
+      "is also known as",
+      "Shobhabazar Royal Palace"
+    ],
+    [
+      "Shobhabazar Royal Palace",
+      "is also known as",
+      "Shobhabazar Rajbari"
+    ],
+    [
+      "Kolkata",
+      "is located in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is also known as",
+    "is the palace of",
+    "is a",
+    "is located in"
+  ]
+}

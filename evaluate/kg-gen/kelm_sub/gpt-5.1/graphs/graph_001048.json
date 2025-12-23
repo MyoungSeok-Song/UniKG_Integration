@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "The Great Herring Pond",
+    "Massachusetts",
+    "lake",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The Great Herring Pond",
+      "is in",
+      "United States"
+    ],
+    [
+      "The Great Herring Pond",
+      "is in",
+      "Massachusetts"
+    ],
+    [
+      "Massachusetts",
+      "is in",
+      "United States"
+    ],
+    [
+      "The Great Herring Pond",
+      "is a",
+      "lake"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "ice hockey team",
+    "Kiekko-Vantaa",
+    "Vantaa",
+    "Finland",
+    "Mestis"
+  ],
+  "relations": [
+    [
+      "Kiekko-Vantaa",
+      "plays in",
+      "Mestis"
+    ],
+    [
+      "Kiekko-Vantaa",
+      "is from",
+      "Finland"
+    ],
+    [
+      "Kiekko-Vantaa",
+      "is",
+      "ice hockey team"
+    ],
+    [
+      "Kiekko-Vantaa",
+      "is from",
+      "Vantaa"
+    ]
+  ],
+  "edges": [
+    "is",
+    "plays in",
+    "is from"
+  ]
+}

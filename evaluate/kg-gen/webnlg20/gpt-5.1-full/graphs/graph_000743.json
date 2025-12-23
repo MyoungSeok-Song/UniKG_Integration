@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Super Capers",
+    "Tom Sizemore",
+    "English-language film",
+    "Stacy Katzman",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was edited by",
+      "Stacy Katzman"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "English-language film"
+    ]
+  ],
+  "edges": [
+    "is",
+    "stars",
+    "was edited by"
+  ]
+}

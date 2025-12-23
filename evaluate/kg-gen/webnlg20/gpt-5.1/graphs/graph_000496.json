@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Lady Anne Monson",
+    "England",
+    "January 1, 1726",
+    "kingdom of England",
+    "George Monson",
+    "British nationality",
+    "1726",
+    "spouse"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "lived in",
+      "kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "spouse is",
+      "George Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in year",
+      "1726"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "January 1, 1726"
+    ],
+    [
+      "George Monson",
+      "spouse is",
+      "Lady Anne Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality",
+      "British nationality"
+    ]
+  ],
+  "edges": [
+    "spouse is",
+    "has nationality",
+    "lived in",
+    "was born in year",
+    "was born in"
+  ]
+}

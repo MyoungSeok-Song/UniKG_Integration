@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Turn Me On",
+    "35.1 minute runtime",
+    "Let It Breed",
+    "Take It Off"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "was followed by",
+      "Take It Off"
+    ],
+    [
+      "Turn Me On",
+      "has runtime",
+      "35.1 minute runtime"
+    ],
+    [
+      "Turn Me On",
+      "was released after",
+      "Let It Breed"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was followed by",
+    "was released after"
+  ]
+}

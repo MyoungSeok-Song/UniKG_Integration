@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "12 cylinders",
+    "ALCO RS-3",
+    "length of 17068.8 millimetres",
+    "four-stroke engine"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has engine type",
+      "four-stroke engine"
+    ],
+    [
+      "ALCO RS-3",
+      "has number of cylinders",
+      "12 cylinders"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "length of 17068.8 millimetres"
+    ],
+    [
+      "length of 17068.8 millimetres",
+      "equals",
+      "length of 17068.8 millimetres"
+    ]
+  ],
+  "edges": [
+    "has number of cylinders",
+    "has engine type",
+    "equals",
+    "has length"
+  ]
+}

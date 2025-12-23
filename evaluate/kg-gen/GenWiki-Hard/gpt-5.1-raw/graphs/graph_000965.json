@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Flo V. Schwarz",
+    "gothic metal",
+    "German band",
+    "Pyogenesis",
+    "early 1990s",
+    "lead vocalist",
+    "guitarist",
+    "head"
+  ],
+  "relations": [
+    [
+      "Pyogenesis",
+      "is",
+      "German band"
+    ],
+    [
+      "gothic metal",
+      "co-invented in",
+      "early 1990s"
+    ],
+    [
+      "Flo V. Schwarz",
+      "is",
+      "guitarist"
+    ],
+    [
+      "head",
+      "of",
+      "German band"
+    ],
+    [
+      "head",
+      "of",
+      "Pyogenesis"
+    ],
+    [
+      "Pyogenesis",
+      "co-invented",
+      "gothic metal"
+    ],
+    [
+      "Flo V. Schwarz",
+      "is",
+      "head"
+    ],
+    [
+      "Flo V. Schwarz",
+      "is",
+      "lead vocalist"
+    ]
+  ],
+  "edges": [
+    "co-invented",
+    "is",
+    "co-invented in",
+    "of"
+  ]
+}

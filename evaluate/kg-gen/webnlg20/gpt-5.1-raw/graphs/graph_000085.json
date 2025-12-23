@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Israeli",
+    "ethnic groups",
+    "nationality",
+    "Liselotte Grschebina",
+    "Arab"
+  ],
+  "relations": [
+    [
+      "ethnic groups",
+      "includes",
+      "Arab"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli"
+    ],
+    [
+      "Israeli",
+      "has",
+      "ethnic groups"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "has",
+    "includes"
+  ]
+}

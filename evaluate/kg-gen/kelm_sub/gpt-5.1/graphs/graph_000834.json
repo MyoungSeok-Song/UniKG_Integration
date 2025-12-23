@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Tenaturris gemma",
+    "fish",
+    "Tenaturris",
+    "family Tenaturridae",
+    "species of fish",
+    "taxon of Tenaturris"
+  ],
+  "relations": [
+    [
+      "Tenaturris gemma",
+      "is in the family",
+      "family Tenaturridae"
+    ],
+    [
+      "taxon of Tenaturris",
+      "of",
+      "Tenaturris"
+    ],
+    [
+      "Tenaturris gemma",
+      "is a taxon of",
+      "Tenaturris"
+    ],
+    [
+      "Tenaturris gemma",
+      "is a",
+      "species of fish"
+    ]
+  ],
+  "edges": [
+    "is in the family",
+    "of",
+    "is a taxon of",
+    "is a"
+  ]
+}

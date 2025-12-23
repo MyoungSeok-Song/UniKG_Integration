@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "time zone",
+    "Gdynia city",
+    "UTC +2",
+    "city",
+    "Gdynia",
+    "Poland"
+  ],
+  "relations": [
+    [
+      "time zone",
+      "is",
+      "UTC +2"
+    ],
+    [
+      "Gdynia city",
+      "has time zone",
+      "UTC +2"
+    ],
+    [
+      "Gdynia",
+      "is",
+      "Gdynia city"
+    ],
+    [
+      "Gdynia",
+      "is a",
+      "city"
+    ],
+    [
+      "Gdynia city",
+      "is a",
+      "city"
+    ],
+    [
+      "Gdynia city",
+      "has",
+      "time zone"
+    ],
+    [
+      "Gdynia",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Gdynia city",
+      "is in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "has",
+    "is",
+    "has time zone"
+  ]
+}

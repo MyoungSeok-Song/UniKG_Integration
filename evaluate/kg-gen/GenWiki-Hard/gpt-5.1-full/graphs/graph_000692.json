@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "South Indian Bank Limited",
+    "major private sector bank",
+    "India",
+    "Kerala",
+    "NSE",
+    "BSE",
+    "Thrissur"
+  ],
+  "relations": [
+    [
+      "Thrissur",
+      "located_in",
+      "Kerala"
+    ],
+    [
+      "South Indian Bank Limited",
+      "has_abbreviation",
+      "South Indian Bank Limited"
+    ],
+    [
+      "BSE",
+      "has_ticker",
+      "South Indian Bank Limited"
+    ],
+    [
+      "NSE",
+      "has_ticker",
+      "South Indian Bank Limited"
+    ],
+    [
+      "South Indian Bank Limited",
+      "has_NSE_symbol",
+      "South Indian Bank Limited"
+    ],
+    [
+      "South Indian Bank Limited",
+      "listed_on",
+      "BSE"
+    ],
+    [
+      "South Indian Bank Limited",
+      "headquartered_in",
+      "Thrissur"
+    ],
+    [
+      "South Indian Bank Limited",
+      "listed_on",
+      "NSE"
+    ],
+    [
+      "South Indian Bank Limited",
+      "alias_of",
+      "South Indian Bank Limited"
+    ],
+    [
+      "Kerala",
+      "located_in",
+      "India"
+    ],
+    [
+      "South Indian Bank Limited",
+      "has_BSE_code",
+      "South Indian Bank Limited"
+    ],
+    [
+      "South Indian Bank Limited",
+      "is_a",
+      "major private sector bank"
+    ]
+  ],
+  "edges": [
+    "has_BSE_code",
+    "has_abbreviation",
+    "listed_on",
+    "located_in",
+    "alias_of",
+    "headquartered_in",
+    "has_ticker",
+    "is_a",
+    "has_NSE_symbol"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "Nord",
+    "6/9/2006",
+    "Live at Roadburn",
+    "Demo 2004",
+    "Year of No Light",
+    "album",
+    "2008",
+    "58.41 minutes long"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "has duration",
+      "58.41 minutes long"
+    ],
+    [
+      "Nord",
+      "is a",
+      "album"
+    ],
+    [
+      "Nord",
+      "was followed by",
+      "Live at Roadburn"
+    ],
+    [
+      "Live at Roadburn",
+      "was released in",
+      "2008"
+    ],
+    [
+      "Nord",
+      "was released in",
+      "6/9/2006"
+    ],
+    [
+      "Live at Roadburn",
+      "is a",
+      "album"
+    ],
+    [
+      "Year of No Light",
+      "produced",
+      "Nord"
+    ],
+    [
+      "Demo 2004",
+      "is a",
+      "album"
+    ],
+    [
+      "Demo 2004",
+      "was followed by",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "released first",
+      "Demo 2004"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is a",
+    "produced",
+    "was released in",
+    "released first",
+    "has duration"
+  ]
+}

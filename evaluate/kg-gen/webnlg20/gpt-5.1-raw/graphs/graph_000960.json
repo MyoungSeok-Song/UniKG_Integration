@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Bionico",
+    "dessert",
+    "Spanish speaking country of Mexico",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is from",
+      "Spanish speaking country of Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Mexico",
+      "is a",
+      "Spanish speaking country of Mexico"
+    ],
+    [
+      "Bionico",
+      "is from",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is from"
+  ]
+}

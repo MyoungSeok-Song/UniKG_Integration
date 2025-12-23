@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "street place of Augusta-Holmes",
+    "sculpture",
+    "Chen Zhen",
+    "Augusta-Holmes",
+    "La Danse de la Fontaine Emergente"
+  ],
+  "relations": [
+    [
+      "La Danse de la Fontaine Emergente",
+      "was created by",
+      "Chen Zhen"
+    ],
+    [
+      "La Danse de la Fontaine Emergente",
+      "is a",
+      "sculpture"
+    ],
+    [
+      "La Danse de la Fontaine Emergente",
+      "is located on",
+      "street place of Augusta-Holmes"
+    ]
+  ],
+  "edges": [
+    "is located on",
+    "is a",
+    "was created by"
+  ]
+}

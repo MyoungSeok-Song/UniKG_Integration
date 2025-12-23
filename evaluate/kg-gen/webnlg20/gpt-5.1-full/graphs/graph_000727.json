@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "2000",
+    "contributing property",
+    "Maryland",
+    "Cumberland County",
+    "Pennsylvania",
+    "Adams County, Pennsylvania",
+    "11th Mississippi Infantry Monument",
+    "Gettysburg, Pennsylvania",
+    "Frederick County, Maryland"
+  ],
+  "relations": [
+    [
+      "11th Mississippi Infantry Monument",
+      "falls under the category of",
+      "contributing property"
+    ],
+    [
+      "Cumberland County",
+      "is to the north of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "Frederick County, Maryland",
+      "is to the southwest of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "was established in",
+      "2000"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is in",
+      "Gettysburg, Pennsylvania"
+    ],
+    [
+      "Gettysburg, Pennsylvania",
+      "is in",
+      "Adams County, Pennsylvania"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is to the southwest of",
+    "falls under the category of",
+    "is in",
+    "is to the north of"
+  ]
+}

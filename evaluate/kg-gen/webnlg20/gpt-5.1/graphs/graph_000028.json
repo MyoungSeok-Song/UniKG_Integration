@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Kuching",
+    "Parti Pesaka Bumiputera Bersatu",
+    "Sarawak",
+    "Demak Jaya",
+    "Abdul Taib Mahmud",
+    "Jalan Bako"
+  ],
+  "relations": [
+    [
+      "Abdul Taib Mahmud",
+      "resides in",
+      "Kuching"
+    ],
+    [
+      "Abdul Taib Mahmud",
+      "resides in",
+      "Sarawak"
+    ],
+    [
+      "Abdul Taib Mahmud",
+      "resides in",
+      "Demak Jaya"
+    ],
+    [
+      "Abdul Taib Mahmud",
+      "is member of",
+      "Parti Pesaka Bumiputera Bersatu"
+    ],
+    [
+      "Abdul Taib Mahmud",
+      "resides in",
+      "Jalan Bako"
+    ]
+  ],
+  "edges": [
+    "resides in",
+    "is member of"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "1999",
+    "sports governing body",
+    "UK Athletics",
+    "International Association of Athletics Federations"
+  ],
+  "relations": [
+    [
+      "UK Athletics",
+      "is a",
+      "sports governing body"
+    ],
+    [
+      "UK Athletics",
+      "is a member of",
+      "International Association of Athletics Federations"
+    ],
+    [
+      "UK Athletics",
+      "was established in",
+      "1999"
+    ]
+  ],
+  "edges": [
+    "is a member of",
+    "is a",
+    "was established in"
+  ]
+}

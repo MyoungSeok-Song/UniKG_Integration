@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "noise rock",
+    "Honeymoon Killers",
+    "Turn Me On",
+    "Wharton Tiers",
+    "punk blues",
+    "35.1 minutes"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "produced by",
+      "Wharton Tiers"
+    ],
+    [
+      "Honeymoon Killers",
+      "produced",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "Turn Me On",
+      "produced by",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "Wharton Tiers",
+      "produced",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "has runtime",
+      "35.1 minutes"
+    ],
+    [
+      "Turn Me On",
+      "has artist",
+      "Honeymoon Killers"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "has artist",
+    "has genre",
+    "produced",
+    "produced by"
+  ]
+}

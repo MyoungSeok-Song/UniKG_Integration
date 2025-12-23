@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Coupe de France",
+    "Stade Bordelais",
+    "11 to 4",
+    "1943 season",
+    "1940s",
+    "Agen"
+  ],
+  "relations": [
+    [
+      "Agen",
+      "won",
+      "Coupe de France"
+    ],
+    [
+      "1943 season",
+      "occurred in",
+      "1940s"
+    ],
+    [
+      "Agen",
+      "had a successful run in",
+      "1940s"
+    ],
+    [
+      "Agen",
+      "defeated Stade Bordelais by score of",
+      "11 to 4"
+    ],
+    [
+      "Agen",
+      "began successful run with",
+      "1943 season"
+    ],
+    [
+      "Agen",
+      "defeated",
+      "Stade Bordelais"
+    ]
+  ],
+  "edges": [
+    "had a successful run in",
+    "began successful run with",
+    "occurred in",
+    "defeated",
+    "defeated Stade Bordelais by score of",
+    "won"
+  ]
+}

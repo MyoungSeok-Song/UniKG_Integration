@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Massachusetts",
+    "performer",
+    "singing",
+    "Aaron Turner",
+    "Twilight",
+    "post metal",
+    "band Twilight",
+    "post metal genre"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "is from",
+      "Massachusetts"
+    ],
+    [
+      "Aaron Turner",
+      "performs in",
+      "post metal genre"
+    ],
+    [
+      "Aaron Turner",
+      "performs in",
+      "post metal"
+    ],
+    [
+      "Aaron Turner",
+      "played with",
+      "band Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "performer"
+    ],
+    [
+      "Aaron Turner",
+      "earns his living by",
+      "singing"
+    ],
+    [
+      "Aaron Turner",
+      "played with",
+      "Twilight"
+    ]
+  ],
+  "edges": [
+    "played with",
+    "is a",
+    "is from",
+    "performs in",
+    "earns his living by"
+  ]
+}

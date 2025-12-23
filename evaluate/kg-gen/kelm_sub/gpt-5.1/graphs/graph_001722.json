@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "men's event",
+    "Koichi Uehara",
+    "Shizuoka Prefecture",
+    "human being",
+    "November 25, 1947",
+    "professional golfer",
+    "Asian Games"
+  ],
+  "relations": [
+    [
+      "Asian Games",
+      "includes event",
+      "men's event"
+    ],
+    [
+      "Koichi Uehara",
+      "was born on",
+      "November 25, 1947"
+    ],
+    [
+      "Koichi Uehara",
+      "has won",
+      "Asian Games"
+    ],
+    [
+      "Koichi Uehara",
+      "is a",
+      "human being"
+    ],
+    [
+      "Koichi Uehara",
+      "was born on",
+      "Shizuoka Prefecture"
+    ],
+    [
+      "Koichi Uehara",
+      "is a",
+      "professional golfer"
+    ],
+    [
+      "Koichi Uehara",
+      "won in",
+      "men's event"
+    ]
+  ],
+  "edges": [
+    "has won",
+    "was born on",
+    "includes event",
+    "is a",
+    "won in"
+  ]
+}

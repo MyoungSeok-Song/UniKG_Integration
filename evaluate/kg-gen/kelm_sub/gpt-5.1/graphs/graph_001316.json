@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Greg McHugh",
+    "human being",
+    "real name",
+    "Greg",
+    "name",
+    "Royal Conservatoire of Scotland",
+    "Scotland"
+  ],
+  "relations": [
+    [
+      "real name",
+      "is",
+      "Greg"
+    ],
+    [
+      "name",
+      "is",
+      "Greg"
+    ],
+    [
+      "Greg McHugh",
+      "graduated from",
+      "Royal Conservatoire of Scotland"
+    ],
+    [
+      "Greg",
+      "is",
+      "human being"
+    ],
+    [
+      "Greg McHugh",
+      "has real name",
+      "Greg"
+    ],
+    [
+      "Greg McHugh",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is",
+    "graduated from",
+    "has real name"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "pop rock",
+    "reggae genre",
+    "Reggae music",
+    "ska",
+    "Train song",
+    "Train",
+    "Mermaid",
+    "rock music"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "belongs to genre",
+      "pop rock"
+    ],
+    [
+      "pop rock",
+      "has stylistic roots in",
+      "rock music"
+    ],
+    [
+      "Reggae music",
+      "evolved out of",
+      "ska"
+    ],
+    [
+      "Mermaid",
+      "is a song by",
+      "Train"
+    ],
+    [
+      "Train song",
+      "refers to",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "is considered to be of genre",
+      "reggae genre"
+    ]
+  ],
+  "edges": [
+    "has stylistic roots in",
+    "evolved out of",
+    "belongs to genre",
+    "is a song by",
+    "is considered to be of genre",
+    "refers to"
+  ]
+}

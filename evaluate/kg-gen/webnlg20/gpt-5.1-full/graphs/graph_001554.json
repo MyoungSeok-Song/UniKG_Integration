@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "May 1950",
+    "four-stroke engine",
+    "length",
+    "production period",
+    "August 1956",
+    "diesel-electric transmission",
+    "ALCO RS-3"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has engine type",
+      "four-stroke engine"
+    ],
+    [
+      "ALCO RS-3",
+      "has",
+      "production period"
+    ],
+    [
+      "ALCO RS-3",
+      "has production period end",
+      "August 1956"
+    ],
+    [
+      "production period",
+      "ends in",
+      "August 1956"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "has transmission type",
+      "diesel-electric transmission"
+    ],
+    [
+      "production period",
+      "has production period start",
+      "May 1950"
+    ],
+    [
+      "length",
+      "is",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "has production period start",
+      "May 1950"
+    ]
+  ],
+  "edges": [
+    "ends in",
+    "has length",
+    "has production period start",
+    "has production period end",
+    "is",
+    "has",
+    "has transmission type",
+    "has engine type"
+  ]
+}

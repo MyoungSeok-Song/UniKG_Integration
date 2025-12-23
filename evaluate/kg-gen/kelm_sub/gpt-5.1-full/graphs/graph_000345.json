@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "politician",
+    "John Gregory",
+    "English language",
+    "human being"
+  ],
+  "relations": [
+    [
+      "John Gregory",
+      "is a",
+      "human being"
+    ],
+    [
+      "John Gregory",
+      "uses",
+      "English language"
+    ],
+    [
+      "John Gregory",
+      "is a",
+      "politician"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "uses"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Simon Stern",
+    "Brian Earnshaw",
+    "science fiction book series",
+    "Dragonfall 5"
+  ],
+  "relations": [
+    [
+      "Dragonfall 5",
+      "is illustrated by",
+      "Simon Stern"
+    ],
+    [
+      "Simon Stern",
+      "illustrates",
+      "Dragonfall 5"
+    ],
+    [
+      "Dragonfall 5",
+      "is written by",
+      "Brian Earnshaw"
+    ],
+    [
+      "Dragonfall 5",
+      "is",
+      "science fiction book series"
+    ],
+    [
+      "Brian Earnshaw",
+      "writes",
+      "Dragonfall 5"
+    ]
+  ],
+  "edges": [
+    "is",
+    "writes",
+    "is illustrated by",
+    "is written by",
+    "illustrates"
+  ]
+}

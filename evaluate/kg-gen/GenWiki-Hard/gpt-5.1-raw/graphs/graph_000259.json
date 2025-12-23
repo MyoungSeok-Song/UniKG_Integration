@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Albania",
+    "Shkumbini Stadium",
+    "multi-use stadium",
+    "Peqin"
+  ],
+  "relations": [
+    [
+      "Peqin",
+      "is in",
+      "Albania"
+    ],
+    [
+      "Shkumbini Stadium",
+      "is a",
+      "multi-use stadium"
+    ],
+    [
+      "Shkumbini Stadium",
+      "is in",
+      "Albania"
+    ],
+    [
+      "Shkumbini Stadium",
+      "is in",
+      "Peqin"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

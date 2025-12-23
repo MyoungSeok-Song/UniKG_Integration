@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "The Hobbit",
+    "book",
+    "Lord of the Rings"
+  ],
+  "relations": [
+    [
+      "The Hobbit",
+      "is a",
+      "book"
+    ],
+    [
+      "Lord of the Rings",
+      "follows",
+      "The Hobbit"
+    ],
+    [
+      "The Hobbit",
+      "follows",
+      "Lord of the Rings"
+    ]
+  ],
+  "edges": [
+    "follows",
+    "is a"
+  ]
+}

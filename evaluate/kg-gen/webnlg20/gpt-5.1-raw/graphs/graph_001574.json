@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "these two genres",
+    "noise rock",
+    "Turn Me On",
+    "genres",
+    "punk blues",
+    "album Turn Me On",
+    "stylistic origins",
+    "garage rock",
+    "noise music"
+  ],
+  "relations": [
+    [
+      "noise rock",
+      "has stylistic origin",
+      "noise music"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album Turn Me On"
+    ],
+    [
+      "album Turn Me On",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "noise rock",
+      "is a genre of",
+      "album Turn Me On"
+    ],
+    [
+      "album Turn Me On",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "punk blues",
+      "is a genre of",
+      "album Turn Me On"
+    ],
+    [
+      "these two genres",
+      "have",
+      "stylistic origins"
+    ],
+    [
+      "punk blues",
+      "has stylistic origin",
+      "garage rock"
+    ]
+  ],
+  "edges": [
+    "has stylistic origin",
+    "is a genre of",
+    "has genre",
+    "have",
+    "is"
+  ]
+}

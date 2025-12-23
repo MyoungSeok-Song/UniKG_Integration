@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "American",
+    "M.A.",
+    "Chief of the Astronaut Office",
+    "November 18th, 1923",
+    "California",
+    "New Hampshire",
+    "1957",
+    "1963",
+    "Alan Shepard",
+    "NWC"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was",
+      "Chief of the Astronaut Office"
+    ],
+    [
+      "Chief of the Astronaut Office",
+      "held in year",
+      "1963"
+    ],
+    [
+      "Alan Shepard",
+      "is",
+      "American"
+    ],
+    [
+      "Alan Shepard",
+      "obtained degree",
+      "M.A."
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "November 18th, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "graduated in year",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "held position in year",
+      "1963"
+    ],
+    [
+      "Alan Shepard",
+      "graduated from",
+      "NWC"
+    ],
+    [
+      "NWC",
+      "awarded degree",
+      "M.A."
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "graduated in year",
+    "died in",
+    "was born on",
+    "was born in",
+    "held position in year",
+    "graduated from",
+    "is",
+    "was",
+    "awarded degree",
+    "obtained degree",
+    "held in year"
+  ]
+}

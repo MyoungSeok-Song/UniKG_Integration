@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "headquarters",
+    "mass media industry",
+    "company",
+    "GMA Network Center",
+    "GMA New Media"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "operates in",
+      "mass media industry"
+    ],
+    [
+      "GMA New Media",
+      "is a",
+      "company"
+    ],
+    [
+      "headquarters",
+      "are located in",
+      "GMA Network Center"
+    ],
+    [
+      "GMA New Media",
+      "has",
+      "headquarters"
+    ]
+  ],
+  "edges": [
+    "has",
+    "operates in",
+    "is a",
+    "are located in"
+  ]
+}

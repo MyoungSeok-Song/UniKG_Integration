@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "orbital period",
+    "260855000000.0",
+    "1249.6",
+    "Stavropolis",
+    "1249.6 days",
+    "periapsis",
+    "20378.5",
+    "asteroid",
+    "rotation period",
+    "1147 Stavropolis"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6 days"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis of",
+      "260855000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has rotation period",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "is a",
+      "asteroid"
+    ]
+  ],
+  "edges": [
+    "has orbital period",
+    "is a",
+    "has periapsis of",
+    "has rotation period"
+  ]
+}

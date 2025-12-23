@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Haji Shah",
+    "Pakistan",
+    "Punjab Province",
+    "north-west of Pakistan",
+    "town",
+    "Attock District",
+    "Urdu"
+  ],
+  "relations": [
+    [
+      "Haji Shah",
+      "is located at",
+      "north-west of Pakistan"
+    ],
+    [
+      "Haji Shah",
+      "is located at",
+      "Punjab Province"
+    ],
+    [
+      "Haji Shah",
+      "is located at",
+      "Attock District"
+    ],
+    [
+      "Attock District",
+      "is located at",
+      "Punjab Province"
+    ],
+    [
+      "Haji Shah",
+      "has Urdu name",
+      "Haji Shah"
+    ],
+    [
+      "Haji Shah",
+      "is a",
+      "town"
+    ],
+    [
+      "Punjab Province",
+      "is located at",
+      "Pakistan"
+    ],
+    [
+      "Haji Shah",
+      "is located at",
+      "Pakistan"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has Urdu name",
+    "is located at"
+  ]
+}

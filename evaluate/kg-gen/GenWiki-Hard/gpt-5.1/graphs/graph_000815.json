@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Puthanathani",
+    "Kerala",
+    "city",
+    "Malappuram district",
+    "India"
+  ],
+  "relations": [
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Puthanathani",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Puthanathani",
+      "is in",
+      "India"
+    ],
+    [
+      "Malappuram district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Puthanathani",
+      "is in",
+      "Malappuram district"
+    ],
+    [
+      "Puthanathani",
+      "is a",
+      "city"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

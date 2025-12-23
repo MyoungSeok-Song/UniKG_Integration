@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "Happy Xmas (War is Over)",
+    "Train",
+    "This’ll Be My Year",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Imagine",
+      "was written before",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "John Lennon",
+      "released",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "Train",
+      "followed \"This’ll Be My Year\" with",
+      "Imagine"
+    ],
+    [
+      "Train",
+      "followed \"This’ll Be My Year\" with",
+      "Mermaid"
+    ],
+    [
+      "Imagine",
+      "was written by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "released",
+    "followed \"This’ll Be My Year\" with",
+    "was written by",
+    "was written before"
+  ]
+}

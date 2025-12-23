@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "Harold French",
+    "1944-07-28",
+    "89 minute long film",
+    "editing",
+    "composing",
+    "Alan Jaggs",
+    "film",
+    "English Without Tears",
+    "Nicholas Brodszky"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "Alan Jaggs",
+      "did",
+      "editing"
+    ],
+    [
+      "89 minute long film",
+      "is a",
+      "film"
+    ],
+    [
+      "editing",
+      "was done by",
+      "Alan Jaggs"
+    ],
+    [
+      "English Without Tears",
+      "was released on",
+      "1944-07-28"
+    ],
+    [
+      "composing",
+      "was done by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "89 minute long film"
+    ],
+    [
+      "Nicholas Brodszky",
+      "did",
+      "composing"
+    ],
+    [
+      "English Without Tears",
+      "was directed by",
+      "Harold French"
+    ]
+  ],
+  "edges": [
+    "was directed by",
+    "was done by",
+    "was released on",
+    "did",
+    "is a"
+  ]
+}

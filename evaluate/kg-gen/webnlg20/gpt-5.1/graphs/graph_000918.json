@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "English-language movie",
+    "en",
+    "Lionsgate",
+    "Super Capers",
+    "ISO 639-1 code",
+    "Roadside Attractions",
+    "English-language movie Super Capers",
+    "public company Lionsgate"
+  ],
+  "relations": [
+    [
+      "English-language movie Super Capers",
+      "has ISO 639-1 code",
+      "en"
+    ],
+    [
+      "en",
+      "is",
+      "ISO 639-1 code"
+    ],
+    [
+      "English-language movie Super Capers",
+      "is",
+      "English-language movie"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "English-language movie Super Capers"
+    ],
+    [
+      "public company Lionsgate",
+      "distributed",
+      "Super Capers"
+    ],
+    [
+      "Lionsgate",
+      "distributed",
+      "English-language movie Super Capers"
+    ],
+    [
+      "Roadside Attractions",
+      "distributed",
+      "English-language movie Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has ISO 639-1 code",
+      "en"
+    ],
+    [
+      "Lionsgate",
+      "distributed",
+      "Super Capers"
+    ],
+    [
+      "public company Lionsgate",
+      "distributed",
+      "English-language movie Super Capers"
+    ],
+    [
+      "Roadside Attractions",
+      "distributed",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "is",
+    "distributed",
+    "has ISO 639-1 code"
+  ]
+}

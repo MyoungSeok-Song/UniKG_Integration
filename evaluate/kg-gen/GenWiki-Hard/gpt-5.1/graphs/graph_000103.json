@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "England",
+    "civil parish",
+    "Borough of Hinckley and Bosworth",
+    "Hinckley and Bosworth",
+    "Leicestershire",
+    "Sheepy"
+  ],
+  "relations": [
+    [
+      "Sheepy",
+      "is in",
+      "England"
+    ],
+    [
+      "Sheepy",
+      "is in",
+      "Leicestershire"
+    ],
+    [
+      "Leicestershire",
+      "is in",
+      "England"
+    ],
+    [
+      "Sheepy",
+      "is a",
+      "civil parish"
+    ],
+    [
+      "Sheepy",
+      "is in",
+      "Borough of Hinckley and Bosworth"
+    ],
+    [
+      "Borough of Hinckley and Bosworth",
+      "is in",
+      "England"
+    ],
+    [
+      "Borough of Hinckley and Bosworth",
+      "is in",
+      "Leicestershire"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

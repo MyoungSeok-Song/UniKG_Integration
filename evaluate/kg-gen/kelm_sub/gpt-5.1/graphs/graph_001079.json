@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Miami",
+    "1982",
+    "headquarters",
+    "The company",
+    "Empresas 1BC",
+    "RCTV International"
+  ],
+  "relations": [
+    [
+      "The company",
+      "refers to",
+      "RCTV International"
+    ],
+    [
+      "RCTV International",
+      "is owned by",
+      "Empresas 1BC"
+    ],
+    [
+      "The company",
+      "has headquarters in",
+      "Miami"
+    ],
+    [
+      "RCTV International",
+      "was founded in",
+      "1982"
+    ],
+    [
+      "headquarters",
+      "are in",
+      "Miami"
+    ],
+    [
+      "Empresas 1BC",
+      "owns",
+      "RCTV International"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is owned by",
+    "has headquarters in",
+    "refers to",
+    "owns",
+    "are in"
+  ]
+}

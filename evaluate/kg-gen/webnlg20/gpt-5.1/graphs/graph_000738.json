@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Turn Me On",
+    "Honeymoon Killers",
+    "the album Turn Me On",
+    "January the 1st, 1953",
+    "Wharton Tiers"
+  ],
+  "relations": [
+    [
+      "Wharton Tiers",
+      "was born on",
+      "January the 1st, 1953"
+    ],
+    [
+      "the album Turn Me On",
+      "is being produced with",
+      "Honeymoon Killers"
+    ],
+    [
+      "Wharton Tiers",
+      "is producing",
+      "the album Turn Me On"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is being produced with",
+    "is producing"
+  ]
+}

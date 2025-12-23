@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "triangle area",
+    "locals",
+    "Quanzhou",
+    "Zhangzhou",
+    "Xiamen",
+    "Minnan languages"
+  ],
+  "relations": [
+    [
+      "locals",
+      "speak",
+      "Minnan languages"
+    ],
+    [
+      "triangle area",
+      "includes",
+      "Quanzhou"
+    ],
+    [
+      "triangle area",
+      "includes",
+      "Zhangzhou"
+    ],
+    [
+      "triangle area",
+      "includes",
+      "Xiamen"
+    ],
+    [
+      "locals",
+      "are around",
+      "triangle area"
+    ]
+  ],
+  "edges": [
+    "are around",
+    "includes",
+    "speak"
+  ]
+}

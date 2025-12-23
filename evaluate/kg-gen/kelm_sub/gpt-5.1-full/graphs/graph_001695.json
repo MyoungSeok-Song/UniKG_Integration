@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "synth-pop band",
+    "La Roux",
+    "album",
+    "England",
+    "band",
+    "2009",
+    "Polydor Records",
+    "label"
+  ],
+  "relations": [
+    [
+      "album",
+      "was released in",
+      "2009"
+    ],
+    [
+      "La Roux",
+      "is from",
+      "England"
+    ],
+    [
+      "La Roux",
+      "is a",
+      "synth-pop band"
+    ],
+    [
+      "album",
+      "was released in",
+      "Polydor Records"
+    ],
+    [
+      "album",
+      "was released in",
+      "label"
+    ],
+    [
+      "synth-pop band",
+      "is a",
+      "band"
+    ],
+    [
+      "La Roux",
+      "is a",
+      "band"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "label"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was released in",
+    "is from"
+  ]
+}

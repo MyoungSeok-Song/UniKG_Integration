@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "A8 roads",
+    "set of A8 roads",
+    "road",
+    "list of A7 roads",
+    "Autoroute A7",
+    "list of roads",
+    "roads",
+    "A7 roads",
+    "list of A6 roads",
+    "A6 roads"
+  ],
+  "relations": [
+    [
+      "list of A7 roads",
+      "is different from",
+      "Autoroute A7"
+    ],
+    [
+      "list of A7 roads",
+      "is a",
+      "list of roads"
+    ],
+    [
+      "list of A7 roads",
+      "is a",
+      "road"
+    ],
+    [
+      "list of A7 roads",
+      "is follow up to",
+      "list of A6 roads"
+    ],
+    [
+      "list of A7 roads",
+      "is part of",
+      "set of A8 roads"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is follow up to",
+    "is different from",
+    "is a"
+  ]
+}

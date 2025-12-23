@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "the building",
+    "the Hall",
+    "College of William and Mary",
+    "01/06/2009",
+    "101 Ukrop Way",
+    "Robert A M Stern",
+    "the property",
+    "Mason School of Business",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "College of William and Mary",
+      "owns",
+      "the building"
+    ],
+    [
+      "the property",
+      "was designed by",
+      "Robert A M Stern"
+    ],
+    [
+      "the building",
+      "is owned by",
+      "College of William and Mary"
+    ],
+    [
+      "Mason School of Business",
+      "is based at",
+      "the Hall"
+    ],
+    [
+      "Mason School of Business",
+      "is a tenant of",
+      "the Hall"
+    ],
+    [
+      "the building",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "the Hall",
+      "has tenant",
+      "Mason School of Business"
+    ],
+    [
+      "the property",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has address",
+      "101 Ukrop Way"
+    ],
+    [
+      "the Hall",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "the building",
+      "was completed on",
+      "01/06/2009"
+    ]
+  ],
+  "edges": [
+    "was completed on",
+    "is based at",
+    "owns",
+    "is a tenant of",
+    "has address",
+    "is owned by",
+    "has tenant",
+    "refers to",
+    "was designed by"
+  ]
+}

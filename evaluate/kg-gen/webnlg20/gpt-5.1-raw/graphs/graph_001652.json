@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Adam West",
+    "year 1928",
+    "1928",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "starred",
+      "Adam West"
+    ],
+    [
+      "Adam West",
+      "was born in",
+      "year 1928"
+    ],
+    [
+      "Adam West",
+      "was born in",
+      "1928"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "starred"
+  ]
+}

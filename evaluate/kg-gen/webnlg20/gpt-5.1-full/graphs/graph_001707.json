@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "genre",
+    "Aaron Turner",
+    "black metal",
+    "1995",
+    "Death metal",
+    "music",
+    "musical fusion",
+    "Aaron Turner's music"
+  ],
+  "relations": [
+    [
+      "Aaron Turner's music",
+      "is a",
+      "music"
+    ],
+    [
+      "Death metal",
+      "is a",
+      "musical fusion"
+    ],
+    [
+      "Death metal",
+      "is a fusion of",
+      "black metal"
+    ],
+    [
+      "Aaron Turner's music",
+      "is created by",
+      "Aaron Turner"
+    ],
+    [
+      "Death metal",
+      "is a",
+      "genre"
+    ],
+    [
+      "Death metal",
+      "is a genre of",
+      "Aaron Turner's music"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "started performing in",
+    "is a fusion of",
+    "is a genre of",
+    "is created by",
+    "is a"
+  ]
+}

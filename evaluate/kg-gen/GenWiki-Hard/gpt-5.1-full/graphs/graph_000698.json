@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "male tennis player",
+    "France",
+    "17 January 1981",
+    "Thierry Ascione",
+    "tennis player",
+    "retired professional tour male tennis player"
+  ],
+  "relations": [
+    [
+      "Thierry Ascione",
+      "is a",
+      "retired professional tour male tennis player"
+    ],
+    [
+      "retired professional tour male tennis player",
+      "is a",
+      "male tennis player"
+    ],
+    [
+      "Thierry Ascione",
+      "is a",
+      "male tennis player"
+    ],
+    [
+      "Thierry Ascione",
+      "is from",
+      "France"
+    ],
+    [
+      "Thierry Ascione",
+      "was born on",
+      "17 January 1981"
+    ],
+    [
+      "Thierry Ascione",
+      "is a",
+      "tennis player"
+    ],
+    [
+      "male tennis player",
+      "is a",
+      "tennis player"
+    ],
+    [
+      "retired professional tour male tennis player",
+      "is a",
+      "tennis player"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "is from"
+  ]
+}

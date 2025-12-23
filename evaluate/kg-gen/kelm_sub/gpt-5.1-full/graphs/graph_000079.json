@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "sea level",
+    "1358 metres",
+    "Imerina Imady"
+  ],
+  "relations": [
+    [
+      "Imerina Imady",
+      "has elevation",
+      "1358 metres"
+    ],
+    [
+      "1358 metres",
+      "has elevation",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "has elevation"
+  ]
+}

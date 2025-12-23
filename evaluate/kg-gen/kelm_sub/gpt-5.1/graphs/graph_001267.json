@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "given name",
+    "Conservatoire de Paris",
+    "human being",
+    "Caroline",
+    "voice",
+    "Caroline Dumas"
+  ],
+  "relations": [
+    [
+      "Caroline Dumas",
+      "uses",
+      "voice"
+    ],
+    [
+      "Caroline Dumas",
+      "is",
+      "human being"
+    ],
+    [
+      "given name",
+      "is",
+      "Caroline"
+    ],
+    [
+      "Caroline Dumas",
+      "was educated at",
+      "Conservatoire de Paris"
+    ],
+    [
+      "Caroline Dumas",
+      "has given name",
+      "Caroline"
+    ]
+  ],
+  "edges": [
+    "uses",
+    "was educated at",
+    "is",
+    "has given name"
+  ]
+}

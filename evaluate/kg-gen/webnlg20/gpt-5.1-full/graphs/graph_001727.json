@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Harold French",
+    "director",
+    "89 minute film",
+    "music composer",
+    "English Without Tears",
+    "Nicholas Brodszky"
+  ],
+  "relations": [
+    [
+      "Nicholas Brodszky",
+      "is",
+      "music composer"
+    ],
+    [
+      "Harold French",
+      "is",
+      "director"
+    ],
+    [
+      "Nicholas Brodszky",
+      "was music composer of",
+      "English Without Tears"
+    ],
+    [
+      "director",
+      "of",
+      "English Without Tears"
+    ],
+    [
+      "Harold French",
+      "was director of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "is",
+      "89 minute film"
+    ],
+    [
+      "music composer",
+      "of",
+      "English Without Tears"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was music composer of",
+    "of",
+    "was director of"
+  ]
+}

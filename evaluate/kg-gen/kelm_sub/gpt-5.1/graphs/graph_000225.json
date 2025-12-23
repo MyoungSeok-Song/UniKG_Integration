@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Hikaru Sulu",
+    "Once Upon a Planet",
+    "character",
+    "novel"
+  ],
+  "relations": [
+    [
+      "Once Upon a Planet",
+      "is a",
+      "novel"
+    ],
+    [
+      "Hikaru Sulu",
+      "is a character in",
+      "Once Upon a Planet"
+    ],
+    [
+      "Hikaru Sulu",
+      "is a",
+      "character"
+    ]
+  ],
+  "edges": [
+    "is a character in",
+    "is a"
+  ]
+}

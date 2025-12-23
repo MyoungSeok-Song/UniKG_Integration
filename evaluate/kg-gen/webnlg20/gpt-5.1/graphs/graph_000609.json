@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Imagine",
+    "Train",
+    "Espionage",
+    "John Lennon song Imagine",
+    "digital format",
+    "Espionage production team",
+    "California 37",
+    "Train's \"California 37\" album",
+    "album",
+    "reggae inspired song",
+    "Mermaid",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Train's \"California 37\" album",
+      "is titled",
+      "California 37"
+    ],
+    [
+      "Train",
+      "followed up with",
+      "John Lennon song Imagine"
+    ],
+    [
+      "Train's \"California 37\" album",
+      "is by",
+      "Train"
+    ],
+    [
+      "John Lennon song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Train",
+      "followed up with",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage production team"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "reggae inspired song"
+    ],
+    [
+      "Mermaid",
+      "is on",
+      "Train's \"California 37\" album"
+    ],
+    [
+      "John Lennon song Imagine",
+      "is titled",
+      "Imagine"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "followed up with",
+    "is by",
+    "is titled",
+    "is on",
+    "was produced by"
+  ]
+}

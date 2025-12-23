@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "producer",
+    "83-minute movie",
+    "movie",
+    "director",
+    "Sarah Teale"
+  ],
+  "relations": [
+    [
+      "Sarah Teale",
+      "has role",
+      "director"
+    ],
+    [
+      "Sarah Teale",
+      "was producer of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "has role",
+      "producer"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has length",
+      "83-minute movie"
+    ],
+    [
+      "83-minute movie",
+      "is a",
+      "movie"
+    ],
+    [
+      "Sarah Teale",
+      "was director of",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "has length",
+    "has role",
+    "was producer of",
+    "was director of",
+    "is a"
+  ]
+}

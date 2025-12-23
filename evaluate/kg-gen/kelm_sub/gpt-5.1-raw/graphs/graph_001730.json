@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "actor",
+    "Buck Henry",
+    "Emmy Award",
+    "man",
+    "given name"
+  ],
+  "relations": [
+    [
+      "Buck Henry",
+      "has won",
+      "Emmy Award"
+    ],
+    [
+      "given name",
+      "is the given name of",
+      "Buck Henry"
+    ],
+    [
+      "Buck Henry",
+      "is",
+      "actor"
+    ],
+    [
+      "Buck Henry",
+      "is",
+      "man"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is the given name of",
+    "has won"
+  ]
+}

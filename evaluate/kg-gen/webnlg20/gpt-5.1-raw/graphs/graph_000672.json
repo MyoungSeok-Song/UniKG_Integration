@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "cinematography",
+    "English Without Tears",
+    "Bernard Knowles"
+  ],
+  "relations": [
+    [
+      "cinematography",
+      "was done by",
+      "Bernard Knowles"
+    ],
+    [
+      "cinematography",
+      "is of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "has cinematography by",
+      "Bernard Knowles"
+    ]
+  ],
+  "edges": [
+    "has cinematography by",
+    "was done by",
+    "is of"
+  ]
+}

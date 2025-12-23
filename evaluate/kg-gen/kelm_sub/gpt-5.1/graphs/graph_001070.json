@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "nonprofit organization",
+    "Indianapolis",
+    "Indiana Family Institute",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Indianapolis",
+      "is in",
+      "United States"
+    ],
+    [
+      "Indiana Family Institute",
+      "is located in",
+      "Indianapolis"
+    ],
+    [
+      "Indiana Family Institute",
+      "is a",
+      "nonprofit organization"
+    ],
+    [
+      "Indiana Family Institute",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Eric Flint",
+    "Robert A. Heinlein",
+    "author",
+    "1634: The Bavarian Crisis"
+  ],
+  "relations": [
+    [
+      "1634: The Bavarian Crisis",
+      "has author",
+      "Eric Flint"
+    ],
+    [
+      "Eric Flint",
+      "was influenced by",
+      "Robert A. Heinlein"
+    ],
+    [
+      "Robert A. Heinlein",
+      "influenced",
+      "Eric Flint"
+    ],
+    [
+      "Eric Flint",
+      "is author of",
+      "1634: The Bavarian Crisis"
+    ]
+  ],
+  "edges": [
+    "influenced",
+    "has author",
+    "was influenced by",
+    "is author of"
+  ]
+}

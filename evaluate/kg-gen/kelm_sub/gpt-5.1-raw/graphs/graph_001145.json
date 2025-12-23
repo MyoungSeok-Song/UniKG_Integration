@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Turin",
+    "Polytechnic University of Turin",
+    "Milan",
+    "Mara Servetto",
+    "Polytechnic University of Milan",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Mara Servetto",
+      "graduated from",
+      "Polytechnic University of Turin"
+    ],
+    [
+      "Mara Servetto",
+      "is a",
+      "human being"
+    ],
+    [
+      "Mara Servetto",
+      "works at",
+      "Polytechnic University of Milan"
+    ]
+  ],
+  "edges": [
+    "works at",
+    "is a",
+    "graduated from"
+  ]
+}

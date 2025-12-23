@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "Test Valley district",
+    "Hatherden",
+    "small village",
+    "Hampshire",
+    "Little Hatherden",
+    "England"
+  ],
+  "relations": [
+    [
+      "Test Valley district",
+      "is in",
+      "Hampshire"
+    ],
+    [
+      "Hampshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Hatherden",
+      "is in",
+      "Hampshire"
+    ],
+    [
+      "Test Valley district",
+      "is named",
+      "Test Valley district"
+    ],
+    [
+      "Little Hatherden",
+      "is in",
+      "Test Valley district"
+    ],
+    [
+      "Little Hatherden",
+      "is a",
+      "small village"
+    ],
+    [
+      "Little Hatherden",
+      "is in",
+      "England"
+    ],
+    [
+      "Hatherden",
+      "is in",
+      "Test Valley district"
+    ],
+    [
+      "Hatherden",
+      "is in",
+      "England"
+    ],
+    [
+      "Little Hatherden",
+      "is in",
+      "Hampshire"
+    ],
+    [
+      "Little Hatherden",
+      "is in",
+      "Hatherden"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is named",
+    "is in"
+  ]
+}

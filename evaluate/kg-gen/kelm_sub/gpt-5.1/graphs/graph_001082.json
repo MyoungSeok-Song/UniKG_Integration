@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "season of cricket",
+    "Great Britain",
+    "Ireland",
+    "1895",
+    "United Kingdom of Great Britain and Ireland",
+    "cricket",
+    "1895 Minor Counties Championship"
+  ],
+  "relations": [
+    [
+      "season of cricket",
+      "in",
+      "United Kingdom of Great Britain and Ireland"
+    ],
+    [
+      "1895 Minor Counties Championship",
+      "was",
+      "season of cricket"
+    ],
+    [
+      "season of cricket",
+      "of",
+      "cricket"
+    ]
+  ],
+  "edges": [
+    "was",
+    "in",
+    "of"
+  ]
+}

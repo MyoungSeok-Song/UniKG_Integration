@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "village",
+    "Wycombe",
+    "Buckinghamshire",
+    "Wycombe district",
+    "England",
+    "civil parish",
+    "Downley"
+  ],
+  "relations": [
+    [
+      "Downley",
+      "is a",
+      "village"
+    ],
+    [
+      "Downley",
+      "is in",
+      "Buckinghamshire"
+    ],
+    [
+      "Buckinghamshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Downley",
+      "is in",
+      "England"
+    ],
+    [
+      "Downley",
+      "is a",
+      "civil parish"
+    ],
+    [
+      "Wycombe district",
+      "is in",
+      "Buckinghamshire"
+    ],
+    [
+      "Downley",
+      "is in",
+      "Wycombe district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

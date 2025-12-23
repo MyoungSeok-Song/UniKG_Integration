@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Piotr Hallmann",
+    "70.308 kilograms",
+    "August 25, 1987",
+    "70.308",
+    "kilograms"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "weighs",
+      "70.308 kilograms"
+    ],
+    [
+      "70.308 kilograms",
+      "has unit",
+      "kilograms"
+    ],
+    [
+      "70.308 kilograms",
+      "has numeric value",
+      "70.308"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "August 25, 1987"
+    ]
+  ],
+  "edges": [
+    "weighs",
+    "was born on",
+    "has unit",
+    "has numeric value"
+  ]
+}

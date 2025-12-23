@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "total area",
+    "9.8 million square kilometers",
+    "United States"
+  ],
+  "relations": [
+    [
+      "United States",
+      "has total area of",
+      "9.8 million square kilometers"
+    ],
+    [
+      "total area",
+      "has total area of",
+      "9.8 million square kilometers"
+    ],
+    [
+      "total area",
+      "of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "of",
+    "has total area of"
+  ]
+}

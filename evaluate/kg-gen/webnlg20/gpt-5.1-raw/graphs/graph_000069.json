@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Otkrytiye Arena",
+    "185cm",
+    "Aleksandr Prudnikov",
+    "FC Spartak Moscow",
+    "FC Spartak Moscow's youth team"
+  ],
+  "relations": [
+    [
+      "FC Spartak Moscow",
+      "is based in",
+      "Otkrytiye Arena"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "has height",
+      "185cm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Spartak Moscow's youth team"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "played for",
+    "has height"
+  ]
+}

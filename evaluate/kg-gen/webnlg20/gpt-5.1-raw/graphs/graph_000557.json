@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "12 cylinders",
+    "V12 engine",
+    "August 1956",
+    "17068.8 (millimetres) in length",
+    "ALCO RS-3",
+    "May 1950",
+    "cylinder count of 12"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "production start date",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "production end date",
+      "August 1956"
+    ],
+    [
+      "cylinder count of 12",
+      "equivalent to",
+      "12 cylinders"
+    ],
+    [
+      "ALCO RS-3",
+      "has engine type",
+      "V12 engine"
+    ],
+    [
+      "ALCO RS-3",
+      "has cylinder count",
+      "12 cylinders"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 (millimetres) in length"
+    ],
+    [
+      "ALCO RS-3",
+      "has cylinder count",
+      "cylinder count of 12"
+    ],
+    [
+      "17068.8 (millimetres) in length",
+      "equivalent to",
+      "17068.8 millimetres"
+    ]
+  ],
+  "edges": [
+    "has engine type",
+    "has length",
+    "production end date",
+    "production start date",
+    "equivalent to",
+    "has cylinder count"
+  ]
+}

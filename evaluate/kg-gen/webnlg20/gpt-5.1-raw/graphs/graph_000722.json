@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "03-08-1970",
+    "Death on a Factory Farm",
+    "Jamie Lawrence",
+    "music composer"
+  ],
+  "relations": [
+    [
+      "Jamie Lawrence",
+      "born on",
+      "03-08-1970"
+    ],
+    [
+      "Jamie Lawrence",
+      "occupation",
+      "music composer"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has music composer",
+      "Jamie Lawrence"
+    ],
+    [
+      "Jamie Lawrence",
+      "is music composer of",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "born on",
+    "is music composer of",
+    "occupation",
+    "has music composer"
+  ]
+}

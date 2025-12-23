@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Gulnara Sarsenova",
+    "August 6, 1961",
+    "award-winning films",
+    "film producer",
+    "Kazakh",
+    "Kazakhstan"
+  ],
+  "relations": [
+    [
+      "Gulnara Sarsenova",
+      "associated language",
+      "Kazakh"
+    ],
+    [
+      "Gulnara Sarsenova",
+      "profession",
+      "film producer"
+    ],
+    [
+      "Gulnara Sarsenova",
+      "born on",
+      "August 6, 1961"
+    ],
+    [
+      "Gulnara Sarsenova",
+      "from",
+      "Kazakhstan"
+    ],
+    [
+      "film producer",
+      "produced",
+      "award-winning films"
+    ]
+  ],
+  "edges": [
+    "profession",
+    "from",
+    "associated language",
+    "produced",
+    "born on"
+  ]
+}

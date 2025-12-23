@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "record label",
+    "Happy Xmas (War is Over)",
+    "Train",
+    "John Lennon",
+    "Sony Music Entertainment"
+  ],
+  "relations": [
+    [
+      "Sony Music Entertainment",
+      "is a",
+      "record label"
+    ],
+    [
+      "Mermaid",
+      "is on label",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Imagine",
+      "was followed by",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "John Lennon",
+      "released",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is performed by",
+      "Train"
+    ],
+    [
+      "Happy Xmas (War is Over)",
+      "is on label",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Imagine",
+      "is on label",
+      "Sony Music Entertainment"
+    ]
+  ],
+  "edges": [
+    "is performed by",
+    "is on label",
+    "released",
+    "was followed by",
+    "is a"
+  ]
+}

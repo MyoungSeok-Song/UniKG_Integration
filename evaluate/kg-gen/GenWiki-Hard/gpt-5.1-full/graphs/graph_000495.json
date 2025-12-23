@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Tinquilco Lake",
+    "La Araucanía Region",
+    "southern Chile",
+    "Huerquehue National Park",
+    "Chile",
+    "lakes"
+  ],
+  "relations": [
+    [
+      "Huerquehue National Park",
+      "is in",
+      "La Araucanía Region"
+    ],
+    [
+      "southern Chile",
+      "is in",
+      "Chile"
+    ],
+    [
+      "Tinquilco Lake",
+      "is in",
+      "Chile"
+    ],
+    [
+      "Tinquilco Lake",
+      "is in",
+      "lakes"
+    ],
+    [
+      "Tinquilco Lake",
+      "is in",
+      "southern Chile"
+    ],
+    [
+      "La Araucanía Region",
+      "is in",
+      "southern Chile"
+    ],
+    [
+      "lakes",
+      "is in",
+      "Huerquehue National Park"
+    ],
+    [
+      "Tinquilco Lake",
+      "is in",
+      "Huerquehue National Park"
+    ],
+    [
+      "Tinquilco Lake",
+      "is in",
+      "La Araucanía Region"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

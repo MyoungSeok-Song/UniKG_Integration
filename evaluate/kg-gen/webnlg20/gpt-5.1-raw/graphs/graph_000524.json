@@ -1,0 +1,105 @@
+{
+  "entities": [
+    "students",
+    "16800 undergraduate students",
+    "undergraduate students",
+    "postgraduate students",
+    "1299 PhD students",
+    "France",
+    "staff members",
+    "2900 staff members",
+    "Dijon",
+    "27400 students",
+    "PhD students",
+    "University of Burgundy",
+    "9400 postgraduate students"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "9400 postgraduate students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "16800 undergraduate students"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "France"
+    ],
+    [
+      "undergraduate students",
+      "are type of",
+      "students"
+    ],
+    [
+      "16800 undergraduate students",
+      "are",
+      "undergraduate students"
+    ],
+    [
+      "1299 PhD students",
+      "are",
+      "PhD students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "27400 students"
+    ],
+    [
+      "27400 students",
+      "are",
+      "students"
+    ],
+    [
+      "PhD students",
+      "are type of",
+      "students"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "9400 postgraduate students",
+      "are",
+      "postgraduate students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "2900 staff members"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "1299 PhD students"
+    ],
+    [
+      "Dijon",
+      "is located in",
+      "France"
+    ],
+    [
+      "2900 staff members",
+      "are",
+      "staff members"
+    ],
+    [
+      "postgraduate students",
+      "are type of",
+      "students"
+    ]
+  ],
+  "edges": [
+    "are type of",
+    "are",
+    "has",
+    "is located in"
+  ]
+}

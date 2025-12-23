@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "association football player",
+    "Javi Márquez",
+    "11 May 1986",
+    "Spain",
+    "Barcelona"
+  ],
+  "relations": [
+    [
+      "Javi Márquez",
+      "was born on",
+      "Barcelona"
+    ],
+    [
+      "Javi Márquez",
+      "was born on",
+      "Spain"
+    ],
+    [
+      "Javi Márquez",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Javi Márquez",
+      "was born on",
+      "11 May 1986"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on"
+  ]
+}

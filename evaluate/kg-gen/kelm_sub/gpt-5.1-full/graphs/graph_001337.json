@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "English",
+    "Trinity College Cambridge",
+    "Columbia University",
+    "human being",
+    "Peter K Machamer"
+  ],
+  "relations": [
+    [
+      "Peter K Machamer",
+      "attended",
+      "Columbia University"
+    ],
+    [
+      "Peter",
+      "attended",
+      "Columbia University"
+    ],
+    [
+      "Peter",
+      "is a",
+      "human being"
+    ],
+    [
+      "Peter K Machamer",
+      "graduated from",
+      "Trinity College Cambridge"
+    ],
+    [
+      "Peter",
+      "graduated from",
+      "Trinity College Cambridge"
+    ],
+    [
+      "Peter K Machamer",
+      "speaks",
+      "English"
+    ],
+    [
+      "Peter",
+      "speaks",
+      "English"
+    ],
+    [
+      "Peter K Machamer",
+      "is known as",
+      "Peter"
+    ],
+    [
+      "Peter",
+      "refers to",
+      "Peter K Machamer"
+    ],
+    [
+      "Peter K Machamer",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "graduated from",
+    "is known as",
+    "speaks",
+    "attended"
+  ]
+}

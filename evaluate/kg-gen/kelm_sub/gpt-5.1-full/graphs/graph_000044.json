@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Edward Ellis (Bishop)",
+    "Bishop",
+    "Portsmouth",
+    "Bishops of Portsmouth",
+    "principal co-consecrators",
+    "John King (Bishop of Portsmouth)"
+  ],
+  "relations": [
+    [
+      "principal co-consecrators",
+      "are co-consecrators of",
+      "Edward Ellis (Bishop)"
+    ],
+    [
+      "principal co-consecrators",
+      "are",
+      "Bishops of Portsmouth"
+    ],
+    [
+      "principal co-consecrators",
+      "are co-consecrators of",
+      "John King (Bishop of Portsmouth)"
+    ],
+    [
+      "John King (Bishop of Portsmouth)",
+      "has principal co-consecrators",
+      "Bishops of Portsmouth"
+    ],
+    [
+      "Edward Ellis (Bishop)",
+      "has principal co-consecrators",
+      "Bishops of Portsmouth"
+    ]
+  ],
+  "edges": [
+    "are co-consecrators of",
+    "are",
+    "has principal co-consecrators"
+  ]
+}

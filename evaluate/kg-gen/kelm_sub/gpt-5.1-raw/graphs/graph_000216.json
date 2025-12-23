@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "1 km per sec",
+    "NGC 4236",
+    "radial velocity"
+  ],
+  "relations": [
+    [
+      "radial velocity",
+      "equals",
+      "1 km per sec"
+    ],
+    [
+      "NGC 4236",
+      "has",
+      "radial velocity"
+    ]
+  ],
+  "edges": [
+    "has",
+    "equals"
+  ]
+}

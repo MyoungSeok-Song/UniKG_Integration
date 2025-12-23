@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "play",
+    "Samuel Johnson",
+    "Hurlothrumbo",
+    "author"
+  ],
+  "relations": [
+    [
+      "Hurlothrumbo",
+      "is a",
+      "play"
+    ],
+    [
+      "Samuel Johnson",
+      "is a",
+      "author"
+    ],
+    [
+      "author",
+      "of",
+      "Hurlothrumbo"
+    ],
+    [
+      "Samuel Johnson",
+      "is author of",
+      "Hurlothrumbo"
+    ]
+  ],
+  "edges": [
+    "is author of",
+    "of",
+    "is a"
+  ]
+}

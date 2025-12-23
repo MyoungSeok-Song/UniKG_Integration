@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "India",
+    "Dabhoda",
+    "Ahmedabad"
+  ],
+  "relations": [
+    [
+      "Ahmedabad",
+      "is located in",
+      "India"
+    ],
+    [
+      "Dabhoda",
+      "is located in",
+      "Ahmedabad"
+    ],
+    [
+      "Dabhoda",
+      "is located in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

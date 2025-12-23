@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Alcobendas",
+    "Adolfo Suárez Madrid–Barajas Airport",
+    "Spain",
+    "ENAIRE",
+    "Madrid",
+    "runway 14R/32L",
+    "4,349"
+  ],
+  "relations": [
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "Madrid",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "has runway",
+      "runway 14R/32L"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is located in",
+      "Alcobendas"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "Alcobendas",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "runway 14R/32L",
+      "has length",
+      "4,349"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has runway",
+    "has length",
+    "is operated by"
+  ]
+}

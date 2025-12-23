@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "producer",
+    "Turn Me On",
+    "Honeymoon Killers",
+    "35.1 minutes",
+    "Let It Breed",
+    "album"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "is by",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "album"
+    ],
+    [
+      "Honeymoon Killers",
+      "is producer of",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "has runtime",
+      "35.1 minutes"
+    ],
+    [
+      "Turn Me On",
+      "was preceded by",
+      "Let It Breed"
+    ],
+    [
+      "Let It Breed",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was preceded by",
+    "is by",
+    "is producer of",
+    "is a"
+  ]
+}

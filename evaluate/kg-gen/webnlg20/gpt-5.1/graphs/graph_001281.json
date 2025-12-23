@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "101 Ukrop Way",
+    "March 30th, 2007",
+    "construction of Alan B. Miller Hall",
+    "Alan B. Miller Hall",
+    "June 1st, 2009",
+    "Robert A. M. Stern",
+    "United States",
+    "Mason School of Business"
+  ],
+  "relations": [
+    [
+      "Mason School of Business",
+      "is located in",
+      "United States"
+    ],
+    [
+      "construction of Alan B. Miller Hall",
+      "ended on",
+      "June 1st, 2009"
+    ],
+    [
+      "Robert A. M. Stern",
+      "designed",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has current tenant",
+      "Mason School of Business"
+    ],
+    [
+      "construction of Alan B. Miller Hall",
+      "started on",
+      "March 30th, 2007"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "101 Ukrop Way"
+    ]
+  ],
+  "edges": [
+    "has current tenant",
+    "ended on",
+    "designed",
+    "is located in",
+    "started on"
+  ]
+}

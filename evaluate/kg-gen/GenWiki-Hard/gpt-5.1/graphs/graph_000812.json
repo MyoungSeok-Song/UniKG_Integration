@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "British American Football League",
+    "Colchester Gladiators",
+    "Sir Charles Lucas Centre for Sport and Art",
+    "American Football team",
+    "South East National League",
+    "Colchester",
+    "BAFL",
+    "Colchester Rugby Club",
+    "Essex"
+  ],
+  "relations": [
+    [
+      "Colchester Gladiators",
+      "train at",
+      "Sir Charles Lucas Centre for Sport and Art"
+    ],
+    [
+      "South East National League",
+      "is part of",
+      "British American Football League"
+    ],
+    [
+      "British American Football League",
+      "is abbreviated as",
+      "BAFL"
+    ],
+    [
+      "Colchester Rugby Club",
+      "is located in",
+      "Colchester"
+    ],
+    [
+      "Colchester Gladiators",
+      "play home games at",
+      "Colchester Rugby Club"
+    ],
+    [
+      "Colchester Gladiators",
+      "are a",
+      "American Football team"
+    ],
+    [
+      "Colchester Gladiators",
+      "compete in",
+      "South East National League"
+    ],
+    [
+      "Colchester",
+      "is in",
+      "Essex"
+    ],
+    [
+      "Sir Charles Lucas Centre for Sport and Art",
+      "is located in",
+      "Colchester"
+    ]
+  ],
+  "edges": [
+    "are a",
+    "play home games at",
+    "train at",
+    "is abbreviated as",
+    "is located in",
+    "compete in",
+    "is part of",
+    "is in"
+  ]
+}

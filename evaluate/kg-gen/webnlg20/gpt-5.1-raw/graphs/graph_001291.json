@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "1995",
+    "the band Twilight",
+    "Aaron Turner",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "played with",
+      "the band Twilight"
+    ],
+    [
+      "the band Twilight",
+      "had member",
+      "Aaron Turner"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "played with",
+    "started performing in",
+    "had member"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Ted Willis",
+    "It's great to be young",
+    "Cecil Parker",
+    "1956 film"
+  ],
+  "relations": [
+    [
+      "It's great to be young",
+      "is",
+      "1956 film"
+    ],
+    [
+      "Ted Willis",
+      "wrote",
+      "It's great to be young"
+    ],
+    [
+      "1956 film",
+      "starring",
+      "Cecil Parker"
+    ],
+    [
+      "It's great to be young",
+      "starring",
+      "Cecil Parker"
+    ]
+  ],
+  "edges": [
+    "is",
+    "starring",
+    "wrote"
+  ]
+}

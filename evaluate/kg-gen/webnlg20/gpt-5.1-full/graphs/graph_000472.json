@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Andrzej Piotr Ruszczynski",
+    "stochastic programming",
+    "Humboldt University",
+    "Mathematical optimization",
+    "Darinka Dentcheva"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "attended",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is known for work with",
+      "stochastic programming"
+    ],
+    [
+      "Darinka Dentcheva",
+      "has professional field",
+      "Mathematical optimization"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was influenced by",
+      "Andrzej Piotr Ruszczynski"
+    ]
+  ],
+  "edges": [
+    "was influenced by",
+    "attended",
+    "is known for work with",
+    "has professional field"
+  ]
+}

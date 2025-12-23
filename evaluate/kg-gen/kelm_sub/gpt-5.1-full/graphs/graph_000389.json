@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "human being",
+    "Philip",
+    "name",
+    "Philip Tuckniss"
+  ],
+  "relations": [
+    [
+      "Philip Tuckniss",
+      "is a",
+      "human being"
+    ],
+    [
+      "Philip",
+      "is name of",
+      "Philip Tuckniss"
+    ],
+    [
+      "Philip Tuckniss",
+      "has name",
+      "Philip"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has name",
+    "is name of"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "1962",
+    "writer",
+    "England",
+    "film director",
+    "producer",
+    "Gary Sinyor",
+    "Manchester"
+  ],
+  "relations": [
+    [
+      "Gary Sinyor",
+      "is a",
+      "writer"
+    ],
+    [
+      "Gary Sinyor",
+      "was born in",
+      "England"
+    ],
+    [
+      "Gary Sinyor",
+      "was born in",
+      "Manchester"
+    ],
+    [
+      "Gary Sinyor",
+      "is a",
+      "film director"
+    ],
+    [
+      "Gary Sinyor",
+      "is a",
+      "producer"
+    ],
+    [
+      "Gary Sinyor",
+      "was born in",
+      "1962"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in"
+  ]
+}

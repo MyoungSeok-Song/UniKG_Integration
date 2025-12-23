@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Germany",
+    "Berchtesgaden",
+    "Ulrich Karger",
+    "literary critic",
+    "February 3, 1957",
+    "children's writer"
+  ],
+  "relations": [
+    [
+      "Ulrich Karger",
+      "was born on",
+      "February 3, 1957"
+    ],
+    [
+      "Ulrich Karger",
+      "was born on",
+      "Germany"
+    ],
+    [
+      "Ulrich Karger",
+      "is a",
+      "children's writer"
+    ],
+    [
+      "Ulrich Karger",
+      "was born on",
+      "Berchtesgaden"
+    ],
+    [
+      "Ulrich Karger",
+      "is a",
+      "literary critic"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "cliffdweller",
+    "bristlecone cryptantha",
+    "mountains",
+    "rare and endemic plants",
+    "unique limestone soils",
+    "Inyo rock daisy"
+  ],
+  "relations": [
+    [
+      "rare and endemic plants",
+      "are adapted to",
+      "unique limestone soils"
+    ],
+    [
+      "cliffdweller",
+      "is adapted to",
+      "unique limestone soils"
+    ],
+    [
+      "bristlecone cryptantha",
+      "is a type of",
+      "rare and endemic plants"
+    ],
+    [
+      "unique limestone soils",
+      "are of",
+      "mountains"
+    ],
+    [
+      "bristlecone cryptantha",
+      "is adapted to",
+      "unique limestone soils"
+    ],
+    [
+      "Inyo rock daisy",
+      "is a type of",
+      "rare and endemic plants"
+    ],
+    [
+      "cliffdweller",
+      "is a type of",
+      "rare and endemic plants"
+    ],
+    [
+      "Inyo rock daisy",
+      "is adapted to",
+      "unique limestone soils"
+    ]
+  ],
+  "edges": [
+    "are of",
+    "is a type of",
+    "is adapted to",
+    "are adapted to"
+  ]
+}

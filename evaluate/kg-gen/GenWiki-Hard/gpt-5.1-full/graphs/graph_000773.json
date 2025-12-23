@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "2004",
+    "Ferrari 360",
+    "Ferrari F430",
+    "Ferrari",
+    "2009",
+    "sports car"
+  ],
+  "relations": [
+    [
+      "Ferrari F430",
+      "was produced by",
+      "2004"
+    ],
+    [
+      "Ferrari",
+      "is",
+      "Ferrari"
+    ],
+    [
+      "Ferrari F430",
+      "has type designation",
+      "Ferrari F430"
+    ],
+    [
+      "Ferrari F430",
+      "is",
+      "sports car"
+    ],
+    [
+      "Ferrari F430",
+      "was produced by",
+      "Ferrari"
+    ],
+    [
+      "Ferrari F430",
+      "is successor to",
+      "Ferrari 360"
+    ],
+    [
+      "Ferrari F430",
+      "was produced until",
+      "2009"
+    ]
+  ],
+  "edges": [
+    "was produced by",
+    "is successor to",
+    "was produced until",
+    "is",
+    "has type designation"
+  ]
+}

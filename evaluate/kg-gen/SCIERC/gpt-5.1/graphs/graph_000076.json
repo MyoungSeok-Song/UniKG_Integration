@@ -1,0 +1,238 @@
+{
+  "entities": [
+    "topics in text",
+    "text documents",
+    "correlation from year to year",
+    "discrete data",
+    "children's names",
+    "logistic stick-breaking representation",
+    "state",
+    "Pólya-gamma augmentation",
+    "Gaussian models",
+    "Dirichlet-multinomial formulation",
+    "Bayesian inference techniques",
+    "categorical distributions",
+    "draws",
+    "preceding nucleotides",
+    "nucleotide at one position in the DNA strand",
+    "jointly Gaussian likelihoods",
+    "latent variables",
+    "year",
+    "DNA sequence",
+    "practical modeling problems",
+    "nucleotides",
+    "multinomial distribution",
+    "dependencies between the draws",
+    "minimal overhead"
+  ],
+  "relations": [
+    [
+      "latent variables",
+      "have",
+      "jointly Gaussian likelihoods"
+    ],
+    [
+      "nucleotides",
+      "are modeled with",
+      "multinomial distribution"
+    ],
+    [
+      "nucleotides",
+      "are in",
+      "DNA sequence"
+    ],
+    [
+      "multinomial distribution",
+      "is expressed in terms of",
+      "latent variables"
+    ],
+    [
+      "Bayesian inference techniques",
+      "are used with",
+      "Gaussian models"
+    ],
+    [
+      "children's names",
+      "have",
+      "correlation from year to year"
+    ],
+    [
+      "nucleotide at one position in the DNA strand",
+      "depends on",
+      "preceding nucleotides"
+    ],
+    [
+      "dependencies between the draws",
+      "occur in",
+      "topics in text"
+    ],
+    [
+      "Bayesian inference techniques",
+      "are applied with",
+      "minimal overhead"
+    ],
+    [
+      "logistic stick-breaking representation",
+      "reformulates",
+      "multinomial distribution"
+    ],
+    [
+      "multinomial distribution",
+      "model",
+      "text documents"
+    ],
+    [
+      "jointly Gaussian likelihoods",
+      "enable",
+      "Bayesian inference techniques"
+    ],
+    [
+      "dependencies between the draws",
+      "occur in",
+      "children's names"
+    ],
+    [
+      "correlation from year to year",
+      "is between",
+      "year"
+    ],
+    [
+      "text documents",
+      "are modeled with",
+      "multinomial distribution"
+    ],
+    [
+      "children's names",
+      "are in",
+      "year"
+    ],
+    [
+      "multinomial distribution",
+      "model",
+      "children's names"
+    ],
+    [
+      "Pólya-gamma augmentation",
+      "enable",
+      "Bayesian inference techniques"
+    ],
+    [
+      "dependencies between the draws",
+      "exist between",
+      "draws"
+    ],
+    [
+      "Bayesian inference techniques",
+      "are for",
+      "Gaussian models"
+    ],
+    [
+      "practical modeling problems",
+      "involve",
+      "discrete data"
+    ],
+    [
+      "logistic stick-breaking representation",
+      "enable",
+      "Bayesian inference techniques"
+    ],
+    [
+      "DNA sequence",
+      "contains",
+      "nucleotides"
+    ],
+    [
+      "draws",
+      "are from",
+      "categorical distributions"
+    ],
+    [
+      "children's names",
+      "are in",
+      "state"
+    ],
+    [
+      "topics in text",
+      "have",
+      "dependencies between the draws"
+    ],
+    [
+      "logistic stick-breaking representation",
+      "is leveraged with",
+      "Pólya-gamma augmentation"
+    ],
+    [
+      "discrete data",
+      "are represented as",
+      "draws"
+    ],
+    [
+      "dependencies between the draws",
+      "occur in",
+      "nucleotides"
+    ],
+    [
+      "topics in text",
+      "are in",
+      "text documents"
+    ],
+    [
+      "Pólya-gamma augmentation",
+      "helps reformulate",
+      "multinomial distribution"
+    ],
+    [
+      "draws",
+      "are from",
+      "multinomial distribution"
+    ],
+    [
+      "Gaussian models",
+      "are used with",
+      "minimal overhead"
+    ],
+    [
+      "categorical distributions",
+      "model",
+      "discrete data"
+    ],
+    [
+      "children's names",
+      "are modeled with",
+      "multinomial distribution"
+    ],
+    [
+      "multinomial distribution",
+      "model",
+      "nucleotides"
+    ],
+    [
+      "dependencies between the draws",
+      "are not captured by",
+      "Dirichlet-multinomial formulation"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "is between",
+    "are used with",
+    "depends on",
+    "exist between",
+    "helps reformulate",
+    "are modeled with",
+    "occur in",
+    "model",
+    "are not captured by",
+    "are in",
+    "is expressed in terms of",
+    "reformulates",
+    "are applied with",
+    "are represented as",
+    "involve",
+    "are from",
+    "are for",
+    "enable",
+    "have",
+    "is leveraged with"
+  ]
+}

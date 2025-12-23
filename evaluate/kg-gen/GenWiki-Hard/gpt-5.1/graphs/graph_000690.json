@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "cinematographer",
+    "career",
+    "films",
+    "March 28, 1897",
+    "American",
+    "Philip Tannura",
+    "December 7, 1973"
+  ],
+  "relations": [
+    [
+      "Philip Tannura",
+      "died on",
+      "December 7, 1973"
+    ],
+    [
+      "Philip Tannura",
+      "was born on",
+      "March 28, 1897"
+    ],
+    [
+      "Philip Tannura",
+      "occupation",
+      "cinematographer"
+    ],
+    [
+      "Philip Tannura",
+      "worked on",
+      "films"
+    ],
+    [
+      "Philip Tannura",
+      "has nationality",
+      "American"
+    ],
+    [
+      "films",
+      "were made during",
+      "career"
+    ],
+    [
+      "Philip Tannura",
+      "had",
+      "career"
+    ]
+  ],
+  "edges": [
+    "had",
+    "died on",
+    "worked on",
+    "has nationality",
+    "occupation",
+    "was born on",
+    "were made during"
+  ]
+}

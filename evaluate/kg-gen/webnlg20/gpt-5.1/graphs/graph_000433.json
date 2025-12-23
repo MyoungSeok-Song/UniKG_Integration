@@ -1,0 +1,109 @@
+{
+  "entities": [
+    "1,095",
+    "Bedford Autodrome",
+    "EGBF",
+    "aerodrome",
+    "operating organization",
+    "83.2 meters above sea level",
+    "runway length",
+    "Thurleigh",
+    "ICAO location identifier",
+    "MotorSport Vision",
+    "concrete",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "operating organization",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has operating organization",
+      "MotorSport Vision"
+    ],
+    [
+      "runway length",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "value",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "runway surface is",
+      "concrete"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "1,095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organization of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "operating organization",
+      "is called",
+      "MotorSport Vision"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is at elevation",
+      "83.2 meters above sea level"
+    ],
+    [
+      "EGBF",
+      "is ICAO location identifier of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "aerodrome",
+      "refers to",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "of",
+    "has operating organization",
+    "has runway length",
+    "has ICAO location identifier",
+    "value",
+    "is at elevation",
+    "refers to",
+    "is located in",
+    "is ICAO location identifier of",
+    "is called",
+    "for",
+    "is operating organization of",
+    "runway surface is"
+  ]
+}

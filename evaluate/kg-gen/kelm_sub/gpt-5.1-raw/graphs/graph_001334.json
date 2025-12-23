@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "2000",
+    "TV series",
+    "Canada",
+    "NFL on NBC",
+    "United States",
+    "The TV series NFL on NBC"
+  ],
+  "relations": [
+    [
+      "The TV series NFL on NBC",
+      "was broadcast in",
+      "Canada"
+    ],
+    [
+      "The TV series NFL on NBC",
+      "was broadcast from",
+      "2000"
+    ],
+    [
+      "The TV series NFL on NBC",
+      "is a",
+      "TV series"
+    ],
+    [
+      "NFL on NBC",
+      "is a",
+      "TV series"
+    ],
+    [
+      "The TV series NFL on NBC",
+      "was broadcast in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "was broadcast from",
+    "was broadcast in",
+    "is a"
+  ]
+}

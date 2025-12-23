@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Phebalium",
+    "St Helens, Tasmania",
+    "Phebalium daviesii",
+    "Tasmania",
+    "Mainland Tasmania"
+  ],
+  "relations": [
+    [
+      "Phebalium daviesii",
+      "is taxon of",
+      "Phebalium"
+    ],
+    [
+      "Phebalium daviesii",
+      "is named after",
+      "St Helens, Tasmania"
+    ],
+    [
+      "Phebalium daviesii",
+      "is endemic to",
+      "Mainland Tasmania"
+    ]
+  ],
+  "edges": [
+    "is named after",
+    "is endemic to",
+    "is taxon of"
+  ]
+}

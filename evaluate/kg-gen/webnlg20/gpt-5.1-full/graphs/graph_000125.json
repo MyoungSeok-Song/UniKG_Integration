@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Chinabank",
+    "public company",
+    "1920-08-16"
+  ],
+  "relations": [
+    [
+      "Chinabank",
+      "is a",
+      "public company"
+    ],
+    [
+      "Chinabank",
+      "was founded on",
+      "1920-08-16"
+    ]
+  ],
+  "edges": [
+    "was founded on",
+    "is a"
+  ]
+}

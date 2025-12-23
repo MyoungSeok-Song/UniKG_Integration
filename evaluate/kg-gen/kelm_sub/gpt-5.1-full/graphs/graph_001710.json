@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Miami",
+    "USA",
+    "Pedro Grifol",
+    "baseball player",
+    "man",
+    "1969"
+  ],
+  "relations": [
+    [
+      "Pedro Grifol",
+      "was born in",
+      "USA"
+    ],
+    [
+      "Pedro Grifol",
+      "is a",
+      "baseball player"
+    ],
+    [
+      "Pedro Grifol",
+      "was born in",
+      "Miami"
+    ],
+    [
+      "Pedro Grifol",
+      "is a",
+      "man"
+    ],
+    [
+      "Pedro Grifol",
+      "was born in",
+      "1969"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "entities": [
+    "English newspaper texts",
+    "complex tree structures",
+    "weakly supervised dependency parser",
+    "dependents",
+    "unlabeled corpus",
+    "head word",
+    "new research direction",
+    "traditional n-gram models",
+    "hand-crafted rules",
+    "French broadcast news transcriptions",
+    "Bayesian inference",
+    "sparse selectional preferences",
+    "the model",
+    "basic syntactic knowledge",
+    "rules",
+    "speech syntax",
+    "lack of structures",
+    "posterior",
+    "discriminative model",
+    "target unlabeled corpus",
+    "labeled data",
+    "annotated training corpus",
+    "Czech newspaper texts"
+  ],
+  "relations": [
+    [
+      "lack of structures",
+      "is in",
+      "traditional n-gram models"
+    ],
+    [
+      "weakly supervised dependency parser",
+      "does not rely on",
+      "annotated training corpus"
+    ],
+    [
+      "weakly supervised dependency parser",
+      "can model",
+      "speech syntax"
+    ],
+    [
+      "posterior",
+      "is defined on",
+      "target unlabeled corpus"
+    ],
+    [
+      "sparse selectional preferences",
+      "relate",
+      "head word"
+    ],
+    [
+      "new research direction",
+      "addresses",
+      "lack of structures"
+    ],
+    [
+      "target unlabeled corpus",
+      "is a",
+      "unlabeled corpus"
+    ],
+    [
+      "Bayesian inference",
+      "samples",
+      "rules"
+    ],
+    [
+      "the model",
+      "is evaluated on",
+      "Czech newspaper texts"
+    ],
+    [
+      "posterior",
+      "encodes",
+      "sparse selectional preferences"
+    ],
+    [
+      "Bayesian inference",
+      "creates",
+      "complex tree structures"
+    ],
+    [
+      "sparse selectional preferences",
+      "relate",
+      "dependents"
+    ],
+    [
+      "the model",
+      "is evaluated on",
+      "English newspaper texts"
+    ],
+    [
+      "the model",
+      "is validated on",
+      "French broadcast news transcriptions"
+    ],
+    [
+      "complex tree structures",
+      "maximize",
+      "posterior"
+    ],
+    [
+      "hand-crafted rules",
+      "encodes",
+      "basic syntactic knowledge"
+    ],
+    [
+      "posterior",
+      "is in",
+      "discriminative model"
+    ],
+    [
+      "hand-crafted rules",
+      "replace",
+      "labeled data"
+    ]
+  ],
+  "edges": [
+    "creates",
+    "is defined on",
+    "can model",
+    "is a",
+    "addresses",
+    "is validated on",
+    "is evaluated on",
+    "replace",
+    "encodes",
+    "maximize",
+    "is in",
+    "relate",
+    "does not rely on",
+    "samples"
+  ]
+}

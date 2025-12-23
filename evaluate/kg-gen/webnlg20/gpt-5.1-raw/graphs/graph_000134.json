@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "1439.0 sq/km",
+    "Saint Petersburg",
+    "Olga Bondareva"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "died in",
+      "Saint Petersburg"
+    ],
+    [
+      "Saint Petersburg",
+      "has area of",
+      "1439.0 sq/km"
+    ],
+    [
+      "1439.0 sq/km",
+      "is area of",
+      "Saint Petersburg"
+    ]
+  ],
+  "edges": [
+    "is area of",
+    "has area of",
+    "died in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "2004",
+    "album",
+    "Next Generation",
+    "Generations",
+    "Gary Burton"
+  ],
+  "relations": [
+    [
+      "Generations",
+      "is by",
+      "Gary Burton"
+    ],
+    [
+      "Generations",
+      "is followed by",
+      "Next Generation"
+    ],
+    [
+      "Generations",
+      "is a",
+      "album"
+    ],
+    [
+      "Generations",
+      "release year",
+      "2004"
+    ]
+  ],
+  "edges": [
+    "is by",
+    "release year",
+    "is followed by",
+    "is a"
+  ]
+}

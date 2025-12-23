@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "river",
+    "Danube",
+    "Baden-Wurttemberg",
+    "Danube basin",
+    "Germany",
+    "Lauter"
+  ],
+  "relations": [
+    [
+      "Lauter",
+      "located in",
+      "Baden-Wurttemberg"
+    ],
+    [
+      "Lauter",
+      "is a",
+      "river"
+    ],
+    [
+      "Baden-Wurttemberg",
+      "located in",
+      "Germany"
+    ],
+    [
+      "Lauter",
+      "flows into",
+      "Danube basin"
+    ],
+    [
+      "Lauter",
+      "located in",
+      "Germany"
+    ],
+    [
+      "Danube basin",
+      "basin of",
+      "Danube"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "basin of",
+    "located in",
+    "flows into"
+  ]
+}

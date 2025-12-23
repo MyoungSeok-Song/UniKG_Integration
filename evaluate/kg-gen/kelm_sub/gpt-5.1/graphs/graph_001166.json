@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "surname",
+    "middleweight competitor",
+    "Michael Watson",
+    "human class",
+    "Watson"
+  ],
+  "relations": [
+    [
+      "Michael Watson",
+      "is",
+      "middleweight competitor"
+    ],
+    [
+      "Michael Watson",
+      "is in",
+      "human class"
+    ],
+    [
+      "Michael Watson",
+      "has surname",
+      "Watson"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has surname",
+    "is in"
+  ]
+}

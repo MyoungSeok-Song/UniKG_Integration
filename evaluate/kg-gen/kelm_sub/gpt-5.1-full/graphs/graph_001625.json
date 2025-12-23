@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Bruce C. Kone",
+    "swimming",
+    "US national",
+    "29 January 1958",
+    "bronze medal",
+    "men's 100 m freestyle",
+    "United States",
+    "Frankfurt"
+  ],
+  "relations": [
+    [
+      "Bruce C. Kone",
+      "won",
+      "bronze medal"
+    ],
+    [
+      "bronze medal",
+      "was in",
+      "men's 100 m freestyle"
+    ],
+    [
+      "Bruce C. Kone",
+      "competed in",
+      "swimming"
+    ],
+    [
+      "Bruce C. Kone",
+      "was born in",
+      "Frankfurt"
+    ],
+    [
+      "Bruce C. Kone",
+      "was born in",
+      "29 January 1958"
+    ],
+    [
+      "Bruce C. Kone",
+      "is a",
+      "US national"
+    ]
+  ],
+  "edges": [
+    "was in",
+    "is a",
+    "was born in",
+    "won",
+    "competed in"
+  ]
+}

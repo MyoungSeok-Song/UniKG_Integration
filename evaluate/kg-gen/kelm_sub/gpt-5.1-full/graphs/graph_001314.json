@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "United Kingdom",
+    "1841",
+    "Decimus Burton",
+    "Fleetwood",
+    "North Euston Hotel"
+  ],
+  "relations": [
+    [
+      "North Euston Hotel",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "North Euston Hotel",
+      "opened in",
+      "1841"
+    ],
+    [
+      "Fleetwood",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "North Euston Hotel",
+      "is located in",
+      "Fleetwood"
+    ],
+    [
+      "North Euston Hotel",
+      "opened in",
+      "Fleetwood"
+    ],
+    [
+      "North Euston Hotel",
+      "was designed by",
+      "Decimus Burton"
+    ]
+  ],
+  "edges": [
+    "opened in",
+    "was designed by",
+    "is located in"
+  ]
+}

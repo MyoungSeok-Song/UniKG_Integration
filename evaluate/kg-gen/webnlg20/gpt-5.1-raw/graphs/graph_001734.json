@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "United States",
+    "all regions of the United States",
+    "AmeriGas",
+    "its home country"
+  ],
+  "relations": [
+    [
+      "AmeriGas",
+      "has home country",
+      "United States"
+    ],
+    [
+      "AmeriGas",
+      "serves",
+      "all regions of the United States"
+    ],
+    [
+      "United States",
+      "is",
+      "its home country"
+    ],
+    [
+      "United States",
+      "is home country of",
+      "AmeriGas"
+    ],
+    [
+      "all regions of the United States",
+      "are regions of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is home country of",
+    "has home country",
+    "is",
+    "serves",
+    "are regions of"
+  ]
+}

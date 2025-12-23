@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "box office",
+    "movie",
+    "94 minute",
+    "music",
+    "282838 pounds",
+    "main role",
+    "Gilbert Taylor",
+    "It's Great to Be Young",
+    "cinematographer",
+    "composed the music",
+    "John Mills",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "Gilbert Taylor",
+      "was cinematographer for",
+      "It's Great to Be Young"
+    ],
+    [
+      "282838 pounds",
+      "was taken at",
+      "box office"
+    ],
+    [
+      "It's Great to Be Young",
+      "took",
+      "282838 pounds"
+    ],
+    [
+      "John Mills",
+      "had main role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "has runtime",
+      "94 minute"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "Louis Levy",
+      "composed the music for",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "had main role in",
+    "is a",
+    "took",
+    "was cinematographer for",
+    "has runtime",
+    "composed the music for",
+    "was taken at"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Native name",
+    "Azerbaijan",
+    "Türk Sehitleri Aniti",
+    "Baku Turkish Martyrs' Memorial"
+  ],
+  "relations": [
+    [
+      "Baku Turkish Martyrs' Memorial",
+      "located in",
+      "Azerbaijan"
+    ],
+    [
+      "Baku Turkish Martyrs' Memorial",
+      "has native name",
+      "Türk Sehitleri Aniti"
+    ],
+    [
+      "Native name",
+      "of",
+      "Baku Turkish Martyrs' Memorial"
+    ],
+    [
+      "Türk Sehitleri Aniti",
+      "is native name of",
+      "Baku Turkish Martyrs' Memorial"
+    ]
+  ],
+  "edges": [
+    "has native name",
+    "is native name of",
+    "located in",
+    "of"
+  ]
+}

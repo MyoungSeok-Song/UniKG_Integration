@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "city",
+    "City Manager",
+    "Ciudad Ayala",
+    "1604.0",
+    "population density",
+    "leader",
+    "leader of Ciudad Ayala"
+  ],
+  "relations": [
+    [
+      "City Manager",
+      "is a",
+      "leader"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "leader of Ciudad Ayala",
+      "is called",
+      "City Manager"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604.0"
+    ]
+  ],
+  "edges": [
+    "is called",
+    "has population density",
+    "is a",
+    "has value"
+  ]
+}

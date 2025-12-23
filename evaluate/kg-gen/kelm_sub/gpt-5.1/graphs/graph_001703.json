@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Anthony Coote",
+    "United Kingdom",
+    "guitar",
+    "band",
+    "The Human League",
+    "guitar player"
+  ],
+  "relations": [
+    [
+      "Anthony Coote",
+      "is born in",
+      "United Kingdom"
+    ],
+    [
+      "Anthony Coote",
+      "is a",
+      "guitar player"
+    ],
+    [
+      "Anthony Coote",
+      "plays",
+      "guitar"
+    ],
+    [
+      "The Human League",
+      "is a",
+      "band"
+    ],
+    [
+      "Anthony Coote",
+      "plays",
+      "The Human League"
+    ]
+  ],
+  "edges": [
+    "is born in",
+    "is a",
+    "plays"
+  ]
+}

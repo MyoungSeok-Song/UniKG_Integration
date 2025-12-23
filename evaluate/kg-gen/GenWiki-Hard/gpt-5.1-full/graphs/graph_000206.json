@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Germany",
+    "Unstruttal",
+    "Thuringia",
+    "Unstrut-Hainich-Kreis",
+    "municipality"
+  ],
+  "relations": [
+    [
+      "Unstruttal",
+      "is in",
+      "Unstrut-Hainich-Kreis"
+    ],
+    [
+      "Unstruttal",
+      "is in",
+      "Thuringia"
+    ],
+    [
+      "Unstrut-Hainich-Kreis",
+      "refers to",
+      "Unstrut-Hainich-Kreis"
+    ],
+    [
+      "Unstruttal",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Thuringia",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Unstruttal",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Unstrut-Hainich-Kreis",
+      "is in",
+      "Thuringia"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "is in"
+  ]
+}

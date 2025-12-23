@@ -1,0 +1,98 @@
+{
+  "entities": [
+    "Mexicans",
+    "dessert",
+    "food",
+    "Sandesh",
+    "Bionico",
+    "peso",
+    "Mexico",
+    "currency",
+    "granola",
+    "ingredients"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "has",
+      "ingredients"
+    ],
+    [
+      "peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "currency",
+      "of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "requires",
+      "granola"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "Bionico",
+      "like",
+      "Sandesh"
+    ],
+    [
+      "dessert",
+      "like",
+      "Sandesh"
+    ],
+    [
+      "granola",
+      "is one of",
+      "ingredients"
+    ],
+    [
+      "Sandesh",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Mexicans",
+      "inhabit",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ]
+  ],
+  "edges": [
+    "has currency",
+    "like",
+    "inhabit",
+    "requires",
+    "has",
+    "is one of",
+    "is currency of",
+    "found in",
+    "of",
+    "is a"
+  ]
+}

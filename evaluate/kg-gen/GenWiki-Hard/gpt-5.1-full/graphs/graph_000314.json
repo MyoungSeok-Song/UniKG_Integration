@@ -1,0 +1,86 @@
+{
+  "entities": [
+    "abbess",
+    "Norfolk",
+    "Dereham",
+    "saint",
+    "monastery",
+    "princess",
+    "East Anglia",
+    "Withburga",
+    "Anna of East Anglia",
+    "England"
+  ],
+  "relations": [
+    [
+      "Withburga",
+      "is a daughter of",
+      "Anna of East Anglia"
+    ],
+    [
+      "Dereham",
+      "is located in",
+      "Norfolk"
+    ],
+    [
+      "Withburga",
+      "is a",
+      "saint"
+    ],
+    [
+      "Withburga",
+      "is a",
+      "princess"
+    ],
+    [
+      "Withburga",
+      "is a saint of",
+      "East Anglia"
+    ],
+    [
+      "monastery",
+      "is located in",
+      "Dereham"
+    ],
+    [
+      "Anna of East Anglia",
+      "is associated with",
+      "East Anglia"
+    ],
+    [
+      "Withburga",
+      "also known as",
+      "Withburga"
+    ],
+    [
+      "Withburga",
+      "is a",
+      "abbess"
+    ],
+    [
+      "Withburga",
+      "founded",
+      "monastery"
+    ],
+    [
+      "East Anglia",
+      "is located in",
+      "England"
+    ],
+    [
+      "England",
+      "refers to",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "is a daughter of",
+    "also known as",
+    "is a saint of",
+    "founded",
+    "is associated with",
+    "is located in"
+  ]
+}

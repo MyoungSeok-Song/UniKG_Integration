@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Maryland",
+    "Pennsylvania",
+    "Adams County, Pennsylvania",
+    "Carroll County, Maryland",
+    "11th Mississippi Infantry Monument",
+    "Gettysburg"
+  ],
+  "relations": [
+    [
+      "Adams County, Pennsylvania",
+      "boasts",
+      "11th Mississippi Infantry Monument"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is in",
+      "Gettysburg"
+    ],
+    [
+      "Carroll County, Maryland",
+      "is in",
+      "Maryland"
+    ],
+    [
+      "Carroll County, Maryland",
+      "is southeast of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "Adams County, Pennsylvania",
+      "is in",
+      "Pennsylvania"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "boasts",
+    "is southeast of"
+  ]
+}

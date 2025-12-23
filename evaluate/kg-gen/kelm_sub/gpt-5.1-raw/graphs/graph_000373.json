@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "North Lanarkshire",
+    "Antonine Centre",
+    "United Kingdom"
+  ],
+  "relations": [
+    [
+      "Antonine Centre",
+      "is located in",
+      "North Lanarkshire"
+    ],
+    [
+      "North Lanarkshire",
+      "is located in",
+      "United Kingdom"
+    ],
+    [
+      "Antonine Centre",
+      "is located in",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

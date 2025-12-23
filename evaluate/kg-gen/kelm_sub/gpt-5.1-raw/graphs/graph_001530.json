@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "actor",
+    "Berlin",
+    "Thomas Heinze",
+    "racing driver",
+    "Berlin, Germany",
+    "30 March 1964",
+    "Germany",
+    "film producer"
+  ],
+  "relations": [
+    [
+      "Thomas Heinze",
+      "is an",
+      "actor"
+    ],
+    [
+      "Thomas Heinze",
+      "was born in",
+      "Berlin, Germany"
+    ],
+    [
+      "Thomas Heinze",
+      "is a",
+      "film producer"
+    ],
+    [
+      "Berlin",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Thomas Heinze",
+      "was born on",
+      "30 March 1964"
+    ],
+    [
+      "Thomas Heinze",
+      "is a",
+      "racing driver"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was born in",
+    "is a",
+    "is in",
+    "was born on"
+  ]
+}

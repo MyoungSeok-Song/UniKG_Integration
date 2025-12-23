@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "village",
+    "Hertsmere",
+    "Barnet Gate",
+    "United Kingdom",
+    "borders",
+    "South Mimms",
+    "civil parish"
+  ],
+  "relations": [
+    [
+      "Hertsmere",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "South Mimms",
+      "borders",
+      "Barnet Gate"
+    ],
+    [
+      "South Mimms",
+      "is in",
+      "Hertsmere"
+    ],
+    [
+      "South Mimms",
+      "is a",
+      "village"
+    ],
+    [
+      "South Mimms",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "South Mimms",
+      "is a",
+      "civil parish"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "borders",
+    "is a"
+  ]
+}

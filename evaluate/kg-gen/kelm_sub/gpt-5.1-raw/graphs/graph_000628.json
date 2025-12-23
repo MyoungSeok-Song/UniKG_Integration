@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "taxon",
+    "Notelaea venosa",
+    "flowering plant",
+    "family Asteraceae",
+    "Notelaea",
+    "Asteraceae",
+    "parent taxon",
+    "species"
+  ],
+  "relations": [
+    [
+      "flowering plant",
+      "is in",
+      "family Asteraceae"
+    ],
+    [
+      "Notelaea venosa",
+      "is a",
+      "species"
+    ],
+    [
+      "Notelaea venosa",
+      "is",
+      "parent taxon"
+    ],
+    [
+      "Notelaea venosa",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "Notelaea venosa",
+      "is a",
+      "taxon"
+    ],
+    [
+      "family Asteraceae",
+      "is also known as",
+      "Asteraceae"
+    ],
+    [
+      "Notelaea venosa",
+      "is parent taxon of",
+      "Notelaea"
+    ]
+  ],
+  "edges": [
+    "is parent taxon of",
+    "is a",
+    "is also known as",
+    "is in",
+    "is"
+  ]
+}

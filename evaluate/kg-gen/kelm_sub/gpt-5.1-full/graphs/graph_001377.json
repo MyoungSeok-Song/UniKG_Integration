@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Best Supporting Actress award",
+    "Kanon Award",
+    "Best Actress",
+    "Cecilie Mosli",
+    "human being",
+    "Amanda Award"
+  ],
+  "relations": [
+    [
+      "Kanon Award",
+      "is for",
+      "Best Actress"
+    ],
+    [
+      "Amanda Award",
+      "is for",
+      "Best Supporting Actress award"
+    ],
+    [
+      "Cecilie Mosli",
+      "is a",
+      "human being"
+    ],
+    [
+      "Cecilie Mosli",
+      "has real name",
+      "Cecilie Mosli"
+    ],
+    [
+      "Cecilie Mosli",
+      "won",
+      "Kanon Award"
+    ],
+    [
+      "Cecilie Mosli",
+      "won",
+      "Amanda Award"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "won",
+    "is a",
+    "has real name"
+  ]
+}

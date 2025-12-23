@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "Geof Bartz",
+    "Tom Simon",
+    "film"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "film"
+    ],
+    [
+      "Geof Bartz",
+      "edited",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "directed",
+    "is a",
+    "edited"
+  ]
+}

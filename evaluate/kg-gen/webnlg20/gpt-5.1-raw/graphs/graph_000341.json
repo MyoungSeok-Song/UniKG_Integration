@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Turn Me On",
+    "The Honeymoon Killers",
+    "American band",
+    "total length",
+    "punk blues",
+    "35 minutes 10 seconds",
+    "album"
+  ],
+  "relations": [
+    [
+      "The Honeymoon Killers",
+      "is",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "has total length",
+      "35 minutes 10 seconds"
+    ],
+    [
+      "total length",
+      "is",
+      "35 minutes 10 seconds"
+    ],
+    [
+      "total length",
+      "of",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "Turn Me On",
+      "is by",
+      "The Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "is by",
+    "is",
+    "of",
+    "has total length"
+  ]
+}

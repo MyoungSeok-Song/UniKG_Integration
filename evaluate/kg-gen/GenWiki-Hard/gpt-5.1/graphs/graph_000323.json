@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "British Columbia",
+    "Insular Mountains",
+    "Franklin Range",
+    "small mountain range",
+    "Vancouver Island",
+    "Canada",
+    "Robson Bight",
+    "200 km",
+    "subrange",
+    "Vancouver Island Ranges",
+    "Johnstone Strait"
+  ],
+  "relations": [
+    [
+      "Franklin Range",
+      "is subrange of",
+      "Vancouver Island Ranges"
+    ],
+    [
+      "Franklin Range",
+      "is located in",
+      "British Columbia"
+    ],
+    [
+      "Franklin Range",
+      "has area",
+      "200 km"
+    ],
+    [
+      "Franklin Range",
+      "is located in",
+      "Vancouver Island"
+    ],
+    [
+      "Franklin Range",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Franklin Range",
+      "is located southwest of",
+      "Robson Bight"
+    ],
+    [
+      "Vancouver Island Ranges",
+      "form part of",
+      "Insular Mountains"
+    ],
+    [
+      "Franklin Range",
+      "is a",
+      "small mountain range"
+    ],
+    [
+      "Franklin Range",
+      "is a",
+      "subrange"
+    ],
+    [
+      "Franklin Range",
+      "is located southwest of",
+      "Johnstone Strait"
+    ]
+  ],
+  "edges": [
+    "is subrange of",
+    "is located in",
+    "has area",
+    "is located southwest of",
+    "is a",
+    "form part of"
+  ]
+}

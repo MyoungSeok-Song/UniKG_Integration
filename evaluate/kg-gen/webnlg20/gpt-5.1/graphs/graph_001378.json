@@ -1,0 +1,98 @@
+{
+  "entities": [
+    "Alan Jaggs",
+    "Nicholas Brodszky",
+    "cinematography",
+    "written",
+    "music",
+    "movie",
+    "produced",
+    "English Without Tears",
+    "Bernard Knowles",
+    "Anatole de Grunwald",
+    "edited",
+    "composed"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is a",
+      "movie"
+    ],
+    [
+      "Anatole de Grunwald",
+      "wrote",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "was edited by",
+      "Alan Jaggs"
+    ],
+    [
+      "Bernard Knowles",
+      "did cinematography for",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "produced",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "had cinematography by",
+      "Bernard Knowles"
+    ],
+    [
+      "English Without Tears",
+      "has music composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "Nicholas Brodszky",
+      "composed music for",
+      "English Without Tears"
+    ],
+    [
+      "Alan Jaggs",
+      "edited",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "music",
+      "was composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "cinematography",
+      "was done by",
+      "Bernard Knowles"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Anatole de Grunwald"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has music composed by",
+    "had cinematography by",
+    "was composed by",
+    "produced",
+    "composed music for",
+    "was edited by",
+    "was done by",
+    "wrote",
+    "edited",
+    "did cinematography for",
+    "was written by",
+    "was produced by"
+  ]
+}

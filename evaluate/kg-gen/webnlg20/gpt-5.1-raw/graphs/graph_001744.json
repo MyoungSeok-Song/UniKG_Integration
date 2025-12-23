@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "company",
+    "January 1, 2001",
+    "Hypermarcas",
+    "pharmaceutical company",
+    "CEO"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is led by",
+      "CEO"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "January 1, 2001"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "pharmaceutical company"
+    ],
+    [
+      "Hypermarcas",
+      "is",
+      "company"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded on",
+    "is",
+    "is led by"
+  ]
+}

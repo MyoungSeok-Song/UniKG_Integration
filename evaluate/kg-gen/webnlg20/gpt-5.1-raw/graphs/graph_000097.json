@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "field of general relativity",
+    "general relativity",
+    "professional",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "is a professional in",
+      "field of general relativity"
+    ],
+    [
+      "field of general relativity",
+      "is a field of",
+      "general relativity"
+    ],
+    [
+      "Brandon Carter",
+      "is a",
+      "professional"
+    ]
+  ],
+  "edges": [
+    "is a professional in",
+    "is a",
+    "is a field of"
+  ]
+}

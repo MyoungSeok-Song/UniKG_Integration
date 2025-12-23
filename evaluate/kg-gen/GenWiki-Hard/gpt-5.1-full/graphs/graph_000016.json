@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Villa de Cos Municipality",
+    "58 municipalities",
+    "Zacatecas",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Villa de Cos Municipality",
+      "is in",
+      "58 municipalities"
+    ],
+    [
+      "58 municipalities",
+      "are of",
+      "Zacatecas"
+    ],
+    [
+      "Zacatecas",
+      "is in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "are of"
+  ]
+}

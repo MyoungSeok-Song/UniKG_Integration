@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "village",
+    "Hilton, Dorset",
+    "North Dorset",
+    "United Kingdom",
+    "Dorset",
+    "Hilton",
+    "civil parish"
+  ],
+  "relations": [
+    [
+      "Hilton",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Hilton",
+      "is in",
+      "Dorset"
+    ],
+    [
+      "Hilton",
+      "is in",
+      "North Dorset"
+    ],
+    [
+      "North Dorset",
+      "is in",
+      "Dorset"
+    ],
+    [
+      "Hilton",
+      "is the same place as",
+      "Hilton, Dorset"
+    ],
+    [
+      "Dorset",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Hilton",
+      "is a",
+      "village"
+    ],
+    [
+      "Hilton, Dorset",
+      "is a",
+      "civil parish"
+    ]
+  ],
+  "edges": [
+    "is the same place as",
+    "is in",
+    "is a"
+  ]
+}

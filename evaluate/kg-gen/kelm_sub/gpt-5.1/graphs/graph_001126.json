@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "September 1, 2001",
+    "novel",
+    "Hilari Bell",
+    "science fiction novel",
+    "A Matter of Profit"
+  ],
+  "relations": [
+    [
+      "A Matter of Profit",
+      "is a",
+      "novel"
+    ],
+    [
+      "A Matter of Profit",
+      "written by",
+      "Hilari Bell"
+    ],
+    [
+      "A Matter of Profit",
+      "published on",
+      "September 1, 2001"
+    ],
+    [
+      "science fiction novel",
+      "is a",
+      "novel"
+    ],
+    [
+      "A Matter of Profit",
+      "is a",
+      "science fiction novel"
+    ]
+  ],
+  "edges": [
+    "published on",
+    "written by",
+    "is a"
+  ]
+}

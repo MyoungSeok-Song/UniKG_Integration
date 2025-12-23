@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "village",
+    "Poland",
+    "Kamienna",
+    "administrative territory",
+    "Kutno County",
+    "Gmina Oporow"
+  ],
+  "relations": [
+    [
+      "administrative territory",
+      "of",
+      "Gmina Oporow"
+    ],
+    [
+      "Kamienna",
+      "is in",
+      "Kutno County"
+    ],
+    [
+      "Kamienna",
+      "is in",
+      "Gmina Oporow"
+    ],
+    [
+      "Kamienna",
+      "is a",
+      "village"
+    ],
+    [
+      "Kamienna",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Kamienna",
+      "is in",
+      "administrative territory"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is in",
+    "is a"
+  ]
+}

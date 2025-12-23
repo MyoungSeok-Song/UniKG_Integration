@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "actor",
+    "Harold French",
+    "1920"
+  ],
+  "relations": [
+    [
+      "Harold French",
+      "is",
+      "active actor"
+    ],
+    [
+      "Harold French",
+      "is",
+      "actor"
+    ],
+    [
+      "active actor",
+      "is",
+      "actor"
+    ],
+    [
+      "Harold French",
+      "started being active actor in",
+      "1920"
+    ]
+  ],
+  "edges": [
+    "is",
+    "started being active actor in"
+  ]
+}

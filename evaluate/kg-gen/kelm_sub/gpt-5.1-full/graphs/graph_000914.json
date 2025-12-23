@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Franklin River",
+    "Australia",
+    "Victoria",
+    "Corner Inlet"
+  ],
+  "relations": [
+    [
+      "Franklin River",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Franklin River",
+      "has its mouth at",
+      "Corner Inlet"
+    ],
+    [
+      "Franklin River",
+      "is located in",
+      "Victoria"
+    ],
+    [
+      "Victoria",
+      "is located in",
+      "Australia"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has its mouth at"
+  ]
+}

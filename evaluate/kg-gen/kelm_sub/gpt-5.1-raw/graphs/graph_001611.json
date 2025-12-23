@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "The Meters",
+    "funk",
+    "Reprise Records",
+    "May 11th 1972",
+    "debut album",
+    "Allen Toussaint",
+    "Cabbage Alley",
+    "album"
+  ],
+  "relations": [
+    [
+      "album",
+      "can have genre",
+      "funk"
+    ],
+    [
+      "Cabbage Alley",
+      "is debut album by",
+      "The Meters"
+    ],
+    [
+      "Cabbage Alley",
+      "is",
+      "debut album"
+    ],
+    [
+      "Cabbage Alley",
+      "was released on label",
+      "Reprise Records"
+    ],
+    [
+      "debut album",
+      "is a type of",
+      "album"
+    ],
+    [
+      "Cabbage Alley",
+      "was released on",
+      "May 11th 1972"
+    ],
+    [
+      "Cabbage Alley",
+      "has genre",
+      "funk"
+    ],
+    [
+      "Cabbage Alley",
+      "is",
+      "album"
+    ],
+    [
+      "Cabbage Alley",
+      "was produced by",
+      "Allen Toussaint"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "is debut album by",
+    "can have genre",
+    "was released on",
+    "was produced by",
+    "was released on label",
+    "is",
+    "is a type of"
+  ]
+}

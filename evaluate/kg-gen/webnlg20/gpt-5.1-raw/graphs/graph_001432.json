@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Lou Reed",
+    "The Bootleg Series Volume 1: The Quine Tapes",
+    "Universal Music Group",
+    "Vivendi",
+    "the Velvet Underground"
+  ],
+  "relations": [
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded under",
+      "Universal Music Group"
+    ],
+    [
+      "Universal Music Group",
+      "has parent company",
+      "Vivendi"
+    ],
+    [
+      "the Velvet Underground",
+      "released",
+      "The Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Lou Reed",
+      "was former member of",
+      "the Velvet Underground"
+    ]
+  ],
+  "edges": [
+    "has parent company",
+    "was former member of",
+    "released",
+    "was recorded under"
+  ]
+}

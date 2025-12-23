@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "song",
+    "pop music",
+    "Imagine",
+    "John Lennon",
+    "genre"
+  ],
+  "relations": [
+    [
+      "pop music",
+      "is a",
+      "genre"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Imagine",
+      "has genre",
+      "pop music"
+    ],
+    [
+      "Imagine",
+      "is a",
+      "song"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "is by"
+  ]
+}

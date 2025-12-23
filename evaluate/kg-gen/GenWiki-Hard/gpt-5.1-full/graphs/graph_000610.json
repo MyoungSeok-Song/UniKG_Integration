@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Belgaum district",
+    "India",
+    "Karnataka",
+    "Chikkamulangi"
+  ],
+  "relations": [
+    [
+      "Belgaum district",
+      "is located in",
+      "Karnataka"
+    ],
+    [
+      "Karnataka",
+      "is located in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is",
+      "Karnataka"
+    ],
+    [
+      "Belgaum district",
+      "is located in",
+      "India"
+    ],
+    [
+      "Chikkamulangi",
+      "is located in",
+      "Belgaum district"
+    ],
+    [
+      "Chikkamulangi",
+      "is located in",
+      "Karnataka"
+    ],
+    [
+      "Chikkamulangi",
+      "is located in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located in"
+  ]
+}

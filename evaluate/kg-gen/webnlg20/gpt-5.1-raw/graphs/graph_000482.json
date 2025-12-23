@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "83 minute",
+    "Death on a Factory Farm",
+    "Sarah Teale",
+    "music composer",
+    "Jamie Lawrence",
+    "director",
+    "film"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "has duration",
+      "83 minute"
+    ],
+    [
+      "Sarah Teale",
+      "is",
+      "director"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed music for",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Jamie Lawrence",
+      "is",
+      "music composer"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "directed",
+    "composed music for",
+    "is a",
+    "is",
+    "has duration"
+  ]
+}

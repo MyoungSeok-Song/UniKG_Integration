@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Province of Barletta-Andria-Trani",
+    "Locone Lake",
+    "Apulia",
+    "lake",
+    "Italy"
+  ],
+  "relations": [
+    [
+      "Locone Lake",
+      "is in",
+      "Apulia"
+    ],
+    [
+      "Province of Barletta-Andria-Trani",
+      "is in",
+      "Apulia"
+    ],
+    [
+      "Locone Lake",
+      "is a",
+      "lake"
+    ],
+    [
+      "Locone Lake",
+      "is in",
+      "Province of Barletta-Andria-Trani"
+    ],
+    [
+      "Locone Lake",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Apulia",
+      "is in",
+      "Italy"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Senegal",
+    "Louga Region",
+    "Darou Mousti Arrondissement",
+    "Kébémer Department"
+  ],
+  "relations": [
+    [
+      "Louga Region",
+      "is a region of",
+      "Senegal"
+    ],
+    [
+      "Darou Mousti Arrondissement",
+      "is an arrondissement of",
+      "Kébémer Department"
+    ],
+    [
+      "Darou Mousti Arrondissement",
+      "is in",
+      "Louga Region"
+    ],
+    [
+      "Darou Mousti Arrondissement",
+      "is in",
+      "Senegal"
+    ],
+    [
+      "Kébémer Department",
+      "is in",
+      "Louga Region"
+    ]
+  ],
+  "edges": [
+    "is a region of",
+    "is an arrondissement of",
+    "is in"
+  ]
+}

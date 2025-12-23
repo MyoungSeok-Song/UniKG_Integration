@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "city",
+    "Polk County",
+    "Johnston",
+    "U.S.",
+    "Iowa",
+    "1969"
+  ],
+  "relations": [
+    [
+      "Johnston",
+      "is a",
+      "city"
+    ],
+    [
+      "Johnston",
+      "was founded in",
+      "1969"
+    ],
+    [
+      "Johnston",
+      "is in",
+      "Iowa"
+    ],
+    [
+      "Johnston",
+      "is in",
+      "U.S."
+    ],
+    [
+      "Johnston",
+      "is in",
+      "Polk County"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded in",
+    "is in"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Nova Scotia",
+    "Canada",
+    "sports venue",
+    "Canada Games Centre"
+  ],
+  "relations": [
+    [
+      "Nova Scotia",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Canada Games Centre",
+      "is a",
+      "sports venue"
+    ],
+    [
+      "Canada Games Centre",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Canada Games Centre",
+      "is in",
+      "Nova Scotia"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Paola del Medico",
+    "Swiss German",
+    "Kurt Felix",
+    "Italian",
+    "voice artist"
+  ],
+  "relations": [
+    [
+      "Paola del Medico",
+      "speaks",
+      "Swiss German"
+    ],
+    [
+      "Paola del Medico",
+      "is married to",
+      "Kurt Felix"
+    ],
+    [
+      "Paola del Medico",
+      "is a",
+      "voice artist"
+    ],
+    [
+      "Paola del Medico",
+      "speaks",
+      "Italian"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is married to",
+    "speaks"
+  ]
+}

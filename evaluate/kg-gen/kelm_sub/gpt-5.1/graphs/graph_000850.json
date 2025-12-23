@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "town",
+    "Ethiopia",
+    "North Gondar Zone",
+    "Gorgora"
+  ],
+  "relations": [
+    [
+      "Gorgora",
+      "is in",
+      "Ethiopia"
+    ],
+    [
+      "Gorgora",
+      "is in",
+      "North Gondar Zone"
+    ],
+    [
+      "Gorgora",
+      "is a",
+      "town"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

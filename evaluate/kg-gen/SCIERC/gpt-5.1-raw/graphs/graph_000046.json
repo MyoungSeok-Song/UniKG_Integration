@@ -1,0 +1,112 @@
+{
+  "entities": [
+    "topic",
+    "retrieval process",
+    "underlying blogs",
+    "post level indicators",
+    "individual blog posts",
+    "retrieval approach",
+    "credibility indicators",
+    "retrieval effectiveness",
+    "Topical blog post retrieval",
+    "blog level indicators",
+    "textual credibility indicators",
+    "language models",
+    "blog posts",
+    "performance",
+    "TREC Blog track test set"
+  ],
+  "relations": [
+    [
+      "post level indicators",
+      "are a group of",
+      "credibility indicators"
+    ],
+    [
+      "TREC Blog track test set",
+      "is used to measure",
+      "retrieval effectiveness"
+    ],
+    [
+      "credibility indicators",
+      "are evaluated on",
+      "TREC Blog track test set"
+    ],
+    [
+      "retrieval approach",
+      "is based on",
+      "language models"
+    ],
+    [
+      "blog level indicators",
+      "are determined using information from",
+      "underlying blogs"
+    ],
+    [
+      "Topical blog post retrieval",
+      "ranks blog posts with respect to relevance for",
+      "topic"
+    ],
+    [
+      "post level indicators",
+      "are determined using information about",
+      "individual blog posts"
+    ],
+    [
+      "credibility indicators",
+      "are integrated into",
+      "retrieval approach"
+    ],
+    [
+      "textual credibility indicators",
+      "aim to improve",
+      "Topical blog post retrieval"
+    ],
+    [
+      "credibility indicators",
+      "significantly improve",
+      "retrieval effectiveness"
+    ],
+    [
+      "textual credibility indicators",
+      "are a type of",
+      "credibility indicators"
+    ],
+    [
+      "Topical blog post retrieval",
+      "is task of ranking",
+      "blog posts"
+    ],
+    [
+      "blog level indicators",
+      "are a group of",
+      "credibility indicators"
+    ],
+    [
+      "textual credibility indicators",
+      "are incorporated in",
+      "retrieval process"
+    ],
+    [
+      "credibility indicators",
+      "when combined, achieve best",
+      "performance"
+    ]
+  ],
+  "edges": [
+    "are evaluated on",
+    "are determined using information about",
+    "significantly improve",
+    "are incorporated in",
+    "are a type of",
+    "is based on",
+    "aim to improve",
+    "ranks blog posts with respect to relevance for",
+    "are integrated into",
+    "when combined, achieve best",
+    "are a group of",
+    "is used to measure",
+    "is task of ranking",
+    "are determined using information from"
+  ]
+}

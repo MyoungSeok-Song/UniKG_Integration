@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Lost for Words",
+    "Lost for Words (disambiguation)",
+    "books"
+  ],
+  "relations": [
+    [
+      "Lost for Words (disambiguation)",
+      "includes",
+      "books"
+    ],
+    [
+      "Lost for Words",
+      "may refer to",
+      "Lost for Words (disambiguation)"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "may refer to"
+  ]
+}

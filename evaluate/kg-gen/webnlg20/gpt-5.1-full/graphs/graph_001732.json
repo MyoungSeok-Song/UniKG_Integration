@@ -1,0 +1,93 @@
+{
+  "entities": [
+    "2,000,000 dollar budget",
+    "Super Capers",
+    "Tom Sizemore",
+    "English-language movie",
+    "Ray Griggs",
+    "Stacy Katzman",
+    "Michael Rooker",
+    "98 minutes"
+  ],
+  "relations": [
+    [
+      "2,000,000 dollar budget",
+      "has budget of",
+      "Super Capers"
+    ],
+    [
+      "English-language movie",
+      "describes",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "edited",
+      "Stacy Katzman"
+    ],
+    [
+      "Tom Sizemore",
+      "starred",
+      "Super Capers"
+    ],
+    [
+      "Michael Rooker",
+      "starred",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "English-language movie"
+    ],
+    [
+      "Super Capers",
+      "has budget of",
+      "2,000,000 dollar budget"
+    ],
+    [
+      "Super Capers",
+      "has running time of",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "starred",
+      "Michael Rooker"
+    ],
+    [
+      "98 minutes",
+      "has running time of",
+      "Super Capers"
+    ],
+    [
+      "Stacy Katzman",
+      "edited",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "starred",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "wrote",
+      "Ray Griggs"
+    ],
+    [
+      "Ray Griggs",
+      "wrote",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "has budget of",
+    "wrote",
+    "describes",
+    "starred",
+    "is",
+    "edited",
+    "has running time of"
+  ]
+}

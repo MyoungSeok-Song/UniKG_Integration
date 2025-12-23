@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "men's 500 cc class",
+    "motorcycle racer",
+    "Gustav Franke",
+    "Germany",
+    "4 December 1937"
+  ],
+  "relations": [
+    [
+      "Gustav Franke",
+      "date of birth",
+      "4 December 1937"
+    ],
+    [
+      "Gustav Franke",
+      "place of birth",
+      "Germany"
+    ],
+    [
+      "Gustav Franke",
+      "is a",
+      "motorcycle racer"
+    ],
+    [
+      "Gustav Franke",
+      "competed in",
+      "men's 500 cc class"
+    ]
+  ],
+  "edges": [
+    "place of birth",
+    "competed in",
+    "date of birth",
+    "is a"
+  ]
+}

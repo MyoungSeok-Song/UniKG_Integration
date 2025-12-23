@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "human",
+    "Austria",
+    "18 January 1990",
+    "Linz",
+    "handball",
+    "Dominik Bammer"
+  ],
+  "relations": [
+    [
+      "Dominik Bammer",
+      "plays",
+      "handball"
+    ],
+    [
+      "Dominik Bammer",
+      "was born on",
+      "Linz"
+    ],
+    [
+      "Dominik Bammer",
+      "was born on",
+      "18 January 1990"
+    ],
+    [
+      "Linz",
+      "is in",
+      "Austria"
+    ],
+    [
+      "Dominik Bammer",
+      "is a",
+      "human"
+    ],
+    [
+      "Dominik Bammer",
+      "plays",
+      "Austria"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is in",
+    "is a",
+    "plays"
+  ]
+}

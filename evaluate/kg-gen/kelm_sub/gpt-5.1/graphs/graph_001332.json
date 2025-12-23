@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Macau",
+    "December",
+    "Macau International Movie Festival",
+    "China",
+    "2009"
+  ],
+  "relations": [
+    [
+      "Macau International Movie Festival",
+      "is located in",
+      "Macau"
+    ],
+    [
+      "Macau",
+      "is located in",
+      "China"
+    ],
+    [
+      "Macau International Movie Festival",
+      "was founded in",
+      "2009"
+    ],
+    [
+      "Macau International Movie Festival",
+      "is held in",
+      "December"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is held in",
+    "was founded in"
+  ]
+}

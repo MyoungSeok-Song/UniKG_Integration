@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "the Greatest Hits album",
+    "Greatest Hits",
+    "English language publication Stand!",
+    "Sly and the Family Stone",
+    "Life",
+    "United States",
+    "Stand!",
+    "English language"
+  ],
+  "relations": [
+    [
+      "Greatest Hits",
+      "is by",
+      "Sly and the Family Stone"
+    ],
+    [
+      "the Greatest Hits album",
+      "refers to",
+      "Greatest Hits"
+    ],
+    [
+      "English language publication Stand!",
+      "is in language",
+      "English language"
+    ],
+    [
+      "English language publication Stand!",
+      "is follow up to",
+      "Greatest Hits"
+    ],
+    [
+      "Life",
+      "is by",
+      "Sly and the Family Stone"
+    ],
+    [
+      "English language publication Stand!",
+      "is follow up to",
+      "Life"
+    ],
+    [
+      "Stand!",
+      "is same as",
+      "English language publication Stand!"
+    ],
+    [
+      "the Greatest Hits album",
+      "is by",
+      "Sly and the Family Stone"
+    ],
+    [
+      "English language publication Stand!",
+      "comes from",
+      "United States"
+    ],
+    [
+      "English language publication Stand!",
+      "is follow up to",
+      "the Greatest Hits album"
+    ]
+  ],
+  "edges": [
+    "is in language",
+    "refers to",
+    "is by",
+    "is follow up to",
+    "comes from",
+    "is same as"
+  ]
+}

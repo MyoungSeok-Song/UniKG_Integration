@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "men's national basketball team",
+    "April 29th 1992",
+    "Spain",
+    "Badalona",
+    "Ferrán Bassas"
+  ],
+  "relations": [
+    [
+      "Ferrán Bassas",
+      "was born on",
+      "Spain"
+    ],
+    [
+      "Ferrán Bassas",
+      "was born on",
+      "Badalona"
+    ],
+    [
+      "Ferrán Bassas",
+      "played for",
+      "men's national basketball team"
+    ],
+    [
+      "Ferrán Bassas",
+      "was born on",
+      "April 29th 1992"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "was born on"
+  ]
+}

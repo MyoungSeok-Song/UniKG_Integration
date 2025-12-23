@@ -1,0 +1,88 @@
+{
+  "entities": [
+    "101 Ukrop Way",
+    "College of William and Mary",
+    "the building",
+    "Georgian architectural style",
+    "30th of March, 2007",
+    "Robert A M Stern",
+    "United States",
+    "Alan B Miller Hall",
+    "Mason School of Business"
+  ],
+  "relations": [
+    [
+      "Mason School of Business",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Mason School of Business",
+      "is located in",
+      "101 Ukrop Way"
+    ],
+    [
+      "Mason School of Business",
+      "are current residents of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is",
+      "the building"
+    ],
+    [
+      "College of William and Mary",
+      "is current owner of",
+      "the building"
+    ],
+    [
+      "the building",
+      "began construction on",
+      "30th of March, 2007"
+    ],
+    [
+      "Alan B Miller Hall",
+      "was designed in",
+      "Georgian architectural style"
+    ],
+    [
+      "Mason School of Business",
+      "are current residents of",
+      "the building"
+    ],
+    [
+      "the building",
+      "is located in",
+      "101 Ukrop Way"
+    ],
+    [
+      "the building",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Alan B Miller Hall",
+      "was designed in",
+      "Robert A M Stern"
+    ],
+    [
+      "College of William and Mary",
+      "is current owner of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "began construction on",
+      "30th of March, 2007"
+    ]
+  ],
+  "edges": [
+    "is",
+    "are current residents of",
+    "was designed in",
+    "is located in",
+    "is current owner of",
+    "began construction on"
+  ]
+}

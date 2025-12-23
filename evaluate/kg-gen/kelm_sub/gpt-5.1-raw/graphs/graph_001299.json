@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "municipality of Giske",
+    "Statistics Norway",
+    "human settlement",
+    "urban settlement",
+    "Roald",
+    "capital",
+    "Giske",
+    "Vigra",
+    "Norway"
+  ],
+  "relations": [
+    [
+      "Roald",
+      "is in",
+      "municipality of Giske"
+    ],
+    [
+      "Roald",
+      "has capital",
+      "Vigra"
+    ],
+    [
+      "Roald",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Vigra",
+      "is a",
+      "capital"
+    ],
+    [
+      "urban settlement",
+      "is defined by",
+      "Statistics Norway"
+    ],
+    [
+      "Roald",
+      "is a",
+      "urban settlement"
+    ],
+    [
+      "Giske",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Vigra",
+      "is capital of",
+      "Roald"
+    ],
+    [
+      "municipality of Giske",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Statistics Norway",
+      "defines",
+      "urban settlement"
+    ]
+  ],
+  "edges": [
+    "is defined by",
+    "defines",
+    "is capital of",
+    "is a",
+    "is in",
+    "has capital"
+  ]
+}

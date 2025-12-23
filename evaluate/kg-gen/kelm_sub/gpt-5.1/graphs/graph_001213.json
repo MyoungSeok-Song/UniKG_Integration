@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "association football",
+    "1997 2 divisjon",
+    "season",
+    "Norway",
+    "1997"
+  ],
+  "relations": [
+    [
+      "association football",
+      "in",
+      "Norway"
+    ],
+    [
+      "1997 2 divisjon",
+      "was",
+      "Norway"
+    ],
+    [
+      "1997 2 divisjon",
+      "was",
+      "season"
+    ],
+    [
+      "1997 2 divisjon",
+      "was season of",
+      "association football"
+    ],
+    [
+      "season",
+      "in",
+      "Norway"
+    ],
+    [
+      "season",
+      "of",
+      "association football"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was season of",
+    "in",
+    "of"
+  ]
+}

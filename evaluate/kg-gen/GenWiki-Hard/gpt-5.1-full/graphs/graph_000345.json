@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "mystic",
+    "c. 950 – 1016 CE",
+    "philosopher",
+    "Abhinavagupta",
+    "Kashmir",
+    "aesthetician"
+  ],
+  "relations": [
+    [
+      "Abhinavagupta",
+      "lived during",
+      "c. 950 – 1016 CE"
+    ],
+    [
+      "Abhinavagupta",
+      "is from",
+      "Kashmir"
+    ],
+    [
+      "Abhinavagupta",
+      "is a",
+      "aesthetician"
+    ],
+    [
+      "Abhinavagupta",
+      "is a",
+      "mystic"
+    ],
+    [
+      "Abhinavagupta",
+      "is a",
+      "philosopher"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "lived during",
+    "is from"
+  ]
+}

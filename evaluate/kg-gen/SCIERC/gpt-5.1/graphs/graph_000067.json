@@ -1,0 +1,135 @@
+{
+  "entities": [
+    "8000-word vocabulary",
+    "statistical machine translation",
+    "limited-domain spoken-language task",
+    "experimental tests",
+    "efficient search algorithm",
+    "traveling salesman problem",
+    "dynamic programming",
+    "English",
+    "German",
+    "DP",
+    "search procedure",
+    "MT",
+    "source language",
+    "target language",
+    "German-English",
+    "search restriction",
+    "novel technique",
+    "possible word reordering",
+    "spoken-language task",
+    "DP-based solution",
+    "translation direction from German to English",
+    "Verbmobil task",
+    "paper"
+  ],
+  "relations": [
+    [
+      "Verbmobil task",
+      "has",
+      "8000-word vocabulary"
+    ],
+    [
+      "translation direction from German to English",
+      "starts from",
+      "German"
+    ],
+    [
+      "dynamic programming",
+      "is abbreviated as",
+      "DP"
+    ],
+    [
+      "possible word reordering",
+      "is between",
+      "source language"
+    ],
+    [
+      "translation direction from German to English",
+      "goes to",
+      "English"
+    ],
+    [
+      "search procedure",
+      "is based on",
+      "dynamic programming"
+    ],
+    [
+      "Verbmobil task",
+      "is",
+      "limited-domain spoken-language task"
+    ],
+    [
+      "novel technique",
+      "restricts",
+      "possible word reordering"
+    ],
+    [
+      "statistical machine translation",
+      "is abbreviated as",
+      "MT"
+    ],
+    [
+      "novel technique",
+      "aims to achieve",
+      "efficient search algorithm"
+    ],
+    [
+      "experimental tests",
+      "are carried out on",
+      "Verbmobil task"
+    ],
+    [
+      "search procedure",
+      "is for",
+      "statistical machine translation"
+    ],
+    [
+      "DP-based solution",
+      "is for",
+      "traveling salesman problem"
+    ],
+    [
+      "search restriction",
+      "is useful for",
+      "translation direction from German to English"
+    ],
+    [
+      "paper",
+      "describes",
+      "search procedure"
+    ],
+    [
+      "limited-domain spoken-language task",
+      "is a type of",
+      "spoken-language task"
+    ],
+    [
+      "possible word reordering",
+      "is between",
+      "target language"
+    ],
+    [
+      "Verbmobil task",
+      "is",
+      "German-English"
+    ]
+  ],
+  "edges": [
+    "is useful for",
+    "is a type of",
+    "is abbreviated as",
+    "restricts",
+    "describes",
+    "aims to achieve",
+    "is between",
+    "are carried out on",
+    "is",
+    "is for",
+    "goes to",
+    "has",
+    "is based on",
+    "starts from"
+  ]
+}

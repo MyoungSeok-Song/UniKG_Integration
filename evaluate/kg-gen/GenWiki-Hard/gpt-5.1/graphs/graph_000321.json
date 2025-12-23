@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Ordovician period",
+    "Iowa",
+    "geologic formation",
+    "fossils",
+    "Stewartville Formation"
+  ],
+  "relations": [
+    [
+      "Stewartville Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Stewartville Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Ordovician period"
+    ],
+    [
+      "Stewartville Formation",
+      "is in",
+      "Iowa"
+    ]
+  ],
+  "edges": [
+    "date back to",
+    "is a",
+    "preserves",
+    "is in"
+  ]
+}

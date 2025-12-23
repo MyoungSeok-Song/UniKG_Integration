@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "98 minutes",
+    "Super Capers",
+    "English",
+    "movie",
+    "Tom Sizemore",
+    "film",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Michael Rooker",
+      "appears in",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "runs for",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "spoken in",
+      "English"
+    ],
+    [
+      "Michael Rooker",
+      "appears in",
+      "Super Capers"
+    ],
+    [
+      "Tom Sizemore",
+      "appears in",
+      "Super Capers"
+    ],
+    [
+      "Tom Sizemore",
+      "stars in",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "spoken in",
+    "is a",
+    "stars in",
+    "runs for",
+    "appears in"
+  ]
+}

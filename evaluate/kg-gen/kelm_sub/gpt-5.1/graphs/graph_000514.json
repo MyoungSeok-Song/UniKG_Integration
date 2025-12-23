@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "footballer",
+    "Burnley FC",
+    "human being",
+    "John Greenhalgh"
+  ],
+  "relations": [
+    [
+      "John Greenhalgh",
+      "played for",
+      "Burnley FC"
+    ],
+    [
+      "John Greenhalgh",
+      "is a",
+      "human being"
+    ],
+    [
+      "John Greenhalgh",
+      "is a",
+      "footballer"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is a"
+  ]
+}

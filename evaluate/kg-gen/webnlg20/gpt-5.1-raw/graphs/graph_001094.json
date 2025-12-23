@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "12 cylinders",
+    "American Locomotive Company",
+    "August 1956",
+    "ALCO RS-3",
+    "May 1950"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "was produced starting in",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced by",
+      "American Locomotive Company"
+    ],
+    [
+      "ALCO RS-3",
+      "has",
+      "12 cylinders"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced until",
+      "August 1956"
+    ],
+    [
+      "American Locomotive Company",
+      "produced",
+      "ALCO RS-3"
+    ]
+  ],
+  "edges": [
+    "was produced by",
+    "has",
+    "produced",
+    "was produced until",
+    "was produced starting in"
+  ]
+}

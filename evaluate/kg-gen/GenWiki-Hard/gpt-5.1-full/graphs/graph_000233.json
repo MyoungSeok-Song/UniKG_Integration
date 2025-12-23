@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "8051",
+    "Panaimarathupatti",
+    "population of 8051",
+    "2001 India census",
+    "India"
+  ],
+  "relations": [
+    [
+      "Panaimarathupatti",
+      "had population as of",
+      "population of 8051"
+    ],
+    [
+      "population of 8051",
+      "has value",
+      "8051"
+    ],
+    [
+      "Panaimarathupatti",
+      "had population as of",
+      "2001 India census"
+    ],
+    [
+      "2001 India census",
+      "is census of",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is census of",
+    "has value",
+    "had population as of"
+  ]
+}

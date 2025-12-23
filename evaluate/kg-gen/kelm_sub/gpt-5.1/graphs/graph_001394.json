@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "English speaker",
+    "human being",
+    "Academy Award for Best Cinematography",
+    "Donald",
+    "English",
+    "Donald McAlpine",
+    "person nominated for the Academy Award for Best Cinematography"
+  ],
+  "relations": [
+    [
+      "Donald",
+      "is",
+      "human being"
+    ],
+    [
+      "Donald McAlpine",
+      "is",
+      "person nominated for the Academy Award for Best Cinematography"
+    ],
+    [
+      "Donald McAlpine",
+      "is",
+      "human being"
+    ],
+    [
+      "Donald",
+      "is an",
+      "English speaker"
+    ],
+    [
+      "Donald McAlpine",
+      "is known as",
+      "Donald"
+    ],
+    [
+      "Donald",
+      "is",
+      "person nominated for the Academy Award for Best Cinematography"
+    ],
+    [
+      "person nominated for the Academy Award for Best Cinematography",
+      "is nominated for",
+      "Academy Award for Best Cinematography"
+    ],
+    [
+      "Donald McAlpine",
+      "is an",
+      "English speaker"
+    ]
+  ],
+  "edges": [
+    "is known as",
+    "is",
+    "is an",
+    "is nominated for"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "civil parish",
+    "Harborough district",
+    "Cold Newton",
+    "small hamlet",
+    "Leicestershire"
+  ],
+  "relations": [
+    [
+      "Cold Newton",
+      "is a",
+      "small hamlet"
+    ],
+    [
+      "Harborough district",
+      "is in",
+      "Leicestershire"
+    ],
+    [
+      "Cold Newton",
+      "is in",
+      "Harborough district"
+    ],
+    [
+      "Cold Newton",
+      "is a",
+      "civil parish"
+    ],
+    [
+      "Cold Newton",
+      "is in",
+      "Leicestershire"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

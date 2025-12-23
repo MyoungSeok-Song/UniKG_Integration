@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "England",
+    "nationality",
+    "Lady Anne Monson",
+    "English",
+    "Darlington"
+  ],
+  "relations": [
+    [
+      "nationality",
+      "is",
+      "English"
+    ],
+    [
+      "Lady Anne Monson",
+      "has",
+      "nationality"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality",
+      "English"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Darlington"
+    ],
+    [
+      "Darlington",
+      "is located in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "has",
+    "was born in",
+    "is located in",
+    "is"
+  ]
+}

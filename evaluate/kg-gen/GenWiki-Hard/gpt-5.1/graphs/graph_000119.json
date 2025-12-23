@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Togo national basketball team",
+    "Togo",
+    "men's national basketball team",
+    "international competition"
+  ],
+  "relations": [
+    [
+      "Togo national basketball team",
+      "represents",
+      "Togo"
+    ],
+    [
+      "Togo",
+      "is represented in",
+      "international competition"
+    ],
+    [
+      "men's national basketball team",
+      "competes in",
+      "international competition"
+    ],
+    [
+      "Togo national basketball team",
+      "competes in",
+      "international competition"
+    ],
+    [
+      "Togo national basketball team",
+      "is",
+      "men's national basketball team"
+    ],
+    [
+      "men's national basketball team",
+      "represents",
+      "Togo"
+    ]
+  ],
+  "edges": [
+    "represents",
+    "competes in",
+    "is",
+    "is represented in"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "school cricket team",
+    "Santa Fe",
+    "England",
+    "Devon",
+    "Harold Miles",
+    "Odstock",
+    "Rosario",
+    "elder son",
+    "Instow",
+    "Shrewsbury School"
+  ],
+  "relations": [
+    [
+      "elder son",
+      "moved to",
+      "England"
+    ],
+    [
+      "Harold Miles",
+      "is of",
+      "Devon"
+    ],
+    [
+      "elder son",
+      "was born in province",
+      "Santa Fe"
+    ],
+    [
+      "elder son",
+      "was educated at",
+      "Shrewsbury School"
+    ],
+    [
+      "elder son",
+      "is son of",
+      "Harold Miles"
+    ],
+    [
+      "Harold Miles",
+      "is of",
+      "Instow"
+    ],
+    [
+      "Shrewsbury School",
+      "has team",
+      "school cricket team"
+    ],
+    [
+      "Harold Miles",
+      "is of",
+      "Odstock"
+    ],
+    [
+      "elder son",
+      "was born in",
+      "Rosario"
+    ],
+    [
+      "elder son",
+      "represented",
+      "school cricket team"
+    ]
+  ],
+  "edges": [
+    "moved to",
+    "was born in",
+    "was born in province",
+    "is of",
+    "is son of",
+    "represented",
+    "has team",
+    "was educated at"
+  ]
+}

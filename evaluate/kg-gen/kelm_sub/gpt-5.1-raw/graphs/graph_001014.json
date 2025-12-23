@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "bowl game",
+    "American football",
+    "United States",
+    "Senior Bowl",
+    "2009 Senior Bowl"
+  ],
+  "relations": [
+    [
+      "2009 Senior Bowl",
+      "was an",
+      "American football"
+    ],
+    [
+      "2009 Senior Bowl",
+      "was a",
+      "bowl game"
+    ],
+    [
+      "2009 Senior Bowl",
+      "took place in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "was an",
+    "took place in",
+    "was a"
+  ]
+}

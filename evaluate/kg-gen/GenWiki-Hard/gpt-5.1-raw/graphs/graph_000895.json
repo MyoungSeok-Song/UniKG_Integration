@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Northumberland",
+    "England",
+    "Simonburn"
+  ],
+  "relations": [
+    [
+      "Simonburn",
+      "is in",
+      "England"
+    ],
+    [
+      "Simonburn",
+      "is in",
+      "Northumberland"
+    ],
+    [
+      "Northumberland",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

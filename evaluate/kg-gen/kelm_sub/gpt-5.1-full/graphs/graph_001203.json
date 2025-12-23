@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "English",
+    "Claire Nicolas White",
+    "translator",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Claire Nicolas White",
+      "is a",
+      "human being"
+    ],
+    [
+      "translator",
+      "of",
+      "English"
+    ],
+    [
+      "Claire Nicolas White",
+      "is a",
+      "translator"
+    ],
+    [
+      "Claire Nicolas White",
+      "is a translator of",
+      "English"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "is a translator of"
+  ]
+}

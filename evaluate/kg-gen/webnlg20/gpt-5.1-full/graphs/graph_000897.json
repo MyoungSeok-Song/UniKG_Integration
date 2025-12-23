@@ -1,0 +1,105 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "building",
+    "hall",
+    "101 Ukrop Way",
+    "tenants",
+    "Alan B. Miller Hall",
+    "owner",
+    "30th of March 2007",
+    "The Mason School of Business",
+    "Robert A.M. Stern",
+    "1st of June 2009",
+    "Virginia"
+  ],
+  "relations": [
+    [
+      "hall",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "owner",
+      "role of",
+      "The College of William and Mary"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction completed on",
+      "1st of June 2009"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "The Mason School of Business",
+      "are tenants of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has tenants",
+      "The Mason School of Business"
+    ],
+    [
+      "building",
+      "construction started on",
+      "30th of March 2007"
+    ],
+    [
+      "building",
+      "construction completed on",
+      "1st of June 2009"
+    ],
+    [
+      "building",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located at",
+      "Virginia"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ],
+    [
+      "The College of William and Mary",
+      "is owner of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction started on",
+      "30th of March 2007"
+    ],
+    [
+      "tenants",
+      "role of",
+      "The Mason School of Business"
+    ]
+  ],
+  "edges": [
+    "is located at",
+    "construction started on",
+    "has tenants",
+    "refers to",
+    "was designed by",
+    "are tenants of",
+    "construction completed on",
+    "is owner of",
+    "role of",
+    "is owned by"
+  ]
+}

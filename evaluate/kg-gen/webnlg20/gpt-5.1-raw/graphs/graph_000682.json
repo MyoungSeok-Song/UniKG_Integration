@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Sandesh",
+    "Bionico dessert",
+    "food",
+    "Bionico",
+    "currency",
+    "dessert",
+    "peso",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Bionico dessert",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "Sandesh",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Mexico",
+      "currency",
+      "peso"
+    ],
+    [
+      "Bionico dessert",
+      "is a",
+      "food"
+    ]
+  ],
+  "edges": [
+    "found in",
+    "is a",
+    "currency"
+  ]
+}

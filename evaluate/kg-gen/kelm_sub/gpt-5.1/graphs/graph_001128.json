@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "human being",
+    "Ohio",
+    "Columbus",
+    "English",
+    "Columbus, Ohio",
+    "Daniel Woodmansee"
+  ],
+  "relations": [
+    [
+      "Daniel Woodmansee",
+      "works in",
+      "Columbus, Ohio"
+    ],
+    [
+      "Daniel Woodmansee",
+      "speaks",
+      "English"
+    ],
+    [
+      "Daniel Woodmansee",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "works in",
+    "is a",
+    "speaks"
+  ]
+}

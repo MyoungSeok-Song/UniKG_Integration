@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Turkey",
+    "Turkish citizenship",
+    "Turkish national",
+    "Nurhan Atasoy",
+    "Turkish"
+  ],
+  "relations": [
+    [
+      "Turkey",
+      "has",
+      "Turkish"
+    ],
+    [
+      "Turkey",
+      "has full name",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has",
+      "Turkish citizenship"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turkish national"
+    ],
+    [
+      "Turkish",
+      "is a",
+      "Turkish"
+    ],
+    [
+      "Turkey",
+      "has short name",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has full name",
+    "has short name",
+    "is a"
+  ]
+}

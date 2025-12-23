@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Rome",
+    "magazine",
+    "1985",
+    "Italian",
+    "language",
+    "Studi sul Settecento Romano"
+  ],
+  "relations": [
+    [
+      "language",
+      "is",
+      "Italian"
+    ],
+    [
+      "Studi sul Settecento Romano",
+      "has language",
+      "Italian"
+    ],
+    [
+      "Studi sul Settecento Romano",
+      "is in",
+      "Rome"
+    ],
+    [
+      "Studi sul Settecento Romano",
+      "is a",
+      "magazine"
+    ],
+    [
+      "Studi sul Settecento Romano",
+      "was founded in",
+      "1985"
+    ]
+  ],
+  "edges": [
+    "has language",
+    "was founded in",
+    "is a",
+    "is in",
+    "is"
+  ]
+}

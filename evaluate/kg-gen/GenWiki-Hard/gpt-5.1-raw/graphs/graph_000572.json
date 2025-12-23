@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Evangeline-Miscouche",
+    "Prince Edward Island",
+    "Legislative Assembly of Prince Edward Island",
+    "provincial electoral district",
+    "Canada"
+  ],
+  "relations": [
+    [
+      "Evangeline-Miscouche",
+      "is electoral district for",
+      "Legislative Assembly of Prince Edward Island"
+    ],
+    [
+      "Prince Edward Island",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Legislative Assembly of Prince Edward Island",
+      "is in",
+      "Prince Edward Island"
+    ],
+    [
+      "Evangeline-Miscouche",
+      "is",
+      "provincial electoral district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is electoral district for"
+  ]
+}

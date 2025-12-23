@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "given name",
+    "son",
+    "Jim Pohlad",
+    "Carl Pohlad"
+  ],
+  "relations": [
+    [
+      "Jim Pohlad",
+      "is son of",
+      "Carl Pohlad"
+    ],
+    [
+      "Jim Pohlad",
+      "has given name",
+      "Jim Pohlad"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is son of"
+  ]
+}

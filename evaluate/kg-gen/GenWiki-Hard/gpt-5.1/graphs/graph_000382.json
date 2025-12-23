@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Paris",
+    "Seine River",
+    "bridge",
+    "France",
+    "Pont au Change"
+  ],
+  "relations": [
+    [
+      "Pont au Change",
+      "is in",
+      "Paris"
+    ],
+    [
+      "bridge",
+      "is over",
+      "Seine River"
+    ],
+    [
+      "Pont au Change",
+      "is in",
+      "France"
+    ],
+    [
+      "Seine River",
+      "is in",
+      "Paris"
+    ],
+    [
+      "Seine River",
+      "is in",
+      "France"
+    ],
+    [
+      "Pont au Change",
+      "is a",
+      "bridge"
+    ],
+    [
+      "Pont au Change",
+      "is over",
+      "Seine River"
+    ],
+    [
+      "Paris",
+      "is in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is over",
+    "is in"
+  ]
+}

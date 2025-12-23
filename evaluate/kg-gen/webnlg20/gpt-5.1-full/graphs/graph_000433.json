@@ -1,0 +1,109 @@
+{
+  "entities": [
+    "83.2 meters above sea level",
+    "EGBF",
+    "Bedford Aerodrome",
+    "Thurleigh",
+    "MotorSport Vision",
+    "ICAO location identifier",
+    "1,095",
+    "concrete",
+    "Bedford Autodrome",
+    "runway length",
+    "operating organization",
+    "aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "1,095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has operating organization",
+      "MotorSport Vision"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Aerodrome",
+      "runway surface is",
+      "concrete"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is at elevation",
+      "83.2 meters above sea level"
+    ],
+    [
+      "ICAO location identifier",
+      "for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "aerodrome",
+      "refers to",
+      "Bedford Aerodrome"
+    ],
+    [
+      "operating organization",
+      "is called",
+      "MotorSport Vision"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organization of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "operating organization",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "value",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "EGBF",
+      "is ICAO location identifier of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "runway length",
+      "of",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "is at elevation",
+    "for",
+    "has ICAO location identifier",
+    "has operating organization",
+    "is operating organization of",
+    "has runway length",
+    "refers to",
+    "serves",
+    "is ICAO location identifier of",
+    "is located in",
+    "of",
+    "runway surface is",
+    "value",
+    "is called"
+  ]
+}

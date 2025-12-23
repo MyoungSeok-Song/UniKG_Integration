@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Siam",
+    "Prince of Siam",
+    "9 December 1889",
+    "Prince Samaya Vudhirodom",
+    "Thai",
+    "13 September 1888",
+    "Thailand",
+    "Siamese Royal Family"
+  ],
+  "relations": [
+    [
+      "Prince Samaya Vudhirodom",
+      "held title",
+      "Prince of Siam"
+    ],
+    [
+      "Prince Samaya Vudhirodom",
+      "was a member of",
+      "Siamese Royal Family"
+    ],
+    [
+      "Prince Samaya Vudhirodom",
+      "was born on",
+      "13 September 1888"
+    ],
+    [
+      "Siam",
+      "later became",
+      "Thailand"
+    ],
+    [
+      "Prince Samaya Vudhirodom",
+      "died on",
+      "9 December 1889"
+    ],
+    [
+      "Prince of Siam",
+      "was a title in",
+      "Siam"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was a title in",
+    "was a member of",
+    "died on",
+    "held title",
+    "later became"
+  ]
+}

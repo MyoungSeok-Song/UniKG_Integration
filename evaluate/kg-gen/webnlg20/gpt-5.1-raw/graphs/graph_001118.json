@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "University",
+    "students",
+    "postgraduate students",
+    "9400",
+    "University of Burgundy",
+    "9400 postgraduate students"
+  ],
+  "relations": [
+    [
+      "9400 postgraduate students",
+      "attend",
+      "University of Burgundy"
+    ],
+    [
+      "students",
+      "attend",
+      "University of Burgundy"
+    ],
+    [
+      "University of Burgundy",
+      "is a",
+      "University"
+    ],
+    [
+      "9400 postgraduate students",
+      "are",
+      "students"
+    ],
+    [
+      "9400 postgraduate students",
+      "have quantity",
+      "9400"
+    ],
+    [
+      "9400 postgraduate students",
+      "are",
+      "postgraduate students"
+    ],
+    [
+      "postgraduate students",
+      "attend",
+      "University of Burgundy"
+    ]
+  ],
+  "edges": [
+    "attend",
+    "is a",
+    "have quantity",
+    "are"
+  ]
+}

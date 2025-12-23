@@ -1,0 +1,258 @@
+{
+  "entities": [
+    "running time O(N^2 + S N log N)",
+    "complex range data",
+    "sensor",
+    "outliers",
+    "synthetic data",
+    "accurate fits",
+    "number of random samples",
+    "robust operator",
+    "large outlier percentages",
+    "percentage of true inliers",
+    "number of inliers",
+    "bad data",
+    "data sets",
+    "good fits",
+    "uniformly distributed data",
+    "random sampling",
+    "MINPRAN's properties",
+    "related work",
+    "points",
+    "inliers",
+    "N (number of data points)",
+    "intensity data",
+    "good data",
+    "fits to random data",
+    "known error bound",
+    "search for the fit",
+    "random data",
+    "S (number of random samples)",
+    "least median of squares",
+    "dynamic range of the sensor",
+    "MINPRAN",
+    "random occurrence",
+    "number of data points"
+  ],
+  "relations": [
+    [
+      "S (number of random samples)",
+      "equals",
+      "number of random samples"
+    ],
+    [
+      "random sampling",
+      "is used to perform",
+      "search for the fit"
+    ],
+    [
+      "MINPRAN",
+      "has",
+      "running time O(N^2 + S N log N)"
+    ],
+    [
+      "MINPRAN",
+      "distinguishes",
+      "good fits"
+    ],
+    [
+      "random sampling",
+      "is used to estimate",
+      "number of inliers"
+    ],
+    [
+      "percentage of true inliers",
+      "pertains to",
+      "inliers"
+    ],
+    [
+      "bad data",
+      "are",
+      "uniformly distributed data"
+    ],
+    [
+      "MINPRAN",
+      "does not rely on",
+      "known error bound"
+    ],
+    [
+      "MINPRAN's properties",
+      "compare favorably to",
+      "least median of squares"
+    ],
+    [
+      "MINPRAN",
+      "handles",
+      "large outlier percentages"
+    ],
+    [
+      "MINPRAN",
+      "estimates",
+      "number of inliers"
+    ],
+    [
+      "running time O(N^2 + S N log N)",
+      "depends on",
+      "S (number of random samples)"
+    ],
+    [
+      "MINPRAN",
+      "uses",
+      "random sampling"
+    ],
+    [
+      "running time O(N^2 + S N log N)",
+      "depends on",
+      "N (number of data points)"
+    ],
+    [
+      "MINPRAN",
+      "finds",
+      "accurate fits"
+    ],
+    [
+      "percentage of true inliers",
+      "does not affect",
+      "accurate fits"
+    ],
+    [
+      "related work",
+      "applies MINPRAN to",
+      "complex range data"
+    ],
+    [
+      "number of inliers",
+      "counts",
+      "inliers"
+    ],
+    [
+      "related work",
+      "applies MINPRAN to",
+      "intensity data"
+    ],
+    [
+      "fits to random data",
+      "are fits to",
+      "random data"
+    ],
+    [
+      "outliers",
+      "form",
+      "large outlier percentages"
+    ],
+    [
+      "points",
+      "include",
+      "outliers"
+    ],
+    [
+      "N (number of data points)",
+      "equals",
+      "number of data points"
+    ],
+    [
+      "number of inliers",
+      "are unlikely to be due to",
+      "random occurrence"
+    ],
+    [
+      "MINPRAN",
+      "operates on",
+      "data sets"
+    ],
+    [
+      "known error bound",
+      "is for",
+      "good data"
+    ],
+    [
+      "related work",
+      "applies",
+      "MINPRAN"
+    ],
+    [
+      "MINPRAN",
+      "makes assumptions about",
+      "bad data"
+    ],
+    [
+      "percentage of true inliers",
+      "relates to",
+      "number of inliers"
+    ],
+    [
+      "MINPRAN",
+      "distinguishes",
+      "fits to random data"
+    ],
+    [
+      "good fits",
+      "are distinguished from",
+      "fits to random data"
+    ],
+    [
+      "uniformly distributed data",
+      "lie within",
+      "dynamic range of the sensor"
+    ],
+    [
+      "dynamic range of the sensor",
+      "belongs to",
+      "sensor"
+    ],
+    [
+      "MINPRAN",
+      "is a",
+      "robust operator"
+    ],
+    [
+      "data sets",
+      "contain",
+      "points"
+    ],
+    [
+      "MINPRAN",
+      "finds",
+      "good fits"
+    ],
+    [
+      "MINPRAN's properties",
+      "are confirmed on",
+      "synthetic data"
+    ]
+  ],
+  "edges": [
+    "form",
+    "compare favorably to",
+    "are",
+    "handles",
+    "applies MINPRAN to",
+    "finds",
+    "counts",
+    "depends on",
+    "is for",
+    "are distinguished from",
+    "equals",
+    "is used to estimate",
+    "applies",
+    "are unlikely to be due to",
+    "is a",
+    "does not rely on",
+    "are confirmed on",
+    "does not affect",
+    "makes assumptions about",
+    "uses",
+    "pertains to",
+    "include",
+    "estimates",
+    "operates on",
+    "distinguishes",
+    "are fits to",
+    "lie within",
+    "belongs to",
+    "relates to",
+    "contain",
+    "has",
+    "is used to perform"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "The Velvet Underground",
+    "the Velvet Underground album Squeeze",
+    "The Quine Tapes",
+    "1969: The Velvet Underground Live"
+  ],
+  "relations": [
+    [
+      "1969: The Velvet Underground Live",
+      "is same work as",
+      "1969: The Velvet Underground Live"
+    ],
+    [
+      "1969: The Velvet Underground Live",
+      "is preceded by",
+      "the Velvet Underground album Squeeze"
+    ],
+    [
+      "the Velvet Underground album Squeeze",
+      "is same work as",
+      "the Velvet Underground album Squeeze"
+    ],
+    [
+      "the Velvet Underground album Squeeze",
+      "is followed by",
+      "The Quine Tapes"
+    ]
+  ],
+  "edges": [
+    "is same work as",
+    "is followed by",
+    "is preceded by"
+  ]
+}

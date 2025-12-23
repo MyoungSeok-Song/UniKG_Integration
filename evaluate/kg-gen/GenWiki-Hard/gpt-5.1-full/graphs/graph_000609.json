@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Otepää",
+    "Estonia",
+    "Astuvere",
+    "southeastern Estonia",
+    "village",
+    "Elva",
+    "Valga County",
+    "Elva Parish"
+  ],
+  "relations": [
+    [
+      "Astuvere",
+      "is in",
+      "Elva Parish"
+    ],
+    [
+      "southeastern Estonia",
+      "is in",
+      "Estonia"
+    ],
+    [
+      "Valga County",
+      "is in",
+      "southeastern Estonia"
+    ],
+    [
+      "Astuvere",
+      "is about 15 km southwest of",
+      "Elva"
+    ],
+    [
+      "Astuvere",
+      "is in",
+      "Valga County"
+    ],
+    [
+      "Astuvere",
+      "is about 12 km northwest of",
+      "Otepää"
+    ],
+    [
+      "Astuvere",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is about 15 km southwest of",
+    "is about 12 km northwest of",
+    "is in"
+  ]
+}

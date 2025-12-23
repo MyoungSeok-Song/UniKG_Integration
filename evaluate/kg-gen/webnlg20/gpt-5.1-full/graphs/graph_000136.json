@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "London",
+    "Steve Bright",
+    "Tim Brooke-Taylor",
+    "BBC",
+    "Bananaman",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "Broadcasting House",
+      "is in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "was broadcast by",
+      "BBC"
+    ],
+    [
+      "Steve Bright",
+      "created",
+      "Bananaman"
+    ],
+    [
+      "BBC",
+      "is based at",
+      "Broadcasting House"
+    ],
+    [
+      "Tim Brooke-Taylor",
+      "starred in",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "is based at",
+    "was broadcast by",
+    "created",
+    "starred in",
+    "is in"
+  ]
+}

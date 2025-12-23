@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Trudy Monk",
+    "fictional character",
+    "Monk",
+    "United States citizen",
+    "United States",
+    "TV series Monk",
+    "Adrian Monk"
+  ],
+  "relations": [
+    [
+      "Trudy Monk",
+      "is",
+      "United States citizen"
+    ],
+    [
+      "Trudy Monk",
+      "appears in",
+      "TV series Monk"
+    ],
+    [
+      "Trudy Monk",
+      "is",
+      "fictional character"
+    ],
+    [
+      "Trudy Monk",
+      "is married to",
+      "Adrian Monk"
+    ],
+    [
+      "Adrian Monk",
+      "is married to",
+      "Trudy Monk"
+    ],
+    [
+      "Monk",
+      "is",
+      "TV series Monk"
+    ]
+  ],
+  "edges": [
+    "is",
+    "appears in",
+    "is married to"
+  ]
+}

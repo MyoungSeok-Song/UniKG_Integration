@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "trucks",
+    "joint-stock company",
+    "Shanghai Stock Exchange",
+    "JAC Motors",
+    "automotive industry"
+  ],
+  "relations": [
+    [
+      "JAC Motors",
+      "is a",
+      "joint-stock company"
+    ],
+    [
+      "JAC Motors",
+      "produces",
+      "trucks"
+    ],
+    [
+      "JAC Motors",
+      "operates in",
+      "automotive industry"
+    ],
+    [
+      "JAC Motors",
+      "is listed on",
+      "Shanghai Stock Exchange"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "operates in",
+    "produces",
+    "is listed on"
+  ]
+}

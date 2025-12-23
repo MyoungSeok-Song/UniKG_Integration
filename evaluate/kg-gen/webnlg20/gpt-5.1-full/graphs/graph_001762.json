@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "English Without Tears",
+    "Saint Petersburg",
+    "Anatole de Grunwald",
+    "Terence Rattigan"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "was written by",
+      "Terence Rattigan"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Anatole de Grunwald",
+      "was born in",
+      "Saint Petersburg"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was written by"
+  ]
+}

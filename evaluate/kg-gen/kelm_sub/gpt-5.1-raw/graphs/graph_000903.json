@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Laurence Morton",
+    "Morton",
+    "piano",
+    "human being",
+    "surname"
+  ],
+  "relations": [
+    [
+      "Laurence Morton",
+      "plays",
+      "piano"
+    ],
+    [
+      "Laurence Morton",
+      "is",
+      "human being"
+    ],
+    [
+      "surname",
+      "is",
+      "Morton"
+    ],
+    [
+      "Laurence Morton",
+      "has surname",
+      "Morton"
+    ]
+  ],
+  "edges": [
+    "plays",
+    "has surname",
+    "is"
+  ]
+}

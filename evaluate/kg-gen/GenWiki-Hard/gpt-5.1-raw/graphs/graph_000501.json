@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Germany",
+    "Paderborn",
+    "John Buchan School",
+    "Sennelager",
+    "Service Children 's Education",
+    "middle school",
+    "ward of Sennelager"
+  ],
+  "relations": [
+    [
+      "middle school",
+      "operated by",
+      "Service Children 's Education"
+    ],
+    [
+      "John Buchan School",
+      "located in",
+      "ward of Sennelager"
+    ],
+    [
+      "John Buchan School",
+      "is a",
+      "middle school"
+    ],
+    [
+      "ward of Sennelager",
+      "located in",
+      "Paderborn"
+    ],
+    [
+      "Paderborn",
+      "located in",
+      "Germany"
+    ],
+    [
+      "John Buchan School",
+      "operated by",
+      "Service Children 's Education"
+    ],
+    [
+      "Sennelager",
+      "located in",
+      "Paderborn"
+    ]
+  ],
+  "edges": [
+    "operated by",
+    "is a",
+    "located in"
+  ]
+}

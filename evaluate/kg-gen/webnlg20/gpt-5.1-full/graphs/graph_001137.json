@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "operating income",
+    "Trane",
+    "$875,400,000"
+  ],
+  "relations": [
+    [
+      "operating income",
+      "equals",
+      "$875,400,000"
+    ],
+    [
+      "operating income",
+      "of",
+      "Trane"
+    ],
+    [
+      "Trane",
+      "has operating income",
+      "$875,400,000"
+    ],
+    [
+      "$875,400,000",
+      "is operating income of",
+      "Trane"
+    ]
+  ],
+  "edges": [
+    "is operating income of",
+    "equals",
+    "of",
+    "has operating income"
+  ]
+}

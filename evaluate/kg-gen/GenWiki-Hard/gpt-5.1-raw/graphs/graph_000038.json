@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "1714",
+    "novelist",
+    "1753",
+    "March 1755",
+    "book",
+    "English novelist",
+    "Jane Collier"
+  ],
+  "relations": [
+    [
+      "Jane Collier",
+      "was born in",
+      "1714"
+    ],
+    [
+      "Jane Collier",
+      "was a",
+      "novelist"
+    ],
+    [
+      "Jane Collier",
+      "was an",
+      "English novelist"
+    ],
+    [
+      "Jane Collier",
+      "best known for",
+      "book"
+    ],
+    [
+      "Jane Collier",
+      "died in",
+      "March 1755"
+    ],
+    [
+      "book",
+      "was published in",
+      "1753"
+    ]
+  ],
+  "edges": [
+    "was published in",
+    "died in",
+    "best known for",
+    "was a",
+    "was born in",
+    "was an"
+  ]
+}

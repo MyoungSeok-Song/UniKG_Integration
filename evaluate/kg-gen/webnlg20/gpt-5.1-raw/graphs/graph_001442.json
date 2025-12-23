@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "resident",
+    "May 27th 1703",
+    "St Petersburg",
+    "Olga Bondareva",
+    "Governor",
+    "Bondareva"
+  ],
+  "relations": [
+    [
+      "Bondareva",
+      "refers to",
+      "Olga Bondareva"
+    ],
+    [
+      "St Petersburg",
+      "is led by",
+      "Governor"
+    ],
+    [
+      "St Petersburg",
+      "was founded on",
+      "May 27th 1703"
+    ],
+    [
+      "Bondareva",
+      "died in",
+      "St Petersburg"
+    ],
+    [
+      "Olga Bondareva",
+      "is a",
+      "resident"
+    ]
+  ],
+  "edges": [
+    "died in",
+    "is a",
+    "refers to",
+    "was founded on",
+    "is led by"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Imagine",
+    "The song Imagine",
+    "the album also named Imagine",
+    "the album Imagine",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "the album also named Imagine",
+      "is the same as",
+      "the album Imagine"
+    ],
+    [
+      "the album also named Imagine",
+      "is named",
+      "Imagine"
+    ],
+    [
+      "John Lennon",
+      "is artist of",
+      "The song Imagine"
+    ],
+    [
+      "The song Imagine",
+      "was released on",
+      "the album Imagine"
+    ],
+    [
+      "The song Imagine",
+      "has title",
+      "Imagine"
+    ],
+    [
+      "The song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "The song Imagine",
+      "was released on",
+      "the album also named Imagine"
+    ]
+  ],
+  "edges": [
+    "has title",
+    "is by",
+    "is named",
+    "is the same as",
+    "was released on",
+    "is artist of"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "1956 film",
+    "94 minutes",
+    "Cyril Frankel",
+    "It's Great to Be Young",
+    "film",
+    "1956"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "1956 film",
+      "is a",
+      "film"
+    ],
+    [
+      "It's Great to Be Young",
+      "has runtime",
+      "94 minutes"
+    ],
+    [
+      "1956 film",
+      "directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "1956 film"
+    ],
+    [
+      "1956 film",
+      "has year",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "has year",
+    "has runtime",
+    "directed by",
+    "is a"
+  ]
+}

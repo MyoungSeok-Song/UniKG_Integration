@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "dish",
+    "Chira",
+    "places",
+    "name"
+  ],
+  "relations": [
+    [
+      "Chira",
+      "is included in",
+      "Chira"
+    ],
+    [
+      "name",
+      "is included in",
+      "places"
+    ],
+    [
+      "Chira",
+      "is a",
+      "dish"
+    ],
+    [
+      "Chira (disambiguation)",
+      "is included in",
+      "places"
+    ],
+    [
+      "Chira",
+      "is a",
+      "name"
+    ],
+    [
+      "Chira",
+      "is included in",
+      "places"
+    ],
+    [
+      "Chira",
+      "is included in",
+      "Chira (disambiguation)"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is included in"
+  ]
+}

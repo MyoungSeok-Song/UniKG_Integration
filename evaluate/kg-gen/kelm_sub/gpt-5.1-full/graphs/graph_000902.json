@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Aspilatopsis punctata",
+    "Aspilatopsis",
+    "Geometer moth",
+    "parent taxon",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Aspilatopsis",
+      "is a",
+      "parent taxon"
+    ],
+    [
+      "Aspilatopsis",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Aspilatopsis",
+      "is a type of",
+      "Aspilatopsis punctata"
+    ],
+    [
+      "Aspilatopsis",
+      "is the parent taxon of",
+      "Geometer moth"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is the parent taxon of"
+  ]
+}

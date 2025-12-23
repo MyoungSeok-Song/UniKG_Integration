@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Idaho",
+    "Ketchum",
+    "Scottevest",
+    "clothing company",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Ketchum",
+      "located in",
+      "Idaho"
+    ],
+    [
+      "Ketchum",
+      "located in",
+      "United States"
+    ],
+    [
+      "Scottevest",
+      "located in",
+      "Ketchum"
+    ],
+    [
+      "Scottevest",
+      "located in",
+      "Idaho"
+    ],
+    [
+      "Scottevest",
+      "is a",
+      "clothing company"
+    ],
+    [
+      "Idaho",
+      "located in",
+      "United States"
+    ],
+    [
+      "Scottevest",
+      "located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "is a"
+  ]
+}

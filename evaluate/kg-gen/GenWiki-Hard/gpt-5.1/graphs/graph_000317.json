@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Stephen John Bird",
+    "Worcestershire",
+    "Birmingham slang",
+    "weirdo",
+    "1956",
+    "Kidderminster",
+    "Jowe Head",
+    "Solihull",
+    "stage name"
+  ],
+  "relations": [
+    [
+      "Stephen John Bird",
+      "moved to",
+      "Solihull"
+    ],
+    [
+      "Birmingham slang",
+      "is for",
+      "weirdo"
+    ],
+    [
+      "Stephen John Bird",
+      "was born in year",
+      "1956"
+    ],
+    [
+      "Jowe Head",
+      "is",
+      "stage name"
+    ],
+    [
+      "Kidderminster",
+      "is in",
+      "Worcestershire"
+    ],
+    [
+      "stage name",
+      "derived from",
+      "Birmingham slang"
+    ],
+    [
+      "Stephen John Bird",
+      "was born in",
+      "Kidderminster"
+    ],
+    [
+      "Jowe Head",
+      "was born in",
+      "Stephen John Bird"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "moved to",
+    "was born in",
+    "was born in year",
+    "derived from",
+    "is",
+    "is in"
+  ]
+}

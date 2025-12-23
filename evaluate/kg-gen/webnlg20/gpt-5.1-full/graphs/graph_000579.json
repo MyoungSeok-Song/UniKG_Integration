@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "1929",
+    "June 11, 1929",
+    "periapsis",
+    "20378.5",
+    "June 11",
+    "260855000000.0",
+    "1147 Stavropolis",
+    "rotation period"
+  ],
+  "relations": [
+    [
+      "rotation period",
+      "has value",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has",
+      "rotation period"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ],
+    [
+      "periapsis",
+      "has value",
+      "260855000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has",
+      "periapsis"
+    ],
+    [
+      "1147 Stavropolis",
+      "has rotation period",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "1929"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "260855000000.0"
+    ]
+  ],
+  "edges": [
+    "was discovered on",
+    "has rotation period",
+    "has periapsis",
+    "has",
+    "has value"
+  ]
+}

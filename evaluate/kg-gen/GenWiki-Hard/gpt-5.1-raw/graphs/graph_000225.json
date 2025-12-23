@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Australia's premier sporting events",
+    "Australian sport",
+    "games",
+    "Australia",
+    "stadia",
+    "State of Origin series",
+    "television audiences"
+  ],
+  "relations": [
+    [
+      "State of Origin series",
+      "is one of",
+      "Australia's premier sporting events"
+    ],
+    [
+      "State of Origin series",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Australia's premier sporting events",
+      "are in",
+      "Australia"
+    ],
+    [
+      "State of Origin series",
+      "consists of",
+      "games"
+    ],
+    [
+      "State of Origin series",
+      "attracts",
+      "television audiences"
+    ],
+    [
+      "State of Origin series",
+      "sells out",
+      "stadia"
+    ],
+    [
+      "State of Origin series",
+      "is greatest rivalry in",
+      "Australian sport"
+    ],
+    [
+      "games",
+      "are played in",
+      "stadia"
+    ]
+  ],
+  "edges": [
+    "are played in",
+    "are in",
+    "is greatest rivalry in",
+    "consists of",
+    "is one of",
+    "is in",
+    "attracts",
+    "sells out"
+  ]
+}

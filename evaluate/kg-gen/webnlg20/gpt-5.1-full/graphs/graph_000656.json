@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Istanbul",
+    "Superior Achievement",
+    "Turkish citizen",
+    "State Award",
+    "State Award for Superior Achievement",
+    "resident of Istanbul",
+    "Nurhan Atasoy"
+  ],
+  "relations": [
+    [
+      "State Award for Superior Achievement",
+      "is for",
+      "Superior Achievement"
+    ],
+    [
+      "State Award for Superior Achievement",
+      "is a",
+      "State Award"
+    ],
+    [
+      "Nurhan Atasoy",
+      "won",
+      "State Award for Superior Achievement"
+    ],
+    [
+      "Nurhan Atasoy",
+      "lives in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turkish citizen"
+    ],
+    [
+      "resident of Istanbul",
+      "is in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "resident of Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Nurhan Atasoy"
+    ]
+  ],
+  "edges": [
+    "lives in",
+    "is for",
+    "is in",
+    "won",
+    "is a"
+  ]
+}

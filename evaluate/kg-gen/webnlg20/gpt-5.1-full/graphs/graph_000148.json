@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "The Year of No Light",
+    "2006-09-06",
+    "sludge metal",
+    "Live at Roadburn 2008",
+    "Nord",
+    "post-metal"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "was part of genre",
+      "post-metal"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "2006-09-06"
+    ],
+    [
+      "The Year of No Light",
+      "was follow-up to",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "The Year of No Light",
+      "produced",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "was part of genre",
+      "sludge metal"
+    ],
+    [
+      "Live at Roadburn 2008",
+      "was follow-up to",
+      "Nord"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "was released on",
+    "was follow-up to",
+    "was part of genre"
+  ]
+}

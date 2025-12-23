@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "London",
+    "10/03/1983",
+    "Broadcasting House",
+    "BBC",
+    "Bananaman"
+  ],
+  "relations": [
+    [
+      "BBC",
+      "first broadcast on",
+      "Bananaman"
+    ],
+    [
+      "Bananaman",
+      "was first broadcast on",
+      "10/03/1983"
+    ],
+    [
+      "BBC",
+      "is based at",
+      "London"
+    ],
+    [
+      "BBC",
+      "first broadcast on",
+      "10/03/1983"
+    ],
+    [
+      "BBC",
+      "is based at",
+      "Broadcasting House"
+    ]
+  ],
+  "edges": [
+    "is based at",
+    "first broadcast on",
+    "was first broadcast on"
+  ]
+}

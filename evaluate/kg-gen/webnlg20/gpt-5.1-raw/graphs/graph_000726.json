@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "UTC offset -6 timezone",
+    "UTC offset -6"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "falls into",
+      "UTC offset -6 timezone"
+    ],
+    [
+      "UTC offset -6 timezone",
+      "has offset",
+      "UTC offset -6"
+    ]
+  ],
+  "edges": [
+    "has offset",
+    "falls into"
+  ]
+}

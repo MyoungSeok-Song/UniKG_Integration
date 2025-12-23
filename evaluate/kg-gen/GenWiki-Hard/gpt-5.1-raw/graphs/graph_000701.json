@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "village",
+    "Jalandhar district",
+    "India",
+    "Punjab",
+    "Punjab State",
+    "Bangiwal",
+    "Jalandhar",
+    "Nakodar"
+  ],
+  "relations": [
+    [
+      "Bangiwal",
+      "is in",
+      "Jalandhar district"
+    ],
+    [
+      "Bangiwal",
+      "is in",
+      "India"
+    ],
+    [
+      "Nakodar",
+      "is in",
+      "Jalandhar district"
+    ],
+    [
+      "Punjab State",
+      "is in",
+      "India"
+    ],
+    [
+      "Jalandhar district",
+      "is in",
+      "Punjab State"
+    ],
+    [
+      "Bangiwal",
+      "is in",
+      "Punjab State"
+    ],
+    [
+      "Bangiwal",
+      "is a",
+      "village"
+    ],
+    [
+      "Bangiwal",
+      "is in",
+      "Nakodar"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

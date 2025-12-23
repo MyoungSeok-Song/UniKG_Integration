@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "defender",
+    "football club",
+    "AC Nagano Parceiro football club",
+    "Kanto Gakuin University",
+    "profession",
+    "Kazuki Arinaga",
+    "human",
+    "AC Nagano Parceiro"
+  ],
+  "relations": [
+    [
+      "Kazuki Arinaga",
+      "is member of",
+      "AC Nagano Parceiro football club"
+    ],
+    [
+      "profession",
+      "is",
+      "human"
+    ],
+    [
+      "Kazuki Arinaga",
+      "was educated at",
+      "Kanto Gakuin University"
+    ],
+    [
+      "Kazuki Arinaga",
+      "played as",
+      "defender"
+    ],
+    [
+      "Kazuki Arinaga",
+      "has profession",
+      "human"
+    ],
+    [
+      "AC Nagano Parceiro",
+      "is a",
+      "football club"
+    ],
+    [
+      "AC Nagano Parceiro football club",
+      "is a",
+      "football club"
+    ],
+    [
+      "Kazuki Arinaga",
+      "is member of",
+      "AC Nagano Parceiro"
+    ]
+  ],
+  "edges": [
+    "played as",
+    "is member of",
+    "is a",
+    "was educated at",
+    "has profession",
+    "is"
+  ]
+}

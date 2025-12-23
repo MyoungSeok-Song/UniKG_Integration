@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Gdynia",
+    "August 25, 1987",
+    "Poland",
+    "Piotr Hallmann"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "August 25, 1987"
+    ],
+    [
+      "Gdynia",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "Gdynia"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is in"
+  ]
+}

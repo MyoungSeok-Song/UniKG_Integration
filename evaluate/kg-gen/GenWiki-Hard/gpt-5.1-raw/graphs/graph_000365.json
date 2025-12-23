@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Qualcomm",
+    "Qualcomm Snapdragon Neural Processing Engine SDK",
+    "AI acceleration",
+    "smartphones"
+  ],
+  "relations": [
+    [
+      "Qualcomm",
+      "released",
+      "Qualcomm Snapdragon Neural Processing Engine SDK"
+    ],
+    [
+      "AI acceleration",
+      "on",
+      "smartphones"
+    ],
+    [
+      "Qualcomm Snapdragon Neural Processing Engine SDK",
+      "was the first",
+      "AI acceleration"
+    ]
+  ],
+  "edges": [
+    "on",
+    "released",
+    "was the first"
+  ]
+}

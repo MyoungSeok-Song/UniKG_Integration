@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "Italy",
+    "1988 Winter Olympics",
+    "alpine skier",
+    "Calgary",
+    "Heinz Holzer",
+    "bronze medal",
+    "men's slalom",
+    "August 28, 1964",
+    "Olang"
+  ],
+  "relations": [
+    [
+      "Heinz Holzer",
+      "won",
+      "men's slalom"
+    ],
+    [
+      "1988 Winter Olympics",
+      "was an event at",
+      "Calgary"
+    ],
+    [
+      "Heinz Holzer",
+      "competed in",
+      "1988 Winter Olympics"
+    ],
+    [
+      "Heinz Holzer",
+      "is",
+      "alpine skier"
+    ],
+    [
+      "men's slalom",
+      "was an event at",
+      "1988 Winter Olympics"
+    ],
+    [
+      "Heinz Holzer",
+      "was born in",
+      "August 28, 1964"
+    ],
+    [
+      "Heinz Holzer",
+      "was born in",
+      "Olang"
+    ],
+    [
+      "Heinz Holzer",
+      "won",
+      "bronze medal"
+    ],
+    [
+      "Heinz Holzer",
+      "was born in",
+      "Italy"
+    ],
+    [
+      "bronze medal",
+      "was an event at",
+      "men's slalom"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "won",
+    "competed in",
+    "is",
+    "was an event at"
+  ]
+}

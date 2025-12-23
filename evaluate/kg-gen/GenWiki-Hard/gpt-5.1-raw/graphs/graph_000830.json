@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "English actress",
+    "Warwickshire",
+    "9 March 1971",
+    "Birmingham",
+    "Stephanie Chambers"
+  ],
+  "relations": [
+    [
+      "Stephanie Chambers",
+      "was born in",
+      "Warwickshire"
+    ],
+    [
+      "Stephanie Chambers",
+      "was born on",
+      "9 March 1971"
+    ],
+    [
+      "Birmingham",
+      "is in",
+      "Warwickshire"
+    ],
+    [
+      "Stephanie Chambers",
+      "was born in",
+      "Birmingham"
+    ],
+    [
+      "Stephanie Chambers",
+      "is an",
+      "English actress"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is an",
+    "was born on",
+    "was born in"
+  ]
+}

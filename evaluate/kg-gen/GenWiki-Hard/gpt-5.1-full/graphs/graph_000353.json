@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "private university",
+    "Sebastian Kolowa Memorial University",
+    "Lushoto",
+    "Tanzania"
+  ],
+  "relations": [
+    [
+      "Sebastian Kolowa Memorial University",
+      "is a",
+      "private university"
+    ],
+    [
+      "Sebastian Kolowa Memorial University",
+      "located in",
+      "Tanzania"
+    ],
+    [
+      "Sebastian Kolowa Memorial University",
+      "located in",
+      "Lushoto"
+    ],
+    [
+      "Lushoto",
+      "located in",
+      "Tanzania"
+    ],
+    [
+      "Sebastian Kolowa Memorial University",
+      "abbreviation of",
+      "Sebastian Kolowa Memorial University"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in",
+    "abbreviation of"
+  ]
+}

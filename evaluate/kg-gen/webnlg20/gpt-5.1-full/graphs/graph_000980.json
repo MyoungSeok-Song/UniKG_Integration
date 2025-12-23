@@ -1,0 +1,96 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "Happy Xmas (War is Over)",
+    "Train",
+    "Lennon's recording of the song",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Train",
+      "is also known as",
+      "Train"
+    ],
+    [
+      "Lennon's recording of the song",
+      "is a recording of",
+      "Imagine"
+    ],
+    [
+      "Train",
+      "wrote",
+      "Mermaid"
+    ],
+    [
+      "Happy Xmas (War is Over)",
+      "is also known as",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "Imagine",
+      "refers to",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is also known as",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "wrote",
+      "Train"
+    ],
+    [
+      "Imagine",
+      "is a performance of",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "was followed by",
+      "Imagine"
+    ],
+    [
+      "Happy Xmas (War is Over)",
+      "followed",
+      "Lennon's recording of the song"
+    ],
+    [
+      "Happy Xmas (War is Over)",
+      "refers to",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "Imagine",
+      "followed",
+      "Mermaid"
+    ],
+    [
+      "Train",
+      "refers to",
+      "Train"
+    ],
+    [
+      "Lennon's recording of the song",
+      "was followed by",
+      "Happy Xmas (War is Over)"
+    ],
+    [
+      "Imagine",
+      "is a song by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "is a recording of",
+    "is a song by",
+    "is also known as",
+    "refers to",
+    "followed",
+    "is a performance of"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "population density of 1604",
+    "4879 square kilometres",
+    "Mexico",
+    "Ciudad Ayala",
+    "1604",
+    "Morelos",
+    "total area of 4879 square kilometres"
+  ],
+  "relations": [
+    [
+      "Morelos",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "population density of 1604",
+      "is",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Morelos"
+    ],
+    [
+      "total area of 4879 square kilometres",
+      "is",
+      "4879 square kilometres"
+    ],
+    [
+      "Morelos",
+      "refers to",
+      "Morelos"
+    ],
+    [
+      "Morelos",
+      "has total area",
+      "total area of 4879 square kilometres"
+    ],
+    [
+      "Ciudad Ayala",
+      "refers to",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "population density of 1604"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is",
+    "has population density",
+    "is located in",
+    "has total area"
+  ]
+}

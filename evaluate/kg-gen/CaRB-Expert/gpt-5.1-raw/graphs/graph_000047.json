@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "St. Michael",
+    "colonial Maryland",
+    "him",
+    "patron saint",
+    "association",
+    "river",
+    "Maryland"
+  ],
+  "relations": [
+    [
+      "St. Michael",
+      "was considered to be",
+      "patron saint"
+    ],
+    [
+      "St. Michael",
+      "was patron saint of",
+      "colonial Maryland"
+    ],
+    [
+      "patron saint",
+      "of",
+      "colonial Maryland"
+    ],
+    [
+      "river",
+      "was named for",
+      "him"
+    ]
+  ],
+  "edges": [
+    "was patron saint of",
+    "was named for",
+    "of",
+    "was considered to be"
+  ]
+}

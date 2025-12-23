@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "village",
+    "Karnataka",
+    "India",
+    "Adarangi",
+    "southern state of Karnataka"
+  ],
+  "relations": [
+    [
+      "Adarangi",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Adarangi",
+      "is in",
+      "India"
+    ],
+    [
+      "Adarangi",
+      "is in",
+      "southern state of Karnataka"
+    ],
+    [
+      "southern state of Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Adarangi",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

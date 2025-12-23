@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Rhine",
+    "tributary",
+    "river",
+    "Hesse",
+    "Nidda",
+    "Salzbach",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Salzbach",
+      "is a",
+      "river"
+    ],
+    [
+      "Hesse",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Salzbach",
+      "flows into",
+      "Nidda"
+    ],
+    [
+      "Nidda",
+      "is a",
+      "tributary"
+    ],
+    [
+      "Salzbach",
+      "is in",
+      "Hesse"
+    ],
+    [
+      "Nidda",
+      "flows into",
+      "Rhine"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "flows into"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "George Frideric Handel",
+    "18 December 1734",
+    "1800",
+    "opera",
+    "Oreste",
+    "Italian language opera"
+  ],
+  "relations": [
+    [
+      "George Frideric Handel",
+      "wrote",
+      "Oreste"
+    ],
+    [
+      "Oreste",
+      "is",
+      "opera"
+    ],
+    [
+      "Oreste",
+      "was published in",
+      "1800"
+    ],
+    [
+      "Oreste",
+      "is",
+      "Italian language opera"
+    ],
+    [
+      "Oreste",
+      "was first performed on",
+      "18 December 1734"
+    ],
+    [
+      "Oreste",
+      "was written by",
+      "George Frideric Handel"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "was first performed on",
+    "was published in",
+    "is",
+    "wrote"
+  ]
+}

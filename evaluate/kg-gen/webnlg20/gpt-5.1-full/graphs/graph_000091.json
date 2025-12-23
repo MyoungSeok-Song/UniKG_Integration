@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "public company",
+    "Lionsgate",
+    "Roadside Attractions",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Lionsgate",
+      "is a",
+      "public company"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ]
+  ],
+  "edges": [
+    "was distributed by",
+    "is a"
+  ]
+}

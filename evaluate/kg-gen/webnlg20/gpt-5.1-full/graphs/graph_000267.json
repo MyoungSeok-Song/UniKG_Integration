@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "MA",
+    "Nov 18, 1923",
+    "1957",
+    "NWC",
+    "Apollo 14",
+    "Alan Shepard",
+    "Apollo 14 crew",
+    "New Hampshire"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was born on",
+      "Nov 18, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "graduated in",
+      "MA"
+    ],
+    [
+      "Alan Shepard",
+      "went to school at",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "graduated in",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "was a member of",
+      "Apollo 14 crew"
+    ]
+  ],
+  "edges": [
+    "went to school at",
+    "graduated in",
+    "was a member of",
+    "was born on"
+  ]
+}

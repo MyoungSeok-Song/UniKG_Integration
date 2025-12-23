@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "visual arts organisation",
+    "The Common Guild",
+    "Scotland",
+    "Glasgow"
+  ],
+  "relations": [
+    [
+      "The Common Guild",
+      "is in",
+      "Scotland"
+    ],
+    [
+      "The Common Guild",
+      "is a",
+      "visual arts organisation"
+    ],
+    [
+      "The Common Guild",
+      "is in",
+      "Glasgow"
+    ],
+    [
+      "Glasgow",
+      "is in",
+      "Scotland"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Arendal municipality",
+    "village",
+    "Norway",
+    "Ginnestad",
+    "Aust-Agder"
+  ],
+  "relations": [
+    [
+      "Ginnestad",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Ginnestad",
+      "is a",
+      "village"
+    ],
+    [
+      "Ginnestad",
+      "is in",
+      "Aust-Agder"
+    ],
+    [
+      "Aust-Agder",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Ginnestad",
+      "is in",
+      "Arendal municipality"
+    ],
+    [
+      "village",
+      "is in",
+      "Arendal municipality"
+    ],
+    [
+      "Arendal municipality",
+      "is in",
+      "Aust-Agder"
+    ],
+    [
+      "Ginnestad",
+      "is also known as",
+      "Ginnestad"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is also known as",
+    "is in"
+  ]
+}

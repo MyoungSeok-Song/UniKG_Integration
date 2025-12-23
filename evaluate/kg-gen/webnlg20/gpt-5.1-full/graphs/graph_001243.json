@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Tom Sizemore",
+    "Stacy Katzman",
+    "Super Capers",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Tom Sizemore",
+      "starred in",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "edited",
+      "Stacy Katzman"
+    ],
+    [
+      "Michael Rooker",
+      "starred in",
+      "Super Capers"
+    ],
+    [
+      "Stacy Katzman",
+      "edited",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "starred in",
+    "edited"
+  ]
+}

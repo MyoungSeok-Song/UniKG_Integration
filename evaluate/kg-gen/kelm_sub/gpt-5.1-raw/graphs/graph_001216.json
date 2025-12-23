@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "India",
+    "road",
+    "Odisha",
+    "Boudh",
+    "Mahanadi Bridge",
+    "Mahanadi River"
+  ],
+  "relations": [
+    [
+      "Mahanadi Bridge",
+      "is located in",
+      "India"
+    ],
+    [
+      "Mahanadi Bridge",
+      "carries",
+      "road"
+    ],
+    [
+      "Mahanadi Bridge",
+      "is over",
+      "Mahanadi River"
+    ],
+    [
+      "Mahanadi Bridge",
+      "is located in",
+      "Odisha"
+    ],
+    [
+      "road",
+      "is over",
+      "Mahanadi River"
+    ],
+    [
+      "Mahanadi Bridge",
+      "is in",
+      "Boudh"
+    ]
+  ],
+  "edges": [
+    "is over",
+    "is in",
+    "carries",
+    "is located in"
+  ]
+}

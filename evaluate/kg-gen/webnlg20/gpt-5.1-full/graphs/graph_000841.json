@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "producer",
+    "running time",
+    "89 minutes",
+    "Anatole de Grunwald",
+    "film",
+    "English Without Tears"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "English Without Tears",
+      "has running time of",
+      "89 minutes"
+    ],
+    [
+      "running time",
+      "is a",
+      "89 minutes"
+    ],
+    [
+      "Anatole de Grunwald",
+      "was producer of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "has",
+      "running time"
+    ]
+  ],
+  "edges": [
+    "was producer of",
+    "has",
+    "has running time of",
+    "is a"
+  ]
+}

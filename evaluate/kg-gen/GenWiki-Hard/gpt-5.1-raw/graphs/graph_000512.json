@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "landlord",
+    "Backwell",
+    "Billy Coggins",
+    "Rising Sun pub",
+    "Bristol",
+    "July 1958"
+  ],
+  "relations": [
+    [
+      "landlord",
+      "of",
+      "Rising Sun pub"
+    ],
+    [
+      "Billy Coggins",
+      "died in",
+      "July 1958"
+    ],
+    [
+      "Billy Coggins",
+      "became",
+      "landlord"
+    ],
+    [
+      "Rising Sun pub",
+      "in",
+      "Backwell"
+    ],
+    [
+      "Backwell",
+      "near",
+      "Bristol"
+    ]
+  ],
+  "edges": [
+    "died in",
+    "became",
+    "of",
+    "in",
+    "near"
+  ]
+}

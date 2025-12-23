@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "California",
+    "1959",
+    "November 18th, 1923",
+    "Alan Shepard",
+    "NASA",
+    "New Hampshire"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was born on",
+      "November 18th, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "was selected by",
+      "NASA"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was selected by",
+      "1959"
+    ]
+  ],
+  "edges": [
+    "was selected by",
+    "died in",
+    "was born on"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Darinka Dentcheva",
+    "residence",
+    "New Jersey"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "has",
+      "residence"
+    ],
+    [
+      "residence",
+      "is in",
+      "New Jersey"
+    ],
+    [
+      "Darinka Dentcheva",
+      "has residence in",
+      "New Jersey"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has residence in",
+    "has"
+  ]
+}

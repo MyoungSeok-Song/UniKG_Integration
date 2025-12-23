@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "disc jockey",
+    "United Kingdom",
+    "1955",
+    "King's Lynn",
+    "Alan Partridge",
+    "television presenter",
+    "man",
+    "many talents"
+  ],
+  "relations": [
+    [
+      "Alan Partridge",
+      "was born in year",
+      "1955"
+    ],
+    [
+      "Alan Partridge",
+      "has",
+      "many talents"
+    ],
+    [
+      "Alan Partridge",
+      "is a",
+      "disc jockey"
+    ],
+    [
+      "King's Lynn",
+      "is in country",
+      "United Kingdom"
+    ],
+    [
+      "Alan Partridge",
+      "is a",
+      "man"
+    ],
+    [
+      "Alan Partridge",
+      "is a",
+      "television presenter"
+    ],
+    [
+      "Alan Partridge",
+      "was born in",
+      "King's Lynn"
+    ]
+  ],
+  "edges": [
+    "is in country",
+    "is a",
+    "was born in",
+    "was born in year",
+    "has"
+  ]
+}

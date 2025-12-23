@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Casey Ribicoff",
+    "Connecticut",
+    "Abraham A. Ribicoff",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "place of birth",
+      "Connecticut"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "is from",
+      "United States"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "spouse",
+      "Casey Ribicoff"
+    ],
+    [
+      "Casey Ribicoff",
+      "spouse",
+      "Abraham A. Ribicoff"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "place of birth",
+    "spouse"
+  ]
+}

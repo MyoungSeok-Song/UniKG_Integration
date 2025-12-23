@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "guitarist",
+    "The Man",
+    "Al Hawkes",
+    "band",
+    "25 December 1930",
+    "human being",
+    "member"
+  ],
+  "relations": [
+    [
+      "Al Hawkes",
+      "is a",
+      "member"
+    ],
+    [
+      "Al Hawkes",
+      "is a",
+      "human being"
+    ],
+    [
+      "Al Hawkes",
+      "is a",
+      "guitarist"
+    ],
+    [
+      "The Man",
+      "is a",
+      "band"
+    ],
+    [
+      "member",
+      "of",
+      "The Man"
+    ],
+    [
+      "Al Hawkes",
+      "was born on",
+      "25 December 1930"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "was born on"
+  ]
+}

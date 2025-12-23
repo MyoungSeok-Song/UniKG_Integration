@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Crucial Blast record label",
+    "Nord",
+    "Crucial Blast",
+    "post metal album",
+    "Year of No Light",
+    "post metal"
+  ],
+  "relations": [
+    [
+      "Crucial Blast record label",
+      "is",
+      "Crucial Blast"
+    ],
+    [
+      "Nord",
+      "is",
+      "post metal"
+    ],
+    [
+      "Nord",
+      "is",
+      "post metal album"
+    ],
+    [
+      "Nord",
+      "is an album by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "was released by",
+      "Crucial Blast record label"
+    ],
+    [
+      "Year of No Light",
+      "created",
+      "Nord"
+    ]
+  ],
+  "edges": [
+    "created",
+    "is",
+    "was released by",
+    "is an album by"
+  ]
+}

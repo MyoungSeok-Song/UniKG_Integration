@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "writer",
+    "American",
+    "April 30 , 1957",
+    "TV",
+    "Charles Robert Carner",
+    "film director"
+  ],
+  "relations": [
+    [
+      "Charles Robert Carner",
+      "works in medium",
+      "TV"
+    ],
+    [
+      "Charles Robert Carner",
+      "has nationality",
+      "American"
+    ],
+    [
+      "Charles Robert Carner",
+      "is a",
+      "film director"
+    ],
+    [
+      "Charles Robert Carner",
+      "date of birth",
+      "April 30 , 1957"
+    ],
+    [
+      "Charles Robert Carner",
+      "is a",
+      "writer"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has nationality",
+    "date of birth",
+    "works in medium"
+  ]
+}

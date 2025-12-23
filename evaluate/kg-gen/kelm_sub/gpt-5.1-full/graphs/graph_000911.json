@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "George Silvernail",
+    "men's 100 metres",
+    "George",
+    "1968 Summer Olympics",
+    "human being"
+  ],
+  "relations": [
+    [
+      "George Silvernail",
+      "is a",
+      "human being"
+    ],
+    [
+      "George Silvernail",
+      "competed in",
+      "1968 Summer Olympics"
+    ],
+    [
+      "George Silvernail",
+      "has given name",
+      "George"
+    ],
+    [
+      "George Silvernail",
+      "competed in",
+      "men's 100 metres"
+    ],
+    [
+      "men's 100 metres",
+      "is event at",
+      "1968 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a",
+    "is event at",
+    "competed in"
+  ]
+}

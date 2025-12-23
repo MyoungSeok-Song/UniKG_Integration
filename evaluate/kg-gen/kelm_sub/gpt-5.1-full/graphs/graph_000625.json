@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "towns",
+    "China",
+    "Saga County",
+    "Gya'gya"
+  ],
+  "relations": [
+    [
+      "Gya'gya",
+      "is a town of",
+      "China"
+    ],
+    [
+      "Gya'gya",
+      "is located in",
+      "Saga County"
+    ],
+    [
+      "Gya'gya",
+      "is one of the",
+      "towns"
+    ]
+  ],
+  "edges": [
+    "is one of the",
+    "is located in",
+    "is a town of"
+  ]
+}

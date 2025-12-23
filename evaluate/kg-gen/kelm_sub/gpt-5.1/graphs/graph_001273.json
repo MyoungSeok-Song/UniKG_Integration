@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Grisons",
+    "Albula Alps",
+    "mountain",
+    "Piz Ot",
+    "Piz Saluver",
+    "Switzerland",
+    "parent peak"
+  ],
+  "relations": [
+    [
+      "Piz Saluver",
+      "is located in",
+      "Grisons"
+    ],
+    [
+      "Piz Saluver",
+      "is in",
+      "Albula Alps"
+    ],
+    [
+      "Piz Ot",
+      "is parent peak of",
+      "Piz Saluver"
+    ],
+    [
+      "Piz Saluver",
+      "has parent peak",
+      "Piz Ot"
+    ],
+    [
+      "Piz Saluver",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Albula Alps",
+      "are in",
+      "Switzerland"
+    ],
+    [
+      "Piz Saluver",
+      "is in",
+      "Switzerland"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is parent peak of",
+    "has parent peak",
+    "is a",
+    "are in",
+    "is in"
+  ]
+}

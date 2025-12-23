@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "key person",
+    "Universal Music Group",
+    "Polydor Records",
+    "record label",
+    "The album",
+    "The Bootleg Series Volume I: The Quine Tapes",
+    "Lucian Grainge",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Universal Music Group",
+      "is a",
+      "record label"
+    ],
+    [
+      "key person",
+      "is a",
+      "Lucian Grainge"
+    ],
+    [
+      "Universal Music Group",
+      "has key person",
+      "Lucian Grainge"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "was recorded under",
+      "Polydor Records"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "was recorded in",
+      "United States"
+    ],
+    [
+      "Universal Music Group",
+      "has",
+      "key person"
+    ],
+    [
+      "The album",
+      "is a",
+      "The Bootleg Series Volume I: The Quine Tapes"
+    ],
+    [
+      "The album",
+      "is owned by",
+      "Universal Music Group"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is owned by",
+    "was recorded in",
+    "has",
+    "has key person",
+    "was recorded under"
+  ]
+}

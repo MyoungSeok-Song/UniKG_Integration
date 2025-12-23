@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Carnegie Classification of Institutions of Higher Education",
+    "other-dominant",
+    "Evangelical Seminary of Puerto Rico",
+    "other professional programs"
+  ],
+  "relations": [
+    [
+      "Evangelical Seminary of Puerto Rico",
+      "has",
+      "other professional programs"
+    ],
+    [
+      "Evangelical Seminary of Puerto Rico",
+      "is member of",
+      "Carnegie Classification of Institutions of Higher Education"
+    ],
+    [
+      "other-dominant",
+      "with",
+      "other professional programs"
+    ],
+    [
+      "Evangelical Seminary of Puerto Rico",
+      "has",
+      "other-dominant"
+    ]
+  ],
+  "edges": [
+    "with",
+    "is member of",
+    "has"
+  ]
+}

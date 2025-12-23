@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Eduard Seler",
+    "Caecilie Seler-Sachs",
+    "German language",
+    "German"
+  ],
+  "relations": [
+    [
+      "Caecilie Seler-Sachs",
+      "speaks",
+      "German language"
+    ],
+    [
+      "Caecilie Seler-Sachs",
+      "is married to",
+      "Eduard Seler"
+    ],
+    [
+      "Caecilie Seler-Sachs",
+      "has nationality",
+      "German"
+    ],
+    [
+      "German language",
+      "is spoken by",
+      "Caecilie Seler-Sachs"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "is spoken by",
+    "is married to",
+    "speaks"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "village",
+    "Karnataka",
+    "Belgaum",
+    "Balagund",
+    "India",
+    "southern state of Karnataka",
+    "Belgaum district"
+  ],
+  "relations": [
+    [
+      "Balagund",
+      "is in",
+      "Belgaum district"
+    ],
+    [
+      "Belgaum district",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Belgaum district",
+      "is in",
+      "southern state of Karnataka"
+    ],
+    [
+      "Belgaum district",
+      "is in",
+      "India"
+    ],
+    [
+      "southern state of Karnataka",
+      "refers to",
+      "Karnataka"
+    ],
+    [
+      "Balagund",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "southern state of Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Balagund",
+      "is a",
+      "village"
+    ],
+    [
+      "Balagund",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "refers to",
+    "is a"
+  ]
+}

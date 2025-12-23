@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "taxon",
+    "family Acrolophidae",
+    "frog",
+    "Acrolophidae",
+    "species of frog",
+    "Acrolophus dimidiella"
+  ],
+  "relations": [
+    [
+      "species of frog",
+      "is a",
+      "frog"
+    ],
+    [
+      "Acrolophus dimidiella",
+      "is a",
+      "species of frog"
+    ],
+    [
+      "Acrolophus dimidiella",
+      "is considered a",
+      "taxon"
+    ],
+    [
+      "family Acrolophidae",
+      "refers to",
+      "Acrolophidae"
+    ],
+    [
+      "Acrolophus dimidiella",
+      "is in family",
+      "family Acrolophidae"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "is a",
+    "refers to",
+    "is considered a"
+  ]
+}

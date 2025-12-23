@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "May 2010",
+    "Studio Gokumi",
+    "company",
+    "Gonzo",
+    "Studio Number 5",
+    "Studio Group 5",
+    "members"
+  ],
+  "relations": [
+    [
+      "members",
+      "founded",
+      "Studio Gokumi"
+    ],
+    [
+      "Studio Gokumi",
+      "literally means",
+      "Studio Group 5"
+    ],
+    [
+      "Studio Gokumi",
+      "was founded in",
+      "May 2010"
+    ],
+    [
+      "Studio Number 5",
+      "is a part of",
+      "Gonzo"
+    ],
+    [
+      "members",
+      "were members of",
+      "Studio Number 5"
+    ],
+    [
+      "Gonzo",
+      "is a",
+      "company"
+    ],
+    [
+      "members",
+      "left",
+      "company"
+    ]
+  ],
+  "edges": [
+    "literally means",
+    "is a part of",
+    "was founded in",
+    "left",
+    "were members of",
+    "founded",
+    "is a"
+  ]
+}

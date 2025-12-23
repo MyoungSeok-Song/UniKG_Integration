@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Germany",
+    "2007",
+    "Aschersleben-Staßfurt",
+    "Saxony-Anhalt"
+  ],
+  "relations": [
+    [
+      "Aschersleben-Staßfurt",
+      "existed until",
+      "2007"
+    ],
+    [
+      "Aschersleben-Staßfurt",
+      "was a district in",
+      "Saxony-Anhalt"
+    ],
+    [
+      "Aschersleben-Staßfurt",
+      "was in",
+      "Germany"
+    ],
+    [
+      "Saxony-Anhalt",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was in",
+    "existed until",
+    "was a district in"
+  ]
+}

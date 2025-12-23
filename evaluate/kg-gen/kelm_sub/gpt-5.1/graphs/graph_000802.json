@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "human settlement",
+    "Ontario",
+    "Iona Station",
+    "Canada"
+  ],
+  "relations": [
+    [
+      "Iona Station",
+      "is in",
+      "Ontario"
+    ],
+    [
+      "Ontario",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Iona Station",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Iona Station",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

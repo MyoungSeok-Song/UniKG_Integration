@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Reggae",
+    "single",
+    "Judge Dread",
+    "1972",
+    "Big Seven",
+    "Big Six"
+  ],
+  "relations": [
+    [
+      "Big Six",
+      "was followed by",
+      "Big Seven"
+    ],
+    [
+      "Big Six",
+      "is a",
+      "Reggae"
+    ],
+    [
+      "Big Six",
+      "was written by",
+      "Judge Dread"
+    ],
+    [
+      "Big Six",
+      "is a",
+      "single"
+    ],
+    [
+      "Big Six",
+      "was released in",
+      "1972"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was written by",
+    "was released in",
+    "was followed by"
+  ]
+}

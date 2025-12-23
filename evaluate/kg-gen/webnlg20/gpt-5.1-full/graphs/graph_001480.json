@@ -1,0 +1,83 @@
+{
+  "entities": [
+    "Mumbai",
+    "Dr. G. P. Prabhukumar",
+    "India",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Karnataka",
+    "Technical Campus",
+    "Bangalore",
+    "Hessarghatta Main Road",
+    "All India Council for Technical Education"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Karnataka"
+    ],
+    [
+      "Karnataka",
+      "is located in",
+      "India"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "India"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Bangalore",
+      "is located in",
+      "Karnataka"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has distinction of being",
+      "Technical Campus"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is directed by",
+      "Dr. G. P. Prabhukumar"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "Technical Campus",
+      "is designated by",
+      "All India Council for Technical Education"
+    ]
+  ],
+  "edges": [
+    "has distinction of being",
+    "is located in",
+    "is designated by",
+    "is directed by"
+  ]
+}

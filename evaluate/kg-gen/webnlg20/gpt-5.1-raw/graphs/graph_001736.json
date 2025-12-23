@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "83-minute movie Death on a Factory Farm",
+    "Sarah Teale",
+    "Death on a Factory Farm",
+    "Jamie Lawrence",
+    "Tom Simon",
+    "movie",
+    "83-minute movie",
+    "producer",
+    "music composer"
+  ],
+  "relations": [
+    [
+      "Sarah Teale",
+      "had role",
+      "producer"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "movie"
+    ],
+    [
+      "83-minute movie Death on a Factory Farm",
+      "has title",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "83-minute movie Death on a Factory Farm",
+      "is a",
+      "movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is described as",
+      "83-minute movie"
+    ],
+    [
+      "Tom Simon",
+      "was producer of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Jamie Lawrence",
+      "was music composer of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Jamie Lawrence",
+      "had role",
+      "music composer"
+    ],
+    [
+      "Sarah Teale",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "had role",
+      "producer"
+    ]
+  ],
+  "edges": [
+    "directed",
+    "is a",
+    "produced",
+    "was music composer of",
+    "had role",
+    "was producer of",
+    "is described as",
+    "has title"
+  ]
+}

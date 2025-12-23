@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "1095",
+    "length of 1095",
+    "sea level",
+    "83.2 meters",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has length described as",
+      "length of 1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2 meters"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has length",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is 83.2 meters above",
+      "sea level"
+    ],
+    [
+      "length of 1095",
+      "has value",
+      "1095"
+    ]
+  ],
+  "edges": [
+    "has length described as",
+    "has elevation",
+    "has length",
+    "has value",
+    "is 83.2 meters above"
+  ]
+}

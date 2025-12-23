@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Maharashtra Open",
+    "tournament",
+    "India",
+    "Association of Tennis Professionals",
+    "tennis tournament",
+    "2008 Chennai Open",
+    "Chennai Open"
+  ],
+  "relations": [
+    [
+      "2008 Chennai Open",
+      "was held in",
+      "India"
+    ],
+    [
+      "tournament",
+      "is a part of",
+      "Maharashtra Open"
+    ],
+    [
+      "2008 Chennai Open",
+      "is a",
+      "tennis tournament"
+    ],
+    [
+      "2008 Chennai Open",
+      "is a part of",
+      "Maharashtra Open"
+    ],
+    [
+      "2008 Chennai Open",
+      "was organized by",
+      "Association of Tennis Professionals"
+    ]
+  ],
+  "edges": [
+    "was held in",
+    "is a part of",
+    "was organized by",
+    "is a"
+  ]
+}

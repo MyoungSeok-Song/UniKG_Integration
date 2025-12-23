@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Newcastle Jets",
+    "Blagoja ` Billy ' Celeski",
+    "footballer",
+    "midfielder",
+    "Australian"
+  ],
+  "relations": [
+    [
+      "Blagoja ` Billy ' Celeski",
+      "plays as",
+      "Newcastle Jets"
+    ],
+    [
+      "Blagoja ` Billy ' Celeski",
+      "plays as",
+      "midfielder"
+    ],
+    [
+      "midfielder",
+      "for",
+      "Newcastle Jets"
+    ],
+    [
+      "Blagoja ` Billy ' Celeski",
+      "is",
+      "Australian"
+    ],
+    [
+      "Blagoja ` Billy ' Celeski",
+      "is",
+      "footballer"
+    ]
+  ],
+  "edges": [
+    "plays as",
+    "for",
+    "is"
+  ]
+}

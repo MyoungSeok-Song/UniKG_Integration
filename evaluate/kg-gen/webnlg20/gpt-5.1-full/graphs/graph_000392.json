@@ -1,0 +1,154 @@
+{
+  "entities": [
+    "Guadalajara",
+    "Mexicans",
+    "condensed milk",
+    "dessert",
+    "chopped fruits",
+    "raisins",
+    "main ingredients",
+    "leaders",
+    "Bionico",
+    "currency",
+    "peso",
+    "sour cream",
+    "Mexico",
+    "shredded coconut",
+    "granola",
+    "Silvano Aureoles Conejo"
+  ],
+  "relations": [
+    [
+      "shredded coconut",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "Mexico",
+      "has leader",
+      "Silvano Aureoles Conejo"
+    ],
+    [
+      "chopped fruits",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "granola"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "Bionico",
+      "has",
+      "main ingredients"
+    ],
+    [
+      "Silvano Aureoles Conejo",
+      "is one of",
+      "leaders"
+    ],
+    [
+      "Mexico",
+      "has",
+      "leaders"
+    ],
+    [
+      "Bionico",
+      "comes from",
+      "Guadalajara"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "condensed milk"
+    ],
+    [
+      "raisins",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "raisins"
+    ],
+    [
+      "condensed milk",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "peso",
+      "has currency",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "sour cream"
+    ],
+    [
+      "sour cream",
+      "is one of",
+      "main ingredients"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "shredded coconut"
+    ],
+    [
+      "Bionico",
+      "is served as",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "has main ingredient",
+      "chopped fruits"
+    ],
+    [
+      "Mexicans",
+      "inhabit",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served as",
+      "Mexico"
+    ],
+    [
+      "peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "granola",
+      "is one of",
+      "main ingredients"
+    ]
+  ],
+  "edges": [
+    "has currency",
+    "has main ingredient",
+    "has leader",
+    "is inhabited by",
+    "comes from",
+    "inhabit",
+    "has",
+    "is one of",
+    "is served as",
+    "is a"
+  ]
+}

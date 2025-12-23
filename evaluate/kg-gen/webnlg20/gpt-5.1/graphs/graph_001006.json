@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "MotorSport Vision",
+    "Thurleigh",
+    "Bedford Autodrome",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organisation for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "is operating organisation for",
+    "is located in"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Thoroughbred",
+    "1892-1901",
+    "racehorse",
+    "Omnium II",
+    "France"
+  ],
+  "relations": [
+    [
+      "Omnium II",
+      "is a",
+      "Thoroughbred"
+    ],
+    [
+      "Omnium II",
+      "has lifespan",
+      "1892-1901"
+    ],
+    [
+      "Omnium II",
+      "located in",
+      "France"
+    ],
+    [
+      "Omnium II",
+      "is a",
+      "racehorse"
+    ]
+  ],
+  "edges": [
+    "has lifespan",
+    "is a",
+    "located in"
+  ]
+}

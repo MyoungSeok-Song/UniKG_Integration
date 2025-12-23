@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "song",
+    "vocals",
+    "Afrojack",
+    "No Beef",
+    "singer",
+    "Dutch producer",
+    "American DJ",
+    "Miss Palmer",
+    "Steve Aoki"
+  ],
+  "relations": [
+    [
+      "No Beef",
+      "is by",
+      "Afrojack"
+    ],
+    [
+      "Miss Palmer",
+      "is",
+      "singer"
+    ],
+    [
+      "No Beef",
+      "is a",
+      "song"
+    ],
+    [
+      "No Beef",
+      "is in collaboration with",
+      "Steve Aoki"
+    ],
+    [
+      "vocals",
+      "are from",
+      "Miss Palmer"
+    ],
+    [
+      "Steve Aoki",
+      "is",
+      "American DJ"
+    ],
+    [
+      "No Beef",
+      "features vocals from",
+      "Miss Palmer"
+    ],
+    [
+      "Afrojack",
+      "is",
+      "Dutch producer"
+    ]
+  ],
+  "edges": [
+    "is",
+    "features vocals from",
+    "is in collaboration with",
+    "is a",
+    "are from",
+    "is by"
+  ]
+}

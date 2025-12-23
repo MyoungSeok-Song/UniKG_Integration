@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "London",
+    "15/04/1986",
+    "headquarters",
+    "BBC",
+    "Bananaman",
+    "Bill Oddie",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "BBC",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "headquarters"
+    ],
+    [
+      "Bananaman",
+      "was last aired on",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "was last aired on",
+      "15/04/1986"
+    ],
+    [
+      "Bananaman",
+      "had as one of its stars",
+      "Bill Oddie"
+    ],
+    [
+      "headquarters",
+      "is",
+      "Broadcasting House"
+    ],
+    [
+      "Broadcasting House",
+      "is located in",
+      "London"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is",
+    "had as one of its stars",
+    "was last aired on"
+  ]
+}

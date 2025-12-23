@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "human being",
+    "Aquiles Guzman",
+    "Aquiles Guzmán",
+    "flyweight class"
+  ],
+  "relations": [
+    [
+      "Aquiles Guzman",
+      "also known as",
+      "Aquiles Guzmán"
+    ],
+    [
+      "Aquiles Guzman",
+      "competes in",
+      "flyweight class"
+    ],
+    [
+      "Aquiles Guzmán",
+      "also known as",
+      "Aquiles Guzman"
+    ],
+    [
+      "Aquiles Guzmán",
+      "is a",
+      "human being"
+    ],
+    [
+      "Aquiles Guzmán",
+      "competes in",
+      "flyweight class"
+    ],
+    [
+      "Aquiles Guzman",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "also known as",
+    "is a",
+    "competes in"
+  ]
+}

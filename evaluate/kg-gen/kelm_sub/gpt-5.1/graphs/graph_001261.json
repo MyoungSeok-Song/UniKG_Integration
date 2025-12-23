@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Valladolid",
+    "head of government",
+    "Mayor",
+    "Alvaro Casares Casado",
+    "province of Valladolid",
+    "Spain",
+    "Berceruelo",
+    "municipal leader"
+  ],
+  "relations": [
+    [
+      "head of government",
+      "in",
+      "Berceruelo"
+    ],
+    [
+      "Alvaro Casares Casado",
+      "is",
+      "head of government"
+    ],
+    [
+      "municipal leader",
+      "of",
+      "Berceruelo"
+    ],
+    [
+      "Berceruelo",
+      "is in",
+      "Spain"
+    ],
+    [
+      "municipal leader",
+      "is",
+      "Mayor"
+    ],
+    [
+      "province of Valladolid",
+      "of",
+      "Valladolid"
+    ],
+    [
+      "Berceruelo",
+      "is located in",
+      "province of Valladolid"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is",
+    "of",
+    "in",
+    "is in"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "human settlement",
+    "Ansar",
+    "Lebanon",
+    "Nabatieh District"
+  ],
+  "relations": [
+    [
+      "Nabatieh District",
+      "is located in",
+      "Lebanon"
+    ],
+    [
+      "Ansar",
+      "is located in",
+      "Nabatieh District"
+    ],
+    [
+      "Ansar",
+      "is located in",
+      "Lebanon"
+    ],
+    [
+      "Ansar",
+      "is a",
+      "human settlement"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

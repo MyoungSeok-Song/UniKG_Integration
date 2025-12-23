@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "participant",
+    "COBRA",
+    "Aart Kemink"
+  ],
+  "relations": [
+    [
+      "COBRA",
+      "was a",
+      "COBRA"
+    ],
+    [
+      "Aart Kemink",
+      "was a",
+      "participant"
+    ],
+    [
+      "Aart Kemink",
+      "was a participant in",
+      "COBRA"
+    ]
+  ],
+  "edges": [
+    "was a participant in",
+    "was a"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Universal Music Group",
+    "Polydor Records",
+    "parent company"
+  ],
+  "relations": [
+    [
+      "Universal Music Group",
+      "is parent company of",
+      "Polydor Records"
+    ],
+    [
+      "Polydor Records",
+      "has parent company",
+      "Universal Music Group"
+    ],
+    [
+      "Universal Music Group",
+      "is",
+      "parent company"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is parent company of",
+    "has parent company"
+  ]
+}

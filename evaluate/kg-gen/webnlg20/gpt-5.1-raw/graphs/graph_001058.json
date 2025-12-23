@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Happy Xmas (War Is Over)",
+    "Imagine",
+    "the song Happy Xmas (War Is Over)",
+    "the song Imagine",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "the song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "the song Happy Xmas (War Is Over)",
+      "is also called",
+      "Happy Xmas (War Is Over)"
+    ],
+    [
+      "the song Imagine",
+      "is also called",
+      "Imagine"
+    ],
+    [
+      "the song Imagine",
+      "was followed by the release of",
+      "the song Happy Xmas (War Is Over)"
+    ]
+  ],
+  "edges": [
+    "was followed by the release of",
+    "is also called",
+    "is by"
+  ]
+}

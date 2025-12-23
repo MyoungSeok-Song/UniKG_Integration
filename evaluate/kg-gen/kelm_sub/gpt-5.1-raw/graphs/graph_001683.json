@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "20 January 1933",
+    "dub actor",
+    "film actor",
+    "Gérard Hernandez",
+    "Valladolid",
+    "France"
+  ],
+  "relations": [
+    [
+      "Gérard Hernandez",
+      "was born on",
+      "20 January 1933"
+    ],
+    [
+      "Gérard Hernandez",
+      "is a",
+      "film actor"
+    ],
+    [
+      "Gérard Hernandez",
+      "was born in",
+      "France"
+    ],
+    [
+      "Valladolid",
+      "is in",
+      "France"
+    ],
+    [
+      "Gérard Hernandez",
+      "is a",
+      "dub actor"
+    ],
+    [
+      "Gérard Hernandez",
+      "was born in",
+      "Valladolid"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Madrid",
+    "ENAIRE",
+    "610 metres",
+    "sea level",
+    "Adolfo Suárez Madrid-Barajas Airport"
+  ],
+  "relations": [
+    [
+      "610 metres",
+      "is above",
+      "sea level"
+    ],
+    [
+      "ENAIRE",
+      "is based in",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suárez Madrid-Barajas Airport",
+      "has elevation of",
+      "610 metres"
+    ],
+    [
+      "Adolfo Suárez Madrid-Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ]
+  ],
+  "edges": [
+    "is above",
+    "has elevation of",
+    "is operated by",
+    "is based in"
+  ]
+}

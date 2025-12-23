@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "11.5",
+    "June 11, 1929",
+    "418476000000.0",
+    "1249.6 days",
+    "31 July 2016",
+    "1147 Stavropolis",
+    "Julian Day 2457600.5",
+    "Grigory Neujmin"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6 days"
+    ],
+    [
+      "31 July 2016",
+      "has Julian day",
+      "Julian Day 2457600.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "31 July 2016"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "June 11, 1929"
+    ],
+    [
+      "1147 Stavropolis",
+      "has absolute magnitude",
+      "11.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "Grigory Neujmin"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ]
+  ],
+  "edges": [
+    "has Julian day",
+    "has apoapsis",
+    "has epoch",
+    "has orbital period",
+    "was discovered by",
+    "has absolute magnitude"
+  ]
+}

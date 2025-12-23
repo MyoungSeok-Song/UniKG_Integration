@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Hamble Common Camp",
+    "Iron Age promontory hillfort",
+    "Iron Age",
+    "Hampshire"
+  ],
+  "relations": [
+    [
+      "Iron Age promontory hillfort",
+      "located in",
+      "Hampshire"
+    ],
+    [
+      "Hamble Common Camp",
+      "is site of",
+      "Iron Age promontory hillfort"
+    ],
+    [
+      "Iron Age promontory hillfort",
+      "is from period",
+      "Iron Age"
+    ],
+    [
+      "Hamble Common Camp",
+      "located in",
+      "Hampshire"
+    ]
+  ],
+  "edges": [
+    "is site of",
+    "located in",
+    "is from period"
+  ]
+}

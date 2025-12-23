@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "places in Germany",
+    "Germany",
+    "Volksgarten",
+    "Volksgarten (disambiguation)"
+  ],
+  "relations": [
+    [
+      "places in Germany",
+      "are in",
+      "Germany"
+    ],
+    [
+      "Volksgarten",
+      "can refer to",
+      "Volksgarten (disambiguation)"
+    ],
+    [
+      "Volksgarten",
+      "can refer to",
+      "places in Germany"
+    ]
+  ],
+  "edges": [
+    "can refer to",
+    "are in"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "F55 javelin",
+    "Zhang Ying Bin",
+    "China",
+    "paralympic athlete"
+  ],
+  "relations": [
+    [
+      "Zhang Ying Bin",
+      "is from",
+      "China"
+    ],
+    [
+      "Zhang Ying Bin",
+      "is a",
+      "paralympic athlete"
+    ],
+    [
+      "Zhang Ying Bin",
+      "competes mainly in",
+      "F55 javelin"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "competes mainly in",
+    "is from"
+  ]
+}

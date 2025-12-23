@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Guadalajara",
+    "dessert",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "can be found in",
+      "Guadalajara"
+    ],
+    [
+      "dessert",
+      "can be found in",
+      "Guadalajara"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "can be found in"
+  ]
+}

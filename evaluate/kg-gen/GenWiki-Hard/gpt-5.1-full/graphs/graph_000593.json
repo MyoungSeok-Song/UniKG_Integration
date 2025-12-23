@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "YCCA",
+    "Chinchilla",
+    "Queensland",
+    "Chinchilla Airport",
+    "airport",
+    "ICAO",
+    "Australia",
+    "IATA"
+  ],
+  "relations": [
+    [
+      "Queensland",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Chinchilla Airport",
+      "has IATA code",
+      "Chinchilla Airport"
+    ],
+    [
+      "Chinchilla Airport",
+      "is in",
+      "Queensland"
+    ],
+    [
+      "Chinchilla",
+      "is in",
+      "Queensland"
+    ],
+    [
+      "Chinchilla Airport",
+      "is an",
+      "airport"
+    ],
+    [
+      "Chinchilla Airport",
+      "has ICAO code",
+      "YCCA"
+    ],
+    [
+      "Chinchilla Airport",
+      "serves",
+      "Chinchilla"
+    ],
+    [
+      "Chinchilla Airport",
+      "is in",
+      "Australia"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "has IATA code",
+    "is an",
+    "has ICAO code",
+    "is in"
+  ]
+}

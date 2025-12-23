@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Steve Bright",
+    "Bananaman",
+    "Tim Brooke-Taylor",
+    "BBC"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "is broadcast on",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "starred",
+      "Tim Brooke-Taylor"
+    ],
+    [
+      "Bananaman",
+      "was created by",
+      "Steve Bright"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "was created by",
+    "is broadcast on"
+  ]
+}

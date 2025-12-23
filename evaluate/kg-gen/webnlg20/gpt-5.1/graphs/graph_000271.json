@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "song",
+    "Stargate",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Stargate",
+      "produced",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "is a"
+  ]
+}

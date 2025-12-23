@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "association football player",
+    "August 21, 1986",
+    "Israel",
+    "Israel women's national football team",
+    "Haifa",
+    "Michal Ravitz"
+  ],
+  "relations": [
+    [
+      "Michal Ravitz",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Michal Ravitz",
+      "is a member of",
+      "Israel women's national football team"
+    ],
+    [
+      "Michal Ravitz",
+      "was born in",
+      "Israel"
+    ],
+    [
+      "Michal Ravitz",
+      "was born in",
+      "August 21, 1986"
+    ],
+    [
+      "Haifa",
+      "is in",
+      "Israel"
+    ],
+    [
+      "Michal Ravitz",
+      "was born in",
+      "Haifa"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is a member of",
+    "was born in"
+  ]
+}

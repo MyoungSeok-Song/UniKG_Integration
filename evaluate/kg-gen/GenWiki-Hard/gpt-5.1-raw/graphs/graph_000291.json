@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "capital",
+    "Sica Sica",
+    "small town",
+    "Aroma Province",
+    "La Paz Department",
+    "Bolivia",
+    "western Bolivia"
+  ],
+  "relations": [
+    [
+      "Sica Sica",
+      "is",
+      "capital"
+    ],
+    [
+      "Aroma Province",
+      "is in",
+      "La Paz Department"
+    ],
+    [
+      "western Bolivia",
+      "is in",
+      "Bolivia"
+    ],
+    [
+      "Sica Sica",
+      "is in",
+      "Aroma Province"
+    ],
+    [
+      "Sica Sica",
+      "is in",
+      "Bolivia"
+    ],
+    [
+      "Sica Sica",
+      "is capital of",
+      "Aroma Province"
+    ],
+    [
+      "La Paz Department",
+      "is in",
+      "western Bolivia"
+    ],
+    [
+      "Aroma Province",
+      "is in",
+      "Bolivia"
+    ],
+    [
+      "Sica Sica",
+      "is in",
+      "western Bolivia"
+    ],
+    [
+      "Sica Sica",
+      "is a",
+      "small town"
+    ],
+    [
+      "Sica Sica",
+      "is in",
+      "La Paz Department"
+    ],
+    [
+      "La Paz Department",
+      "is in",
+      "Bolivia"
+    ],
+    [
+      "Aroma Province",
+      "is in",
+      "western Bolivia"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is capital of",
+    "is a",
+    "is"
+  ]
+}

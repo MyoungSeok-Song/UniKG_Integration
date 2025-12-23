@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Fuxin Mongol Autonomous County",
+    "Fuxin City",
+    "China",
+    "Northeast China",
+    "Liaoning"
+  ],
+  "relations": [
+    [
+      "Liaoning",
+      "is in",
+      "Northeast China"
+    ],
+    [
+      "Northeast China",
+      "is in",
+      "China"
+    ],
+    [
+      "Fuxin Mongol Autonomous County",
+      "is under the administration of",
+      "Fuxin City"
+    ],
+    [
+      "Fuxin Mongol Autonomous County",
+      "is also known as",
+      "Fuxin Mongol Autonomous County"
+    ],
+    [
+      "Fuxin Mongol Autonomous County",
+      "is in",
+      "Liaoning"
+    ]
+  ],
+  "edges": [
+    "is under the administration of",
+    "is also known as",
+    "is in"
+  ]
+}

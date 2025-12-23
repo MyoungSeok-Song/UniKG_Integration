@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "government",
+    "unitary state",
+    "Kingdom of England"
+  ],
+  "relations": [
+    [
+      "Kingdom of England",
+      "used",
+      "unitary state"
+    ],
+    [
+      "unitary state",
+      "form of",
+      "government"
+    ]
+  ],
+  "edges": [
+    "used",
+    "form of"
+  ]
+}

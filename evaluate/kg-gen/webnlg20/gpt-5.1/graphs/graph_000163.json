@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "Tom Simon",
+    "music",
+    "Sarah Teale",
+    "movie",
+    "Geof Bartz",
+    "83 minute movie",
+    "Death on a Factory Farm",
+    "Jamie Lawrence",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Geof Bartz",
+      "edited",
+      "Death on a Factory Farm"
+    ],
+    [
+      "HBO",
+      "released",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was released by",
+      "HBO"
+    ],
+    [
+      "movie",
+      "is a",
+      "Death on a Factory Farm"
+    ],
+    [
+      "music",
+      "for",
+      "movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "83 minute movie"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed",
+      "music"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was released by",
+    "directed",
+    "edited",
+    "for",
+    "composed",
+    "released"
+  ]
+}

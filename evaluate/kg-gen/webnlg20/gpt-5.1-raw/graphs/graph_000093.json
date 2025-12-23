@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Contributing Property",
+    "2000",
+    "Pennsylvania",
+    "Maryland",
+    "Frederick County",
+    "Adams County",
+    "Adams County, Pennsylvania",
+    "11th Mississippi Infantry Monument",
+    "Frederick County, Maryland",
+    "southwest"
+  ],
+  "relations": [
+    [
+      "Adams County",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "Frederick County",
+      "is located in",
+      "Maryland"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is categorized as",
+      "Contributing Property"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "was established in",
+      "2000"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is situated in",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "Frederick County, Maryland",
+      "is southwest of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "Adams County, Pennsylvania",
+      "has to its southwest",
+      "Frederick County, Maryland"
+    ]
+  ],
+  "edges": [
+    "is situated in",
+    "is southwest of",
+    "has to its southwest",
+    "was established in",
+    "is categorized as",
+    "is located in"
+  ]
+}

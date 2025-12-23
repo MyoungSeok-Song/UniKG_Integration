@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "children's TV series",
+    "Bad Penny",
+    "English speaking series"
+  ],
+  "relations": [
+    [
+      "Bad Penny",
+      "is",
+      "children's TV series"
+    ],
+    [
+      "English speaking series",
+      "is also known as",
+      "Bad Penny"
+    ],
+    [
+      "English speaking series",
+      "is",
+      "children's TV series"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is also known as"
+  ]
+}

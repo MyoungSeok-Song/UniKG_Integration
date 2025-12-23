@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Tatra 163",
+    "Tatra",
+    "Tatra T 400",
+    "Tatra 148"
+  ],
+  "relations": [
+    [
+      "Tatra 148",
+      "is predecessor of",
+      "Tatra 163"
+    ],
+    [
+      "Tatra",
+      "is manufacturer of",
+      "Tatra 163"
+    ],
+    [
+      "Tatra T 400",
+      "is successor of",
+      "Tatra 163"
+    ],
+    [
+      "Tatra 163",
+      "is successor of",
+      "Tatra 148"
+    ],
+    [
+      "Tatra 163",
+      "is predecessor of",
+      "Tatra T 400"
+    ]
+  ],
+  "edges": [
+    "is predecessor of",
+    "is manufacturer of",
+    "is successor of"
+  ]
+}

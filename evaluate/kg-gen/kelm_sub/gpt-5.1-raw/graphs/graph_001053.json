@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Philippines women's national basketball team",
+    "team",
+    "Patrick Aquino",
+    "Philippines",
+    "national sports team"
+  ],
+  "relations": [
+    [
+      "team",
+      "is in",
+      "Philippines"
+    ],
+    [
+      "Philippines women's national basketball team",
+      "is in",
+      "Philippines"
+    ],
+    [
+      "Philippines women's national basketball team",
+      "is a",
+      "national sports team"
+    ],
+    [
+      "team",
+      "is a",
+      "national sports team"
+    ],
+    [
+      "team",
+      "is coached by",
+      "Patrick Aquino"
+    ],
+    [
+      "national sports team",
+      "is in",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is coached by"
+  ]
+}

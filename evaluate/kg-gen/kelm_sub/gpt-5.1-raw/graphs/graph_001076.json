@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "United States",
+    "1980",
+    "KAUT-TV",
+    "Oklahoma",
+    "television station"
+  ],
+  "relations": [
+    [
+      "KAUT-TV",
+      "is a",
+      "television station"
+    ],
+    [
+      "television station",
+      "is in",
+      "Oklahoma"
+    ],
+    [
+      "Oklahoma",
+      "is in",
+      "United States"
+    ],
+    [
+      "KAUT-TV",
+      "was established in",
+      "1980"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is in",
+    "is a"
+  ]
+}

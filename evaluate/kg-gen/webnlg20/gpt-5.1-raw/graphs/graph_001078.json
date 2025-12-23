@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "101 Ukrop Way",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "The College of William and Mary",
+      "is owner of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has address",
+      "101 Ukrop Way"
+    ]
+  ],
+  "edges": [
+    "is owner of",
+    "has address"
+  ]
+}

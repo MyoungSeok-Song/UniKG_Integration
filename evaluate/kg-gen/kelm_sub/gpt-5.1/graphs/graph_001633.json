@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Luxembourg",
+    "Association football team",
+    "15 January 1991",
+    "football player",
+    "Wiltz",
+    "Luxembourg men's national football team",
+    "Kevin Malget"
+  ],
+  "relations": [
+    [
+      "Kevin Malget",
+      "was born on",
+      "Luxembourg"
+    ],
+    [
+      "Kevin Malget",
+      "was born on",
+      "15 January 1991"
+    ],
+    [
+      "Wiltz",
+      "is in",
+      "Luxembourg"
+    ],
+    [
+      "Kevin Malget",
+      "was born on",
+      "Wiltz"
+    ],
+    [
+      "Kevin Malget",
+      "plays for",
+      "Association football team"
+    ],
+    [
+      "Kevin Malget",
+      "plays for",
+      "Luxembourg men's national football team"
+    ],
+    [
+      "Kevin Malget",
+      "is a",
+      "football player"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is in",
+    "is a",
+    "plays for"
+  ]
+}

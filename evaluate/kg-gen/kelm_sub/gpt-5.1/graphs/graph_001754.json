@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Muriel Bouakaz",
+    "Zurich",
+    "female",
+    "association football player",
+    "Switzerland",
+    "3 March 1991"
+  ],
+  "relations": [
+    [
+      "Muriel Bouakaz",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Muriel Bouakaz",
+      "has gender",
+      "female"
+    ],
+    [
+      "Muriel Bouakaz",
+      "was born on",
+      "Zurich"
+    ],
+    [
+      "Muriel Bouakaz",
+      "was born on",
+      "3 March 1991"
+    ],
+    [
+      "Muriel Bouakaz",
+      "is from",
+      "Switzerland"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has gender",
+    "is a",
+    "is from"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "June 14, 1994",
+    "School of Applied Arts",
+    "Israeli nationality",
+    "Liselotte Grschebina",
+    "School of Applied Arts in Stuttgart",
+    "Stuttgart"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli nationality"
+    ],
+    [
+      "Liselotte Grschebina",
+      "studied at",
+      "School of Applied Arts in Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died on",
+      "June 14, 1994"
+    ],
+    [
+      "School of Applied Arts in Stuttgart",
+      "located in",
+      "Stuttgart"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "located in",
+    "studied at",
+    "died on"
+  ]
+}

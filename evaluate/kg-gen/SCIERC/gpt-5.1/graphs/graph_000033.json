@@ -1,0 +1,220 @@
+{
+  "entities": [
+    "MAP estimation framework",
+    "novel approach",
+    "Multiple Instance Learning (MIL)",
+    "covariance-based region features",
+    "PTZ cameras",
+    "wide-area surveillance scenarios",
+    "static cameras",
+    "multiple PTZ cameras",
+    "incoming imagery",
+    "previous approaches",
+    "appearance information",
+    "wide-area settings",
+    "state-of-the-art approaches",
+    "Multiple Instance Learning (MIL) formulation",
+    "slave camera",
+    "geometric information",
+    "correspondences between static cameras",
+    "logistic softmax function",
+    "limitations",
+    "target",
+    "loose registration",
+    "objects",
+    "typical outdoor surveillance settings",
+    "correlation-based information",
+    "camera handoff",
+    "multiple PTZ camera sequences",
+    "master",
+    "model transfer"
+  ],
+  "relations": [
+    [
+      "previous approaches",
+      "relied on",
+      "correlation-based information"
+    ],
+    [
+      "Multiple Instance Learning (MIL) formulation",
+      "uses",
+      "covariance-based region features"
+    ],
+    [
+      "multiple PTZ camera sequences",
+      "occur in",
+      "typical outdoor surveillance settings"
+    ],
+    [
+      "previous approaches",
+      "are not extendable to",
+      "PTZ cameras"
+    ],
+    [
+      "wide-area settings",
+      "include",
+      "PTZ cameras"
+    ],
+    [
+      "novel approach",
+      "is demonstrated with",
+      "multiple PTZ camera sequences"
+    ],
+    [
+      "logistic softmax function",
+      "is of",
+      "covariance-based region features"
+    ],
+    [
+      "slave camera",
+      "uses",
+      "loose registration"
+    ],
+    [
+      "novel approach",
+      "include",
+      "Multiple Instance Learning (MIL) formulation"
+    ],
+    [
+      "novel approach",
+      "can be used in",
+      "wide-area surveillance scenarios"
+    ],
+    [
+      "previous approaches",
+      "relied on",
+      "geometric information"
+    ],
+    [
+      "Multiple Instance Learning (MIL) formulation",
+      "is",
+      "Multiple Instance Learning (MIL)"
+    ],
+    [
+      "Multiple Instance Learning (MIL) formulation",
+      "is based on",
+      "logistic softmax function"
+    ],
+    [
+      "previous approaches",
+      "have",
+      "limitations"
+    ],
+    [
+      "novel approach",
+      "can be used to perform",
+      "camera handoff"
+    ],
+    [
+      "appearance information",
+      "is used for",
+      "correspondences between static cameras"
+    ],
+    [
+      "correlation-based information",
+      "is used for",
+      "correspondences between static cameras"
+    ],
+    [
+      "camera handoff",
+      "is used for",
+      "wide-area surveillance scenarios"
+    ],
+    [
+      "novel approach",
+      "avoids need to perform",
+      "model transfer"
+    ],
+    [
+      "novel approach",
+      "associates",
+      "objects"
+    ],
+    [
+      "geometric information",
+      "is used for",
+      "correspondences between static cameras"
+    ],
+    [
+      "novel approach",
+      "circumvents problems faced by",
+      "previous approaches"
+    ],
+    [
+      "loose registration",
+      "is with",
+      "master"
+    ],
+    [
+      "slave camera",
+      "follows",
+      "target"
+    ],
+    [
+      "novel approach",
+      "is compared with",
+      "state-of-the-art approaches"
+    ],
+    [
+      "slave camera",
+      "bootstraps itself from",
+      "incoming imagery"
+    ],
+    [
+      "Multiple Instance Learning (MIL) formulation",
+      "is within",
+      "MAP estimation framework"
+    ],
+    [
+      "correspondences between static cameras",
+      "involve",
+      "static cameras"
+    ],
+    [
+      "novel approach",
+      "associates across",
+      "multiple PTZ cameras"
+    ],
+    [
+      "previous approaches",
+      "are not extendable to",
+      "wide-area settings"
+    ],
+    [
+      "previous approaches",
+      "relied on",
+      "appearance information"
+    ],
+    [
+      "novel approach",
+      "is evaluated in",
+      "typical outdoor surveillance settings"
+    ]
+  ],
+  "edges": [
+    "circumvents problems faced by",
+    "associates",
+    "is evaluated in",
+    "is of",
+    "are not extendable to",
+    "is",
+    "occur in",
+    "is based on",
+    "is within",
+    "is demonstrated with",
+    "is used for",
+    "have",
+    "follows",
+    "is with",
+    "can be used in",
+    "can be used to perform",
+    "involve",
+    "relied on",
+    "avoids need to perform",
+    "uses",
+    "bootstraps itself from",
+    "include",
+    "is compared with",
+    "associates across"
+  ]
+}

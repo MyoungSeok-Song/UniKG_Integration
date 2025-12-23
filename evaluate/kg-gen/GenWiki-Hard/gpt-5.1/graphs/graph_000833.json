@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "British Columbia",
+    "Mount Edziza",
+    "cinder cone",
+    "Canada",
+    "Coffee Crater",
+    "Holocene period"
+  ],
+  "relations": [
+    [
+      "Mount Edziza",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Mount Edziza",
+      "is in",
+      "British Columbia"
+    ],
+    [
+      "Coffee Crater",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Coffee Crater",
+      "is in",
+      "British Columbia"
+    ],
+    [
+      "Coffee Crater",
+      "was formed during",
+      "Holocene period"
+    ],
+    [
+      "Coffee Crater",
+      "is south of",
+      "Mount Edziza"
+    ],
+    [
+      "British Columbia",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Coffee Crater",
+      "is a",
+      "cinder cone"
+    ]
+  ],
+  "edges": [
+    "was formed during",
+    "is in",
+    "is a",
+    "is south of"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "entities": [
+    "Lotus Eaters",
+    "musician",
+    "Lotus Eaters band",
+    "singer",
+    "1995",
+    "American",
+    "Aaron Turner",
+    "band",
+    "post metal",
+    "post metal genre"
+  ],
+  "relations": [
+    [
+      "post metal genre",
+      "is a",
+      "post metal"
+    ],
+    [
+      "Lotus Eaters",
+      "is also known as",
+      "Lotus Eaters band"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "American"
+    ],
+    [
+      "Lotus Eaters",
+      "is a",
+      "band"
+    ],
+    [
+      "Lotus Eaters band",
+      "is a",
+      "band"
+    ],
+    [
+      "Lotus Eaters band",
+      "is also known as",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "performs",
+      "post metal genre"
+    ],
+    [
+      "Aaron Turner",
+      "performs",
+      "post metal"
+    ],
+    [
+      "Aaron Turner",
+      "is in",
+      "Lotus Eaters band"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "singer"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "musician"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is a",
+    "started performing in",
+    "performs",
+    "is in"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "city",
+    "City Manager",
+    "Ciudad Ayala",
+    "population",
+    "population density",
+    "council-manager",
+    "leader",
+    "government type",
+    "1604",
+    "1777539"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "City Manager"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population",
+      "1777539"
+    ],
+    [
+      "population",
+      "has value",
+      "1777539"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager"
+    ],
+    [
+      "government type",
+      "in",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "government type",
+      "is a",
+      "council-manager"
+    ],
+    [
+      "leader",
+      "is called",
+      "City Manager"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "is a",
+    "in",
+    "has population density",
+    "has government type",
+    "is called",
+    "has leader",
+    "has value"
+  ]
+}

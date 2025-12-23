@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "New Hampshire",
+    "test pilot",
+    "California",
+    "November 18, 1923"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was born on",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "served as",
+      "test pilot"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "November 18, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "served as",
+    "was born on",
+    "died in"
+  ]
+}

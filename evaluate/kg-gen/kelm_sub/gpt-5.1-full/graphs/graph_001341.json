@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "given name",
+    "English language",
+    "Jim Oppy",
+    "Melbourne Football Club",
+    "human being",
+    "language",
+    "member"
+  ],
+  "relations": [
+    [
+      "Jim Oppy",
+      "is a",
+      "human being"
+    ],
+    [
+      "Jim Oppy",
+      "has given name",
+      "Jim Oppy"
+    ],
+    [
+      "English language",
+      "is a",
+      "language"
+    ],
+    [
+      "Jim Oppy",
+      "is member of",
+      "Melbourne Football Club"
+    ],
+    [
+      "Jim Oppy",
+      "has language",
+      "English language"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has given name",
+    "is member of",
+    "has language"
+  ]
+}

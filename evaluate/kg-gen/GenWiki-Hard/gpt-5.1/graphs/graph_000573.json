@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Sachiko Murase",
+    "Japanese",
+    "actress",
+    "1991",
+    "1931",
+    "more than 60 films"
+  ],
+  "relations": [
+    [
+      "Sachiko Murase",
+      "appeared in",
+      "more than 60 films"
+    ],
+    [
+      "Sachiko Murase",
+      "appeared in films until",
+      "1991"
+    ],
+    [
+      "more than 60 films",
+      "between years start",
+      "1931"
+    ],
+    [
+      "more than 60 films",
+      "between years end",
+      "1991"
+    ],
+    [
+      "Sachiko Murase",
+      "appeared in films from",
+      "1931"
+    ],
+    [
+      "Sachiko Murase",
+      "is",
+      "actress"
+    ],
+    [
+      "Sachiko Murase",
+      "is",
+      "Japanese"
+    ]
+  ],
+  "edges": [
+    "between years end",
+    "appeared in films from",
+    "appeared in films until",
+    "appeared in",
+    "between years start",
+    "is"
+  ]
+}

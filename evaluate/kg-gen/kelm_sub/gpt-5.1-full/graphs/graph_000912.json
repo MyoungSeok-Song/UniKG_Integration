@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "US citizen",
+    "William Tubbs",
+    "man",
+    "U.S."
+  ],
+  "relations": [
+    [
+      "William Tubbs",
+      "is",
+      "US citizen"
+    ],
+    [
+      "William Tubbs",
+      "is",
+      "man"
+    ],
+    [
+      "William Tubbs",
+      "was born in",
+      "U.S."
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born in"
+  ]
+}

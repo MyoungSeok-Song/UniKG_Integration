@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Have Mercy",
+    "rock",
+    "United States",
+    "pop",
+    "band"
+  ],
+  "relations": [
+    [
+      "Have Mercy",
+      "is from",
+      "United States"
+    ],
+    [
+      "band",
+      "is from",
+      "United States"
+    ],
+    [
+      "Have Mercy",
+      "has genre",
+      "pop"
+    ],
+    [
+      "Have Mercy",
+      "has genre",
+      "rock"
+    ],
+    [
+      "Have Mercy",
+      "is a",
+      "band"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "has genre",
+    "is a"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "entities": [
+    "experimentation using LSH",
+    "embedding of the points into 2 2",
+    "random-projection based methods",
+    "fast algorithms for nearest neighbor search",
+    "random projection trees",
+    "1 distance",
+    "nearest neighbor (NN) search",
+    "methodology",
+    "2 distance",
+    "available alternatives",
+    "2 NN search",
+    "explicit and exactly distance-preserving embedding",
+    "locality-sensitive hashing (LSH)"
+  ],
+  "relations": [
+    [
+      "1 distance",
+      "uses",
+      "explicit and exactly distance-preserving embedding"
+    ],
+    [
+      "explicit and exactly distance-preserving embedding",
+      "can be combined with",
+      "random-projection based methods"
+    ],
+    [
+      "random-projection based methods",
+      "are for",
+      "2 NN search"
+    ],
+    [
+      "2 NN search",
+      "is a type of",
+      "nearest neighbor (NN) search"
+    ],
+    [
+      "fast algorithms for nearest neighbor search",
+      "are for",
+      "nearest neighbor (NN) search"
+    ],
+    [
+      "methodology",
+      "is based on",
+      "explicit and exactly distance-preserving embedding"
+    ],
+    [
+      "fast algorithms for nearest neighbor search",
+      "have focused on",
+      "2 distance"
+    ],
+    [
+      "locality-sensitive hashing (LSH)",
+      "is used in",
+      "experimentation using LSH"
+    ],
+    [
+      "experimentation using LSH",
+      "shows competitiveness with",
+      "available alternatives"
+    ],
+    [
+      "1 distance",
+      "is contrasted with",
+      "2 distance"
+    ],
+    [
+      "random-projection based methods",
+      "include",
+      "locality-sensitive hashing (LSH)"
+    ],
+    [
+      "methodology",
+      "is combined with",
+      "random-projection based methods"
+    ],
+    [
+      "explicit and exactly distance-preserving embedding",
+      "is",
+      "embedding of the points into 2 2"
+    ],
+    [
+      "random-projection based methods",
+      "include",
+      "random projection trees"
+    ],
+    [
+      "experimentation using LSH",
+      "evaluates",
+      "methodology"
+    ],
+    [
+      "methodology",
+      "is shown to be competitive with",
+      "available alternatives"
+    ]
+  ],
+  "edges": [
+    "can be combined with",
+    "are for",
+    "is used in",
+    "have focused on",
+    "uses",
+    "is contrasted with",
+    "is shown to be competitive with",
+    "is",
+    "include",
+    "evaluates",
+    "is based on",
+    "is combined with",
+    "shows competitiveness with",
+    "is a type of"
+  ]
+}

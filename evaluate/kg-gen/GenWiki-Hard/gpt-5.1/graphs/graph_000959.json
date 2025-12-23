@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "mountain range",
+    "Arizona",
+    "southwest Arizona",
+    "Cabeza Prieta Mountains",
+    "northwestern Sonoran Desert",
+    "Sonoran Desert"
+  ],
+  "relations": [
+    [
+      "Cabeza Prieta Mountains",
+      "are a",
+      "mountain range"
+    ],
+    [
+      "northwestern Sonoran Desert",
+      "is part of",
+      "Sonoran Desert"
+    ],
+    [
+      "southwest Arizona",
+      "is part of",
+      "Arizona"
+    ],
+    [
+      "northwestern Sonoran Desert",
+      "is in",
+      "southwest Arizona"
+    ],
+    [
+      "Cabeza Prieta Mountains",
+      "are a",
+      "northwestern Sonoran Desert"
+    ]
+  ],
+  "edges": [
+    "are a",
+    "is part of",
+    "is in"
+  ]
+}

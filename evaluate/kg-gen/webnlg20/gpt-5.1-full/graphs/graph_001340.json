@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "national anthem of the German Empire",
+    "Liselotte Grschebina",
+    "June 14, 1994",
+    "Das Lied der Deutschen",
+    "German Empire",
+    "May 2, 1908",
+    "Die Wacht Am Rhein"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "German Empire"
+    ],
+    [
+      "national anthem of the German Empire",
+      "is",
+      "Das Lied der Deutschen"
+    ],
+    [
+      "German Empire",
+      "has",
+      "national anthem of the German Empire"
+    ],
+    [
+      "national anthem of the German Empire",
+      "is also",
+      "Die Wacht Am Rhein"
+    ],
+    [
+      "German Empire",
+      "has national anthem",
+      "Die Wacht Am Rhein"
+    ],
+    [
+      "German Empire",
+      "has national anthem",
+      "Das Lied der Deutschen"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died on",
+      "June 14, 1994"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "May 2, 1908"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is also",
+    "is",
+    "has",
+    "died on",
+    "has national anthem"
+  ]
+}

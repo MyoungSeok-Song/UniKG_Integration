@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "1604.0",
+    "UTC offset -6 time zone",
+    "governator",
+    "population density",
+    "Ciudad Ayala",
+    "time zone",
+    "city",
+    "leader"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is in",
+      "time zone"
+    ],
+    [
+      "population density",
+      "has",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "UTC offset -6 time zone"
+    ],
+    [
+      "UTC offset -6 time zone",
+      "has UTC offset",
+      "UTC offset -6 time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader called",
+      "governator"
+    ],
+    [
+      "leader",
+      "is called",
+      "governator"
+    ],
+    [
+      "UTC offset -6 time zone",
+      "is a",
+      "time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "leader"
+    ]
+  ],
+  "edges": [
+    "has UTC offset",
+    "is called",
+    "has",
+    "has population density",
+    "has leader called",
+    "is in",
+    "is a"
+  ]
+}

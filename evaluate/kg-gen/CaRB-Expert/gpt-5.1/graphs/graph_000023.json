@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "the incident",
+    "Alexander",
+    "his entire career",
+    "this incident",
+    "his career",
+    "he"
+  ],
+  "relations": [
+    [
+      "Alexander",
+      "spoke after",
+      "this incident"
+    ],
+    [
+      "his career",
+      "is same as",
+      "his entire career"
+    ],
+    [
+      "Alexander",
+      "had never been so lucky in",
+      "his entire career"
+    ],
+    [
+      "Alexander",
+      "had never been so lucky in",
+      "his career"
+    ],
+    [
+      "Alexander",
+      "is referred to by",
+      "he"
+    ],
+    [
+      "this incident",
+      "is same as",
+      "the incident"
+    ],
+    [
+      "the incident",
+      "is same as",
+      "this incident"
+    ],
+    [
+      "he",
+      "refers to",
+      "Alexander"
+    ],
+    [
+      "his entire career",
+      "is same as",
+      "his career"
+    ]
+  ],
+  "edges": [
+    "had never been so lucky in",
+    "is same as",
+    "is referred to by",
+    "refers to",
+    "spoke after"
+  ]
+}

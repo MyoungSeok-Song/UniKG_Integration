@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "largest passenger ports in Europe",
+    "Italy",
+    "total traffic of 8,988,056 people",
+    "Port of Naples",
+    "2007",
+    "8,988,056 people",
+    "Europe",
+    "passenger ports",
+    "largest passenger ports in Italy"
+  ],
+  "relations": [
+    [
+      "total traffic of 8,988,056 people",
+      "equals",
+      "8,988,056 people"
+    ],
+    [
+      "Port of Naples",
+      "had",
+      "total traffic of 8,988,056 people"
+    ],
+    [
+      "Port of Naples",
+      "in",
+      "largest passenger ports in Italy"
+    ],
+    [
+      "largest passenger ports in Europe",
+      "are a subset of",
+      "passenger ports"
+    ],
+    [
+      "largest passenger ports in Italy",
+      "are a subset of",
+      "passenger ports"
+    ],
+    [
+      "Port of Naples",
+      "in",
+      "largest passenger ports in Europe"
+    ],
+    [
+      "largest passenger ports in Europe",
+      "are located in",
+      "Europe"
+    ],
+    [
+      "largest passenger ports in Italy",
+      "are located in",
+      "Italy"
+    ],
+    [
+      "total traffic of 8,988,056 people",
+      "in",
+      "2007"
+    ]
+  ],
+  "edges": [
+    "are a subset of",
+    "had",
+    "in",
+    "equals"
+  ]
+}

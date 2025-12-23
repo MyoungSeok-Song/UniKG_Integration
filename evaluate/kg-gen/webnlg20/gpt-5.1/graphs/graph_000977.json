@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "UTC offset",
+    "governator",
+    "Ciudad Ayala",
+    "population density",
+    "Mexican city",
+    "Mexican city of Ciudad Ayala",
+    "leader",
+    "1604",
+    "-6"
+  ],
+  "relations": [
+    [
+      "UTC offset",
+      "of",
+      "Mexican city of Ciudad Ayala"
+    ],
+    [
+      "Mexican city of Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "leader",
+      "is known as",
+      "governator"
+    ],
+    [
+      "population density",
+      "of",
+      "Mexican city of Ciudad Ayala"
+    ],
+    [
+      "Mexican city of Ciudad Ayala",
+      "has UTC offset",
+      "-6"
+    ],
+    [
+      "Mexican city of Ciudad Ayala",
+      "is run by",
+      "leader"
+    ],
+    [
+      "Mexican city of Ciudad Ayala",
+      "is",
+      "Ciudad Ayala"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of",
+    "has population density",
+    "is known as",
+    "has UTC offset",
+    "is run by"
+  ]
+}

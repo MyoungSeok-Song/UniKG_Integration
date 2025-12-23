@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "George Allen & Unwin",
+    "The Fellowship of the Ring",
+    "J.R.R. Tolkien"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "was published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ]
+  ],
+  "edges": [
+    "was published by",
+    "was written by"
+  ]
+}

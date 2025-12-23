@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Prime Minister",
+    "title",
+    "leader",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "Israel",
+      "leader title is",
+      "Prime Minister"
+    ],
+    [
+      "Israel",
+      "has leader",
+      "leader"
+    ],
+    [
+      "leader",
+      "has title",
+      "Prime Minister"
+    ]
+  ],
+  "edges": [
+    "has leader",
+    "has title",
+    "leader title is"
+  ]
+}

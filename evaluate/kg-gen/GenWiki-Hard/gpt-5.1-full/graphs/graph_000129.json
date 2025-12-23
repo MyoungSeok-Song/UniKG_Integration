@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "head coach",
+    "Cincinnati Bearcats Baseball Team",
+    "American",
+    "Xavier",
+    "Scott Googins",
+    "2006 season",
+    "University of Cincinnati",
+    "Musketeers baseball team",
+    "Cincinnati Bearcats",
+    "June 6, 2017",
+    "college baseball coach"
+  ],
+  "relations": [
+    [
+      "Scott Googins",
+      "is",
+      "college baseball coach"
+    ],
+    [
+      "Scott Googins",
+      "is",
+      "head coach"
+    ],
+    [
+      "Cincinnati Bearcats Baseball Team",
+      "is baseball team of",
+      "University of Cincinnati"
+    ],
+    [
+      "Scott Googins",
+      "is head coach of",
+      "Cincinnati Bearcats Baseball Team"
+    ],
+    [
+      "Scott Googins",
+      "is",
+      "American"
+    ],
+    [
+      "Scott Googins",
+      "left",
+      "Xavier"
+    ],
+    [
+      "Scott Googins",
+      "was hired on",
+      "June 6, 2017"
+    ],
+    [
+      "Scott Googins",
+      "was skipper of Musketeers baseball team since",
+      "2006 season"
+    ],
+    [
+      "Scott Googins",
+      "was skipper of",
+      "Musketeers baseball team"
+    ]
+  ],
+  "edges": [
+    "is head coach of",
+    "was skipper of",
+    "left",
+    "is",
+    "was skipper of Musketeers baseball team since",
+    "was hired on",
+    "is baseball team of"
+  ]
+}

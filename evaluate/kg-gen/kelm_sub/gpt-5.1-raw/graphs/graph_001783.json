@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "New Jersey",
+    "television actor",
+    "United States",
+    "film actor",
+    "Leslie Ackerman",
+    "August 2, 1956"
+  ],
+  "relations": [
+    [
+      "Leslie Ackerman",
+      "was born on",
+      "August 2, 1956"
+    ],
+    [
+      "Leslie Ackerman",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Leslie Ackerman",
+      "was born in",
+      "New Jersey"
+    ],
+    [
+      "Leslie Ackerman",
+      "is a",
+      "television actor"
+    ],
+    [
+      "Leslie Ackerman",
+      "is a",
+      "film actor"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

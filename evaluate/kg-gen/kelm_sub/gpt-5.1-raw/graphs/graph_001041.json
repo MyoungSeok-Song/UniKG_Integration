@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Irish Sea",
+    "United Kingdom",
+    "River Aeron",
+    "Wales"
+  ],
+  "relations": [
+    [
+      "River Aeron",
+      "is in",
+      "Wales"
+    ],
+    [
+      "River Aeron",
+      "flows into",
+      "Irish Sea"
+    ],
+    [
+      "River Aeron",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Wales",
+      "is in",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "flows into",
+    "is in"
+  ]
+}

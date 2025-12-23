@@ -1,0 +1,160 @@
+{
+  "entities": [
+    "applicability",
+    "useful structure",
+    "hidden Markov models",
+    "supervised training data",
+    "effective models",
+    "labeled examples",
+    "unsupervised methods",
+    "unsupervised fashion",
+    "semi-supervised methods",
+    "supervised methods",
+    "field structured extraction tasks",
+    "quality of the learned structure",
+    "prior knowledge",
+    "small amounts of labeled data",
+    "domains",
+    "desired solutions",
+    "field structured text",
+    "classified advertisements",
+    "bibliographic citations",
+    "current information extraction techniques",
+    "unlabeled examples",
+    "general unsupervised HMM learning"
+  ],
+  "relations": [
+    [
+      "unsupervised methods",
+      "attain accuracies comparable to",
+      "supervised methods"
+    ],
+    [
+      "unsupervised methods",
+      "use",
+      "unlabeled examples"
+    ],
+    [
+      "prior knowledge",
+      "is about",
+      "desired solutions"
+    ],
+    [
+      "quality of the learned structure",
+      "is improved in",
+      "domains"
+    ],
+    [
+      "semi-supervised methods",
+      "use",
+      "small amounts of labeled data"
+    ],
+    [
+      "prior knowledge",
+      "improves",
+      "quality of the learned structure"
+    ],
+    [
+      "supervised methods",
+      "use",
+      "labeled examples"
+    ],
+    [
+      "small amounts of labeled data",
+      "are used by",
+      "semi-supervised methods"
+    ],
+    [
+      "useful structure",
+      "are learned in",
+      "domains"
+    ],
+    [
+      "hidden Markov models",
+      "provide suitable generative model for",
+      "field structured text"
+    ],
+    [
+      "field structured extraction tasks",
+      "use",
+      "field structured text"
+    ],
+    [
+      "applicability",
+      "is limited by need for",
+      "supervised training data"
+    ],
+    [
+      "unsupervised methods",
+      "are applied in",
+      "domains"
+    ],
+    [
+      "prior knowledge",
+      "can be used to learn",
+      "effective models"
+    ],
+    [
+      "unsupervised methods",
+      "use",
+      "unsupervised fashion"
+    ],
+    [
+      "hidden Markov models",
+      "are",
+      "hidden Markov models"
+    ],
+    [
+      "current information extraction techniques",
+      "require",
+      "supervised training data"
+    ],
+    [
+      "effective models",
+      "are learned in",
+      "unsupervised fashion"
+    ],
+    [
+      "unlabeled examples",
+      "are used by",
+      "unsupervised methods"
+    ],
+    [
+      "field structured extraction tasks",
+      "include",
+      "bibliographic citations"
+    ],
+    [
+      "field structured extraction tasks",
+      "include",
+      "classified advertisements"
+    ],
+    [
+      "labeled examples",
+      "are used by",
+      "supervised methods"
+    ],
+    [
+      "applicability",
+      "is of",
+      "current information extraction techniques"
+    ]
+  ],
+  "edges": [
+    "require",
+    "is improved in",
+    "are used by",
+    "are learned in",
+    "attain accuracies comparable to",
+    "provide suitable generative model for",
+    "are",
+    "improves",
+    "is of",
+    "can be used to learn",
+    "is about",
+    "is limited by need for",
+    "include",
+    "use",
+    "are applied in"
+  ]
+}

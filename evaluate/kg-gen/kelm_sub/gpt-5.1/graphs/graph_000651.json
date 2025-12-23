@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Konyukhi",
+    "Barnaul Urban District",
+    "Russia",
+    "posyolok"
+  ],
+  "relations": [
+    [
+      "Barnaul Urban District",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Konyukhi",
+      "is in",
+      "Barnaul Urban District"
+    ],
+    [
+      "Konyukhi",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Konyukhi",
+      "is a",
+      "posyolok"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

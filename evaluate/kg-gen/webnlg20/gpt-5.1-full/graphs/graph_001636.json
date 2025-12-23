@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C league"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is nicknamed",
+      "Asa Gigante"
+    ],
+    [
+      "Campeonato Brasileiro Série C league",
+      "refers to",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Série C league"
+    ]
+  ],
+  "edges": [
+    "is nicknamed",
+    "refers to",
+    "plays in league"
+  ]
+}

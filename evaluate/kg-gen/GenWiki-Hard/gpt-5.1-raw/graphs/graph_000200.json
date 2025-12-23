@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "War of the Confederation",
+    "Battle of Casma",
+    "Chile",
+    "Peru–Bolivian Confederation",
+    "12 January 1839"
+  ],
+  "relations": [
+    [
+      "Battle of Casma",
+      "was a confrontation during",
+      "War of the Confederation"
+    ],
+    [
+      "Battle of Casma",
+      "occurred on",
+      "12 January 1839"
+    ],
+    [
+      "War of the Confederation",
+      "was a conflict between",
+      "Peru–Bolivian Confederation"
+    ],
+    [
+      "Battle of Casma",
+      "occurred during",
+      "War of the Confederation"
+    ],
+    [
+      "War of the Confederation",
+      "was a conflict between",
+      "Chile"
+    ]
+  ],
+  "edges": [
+    "was a conflict between",
+    "occurred on",
+    "was a confrontation during",
+    "occurred during"
+  ]
+}

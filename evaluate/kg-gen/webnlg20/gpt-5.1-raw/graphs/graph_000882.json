@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "The Two Towers",
+    "fantasy",
+    "fantasy literary genre",
+    "July 29, 1954",
+    "George Allen & Unwin",
+    "literary genre",
+    "The Hobbit",
+    "J.R.R Tolkien",
+    "The Fellowship of the Ring",
+    "Fellowship of the Ring"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "author is",
+      "J.R.R Tolkien"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was followed by",
+      "The Two Towers"
+    ],
+    [
+      "The Hobbit",
+      "came before",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "George Allen & Unwin",
+      "published",
+      "Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released on",
+      "July 29, 1954"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "belongs to",
+      "fantasy literary genre"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "was followed by",
+    "author is",
+    "was released on",
+    "published",
+    "came before"
+  ]
+}

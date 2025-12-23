@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "2001",
+    "career",
+    "Zhang",
+    "family name",
+    "Zen Chong",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Zen Chong",
+      "has",
+      "career"
+    ],
+    [
+      "Zen Chong",
+      "is a",
+      "human being"
+    ],
+    [
+      "family name",
+      "is",
+      "Zhang"
+    ],
+    [
+      "career",
+      "began in",
+      "2001"
+    ],
+    [
+      "Zen Chong",
+      "has family name",
+      "Zhang"
+    ],
+    [
+      "Zen Chong",
+      "has",
+      "family name"
+    ]
+  ],
+  "edges": [
+    "began in",
+    "has",
+    "has family name",
+    "is a",
+    "is"
+  ]
+}

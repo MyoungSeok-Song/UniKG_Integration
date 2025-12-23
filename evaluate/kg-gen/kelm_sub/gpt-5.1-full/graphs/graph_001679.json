@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "first woman to write a science fiction book",
+    "Pamela Zoline",
+    "science fiction",
+    "1941",
+    "writer",
+    "painter",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Pamela Zoline",
+      "is a",
+      "painter"
+    ],
+    [
+      "Pamela Zoline",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Pamela Zoline",
+      "was born in",
+      "1941"
+    ],
+    [
+      "Pamela Zoline",
+      "writes",
+      "science fiction"
+    ],
+    [
+      "Pamela Zoline",
+      "is a",
+      "writer"
+    ],
+    [
+      "Pamela Zoline",
+      "was the",
+      "first woman to write a science fiction book"
+    ]
+  ],
+  "edges": [
+    "writes",
+    "was the",
+    "is a",
+    "was born in"
+  ]
+}

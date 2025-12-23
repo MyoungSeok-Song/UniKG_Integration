@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "rock music",
+    "Proto-punk",
+    "music subgenre"
+  ],
+  "relations": [
+    [
+      "music subgenre",
+      "of",
+      "rock music"
+    ],
+    [
+      "Proto-punk",
+      "is a",
+      "music subgenre"
+    ],
+    [
+      "Proto-punk",
+      "is a music subgenre of",
+      "rock music"
+    ]
+  ],
+  "edges": [
+    "is a music subgenre of",
+    "of",
+    "is a"
+  ]
+}

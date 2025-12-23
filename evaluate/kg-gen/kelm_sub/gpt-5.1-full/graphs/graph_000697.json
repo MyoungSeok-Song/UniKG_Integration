@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "eminent human being",
+    "country",
+    "length of the country",
+    "man who walked the length of the country",
+    "1751",
+    "man",
+    "William Garret Forbes"
+  ],
+  "relations": [
+    [
+      "William Garret Forbes",
+      "is known for being an",
+      "eminent human being"
+    ],
+    [
+      "man who walked the length of the country",
+      "walked",
+      "length of the country"
+    ],
+    [
+      "length of the country",
+      "is part of",
+      "country"
+    ],
+    [
+      "William Garret Forbes",
+      "was born in",
+      "1751"
+    ],
+    [
+      "William Garret Forbes",
+      "is a",
+      "man who walked the length of the country"
+    ],
+    [
+      "William Garret Forbes",
+      "is a",
+      "man"
+    ],
+    [
+      "William Garret Forbes",
+      "walked",
+      "length of the country"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "walked",
+    "is known for being an",
+    "is part of"
+  ]
+}

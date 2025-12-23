@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Preston St Mary",
+    "Rooksey Green",
+    "English county of Suffolk",
+    "hamlet",
+    "parish of Preston St Mary",
+    "Suffolk",
+    "Babergh District"
+  ],
+  "relations": [
+    [
+      "Babergh District",
+      "is in",
+      "English county of Suffolk"
+    ],
+    [
+      "parish of Preston St Mary",
+      "is in",
+      "Babergh District"
+    ],
+    [
+      "Rooksey Green",
+      "is in",
+      "parish of Preston St Mary"
+    ],
+    [
+      "Rooksey Green",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Suffolk",
+      "is",
+      "English county of Suffolk"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a"
+  ]
+}

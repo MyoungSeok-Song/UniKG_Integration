@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "location",
+    "Pesaro",
+    "San Giovanni Battista",
+    "Italy"
+  ],
+  "relations": [
+    [
+      "San Giovanni Battista",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Pesaro",
+      "is in",
+      "Italy"
+    ],
+    [
+      "San Giovanni Battista",
+      "is a",
+      "location"
+    ],
+    [
+      "San Giovanni Battista",
+      "is in",
+      "Pesaro"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

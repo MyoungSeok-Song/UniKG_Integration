@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Bandung",
+    "Ridwan Kamil Mosque",
+    "mosque",
+    "Indonesia",
+    "Al-Irsyad Mosque"
+  ],
+  "relations": [
+    [
+      "Bandung",
+      "located in",
+      "Indonesia"
+    ],
+    [
+      "Al-Irsyad Mosque",
+      "located in",
+      "Indonesia"
+    ],
+    [
+      "Al-Irsyad Mosque",
+      "is a",
+      "mosque"
+    ],
+    [
+      "Al-Irsyad Mosque",
+      "is also known as",
+      "Ridwan Kamil Mosque"
+    ],
+    [
+      "Ridwan Kamil Mosque",
+      "is a",
+      "mosque"
+    ],
+    [
+      "Ridwan Kamil Mosque",
+      "located in",
+      "Bandung"
+    ],
+    [
+      "Ridwan Kamil Mosque",
+      "located in",
+      "Indonesia"
+    ],
+    [
+      "Al-Irsyad Mosque",
+      "located in",
+      "Bandung"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is a",
+    "located in"
+  ]
+}

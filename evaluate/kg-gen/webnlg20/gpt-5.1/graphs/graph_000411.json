@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Nie Haisheng",
+    "Hubei",
+    "People's Republic of China",
+    "Hubei province",
+    "Shenzhou 6 mission",
+    "Zaoyang",
+    "October 13th, 1964",
+    "China"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "was born on",
+      "Zaoyang"
+    ],
+    [
+      "Zaoyang",
+      "is in",
+      "Hubei province"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13th, 1964"
+    ],
+    [
+      "Hubei province",
+      "is in",
+      "People's Republic of China"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 6 mission"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was part of",
+    "is in"
+  ]
+}

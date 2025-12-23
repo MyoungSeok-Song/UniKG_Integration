@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Cavan Gaelic football clubs",
+    "Cavan Senior Football Championship",
+    "club competition",
+    "Gaelic Athletic Association"
+  ],
+  "relations": [
+    [
+      "Cavan Senior Football Championship",
+      "is a",
+      "club competition"
+    ],
+    [
+      "Cavan Senior Football Championship",
+      "is between",
+      "Cavan Gaelic football clubs"
+    ],
+    [
+      "Cavan Gaelic football clubs",
+      "are a subset of",
+      "Cavan Gaelic football clubs"
+    ],
+    [
+      "Cavan Senior Football Championship",
+      "is a competition of",
+      "Gaelic Athletic Association"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "are a subset of",
+    "is between",
+    "is a competition of"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Denmark",
+    "Rigensgade",
+    "Copenhagen",
+    "Stokhusgade",
+    "Øster Voldgade"
+  ],
+  "relations": [
+    [
+      "Stokhusgade",
+      "is linked with",
+      "Øster Voldgade"
+    ],
+    [
+      "Copenhagen",
+      "is located in",
+      "Denmark"
+    ],
+    [
+      "Stokhusgade",
+      "is linked with",
+      "Rigensgade"
+    ],
+    [
+      "Rigensgade",
+      "is linked with",
+      "Øster Voldgade"
+    ],
+    [
+      "Stokhusgade",
+      "is located in",
+      "Copenhagen"
+    ],
+    [
+      "Stokhusgade",
+      "has literal meaning",
+      "Stokhusgade"
+    ],
+    [
+      "Stokhusgade",
+      "is located in",
+      "central Copenhagen"
+    ],
+    [
+      "Stokhusgade",
+      "is located in",
+      "Denmark"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is linked with",
+    "has literal meaning"
+  ]
+}

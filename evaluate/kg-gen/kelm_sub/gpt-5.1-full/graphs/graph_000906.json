@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Chhabili",
+    "Hindi film",
+    "1960",
+    "India"
+  ],
+  "relations": [
+    [
+      "India",
+      "is from",
+      "Chhabili"
+    ],
+    [
+      "Chhabili",
+      "is",
+      "Hindi film"
+    ],
+    [
+      "1960",
+      "is release year of",
+      "Chhabili"
+    ],
+    [
+      "Chhabili",
+      "was released in",
+      "1960"
+    ],
+    [
+      "Chhabili",
+      "is from",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was released in",
+    "is from"
+  ]
+}

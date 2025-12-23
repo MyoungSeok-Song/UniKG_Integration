@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Spanish language film",
+    "Pedro Damián",
+    "Alfonso Arau",
+    "Mexico",
+    "Mojado Power"
+  ],
+  "relations": [
+    [
+      "Mojado Power",
+      "stars",
+      "Pedro Damián"
+    ],
+    [
+      "Mojado Power",
+      "is a",
+      "Spanish language film"
+    ],
+    [
+      "Mojado Power",
+      "was produced in",
+      "Mexico"
+    ],
+    [
+      "Mojado Power",
+      "stars",
+      "Alfonso Arau"
+    ]
+  ],
+  "edges": [
+    "was produced in",
+    "is a",
+    "stars"
+  ]
+}

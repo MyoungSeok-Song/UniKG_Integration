@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "human being",
+    "Assita Toure",
+    "Touré family",
+    "swimming"
+  ],
+  "relations": [
+    [
+      "Assita Toure",
+      "is a",
+      "human being"
+    ],
+    [
+      "Assita Toure",
+      "is a member of",
+      "Touré family"
+    ],
+    [
+      "Assita Toure",
+      "is involved in",
+      "swimming"
+    ]
+  ],
+  "edges": [
+    "is involved in",
+    "is a member of",
+    "is a"
+  ]
+}

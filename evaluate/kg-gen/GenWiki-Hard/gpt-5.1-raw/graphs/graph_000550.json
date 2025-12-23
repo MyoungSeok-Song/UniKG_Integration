@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "OR 339",
+    "Oregon state highway",
+    "Oregon",
+    "Oregon Route 339",
+    "Washington state line",
+    "Milton-Freewater",
+    "Washington",
+    "Ferndale"
+  ],
+  "relations": [
+    [
+      "Oregon Route 339",
+      "has alias",
+      "OR 339"
+    ],
+    [
+      "OR 339",
+      "runs to",
+      "Milton-Freewater"
+    ],
+    [
+      "Oregon state highway",
+      "is in",
+      "Oregon"
+    ],
+    [
+      "Washington state line",
+      "is in",
+      "Washington"
+    ],
+    [
+      "OR 339",
+      "is a",
+      "Oregon state highway"
+    ],
+    [
+      "Oregon Route 339",
+      "is in",
+      "Oregon"
+    ],
+    [
+      "Washington state line",
+      "is near",
+      "Ferndale"
+    ],
+    [
+      "Oregon Route 339",
+      "runs from",
+      "Washington state line"
+    ],
+    [
+      "OR 339",
+      "is in",
+      "Oregon"
+    ],
+    [
+      "Oregon Route 339",
+      "runs to",
+      "Milton-Freewater"
+    ],
+    [
+      "OR 339",
+      "runs from",
+      "Washington state line"
+    ],
+    [
+      "Oregon Route 339",
+      "is a",
+      "Oregon state highway"
+    ]
+  ],
+  "edges": [
+    "runs from",
+    "has alias",
+    "is in",
+    "runs to",
+    "is a",
+    "is near"
+  ]
+}

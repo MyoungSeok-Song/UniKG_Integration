@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "RAAF Base Mallala",
+    "aerodrome",
+    "South Australia"
+  ],
+  "relations": [
+    [
+      "RAAF Base Mallala",
+      "has",
+      "aerodrome"
+    ],
+    [
+      "RAAF Base Mallala",
+      "is located in",
+      "South Australia"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has"
+  ]
+}

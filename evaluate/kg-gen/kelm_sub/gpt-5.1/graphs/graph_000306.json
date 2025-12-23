@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "video game",
+    "Gothos",
+    "Microsoft Windows"
+  ],
+  "relations": [
+    [
+      "Gothos",
+      "is for",
+      "Microsoft Windows"
+    ],
+    [
+      "Gothos",
+      "is a",
+      "video game"
+    ],
+    [
+      "video game",
+      "runs on",
+      "Microsoft Windows"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "runs on",
+    "is a"
+  ]
+}

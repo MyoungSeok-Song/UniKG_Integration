@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Nurhan Atasoy",
+    "Republic of Turkey",
+    "Turkish",
+    "primary language spoken in Turkey",
+    "Turkey",
+    "Turkish national",
+    "Turkish citizenship"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "has",
+      "Turkish citizenship"
+    ],
+    [
+      "Turkey",
+      "has full name",
+      "Republic of Turkey"
+    ],
+    [
+      "Turkey",
+      "has",
+      "primary language spoken in Turkey"
+    ],
+    [
+      "primary language spoken in Turkey",
+      "is",
+      "Turkish"
+    ],
+    [
+      "Republic of Turkey",
+      "has short name",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turkish national"
+    ]
+  ],
+  "edges": [
+    "has full name",
+    "is a",
+    "has",
+    "has short name",
+    "is"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "population density of 1604",
+    "Pacific Daylight time zone",
+    "1604",
+    "Ciudad Ayala"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604"
+    ],
+    [
+      "population density of 1604",
+      "has value",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Pacific Daylight time zone"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is in",
+    "has value"
+  ]
+}

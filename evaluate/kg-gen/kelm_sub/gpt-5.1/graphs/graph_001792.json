@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "hurling",
+    "Causeway",
+    "Republic of Ireland",
+    "male hurler",
+    "Martin Casey",
+    "1950",
+    "County Kerry"
+  ],
+  "relations": [
+    [
+      "Martin Casey",
+      "was born in",
+      "1950"
+    ],
+    [
+      "Martin Casey",
+      "plays",
+      "hurling"
+    ],
+    [
+      "Martin Casey",
+      "is a",
+      "male hurler"
+    ],
+    [
+      "Causeway",
+      "is in",
+      "County Kerry"
+    ],
+    [
+      "Martin Casey",
+      "plays",
+      "Republic of Ireland"
+    ],
+    [
+      "Martin Casey",
+      "was born in",
+      "Causeway"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is in",
+    "is a",
+    "plays"
+  ]
+}

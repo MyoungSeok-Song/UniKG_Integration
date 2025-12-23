@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "$211,200,000",
+    "energy company",
+    "Pennsylvania",
+    "operating income",
+    "AmeriGas",
+    "$380,700,000",
+    "net income",
+    "King of Prussia, Pennsylvania",
+    "United States"
+  ],
+  "relations": [
+    [
+      "AmeriGas",
+      "has",
+      "net income"
+    ],
+    [
+      "AmeriGas",
+      "serves",
+      "United States"
+    ],
+    [
+      "AmeriGas",
+      "is an",
+      "energy company"
+    ],
+    [
+      "AmeriGas",
+      "has operating income of",
+      "$380,700,000"
+    ],
+    [
+      "King of Prussia, Pennsylvania",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "AmeriGas",
+      "is located in",
+      "King of Prussia, Pennsylvania"
+    ],
+    [
+      "net income",
+      "amount",
+      "$211,200,000"
+    ],
+    [
+      "operating income",
+      "amount",
+      "$380,700,000"
+    ],
+    [
+      "AmeriGas",
+      "has net income of",
+      "$211,200,000"
+    ],
+    [
+      "AmeriGas",
+      "has",
+      "operating income"
+    ]
+  ],
+  "edges": [
+    "amount",
+    "is an",
+    "serves",
+    "has",
+    "is located in",
+    "has operating income of",
+    "has net income of"
+  ]
+}

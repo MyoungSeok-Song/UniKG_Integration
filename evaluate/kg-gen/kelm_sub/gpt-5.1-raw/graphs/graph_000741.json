@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "taxon",
+    "amaurobiidae",
+    "Alloclubionoides",
+    "genus"
+  ],
+  "relations": [
+    [
+      "Alloclubionoides",
+      "is a genus of",
+      "amaurobiidae"
+    ],
+    [
+      "Alloclubionoides",
+      "is a",
+      "genus"
+    ],
+    [
+      "amaurobiidae",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a genus of",
+    "is a"
+  ]
+}

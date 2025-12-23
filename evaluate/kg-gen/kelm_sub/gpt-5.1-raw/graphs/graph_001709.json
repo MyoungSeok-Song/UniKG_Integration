@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Leon van Dijk",
+    "association football player",
+    "Enschede",
+    "Kingdom of the Netherlands",
+    "March 9, 1992",
+    "1.87 m tall"
+  ],
+  "relations": [
+    [
+      "Leon van Dijk",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Leon van Dijk",
+      "has height",
+      "1.87 m tall"
+    ],
+    [
+      "Leon van Dijk",
+      "was born in",
+      "Kingdom of the Netherlands"
+    ],
+    [
+      "Leon van Dijk",
+      "was born on",
+      "March 9, 1992"
+    ],
+    [
+      "Leon van Dijk",
+      "was born in",
+      "Enschede"
+    ],
+    [
+      "Enschede",
+      "is in",
+      "Kingdom of the Netherlands"
+    ]
+  ],
+  "edges": [
+    "has height",
+    "was born in",
+    "is a",
+    "is in",
+    "was born on"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Istanbul",
+    "Turkey",
+    "January 13th, 1983",
+    "EuroBasket 2013 team",
+    "Ender Arslan",
+    "Turkish basketball player",
+    "man",
+    "Mr. Arslan"
+  ],
+  "relations": [
+    [
+      "Mr. Arslan",
+      "is from",
+      "Turkey"
+    ],
+    [
+      "Ender Arslan",
+      "played for",
+      "EuroBasket 2013 team"
+    ],
+    [
+      "Ender Arslan",
+      "is a",
+      "Turkish basketball player"
+    ],
+    [
+      "Ender Arslan",
+      "was born on",
+      "Istanbul"
+    ],
+    [
+      "Mr. Arslan",
+      "is a",
+      "man"
+    ],
+    [
+      "Ender Arslan",
+      "was born on",
+      "January 13th, 1983"
+    ],
+    [
+      "Ender Arslan",
+      "is the same person as",
+      "Mr. Arslan"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is from",
+    "played for",
+    "is a",
+    "is the same person as"
+  ]
+}

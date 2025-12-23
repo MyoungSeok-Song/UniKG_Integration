@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "fossils",
+    "Carboniferous period",
+    "geologic formation",
+    "Idaho",
+    "Surrett Canyon Formation"
+  ],
+  "relations": [
+    [
+      "Surrett Canyon Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Surrett Canyon Formation",
+      "is in",
+      "Idaho"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Carboniferous period"
+    ],
+    [
+      "Surrett Canyon Formation",
+      "preserves",
+      "fossils"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "preserves",
+    "is a",
+    "date back to"
+  ]
+}

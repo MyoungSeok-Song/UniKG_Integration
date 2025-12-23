@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Harry Carey",
+    "Alliance Films Corporation",
+    "film",
+    "actor",
+    "McVeagh of the South Seas",
+    "Gregory Allen",
+    "1878"
+  ],
+  "relations": [
+    [
+      "McVeagh of the South Seas",
+      "distributed by",
+      "Alliance Films Corporation"
+    ],
+    [
+      "Harry Carey",
+      "born in",
+      "1878"
+    ],
+    [
+      "Harry Carey",
+      "is a",
+      "actor"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "directed by",
+      "Harry Carey"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "directed by",
+      "Gregory Allen"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "directed by",
+    "distributed by",
+    "is a"
+  ]
+}

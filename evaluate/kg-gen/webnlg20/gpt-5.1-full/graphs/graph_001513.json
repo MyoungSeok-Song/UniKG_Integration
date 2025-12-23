@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "electric guitar",
+    "Aaron Turner",
+    "1995",
+    "band",
+    "musician",
+    "post metal musician",
+    "Lotus Eaters",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "is in",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "plays",
+      "electric guitar"
+    ],
+    [
+      "Aaron Turner",
+      "is from",
+      "United States"
+    ],
+    [
+      "Lotus Eaters",
+      "is a",
+      "band"
+    ],
+    [
+      "United States",
+      "is the same as",
+      "United States"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "musician"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "post metal musician"
+    ],
+    [
+      "Lotus Eaters",
+      "is the same as",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "started performing in",
+    "plays",
+    "is from",
+    "is in",
+    "is the same as",
+    "is a"
+  ]
+}

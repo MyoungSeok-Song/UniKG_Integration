@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "New Order Story",
+    "New Order",
+    "New Order 316",
+    "New Order 511",
+    "band",
+    "2001",
+    "live album"
+  ],
+  "relations": [
+    [
+      "New Order 316",
+      "is followed by",
+      "New Order 511"
+    ],
+    [
+      "New Order 316",
+      "is a",
+      "live album"
+    ],
+    [
+      "New Order",
+      "is a",
+      "band"
+    ],
+    [
+      "New Order 316",
+      "was released in",
+      "2001"
+    ],
+    [
+      "New Order 316",
+      "is followed by",
+      "New Order Story"
+    ],
+    [
+      "New Order 316",
+      "is by",
+      "New Order"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is by",
+    "is followed by",
+    "is a"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "gram staining",
+    "Virgibacillus halotolerans",
+    "taxon",
+    "Gram positive bacteria",
+    "virgibacillus species"
+  ],
+  "relations": [
+    [
+      "Virgibacillus halotolerans",
+      "is",
+      "Gram positive bacteria"
+    ],
+    [
+      "Virgibacillus halotolerans",
+      "has taxon",
+      "Virgibacillus halotolerans"
+    ],
+    [
+      "Virgibacillus halotolerans",
+      "is",
+      "gram staining"
+    ],
+    [
+      "taxon",
+      "has name",
+      "Virgibacillus halotolerans"
+    ],
+    [
+      "Virgibacillus halotolerans",
+      "is",
+      "virgibacillus species"
+    ]
+  ],
+  "edges": [
+    "has taxon",
+    "is",
+    "has name"
+  ]
+}

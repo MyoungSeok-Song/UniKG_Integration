@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "list of artists working in Lynx public art",
+    "artists",
+    "Lynx public art"
+  ],
+  "relations": [
+    [
+      "artists",
+      "work in",
+      "Lynx public art"
+    ],
+    [
+      "list of artists working in Lynx public art",
+      "is",
+      "artists"
+    ],
+    [
+      "artists",
+      "is a list of",
+      "artists"
+    ]
+  ],
+  "edges": [
+    "is a list of",
+    "is",
+    "work in"
+  ]
+}

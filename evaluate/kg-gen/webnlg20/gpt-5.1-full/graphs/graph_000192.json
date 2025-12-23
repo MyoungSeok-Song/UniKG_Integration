@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Afterplay",
+    "Expect a Miracle",
+    "54.56 minutes",
+    "instrumental music genre",
+    "easy listening genre",
+    "compilation album"
+  ],
+  "relations": [
+    [
+      "Afterplay",
+      "follows",
+      "Expect a Miracle"
+    ],
+    [
+      "Expect a Miracle",
+      "is of genre",
+      "instrumental music genre"
+    ],
+    [
+      "Afterplay",
+      "refers to",
+      "Afterplay"
+    ],
+    [
+      "Expect a Miracle",
+      "was followed by",
+      "Afterplay"
+    ],
+    [
+      "Expect a Miracle",
+      "is of genre",
+      "easy listening genre"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "54.56 minutes"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "compilation album"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "refers to",
+    "was followed by",
+    "is of genre",
+    "follows",
+    "is a"
+  ]
+}

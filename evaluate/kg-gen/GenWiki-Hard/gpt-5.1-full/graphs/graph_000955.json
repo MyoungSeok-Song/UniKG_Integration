@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Manuripi",
+    "airstrip",
+    "Bolivia",
+    "Pando Department",
+    "Manuripi River",
+    "Manuripi Airport",
+    "ICAO : SLMN"
+  ],
+  "relations": [
+    [
+      "Manuripi River",
+      "is in",
+      "Pando Department"
+    ],
+    [
+      "Pando Department",
+      "is in",
+      "Bolivia"
+    ],
+    [
+      "Manuripi Airport",
+      "has ICAO code",
+      "ICAO : SLMN"
+    ],
+    [
+      "Manuripi",
+      "is on",
+      "Manuripi River"
+    ],
+    [
+      "Manuripi Airport",
+      "is in",
+      "Bolivia"
+    ],
+    [
+      "Manuripi Airport",
+      "is a",
+      "airstrip"
+    ],
+    [
+      "Manuripi Airport",
+      "is in",
+      "Pando Department"
+    ],
+    [
+      "Manuripi Airport",
+      "serves",
+      "Manuripi"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "serves",
+    "has ICAO code",
+    "is on",
+    "is in"
+  ]
+}

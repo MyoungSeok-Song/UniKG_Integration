@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Sunnyvale",
+    "Sunnyvale, California",
+    "United States of America",
+    "United States",
+    "Liquid Engines",
+    "California"
+  ],
+  "relations": [
+    [
+      "Sunnyvale, California",
+      "is located in",
+      "United States"
+    ],
+    [
+      "California",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Liquid Engines",
+      "is located in",
+      "Sunnyvale, California"
+    ],
+    [
+      "Sunnyvale",
+      "is located in",
+      "California"
+    ],
+    [
+      "Liquid Engines",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

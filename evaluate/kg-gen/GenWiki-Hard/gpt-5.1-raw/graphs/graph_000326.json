@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Geophysical Institute",
+    "meteorologist",
+    "Meteorological Institute",
+    "Hamburg University",
+    "German",
+    "Geophysical ( later Meteorological ) Institute of Hamburg University",
+    "Karl Brocks",
+    "29 January 1912",
+    "29 May 1972"
+  ],
+  "relations": [
+    [
+      "Geophysical Institute",
+      "is part of",
+      "Hamburg University"
+    ],
+    [
+      "Geophysical ( later Meteorological ) Institute of Hamburg University",
+      "is part of",
+      "Hamburg University"
+    ],
+    [
+      "Meteorological Institute",
+      "is part of",
+      "Hamburg University"
+    ],
+    [
+      "Karl Brocks",
+      "has occupation",
+      "meteorologist"
+    ],
+    [
+      "Karl Brocks",
+      "was member of",
+      "Geophysical ( later Meteorological ) Institute of Hamburg University"
+    ],
+    [
+      "Karl Brocks",
+      "was born on",
+      "29 January 1912"
+    ],
+    [
+      "Karl Brocks",
+      "has nationality",
+      "German"
+    ],
+    [
+      "Karl Brocks",
+      "died on",
+      "29 May 1972"
+    ]
+  ],
+  "edges": [
+    "was member of",
+    "is part of",
+    "was born on",
+    "has occupation",
+    "has nationality",
+    "died on"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "27 April 2002",
+    "television show",
+    "MGP Nordic 2002",
+    "MGP Nordic 2006"
+  ],
+  "relations": [
+    [
+      "MGP Nordic 2006",
+      "follows",
+      "MGP Nordic 2002"
+    ],
+    [
+      "MGP Nordic 2002",
+      "is a",
+      "television show"
+    ],
+    [
+      "MGP Nordic 2002",
+      "was followed by",
+      "MGP Nordic 2006"
+    ],
+    [
+      "MGP Nordic 2002",
+      "ended on",
+      "27 April 2002"
+    ]
+  ],
+  "edges": [
+    "ended on",
+    "is a",
+    "was followed by",
+    "follows"
+  ]
+}

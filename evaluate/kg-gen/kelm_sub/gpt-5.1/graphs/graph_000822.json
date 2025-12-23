@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Antaeotricha",
+    "ianthina",
+    "taxon",
+    "Antaeotricha ianthina"
+  ],
+  "relations": [
+    [
+      "Antaeotricha ianthina",
+      "is species of",
+      "Antaeotricha"
+    ],
+    [
+      "ianthina",
+      "has taxon",
+      "Antaeotricha ianthina"
+    ],
+    [
+      "Antaeotricha ianthina",
+      "is",
+      "taxon"
+    ],
+    [
+      "Antaeotricha ianthina",
+      "is taxon of",
+      "ianthina"
+    ],
+    [
+      "Antaeotricha",
+      "has species",
+      "Antaeotricha ianthina"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has species",
+    "is species of",
+    "is taxon of",
+    "has taxon"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "given name",
+    "East Fremantle Football Club",
+    "English language",
+    "Chris Masten",
+    "human being",
+    "Chris"
+  ],
+  "relations": [
+    [
+      "Chris Masten",
+      "uses",
+      "English language"
+    ],
+    [
+      "Chris Masten",
+      "plays for",
+      "East Fremantle Football Club"
+    ],
+    [
+      "Chris Masten",
+      "is a",
+      "human being"
+    ],
+    [
+      "Chris",
+      "is a",
+      "given name"
+    ],
+    [
+      "Chris Masten",
+      "has given name",
+      "Chris"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "has given name",
+    "uses",
+    "is a"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "entities": [
+    "building",
+    "The Mason School of Business",
+    "Virginia",
+    "Mason School of Business building",
+    "101 Ukrop Way",
+    "Robert A M Stern",
+    "building completion date",
+    "Mason School of Business",
+    "01/06/2007",
+    "architect",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "Mason School of Business building",
+      "has building completion date",
+      "01/06/2007"
+    ],
+    [
+      "Mason School of Business",
+      "is located in",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Mason School of Business building",
+      "has architect",
+      "Robert A M Stern"
+    ],
+    [
+      "Mason School of Business building",
+      "is a",
+      "building"
+    ],
+    [
+      "Mason School of Business",
+      "has building",
+      "Mason School of Business building"
+    ],
+    [
+      "building completion date",
+      "is",
+      "01/06/2007"
+    ],
+    [
+      "Mason School of Business",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "building",
+      "has architect",
+      "Robert A M Stern"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has address",
+      "101 Ukrop Way"
+    ],
+    [
+      "Mason School of Business",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "The Mason School of Business",
+      "is also known as",
+      "Mason School of Business"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has address",
+    "is located in",
+    "has building",
+    "is",
+    "is located at",
+    "is also known as",
+    "has building completion date",
+    "has architect"
+  ]
+}

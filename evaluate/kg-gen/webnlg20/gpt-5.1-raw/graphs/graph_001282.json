@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "editor",
+    "Death on a Factory Farm",
+    "film",
+    "Geof Bartz"
+  ],
+  "relations": [
+    [
+      "Geof Bartz",
+      "is editor of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Geof Bartz",
+      "is",
+      "editor"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is",
+    "is editor of"
+  ]
+}

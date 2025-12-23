@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "absolute magnitude",
+    "apoapsis",
+    "418476000000.0",
+    "1147 Stavropolis",
+    "June 11th, 1929",
+    "Grigory Neujmin",
+    "11.5"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11th, 1929"
+    ],
+    [
+      "absolute magnitude",
+      "of",
+      "1147 Stavropolis"
+    ],
+    [
+      "1147 Stavropolis",
+      "has absolute magnitude",
+      "11.5"
+    ],
+    [
+      "Grigory Neujmin",
+      "discovered",
+      "1147 Stavropolis"
+    ],
+    [
+      "absolute magnitude",
+      "has value",
+      "11.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0"
+    ]
+  ],
+  "edges": [
+    "has absolute magnitude",
+    "was discovered on",
+    "discovered",
+    "has apoapsis",
+    "has value",
+    "of"
+  ]
+}

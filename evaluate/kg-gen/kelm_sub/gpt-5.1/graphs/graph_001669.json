@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "protein-coding gene",
+    "chromosome 7",
+    "ATPase 2",
+    "26S proteasome subunit, ATPase 2",
+    "ortholog",
+    "PSMC2",
+    "26S proteasome subunit",
+    "RPT1"
+  ],
+  "relations": [
+    [
+      "PSMC2",
+      "is located on",
+      "chromosome 7"
+    ],
+    [
+      "PSMC2",
+      "encodes",
+      "26S proteasome subunit, ATPase 2"
+    ],
+    [
+      "RPT1",
+      "is ortholog of",
+      "PSMC2"
+    ],
+    [
+      "PSMC2",
+      "is a",
+      "protein-coding gene"
+    ]
+  ],
+  "edges": [
+    "is located on",
+    "is ortholog of",
+    "is a",
+    "encodes"
+  ]
+}

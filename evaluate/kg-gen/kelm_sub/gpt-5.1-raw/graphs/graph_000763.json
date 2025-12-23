@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Russia",
+    "village",
+    "Keken-Vasilyevka",
+    "subdivisions of Russia"
+  ],
+  "relations": [
+    [
+      "Keken-Vasilyevka",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Keken-Vasilyevka",
+      "is a",
+      "village"
+    ],
+    [
+      "Keken-Vasilyevka",
+      "is one of",
+      "subdivisions of Russia"
+    ],
+    [
+      "subdivisions of Russia",
+      "of",
+      "Russia"
+    ]
+  ],
+  "edges": [
+    "is one of",
+    "is in",
+    "is a",
+    "of"
+  ]
+}

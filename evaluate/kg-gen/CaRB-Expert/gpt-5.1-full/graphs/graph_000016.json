@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "acting jobs",
+    "he",
+    "Elvis impersonator",
+    "Elvis",
+    "short time"
+  ],
+  "relations": [
+    [
+      "he",
+      "tried to find",
+      "acting jobs"
+    ],
+    [
+      "he",
+      "worked for",
+      "short time"
+    ],
+    [
+      "Elvis impersonator",
+      "impersonator of",
+      "Elvis"
+    ],
+    [
+      "he",
+      "worked for",
+      "Elvis impersonator"
+    ]
+  ],
+  "edges": [
+    "impersonator of",
+    "worked for",
+    "tried to find"
+  ]
+}

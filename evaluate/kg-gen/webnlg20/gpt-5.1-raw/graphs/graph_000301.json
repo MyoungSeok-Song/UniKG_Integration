@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Kingdom of England",
+    "Lady Anne Monson",
+    "January 1, 1726",
+    "botany"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "studied",
+      "botany"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born on",
+      "January 1, 1726"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "studied",
+    "was born in"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Thelitcham Monthly",
+    "India",
+    "students of Darul Huda Islamic University",
+    "Malayalam language",
+    "Darul Huda Islamic University",
+    "Kerala",
+    "Islamic cultural magazine"
+  ],
+  "relations": [
+    [
+      "Thelitcham Monthly",
+      "is a",
+      "Islamic cultural magazine"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Darul Huda Islamic University",
+      "is located in",
+      "India"
+    ],
+    [
+      "Darul Huda Islamic University",
+      "is located in",
+      "Kerala"
+    ],
+    [
+      "students of Darul Huda Islamic University",
+      "are students of",
+      "Darul Huda Islamic University"
+    ],
+    [
+      "Thelitcham Monthly",
+      "is published by",
+      "students of Darul Huda Islamic University"
+    ],
+    [
+      "Thelitcham Monthly",
+      "is in",
+      "Malayalam language"
+    ]
+  ],
+  "edges": [
+    "are students of",
+    "is in",
+    "is a",
+    "is located in",
+    "is published by"
+  ]
+}

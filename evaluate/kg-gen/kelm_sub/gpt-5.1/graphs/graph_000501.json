@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Battle of the Duisburg Convoy",
+    "Battle of the Mediterranean",
+    "Mediterranean Sea"
+  ],
+  "relations": [
+    [
+      "Battle of the Duisburg Convoy",
+      "took place in",
+      "Mediterranean Sea"
+    ],
+    [
+      "Battle of the Duisburg Convoy",
+      "is part of",
+      "Battle of the Mediterranean"
+    ]
+  ],
+  "edges": [
+    "took place in",
+    "is part of"
+  ]
+}

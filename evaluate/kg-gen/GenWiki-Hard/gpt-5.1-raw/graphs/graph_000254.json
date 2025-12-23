@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "fungi",
+    "Exobasidiaceae",
+    "division Basidiomycota",
+    "family of fungi",
+    "Basidiomycota",
+    "Exobasidiales",
+    "order Exobasidiales"
+  ],
+  "relations": [
+    [
+      "family of fungi",
+      "is a type of",
+      "fungi"
+    ],
+    [
+      "Exobasidiaceae",
+      "are in division",
+      "division Basidiomycota"
+    ],
+    [
+      "division Basidiomycota",
+      "has name",
+      "Basidiomycota"
+    ],
+    [
+      "Exobasidiaceae",
+      "are in order",
+      "Exobasidiales"
+    ],
+    [
+      "order Exobasidiales",
+      "has name",
+      "Exobasidiales"
+    ],
+    [
+      "Exobasidiaceae",
+      "are in order",
+      "order Exobasidiales"
+    ],
+    [
+      "Exobasidiaceae",
+      "are",
+      "fungi"
+    ],
+    [
+      "Exobasidiaceae",
+      "are in division",
+      "Basidiomycota"
+    ],
+    [
+      "Exobasidiaceae",
+      "are a",
+      "family of fungi"
+    ]
+  ],
+  "edges": [
+    "are in order",
+    "is a type of",
+    "are in division",
+    "are",
+    "has name",
+    "are a"
+  ]
+}

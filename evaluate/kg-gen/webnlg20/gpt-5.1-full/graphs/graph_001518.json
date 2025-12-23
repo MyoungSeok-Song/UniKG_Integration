@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "genre",
+    "punk blues",
+    "Honeymoon Killers' album Turn Me On",
+    "Honeymoon Killers"
+  ],
+  "relations": [
+    [
+      "Honeymoon Killers' album Turn Me On",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "genre",
+      "of",
+      "Honeymoon Killers' album Turn Me On"
+    ],
+    [
+      "Honeymoon Killers",
+      "has album",
+      "Honeymoon Killers' album Turn Me On"
+    ]
+  ],
+  "edges": [
+    "of",
+    "has genre",
+    "has album"
+  ]
+}

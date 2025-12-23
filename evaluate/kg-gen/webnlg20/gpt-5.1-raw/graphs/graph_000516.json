@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "1418",
+    "length",
+    "total number made",
+    "ALCO RS-3",
+    "17068.8",
+    "millimetres"
+  ],
+  "relations": [
+    [
+      "1418",
+      "is total number made of",
+      "ALCO RS-3"
+    ],
+    [
+      "ALCO RS-3",
+      "has total number made",
+      "1418"
+    ],
+    [
+      "ALCO RS-3",
+      "has length value",
+      "17068.8"
+    ],
+    [
+      "17068.8",
+      "measures length of",
+      "ALCO RS-3"
+    ],
+    [
+      "ALCO RS-3",
+      "has attribute",
+      "total number made"
+    ],
+    [
+      "ALCO RS-3",
+      "has length unit",
+      "millimetres"
+    ],
+    [
+      "length",
+      "has unit",
+      "millimetres"
+    ],
+    [
+      "total number made",
+      "has value",
+      "1418"
+    ],
+    [
+      "ALCO RS-3",
+      "has attribute",
+      "length"
+    ],
+    [
+      "length",
+      "has value",
+      "17068.8"
+    ]
+  ],
+  "edges": [
+    "has length unit",
+    "is total number made of",
+    "has total number made",
+    "has attribute",
+    "measures length of",
+    "has unit",
+    "has value",
+    "has length value"
+  ]
+}

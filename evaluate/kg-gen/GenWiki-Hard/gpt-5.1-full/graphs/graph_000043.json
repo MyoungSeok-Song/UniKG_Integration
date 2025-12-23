@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "Ogun State",
+    "Nigeria",
+    "Local Government Area",
+    "south",
+    "headquarters",
+    "Lagos State",
+    "Ogbere",
+    "Ijebu East",
+    "A121 highway",
+    "Lagos Lagoon"
+  ],
+  "relations": [
+    [
+      "Ijebu East",
+      "is in",
+      "Nigeria"
+    ],
+    [
+      "Ogbere",
+      "is on",
+      "A121 highway"
+    ],
+    [
+      "Ijebu East",
+      "has headquarters in",
+      "Ogbere"
+    ],
+    [
+      "Ijebu East",
+      "borders",
+      "Lagos State"
+    ],
+    [
+      "Lagos Lagoon",
+      "is in",
+      "south"
+    ],
+    [
+      "Ijebu East",
+      "is",
+      "Local Government Area"
+    ],
+    [
+      "Lagos State",
+      "is in",
+      "south"
+    ],
+    [
+      "Ogbere",
+      "is",
+      "Ogbere"
+    ],
+    [
+      "Ijebu East",
+      "is in",
+      "Ogun State"
+    ],
+    [
+      "Ijebu East",
+      "borders",
+      "Lagos Lagoon"
+    ],
+    [
+      "headquarters",
+      "is in",
+      "Ogbere"
+    ]
+  ],
+  "edges": [
+    "borders",
+    "is on",
+    "has headquarters in",
+    "is",
+    "is in"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Calvary Temple",
+    "independent megachurch",
+    "Bible",
+    "Hyderabad",
+    "India"
+  ],
+  "relations": [
+    [
+      "Calvary Temple",
+      "is located in",
+      "Hyderabad"
+    ],
+    [
+      "Calvary Temple",
+      "is a",
+      "independent megachurch"
+    ],
+    [
+      "Calvary Temple",
+      "is located in",
+      "India"
+    ],
+    [
+      "Calvary Temple",
+      "is based on",
+      "Bible"
+    ],
+    [
+      "Hyderabad",
+      "is located in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is based on",
+    "is located in"
+  ]
+}

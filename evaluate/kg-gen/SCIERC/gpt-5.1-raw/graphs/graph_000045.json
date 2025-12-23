@@ -1,0 +1,162 @@
+{
+  "entities": [
+    "dynamic programming approach",
+    "affine projection",
+    "2D point correspondences",
+    "hard combinatorial problem",
+    "general trajectories",
+    "global optimality",
+    "Branch and bound strategies",
+    "compact high-pass filters",
+    "motion",
+    "3D articulated tree",
+    "reconstruction",
+    "temporal prior",
+    "exhaustive search",
+    "filter interactions",
+    "smooth motion",
+    "trajectory basis",
+    "cameras",
+    "number of frames",
+    "time complexity"
+  ],
+  "relations": [
+    [
+      "reconstruction",
+      "is of",
+      "3D articulated tree"
+    ],
+    [
+      "reconstruction",
+      "is related to",
+      "affine projection"
+    ],
+    [
+      "reconstruction",
+      "is from",
+      "2D point correspondences"
+    ],
+    [
+      "Branch and bound strategies",
+      "maintain",
+      "global optimality"
+    ],
+    [
+      "3D articulated tree",
+      "undergoes",
+      "motion"
+    ],
+    [
+      "reconstruction",
+      "does not require estimating",
+      "cameras"
+    ],
+    [
+      "trajectory basis",
+      "yields",
+      "hard combinatorial problem"
+    ],
+    [
+      "dynamic programming approach",
+      "leverages",
+      "filter interactions"
+    ],
+    [
+      "dynamic programming approach",
+      "scales linearly in",
+      "number of frames"
+    ],
+    [
+      "Branch and bound strategies",
+      "aim to curb",
+      "time complexity"
+    ],
+    [
+      "compact high-pass filters",
+      "induce",
+      "filter interactions"
+    ],
+    [
+      "dynamic programming approach",
+      "is used for",
+      "reconstruction"
+    ],
+    [
+      "motion",
+      "is subject to",
+      "temporal prior"
+    ],
+    [
+      "time complexity",
+      "grows exponentially in",
+      "number of frames"
+    ],
+    [
+      "smooth motion",
+      "is encouraged using",
+      "trajectory basis"
+    ],
+    [
+      "reconstruction",
+      "is of",
+      "motion"
+    ],
+    [
+      "affine projection",
+      "enables",
+      "reconstruction"
+    ],
+    [
+      "motion",
+      "is of",
+      "3D articulated tree"
+    ],
+    [
+      "general trajectories",
+      "are reconstructed using",
+      "compact high-pass filters"
+    ],
+    [
+      "motion",
+      "is reconstructed from",
+      "2D point correspondences"
+    ],
+    [
+      "reconstruction",
+      "is subject to",
+      "temporal prior"
+    ],
+    [
+      "hard combinatorial problem",
+      "has",
+      "time complexity"
+    ],
+    [
+      "Branch and bound strategies",
+      "are not guaranteed more efficient than",
+      "exhaustive search"
+    ]
+  ],
+  "edges": [
+    "is reconstructed from",
+    "maintain",
+    "is from",
+    "leverages",
+    "induce",
+    "aim to curb",
+    "is subject to",
+    "is related to",
+    "yields",
+    "scales linearly in",
+    "is of",
+    "enables",
+    "is used for",
+    "does not require estimating",
+    "undergoes",
+    "is encouraged using",
+    "grows exponentially in",
+    "are reconstructed using",
+    "has",
+    "are not guaranteed more efficient than"
+  ]
+}

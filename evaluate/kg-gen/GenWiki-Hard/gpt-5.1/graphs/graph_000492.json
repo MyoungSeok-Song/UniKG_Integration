@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Beirut Art Center",
+    "contemporary art",
+    "Lebanon",
+    "Beirut",
+    "space"
+  ],
+  "relations": [
+    [
+      "Beirut",
+      "is in",
+      "Lebanon"
+    ],
+    [
+      "Beirut Art Center",
+      "is located in",
+      "Lebanon"
+    ],
+    [
+      "Beirut Art Center",
+      "is located in",
+      "Beirut"
+    ],
+    [
+      "Beirut Art Center",
+      "exhibits",
+      "contemporary art"
+    ],
+    [
+      "Beirut Art Center",
+      "is a",
+      "space"
+    ],
+    [
+      "space",
+      "for exhibiting",
+      "contemporary art"
+    ]
+  ],
+  "edges": [
+    "for exhibiting",
+    "exhibits",
+    "is located in",
+    "is a",
+    "is in"
+  ]
+}

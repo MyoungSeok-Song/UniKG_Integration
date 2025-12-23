@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "director",
+    "Nepal",
+    "Dileep Agrawal",
+    "Nepalese",
+    "entrepreneur",
+    "Internet service providing company",
+    "WorldLink",
+    "founder"
+  ],
+  "relations": [
+    [
+      "Dileep Agrawal",
+      "is founder of",
+      "WorldLink"
+    ],
+    [
+      "Dileep Agrawal",
+      "is",
+      "director"
+    ],
+    [
+      "Dileep Agrawal",
+      "is",
+      "founder"
+    ],
+    [
+      "Dileep Agrawal",
+      "is an",
+      "entrepreneur"
+    ],
+    [
+      "WorldLink",
+      "is an",
+      "Internet service providing company"
+    ],
+    [
+      "Dileep Agrawal",
+      "is",
+      "Nepalese"
+    ],
+    [
+      "Dileep Agrawal",
+      "is director of",
+      "WorldLink"
+    ]
+  ],
+  "edges": [
+    "is founder of",
+    "is director of",
+    "is an",
+    "is"
+  ]
+}

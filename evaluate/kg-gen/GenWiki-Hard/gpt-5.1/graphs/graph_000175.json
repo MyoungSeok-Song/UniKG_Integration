@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Namsos",
+    "Norway",
+    "municipality of Namsos",
+    "Trøndelag county",
+    "Finnvollvatnet",
+    "lake"
+  ],
+  "relations": [
+    [
+      "municipality of Namsos",
+      "is located in",
+      "Trøndelag county"
+    ],
+    [
+      "Finnvollvatnet",
+      "is located in",
+      "Norway"
+    ],
+    [
+      "Finnvollvatnet",
+      "is a",
+      "lake"
+    ],
+    [
+      "Finnvollvatnet",
+      "is located in",
+      "Trøndelag county"
+    ],
+    [
+      "Trøndelag county",
+      "is located in",
+      "Norway"
+    ],
+    [
+      "municipality of Namsos",
+      "has name",
+      "Namsos"
+    ],
+    [
+      "Finnvollvatnet",
+      "is located in",
+      "municipality of Namsos"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has name",
+    "is a"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "England",
+    "Shepway",
+    "Kent"
+  ],
+  "relations": [
+    [
+      "Shepway",
+      "may refer to places in",
+      "Kent"
+    ],
+    [
+      "Kent",
+      "is in",
+      "England"
+    ],
+    [
+      "Shepway",
+      "may refer to places in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "may refer to places in"
+  ]
+}

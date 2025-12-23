@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Sweden",
+    "dansband",
+    "1976",
+    "Jannez",
+    "Laxsjö"
+  ],
+  "relations": [
+    [
+      "Jannez",
+      "is from",
+      "Laxsjö"
+    ],
+    [
+      "Jannez",
+      "was established in",
+      "1976"
+    ],
+    [
+      "Laxsjö",
+      "is located in",
+      "Sweden"
+    ],
+    [
+      "Jannez",
+      "is from",
+      "Sweden"
+    ],
+    [
+      "Jannez",
+      "is a",
+      "dansband"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was established in",
+    "is from",
+    "is located in"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "former professional tennis player",
+    "tennis player",
+    "professional tennis player",
+    "11 February 1976",
+    "Amanda Hopmans",
+    "the Netherlands"
+  ],
+  "relations": [
+    [
+      "former professional tennis player",
+      "is a",
+      "professional tennis player"
+    ],
+    [
+      "professional tennis player",
+      "is a",
+      "tennis player"
+    ],
+    [
+      "Amanda Hopmans",
+      "was born on",
+      "11 February 1976"
+    ],
+    [
+      "Amanda Hopmans",
+      "is from",
+      "the Netherlands"
+    ],
+    [
+      "Amanda Hopmans",
+      "is a",
+      "former professional tennis player"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a",
+    "is from"
+  ]
+}

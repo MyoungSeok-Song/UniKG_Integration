@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "England",
+    "Doomsday argument",
+    "University of Cambridge",
+    "Brandon Carter",
+    "January 1, 1942",
+    "Dennis William Sciama"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "alma mater",
+      "University of Cambridge"
+    ],
+    [
+      "Brandon Carter",
+      "born in",
+      "England"
+    ],
+    [
+      "Brandon Carter",
+      "known for",
+      "Doomsday argument"
+    ],
+    [
+      "Brandon Carter",
+      "date of birth",
+      "January 1, 1942"
+    ]
+  ],
+  "edges": [
+    "known for",
+    "born in",
+    "date of birth",
+    "alma mater",
+    "doctoral advisor"
+  ]
+}

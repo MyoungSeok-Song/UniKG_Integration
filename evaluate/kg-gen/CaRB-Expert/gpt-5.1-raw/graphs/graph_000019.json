@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "this",
+    "pneumonia",
+    "a severe cold",
+    "she",
+    "a severe cold or pneumonia"
+  ],
+  "relations": [
+    [
+      "she",
+      "became very ill with",
+      "pneumonia"
+    ],
+    [
+      "she",
+      "became very ill with",
+      "a severe cold"
+    ],
+    [
+      "she",
+      "became very ill with",
+      "a severe cold or pneumonia"
+    ]
+  ],
+  "edges": [
+    "became very ill with"
+  ]
+}

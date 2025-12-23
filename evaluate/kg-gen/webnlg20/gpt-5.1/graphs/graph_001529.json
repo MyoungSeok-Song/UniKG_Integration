@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Bananaman",
+    "the BBC",
+    "October 3, 1983",
+    "3rd of October, 1983",
+    "the TV series"
+  ],
+  "relations": [
+    [
+      "the TV series",
+      "first aired on",
+      "3rd of October, 1983"
+    ],
+    [
+      "Bananaman",
+      "was shown on",
+      "the BBC"
+    ],
+    [
+      "the TV series",
+      "was shown on",
+      "the BBC"
+    ],
+    [
+      "Bananaman",
+      "is",
+      "the TV series"
+    ],
+    [
+      "Bananaman",
+      "first aired on",
+      "3rd of October, 1983"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was shown on",
+    "first aired on"
+  ]
+}

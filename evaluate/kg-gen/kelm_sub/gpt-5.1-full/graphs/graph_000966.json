@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Copenhagen Municipality",
+    "Denmark",
+    "Copenhagen",
+    "2 November 1870",
+    "Vestre Cemetery"
+  ],
+  "relations": [
+    [
+      "Vestre Cemetery",
+      "is located in",
+      "Copenhagen"
+    ],
+    [
+      "Vestre Cemetery",
+      "is located in",
+      "Denmark"
+    ],
+    [
+      "Copenhagen",
+      "is located in",
+      "Denmark"
+    ],
+    [
+      "Vestre Cemetery",
+      "is located in",
+      "Copenhagen Municipality"
+    ],
+    [
+      "Vestre Cemetery",
+      "was established on",
+      "2 November 1870"
+    ]
+  ],
+  "edges": [
+    "was established on",
+    "is located in"
+  ]
+}

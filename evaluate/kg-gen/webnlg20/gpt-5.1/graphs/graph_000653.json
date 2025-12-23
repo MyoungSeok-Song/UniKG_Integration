@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "mobile apps",
+    "GMA New Media",
+    "GMA Network Center"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "makes",
+      "mobile apps"
+    ],
+    [
+      "GMA New Media",
+      "is located in",
+      "GMA Network Center"
+    ]
+  ],
+  "edges": [
+    "makes",
+    "is located in"
+  ]
+}

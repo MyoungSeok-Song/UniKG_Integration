@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "January 1, 1726",
+    "Lady Anne Monson",
+    "February 18, 1776"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "died on",
+      "February 18, 1776"
+    ],
+    [
+      "January 1, 1726",
+      "is birth date of",
+      "Lady Anne Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born on",
+      "January 1, 1726"
+    ],
+    [
+      "February 18, 1776",
+      "is death date of",
+      "Lady Anne Monson"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "died on",
+    "is birth date of",
+    "is death date of"
+  ]
+}

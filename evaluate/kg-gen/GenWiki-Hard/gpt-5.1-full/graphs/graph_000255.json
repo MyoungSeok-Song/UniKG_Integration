@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "military establishment",
+    "Somme Barracks",
+    "Sheffield",
+    "Glossop Road",
+    "England"
+  ],
+  "relations": [
+    [
+      "Somme Barracks",
+      "is in",
+      "England"
+    ],
+    [
+      "Somme Barracks",
+      "is in",
+      "Glossop Road"
+    ],
+    [
+      "Somme Barracks",
+      "is in",
+      "Sheffield"
+    ],
+    [
+      "Glossop Road",
+      "is in",
+      "England"
+    ],
+    [
+      "Sheffield",
+      "is in",
+      "England"
+    ],
+    [
+      "Glossop Road",
+      "is in",
+      "Sheffield"
+    ],
+    [
+      "Somme Barracks",
+      "is a",
+      "military establishment"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

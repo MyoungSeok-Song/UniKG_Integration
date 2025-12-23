@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Yonne department",
+    "commune",
+    "France",
+    "Bourgogne-Franche-Comté",
+    "north-central France",
+    "La Celle-Saint-Cyr"
+  ],
+  "relations": [
+    [
+      "La Celle-Saint-Cyr",
+      "is in",
+      "Yonne department"
+    ],
+    [
+      "Bourgogne-Franche-Comté",
+      "is in",
+      "north-central France"
+    ],
+    [
+      "north-central France",
+      "is in",
+      "France"
+    ],
+    [
+      "Yonne department",
+      "is in",
+      "Bourgogne-Franche-Comté"
+    ],
+    [
+      "La Celle-Saint-Cyr",
+      "is a",
+      "commune"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

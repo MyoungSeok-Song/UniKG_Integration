@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Snåsa",
+    "village",
+    "Norway",
+    "Trøndelag",
+    "Agle"
+  ],
+  "relations": [
+    [
+      "Agle",
+      "is in",
+      "Trøndelag"
+    ],
+    [
+      "Agle",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Snåsa",
+      "is in",
+      "Trøndelag"
+    ],
+    [
+      "Trøndelag",
+      "is",
+      "Trøndelag"
+    ],
+    [
+      "Agle",
+      "is",
+      "village"
+    ],
+    [
+      "Trøndelag",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Agle",
+      "is in",
+      "Snåsa"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

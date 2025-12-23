@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Turkey",
+    "Istanbul",
+    "primary language",
+    "Nurhan Atasoy",
+    "Turkish"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is in",
+      "Istanbul"
+    ],
+    [
+      "Turkey",
+      "has",
+      "primary language"
+    ],
+    [
+      "Istanbul",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "primary language",
+      "is",
+      "Turkish"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "has"
+  ]
+}

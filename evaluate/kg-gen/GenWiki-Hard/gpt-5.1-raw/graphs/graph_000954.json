@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "village",
+    "Trøndelag county",
+    "Norway",
+    "Agle",
+    "Trøndelag",
+    "Snåsa",
+    "municipality of Snåsa"
+  ],
+  "relations": [
+    [
+      "Agle",
+      "is a",
+      "village"
+    ],
+    [
+      "Agle",
+      "is in",
+      "municipality of Snåsa"
+    ],
+    [
+      "Agle",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Snåsa",
+      "is in",
+      "Trøndelag county"
+    ],
+    [
+      "Trøndelag county",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Agle",
+      "is in",
+      "Snåsa"
+    ],
+    [
+      "Trøndelag",
+      "is",
+      "Trøndelag county"
+    ],
+    [
+      "Agle",
+      "is in",
+      "Trøndelag county"
+    ],
+    [
+      "municipality of Snåsa",
+      "is in",
+      "Trøndelag county"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a"
+  ]
+}

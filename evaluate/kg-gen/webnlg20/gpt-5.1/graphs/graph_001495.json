@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Mexico",
+    "dessert food",
+    "leader",
+    "Enrique Pena Nieto",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert food"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "has leader",
+      "Enrique Pena Nieto"
+    ],
+    [
+      "Enrique Pena Nieto",
+      "is leader of",
+      "Mexico"
+    ],
+    [
+      "Enrique Pena Nieto",
+      "is a",
+      "leader"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has leader",
+    "is found in",
+    "is leader of"
+  ]
+}

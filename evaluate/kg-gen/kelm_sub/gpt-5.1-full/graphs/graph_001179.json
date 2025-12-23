@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Mariah Carey",
+    "My Love (The-Dream song)",
+    "Right to Dream",
+    "The-Dream",
+    "United States",
+    "I Stay in Love"
+  ],
+  "relations": [
+    [
+      "Mariah Carey",
+      "is composer of",
+      "Right to Dream"
+    ],
+    [
+      "Right to Dream",
+      "is follow up to",
+      "I Stay in Love"
+    ],
+    [
+      "Right to Dream",
+      "was followed by",
+      "My Love (The-Dream song)"
+    ],
+    [
+      "Right to Dream",
+      "was written in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is composer of",
+    "was written in",
+    "was followed by",
+    "is follow up to"
+  ]
+}

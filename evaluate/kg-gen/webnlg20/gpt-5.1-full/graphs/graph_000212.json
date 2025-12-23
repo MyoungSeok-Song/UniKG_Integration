@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "editor",
+    "producer",
+    "Harold French",
+    "Alan Jaggs",
+    "Anatole de Grunwald",
+    "two men",
+    "English Without Tears",
+    "movie"
+  ],
+  "relations": [
+    [
+      "movie",
+      "has producer",
+      "Alan Jaggs"
+    ],
+    [
+      "editor",
+      "include",
+      "two men"
+    ],
+    [
+      "producer",
+      "include",
+      "two men"
+    ],
+    [
+      "English Without Tears",
+      "is directed by",
+      "Harold French"
+    ],
+    [
+      "movie",
+      "has editor",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "movie"
+    ],
+    [
+      "two men",
+      "include",
+      "Anatole de Grunwald"
+    ],
+    [
+      "movie",
+      "has editor",
+      "Alan Jaggs"
+    ],
+    [
+      "movie",
+      "has producer",
+      "Anatole de Grunwald"
+    ],
+    [
+      "two men",
+      "include",
+      "Alan Jaggs"
+    ]
+  ],
+  "edges": [
+    "has producer",
+    "include",
+    "has editor",
+    "is directed by",
+    "is a"
+  ]
+}

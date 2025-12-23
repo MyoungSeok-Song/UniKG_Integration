@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Isaiah 56",
+    "Isaiah 54",
+    "Deutero-Isaiah",
+    "Book of Isaiah",
+    "Isaiah 55"
+  ],
+  "relations": [
+    [
+      "Isaiah 55",
+      "is part of",
+      "Book of Isaiah"
+    ],
+    [
+      "Isaiah 55",
+      "is in",
+      "Deutero-Isaiah"
+    ],
+    [
+      "Isaiah 55",
+      "is followed by",
+      "Isaiah 56"
+    ],
+    [
+      "Isaiah 55",
+      "is followed by",
+      "Isaiah 54"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is followed by"
+  ]
+}

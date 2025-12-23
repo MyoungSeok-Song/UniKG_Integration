@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Bedford Aerodrome",
+    "83.2104",
+    "MotorSport Vision",
+    "sea level",
+    "1095.0",
+    "Thurleigh",
+    "Bedford Autodrome",
+    "runway length",
+    "elevation"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "1095.0"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "elevation",
+      "is referenced to",
+      "sea level"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2104"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is operated by",
+      "MotorSport Vision"
+    ],
+    [
+      "elevation",
+      "has value",
+      "83.2104"
+    ],
+    [
+      "runway length",
+      "has value",
+      "1095.0"
+    ],
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ]
+  ],
+  "edges": [
+    "has runway length",
+    "serves",
+    "is operated by",
+    "has elevation",
+    "has value",
+    "is located in",
+    "is referenced to"
+  ]
+}

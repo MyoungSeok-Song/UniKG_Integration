@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Bruce Rasmussen",
+    "Bridgeport, Connecticut",
+    "Connecticut",
+    "March 18, 1961",
+    "film",
+    "screenplay",
+    "The Man Who Loved a Woman",
+    "screenwriter",
+    "American screenwriter"
+  ],
+  "relations": [
+    [
+      "Bruce Rasmussen",
+      "wrote",
+      "screenplay"
+    ],
+    [
+      "screenplay",
+      "is for",
+      "The Man Who Loved a Woman"
+    ],
+    [
+      "The Man Who Loved a Woman",
+      "is a",
+      "film"
+    ],
+    [
+      "Bruce Rasmussen",
+      "is an",
+      "American screenwriter"
+    ],
+    [
+      "Bridgeport, Connecticut",
+      "is in",
+      "Connecticut"
+    ],
+    [
+      "Bruce Rasmussen",
+      "is a",
+      "screenwriter"
+    ],
+    [
+      "Bruce Rasmussen",
+      "was born in",
+      "March 18, 1961"
+    ],
+    [
+      "Bruce Rasmussen",
+      "was born in",
+      "Bridgeport, Connecticut"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "is a",
+    "was born in",
+    "wrote",
+    "is in",
+    "is an"
+  ]
+}

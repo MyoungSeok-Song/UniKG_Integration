@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Museum of Modern Art",
+    "EyeWriter",
+    "software",
+    "OpenFrameworks",
+    "2009",
+    "Graffiti Research Lab"
+  ],
+  "relations": [
+    [
+      "Graffiti Research Lab",
+      "created",
+      "EyeWriter"
+    ],
+    [
+      "EyeWriter",
+      "is",
+      "software"
+    ],
+    [
+      "EyeWriter",
+      "was created in",
+      "2009"
+    ],
+    [
+      "EyeWriter",
+      "was created using",
+      "OpenFrameworks"
+    ],
+    [
+      "software",
+      "is available in",
+      "Museum of Modern Art"
+    ],
+    [
+      "EyeWriter",
+      "is available in",
+      "Museum of Modern Art"
+    ]
+  ],
+  "edges": [
+    "was created using",
+    "created",
+    "was created in",
+    "is",
+    "is available in"
+  ]
+}

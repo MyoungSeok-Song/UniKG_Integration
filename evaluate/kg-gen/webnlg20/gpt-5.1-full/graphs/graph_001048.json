@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "Wisconsin",
+    "sea level",
+    "204 meters above sea level",
+    "Trane",
+    "$10,264,000,000",
+    "revenue",
+    "January 1, 1913",
+    "La Crosse, Wisconsin"
+  ],
+  "relations": [
+    [
+      "204 meters above sea level",
+      "is measured from",
+      "sea level"
+    ],
+    [
+      "204 meters above sea level",
+      "has elevation",
+      "204 meters above sea level"
+    ],
+    [
+      "Trane",
+      "has revenue of",
+      "$10,264,000,000"
+    ],
+    [
+      "La Crosse, Wisconsin",
+      "is in",
+      "Wisconsin"
+    ],
+    [
+      "La Crosse, Wisconsin",
+      "includes",
+      "La Crosse, Wisconsin"
+    ],
+    [
+      "Trane",
+      "has",
+      "revenue"
+    ],
+    [
+      "La Crosse, Wisconsin",
+      "is",
+      "204 meters above sea level"
+    ],
+    [
+      "Trane",
+      "was founded on",
+      "La Crosse, Wisconsin"
+    ],
+    [
+      "Trane",
+      "was founded on",
+      "January 1, 1913"
+    ],
+    [
+      "revenue",
+      "amount is",
+      "$10,264,000,000"
+    ]
+  ],
+  "edges": [
+    "has revenue of",
+    "was founded on",
+    "is measured from",
+    "amount is",
+    "is",
+    "has",
+    "has elevation",
+    "\"has\"",
+    "is in"
+  ]
+}

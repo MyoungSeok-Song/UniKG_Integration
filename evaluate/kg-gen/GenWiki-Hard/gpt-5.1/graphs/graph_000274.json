@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+    "its current name",
+    "the institute",
+    "Cabinet of Ministers of Uzbekistan",
+    "30 March",
+    "Uzbekistan",
+    "edict",
+    "2004",
+    "Tashkent Institute of Irrigation and Melioration",
+    "Tashkent"
+  ],
+  "relations": [
+    [
+      "Cabinet of Ministers of Uzbekistan",
+      "is_in",
+      "Uzbekistan"
+    ],
+    [
+      "the institute",
+      "obtained_its_current_name_in_year",
+      "2004"
+    ],
+    [
+      "edict",
+      "was_issued_on_date",
+      "30 March"
+    ],
+    [
+      "its current name",
+      "refers_to",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization",
+      "was_renamed_to",
+      "Tashkent Institute of Irrigation and Melioration"
+    ],
+    [
+      "the institute",
+      "obtained_its_current_name_on_date",
+      "30 March"
+    ],
+    [
+      "the institute",
+      "obtained",
+      "its current name"
+    ],
+    [
+      "edict",
+      "was_issued_in_year",
+      "2004"
+    ],
+    [
+      "Tashkent Institute of Irrigation and Melioration",
+      "is_associated_with",
+      "Tashkent"
+    ],
+    [
+      "the institute",
+      "was_renamed_to",
+      "edict"
+    ],
+    [
+      "edict",
+      "was_issued_by",
+      "Cabinet of Ministers of Uzbekistan"
+    ],
+    [
+      "the institute",
+      "had_former_name",
+      "Tashkent Institute of Agricultural Industry Irrigation and Mechanization"
+    ],
+    [
+      "the institute",
+      "has_current_name",
+      "Tashkent Institute of Irrigation and Melioration"
+    ]
+  ],
+  "edges": [
+    "is_in",
+    "was_renamed_to",
+    "had_former_name",
+    "obtained",
+    "refers_to",
+    "obtained_its_current_name_on_date",
+    "was_issued_on_date",
+    "was_issued_in_year",
+    "was_issued_by",
+    "obtained_its_current_name_in_year",
+    "is_associated_with",
+    "has_current_name"
+  ]
+}

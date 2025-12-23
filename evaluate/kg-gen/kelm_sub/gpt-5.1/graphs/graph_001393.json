@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Jim Westwood",
+    "human being",
+    "human",
+    "Westwood",
+    "engineer",
+    "man"
+  ],
+  "relations": [
+    [
+      "Jim Westwood",
+      "is",
+      "engineer"
+    ],
+    [
+      "Jim Westwood",
+      "has surname",
+      "Westwood"
+    ],
+    [
+      "Jim Westwood",
+      "is",
+      "man"
+    ],
+    [
+      "Jim Westwood",
+      "created",
+      "human"
+    ],
+    [
+      "Jim Westwood",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has surname",
+    "created"
+  ]
+}

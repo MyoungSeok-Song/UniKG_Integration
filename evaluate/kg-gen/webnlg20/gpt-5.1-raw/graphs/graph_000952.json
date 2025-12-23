@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Piotr Hallmann",
+    "175.26 cm",
+    "70.308 kilograms",
+    "August 25, 1987"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "has height",
+      "175.26 cm"
+    ],
+    [
+      "Piotr Hallmann",
+      "weighs",
+      "70.308 kilograms"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "August 25, 1987"
+    ]
+  ],
+  "edges": [
+    "weighs",
+    "was born on",
+    "has height"
+  ]
+}

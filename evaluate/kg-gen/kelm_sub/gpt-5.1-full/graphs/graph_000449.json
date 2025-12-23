@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Spain",
+    "parent organization",
+    "Looping Group",
+    "Isla Mágica"
+  ],
+  "relations": [
+    [
+      "parent organization",
+      "of",
+      "Isla Mágica"
+    ],
+    [
+      "Looping Group",
+      "originates from",
+      "Spain"
+    ],
+    [
+      "Isla Mágica",
+      "has parent organization",
+      "Looping Group"
+    ],
+    [
+      "parent organization",
+      "is",
+      "Looping Group"
+    ]
+  ],
+  "edges": [
+    "of",
+    "originates from",
+    "is",
+    "has parent organization"
+  ]
+}

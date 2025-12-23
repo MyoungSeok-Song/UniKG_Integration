@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "human settlement",
+    "Chalovly",
+    "Azerbaijan",
+    "Salyan District"
+  ],
+  "relations": [
+    [
+      "Chalovly",
+      "located in",
+      "Salyan District"
+    ],
+    [
+      "Salyan District",
+      "located in",
+      "Azerbaijan"
+    ],
+    [
+      "Chalovly",
+      "located in",
+      "Azerbaijan"
+    ],
+    [
+      "Chalovly",
+      "is a",
+      "human settlement"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

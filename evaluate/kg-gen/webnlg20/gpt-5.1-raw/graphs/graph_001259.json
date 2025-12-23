@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Missouri",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "St. Louis, Missouri",
+    "area code",
+    "The Quine Tapes",
+    "San Francisco",
+    "Bootleg Series Volume 1",
+    "628",
+    "St. Louis"
+  ],
+  "relations": [
+    [
+      "628",
+      "is",
+      "area code"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St. Louis, Missouri"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ],
+    [
+      "628",
+      "is area code of",
+      "San Francisco"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was recorded in",
+    "is area code of"
+  ]
+}

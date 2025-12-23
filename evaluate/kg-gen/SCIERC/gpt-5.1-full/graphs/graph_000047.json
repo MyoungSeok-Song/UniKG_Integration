@@ -1,0 +1,198 @@
+{
+  "entities": [
+    "computer Go",
+    "\"expert game records\"",
+    "34 % of test positions",
+    "patterns of given size and shape",
+    "given position",
+    "two variants",
+    "pattern extraction scheme",
+    "values of a move",
+    "system",
+    "board position",
+    "legal moves",
+    "move sorter",
+    "stand-alone Go player",
+    "probability distribution over legal moves",
+    "distribution over the values of a move",
+    "move selector",
+    "game records of expert players",
+    "prediction performance",
+    "Bayesian learning algorithm",
+    "local pattern context",
+    "game tree search",
+    "professional play",
+    "professional Go players",
+    "moves made by professional Go players",
+    "training tool for Go players",
+    "test positions",
+    "Go",
+    "Go players"
+  ],
+  "relations": [
+    [
+      "distribution over the values of a move",
+      "is based on",
+      "local pattern context"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is for",
+      "professional play"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is over",
+      "legal moves"
+    ],
+    [
+      "board game of Go",
+      "is also called",
+      "Go"
+    ],
+    [
+      "Bayesian learning algorithm",
+      "learns",
+      "distribution over the values of a move"
+    ],
+    [
+      "pattern extraction scheme",
+      "harvests",
+      "game records of expert players"
+    ],
+    [
+      "moves made by professional Go players",
+      "are made by",
+      "professional Go players"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is for",
+      "move sorter"
+    ],
+    [
+      "distribution over the values of a move",
+      "is over",
+      "values of a move"
+    ],
+    [
+      "training tool for Go players",
+      "is for",
+      "Go players"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is for",
+      "move selector"
+    ],
+    [
+      "prediction performance",
+      "achieves perfect prediction in",
+      "34 % of test positions"
+    ],
+    [
+      "probability distribution over legal moves",
+      "occur in",
+      "given position"
+    ],
+    [
+      "34 % of test positions",
+      "are subset of",
+      "test positions"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is for",
+      "training tool for Go players"
+    ],
+    [
+      "game records of expert players",
+      "are from",
+      "professional Go players"
+    ],
+    [
+      "probability distribution over legal moves",
+      "has applications in",
+      "computer Go"
+    ],
+    [
+      "distribution over the values of a move",
+      "is given",
+      "board position"
+    ],
+    [
+      "move sorter",
+      "is for",
+      "game tree search"
+    ],
+    [
+      "prediction performance",
+      "is about",
+      "test positions"
+    ],
+    [
+      "local pattern context",
+      "occur in",
+      "board position"
+    ],
+    [
+      "moves made by professional Go players",
+      "occur in",
+      "test positions"
+    ],
+    [
+      "Bayesian learning algorithm",
+      "has",
+      "two variants"
+    ],
+    [
+      "move selector",
+      "is for",
+      "game tree search"
+    ],
+    [
+      "pattern extraction scheme",
+      "harvests",
+      "patterns of given size and shape"
+    ],
+    [
+      "probability distribution over legal moves",
+      "is for",
+      "stand-alone Go player"
+    ],
+    [
+      "system",
+      "is trained on",
+      "181,000 expert games"
+    ],
+    [
+      "computer Go",
+      "is about",
+      "Go"
+    ],
+    [
+      "system",
+      "shows",
+      "prediction performance"
+    ]
+  ],
+  "edges": [
+    "is given",
+    "is trained on",
+    "achieves perfect prediction in",
+    "is over",
+    "is for",
+    "are from",
+    "is based on",
+    "are subset of",
+    "has",
+    "learns",
+    "has applications in",
+    "occur in",
+    "are made by",
+    "is about",
+    "harvests",
+    "is also called",
+    "shows"
+  ]
+}

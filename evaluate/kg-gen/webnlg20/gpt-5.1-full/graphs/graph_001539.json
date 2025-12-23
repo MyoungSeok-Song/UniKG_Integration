@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "job",
+    "Justin Whalin",
+    "presenter"
+  ],
+  "relations": [
+    [
+      "Justin Whalin",
+      "has",
+      "job"
+    ],
+    [
+      "job",
+      "is",
+      "presenter"
+    ],
+    [
+      "Justin Whalin",
+      "has job as",
+      "presenter"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has",
+    "has job as"
+  ]
+}

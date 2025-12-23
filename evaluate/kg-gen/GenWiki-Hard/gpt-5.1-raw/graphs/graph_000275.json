@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Council of Ministers",
+    "July 2003",
+    "Finance Minister",
+    "politician",
+    "July 2007",
+    "Wangdi Norbu",
+    "Bhutanese",
+    "Bhutan"
+  ],
+  "relations": [
+    [
+      "Finance Minister",
+      "is in",
+      "Council of Ministers"
+    ],
+    [
+      "Wangdi Norbu",
+      "is",
+      "Bhutanese"
+    ],
+    [
+      "Wangdi Norbu",
+      "served as",
+      "Finance Minister"
+    ],
+    [
+      "Wangdi Norbu",
+      "is",
+      "politician"
+    ],
+    [
+      "Wangdi Norbu",
+      "term end",
+      "July 2007"
+    ],
+    [
+      "Wangdi Norbu",
+      "term start",
+      "July 2003"
+    ]
+  ],
+  "edges": [
+    "is",
+    "term end",
+    "term start",
+    "served as",
+    "is in"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "association football player",
+    "Italian men's national football team",
+    "Italy",
+    "31 March 1980",
+    "Piedmont",
+    "Rivoli",
+    "Rivoli, Piedmont, Italy",
+    "Riccardo Corallo"
+  ],
+  "relations": [
+    [
+      "Riccardo Corallo",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Riccardo Corallo",
+      "was born on",
+      "31 March 1980"
+    ],
+    [
+      "Riccardo Corallo",
+      "was born in",
+      "Rivoli, Piedmont, Italy"
+    ],
+    [
+      "Riccardo Corallo",
+      "plays for",
+      "Italian men's national football team"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Bedford Autodrome",
+    "place",
+    "runway",
+    "1095.0",
+    "length of 1095.0",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "place",
+      "is",
+      "Bedford Autodrome"
+    ],
+    [
+      "runway",
+      "has length description",
+      "length of 1095.0"
+    ],
+    [
+      "Bedford Aerodrome",
+      "serves place",
+      "Bedford Autodrome"
+    ],
+    [
+      "runway",
+      "has length",
+      "1095.0"
+    ],
+    [
+      "length of 1095.0",
+      "numerical value",
+      "1095.0"
+    ],
+    [
+      "place",
+      "served by",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has length",
+    "served by",
+    "has length description",
+    "serves place",
+    "numerical value"
+  ]
+}

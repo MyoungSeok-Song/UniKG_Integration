@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "more than 40 films",
+    "German",
+    "German film actress",
+    "film actress",
+    "1964",
+    "Gisela Hahn",
+    "13 May 1943"
+  ],
+  "relations": [
+    [
+      "Gisela Hahn",
+      "is a",
+      "German"
+    ],
+    [
+      "Gisela Hahn",
+      "is a",
+      "film actress"
+    ],
+    [
+      "Gisela Hahn",
+      "has appeared in",
+      "more than 40 films"
+    ],
+    [
+      "Gisela Hahn",
+      "is a",
+      "German film actress"
+    ],
+    [
+      "Gisela Hahn",
+      "was born on",
+      "13 May 1943"
+    ],
+    [
+      "Gisela Hahn",
+      "has appeared in films since",
+      "1964"
+    ],
+    [
+      "more than 40 films",
+      "since",
+      "1964"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "since",
+    "is a",
+    "has appeared in films since",
+    "has appeared in"
+  ]
+}

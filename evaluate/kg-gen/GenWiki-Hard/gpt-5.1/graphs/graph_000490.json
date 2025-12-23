@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Stockholm",
+    "Helene Uri",
+    "novelist",
+    "Sweden",
+    "Norwegian",
+    "linguist",
+    "11 December 1964",
+    "children's writer"
+  ],
+  "relations": [
+    [
+      "Helene Uri",
+      "is a",
+      "linguist"
+    ],
+    [
+      "Helene Uri",
+      "has nationality",
+      "Norwegian"
+    ],
+    [
+      "Helene Uri",
+      "is a",
+      "novelist"
+    ],
+    [
+      "Helene Uri",
+      "was born in",
+      "11 December 1964"
+    ],
+    [
+      "Helene Uri",
+      "is a",
+      "children's writer"
+    ],
+    [
+      "Stockholm",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Helene Uri",
+      "was born in",
+      "Stockholm"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has nationality",
+    "is a",
+    "is in"
+  ]
+}

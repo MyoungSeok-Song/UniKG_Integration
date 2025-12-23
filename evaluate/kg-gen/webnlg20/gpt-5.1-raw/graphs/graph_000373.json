@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "runway length of 3,500",
+    "Adolfo Suárez Madrid–Barajas Airport",
+    "ENAIRE",
+    "Alcobendas",
+    "610 metres above sea level"
+  ],
+  "relations": [
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "has",
+      "runway length of 3,500"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is located in",
+      "Alcobendas"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is at elevation",
+      "610 metres above sea level"
+    ],
+    [
+      "Adolfo Suárez Madrid–Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is operated by",
+    "is at elevation",
+    "is located in"
+  ]
+}

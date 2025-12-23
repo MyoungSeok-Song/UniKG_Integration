@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Deux-Sèvres department",
+    "Nouvelle-Aquitaine region",
+    "commune",
+    "western France",
+    "Azay-sur-Thouet",
+    "France"
+  ],
+  "relations": [
+    [
+      "Azay-sur-Thouet",
+      "is a",
+      "commune"
+    ],
+    [
+      "Azay-sur-Thouet",
+      "is in",
+      "western France"
+    ],
+    [
+      "Nouvelle-Aquitaine region",
+      "is in",
+      "western France"
+    ],
+    [
+      "Deux-Sèvres department",
+      "is in",
+      "Nouvelle-Aquitaine region"
+    ],
+    [
+      "Azay-sur-Thouet",
+      "is in",
+      "Nouvelle-Aquitaine region"
+    ],
+    [
+      "Azay-sur-Thouet",
+      "is in",
+      "Deux-Sèvres department"
+    ],
+    [
+      "western France",
+      "is part of",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

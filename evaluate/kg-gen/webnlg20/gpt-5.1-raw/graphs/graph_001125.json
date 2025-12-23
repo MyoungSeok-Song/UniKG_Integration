@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "Turn Me On",
+    "35 minutes 10 seconds",
+    "Turn Me On album",
+    "total length"
+  ],
+  "relations": [
+    [
+      "Turn Me On album",
+      "has total length",
+      "total length"
+    ],
+    [
+      "total length",
+      "is",
+      "35 minutes 10 seconds"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has total length"
+  ]
+}

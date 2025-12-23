@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Straitjacket Fits",
+    "Melt",
+    "Life in One Chord",
+    "Hail"
+  ],
+  "relations": [
+    [
+      "Hail",
+      "was followed by",
+      "Melt"
+    ],
+    [
+      "Melt",
+      "is by",
+      "Straitjacket Fits"
+    ],
+    [
+      "Hail",
+      "was followed by",
+      "Life in One Chord"
+    ]
+  ],
+  "edges": [
+    "is by",
+    "was followed by"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "human",
+    "John McCurdy",
+    "name",
+    "human tennis player",
+    "tennis player"
+  ],
+  "relations": [
+    [
+      "John McCurdy",
+      "is name of",
+      "human tennis player"
+    ],
+    [
+      "human tennis player",
+      "has name",
+      "John McCurdy"
+    ],
+    [
+      "human tennis player",
+      "is",
+      "human"
+    ],
+    [
+      "human tennis player",
+      "is",
+      "tennis player"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "is",
+    "is name of"
+  ]
+}

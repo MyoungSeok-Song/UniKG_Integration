@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "Archaeology",
+    "1925",
+    "Azerbaijan",
+    "Shaki Museum of History and Local Lore",
+    "Local Lore",
+    "Shaki Museum",
+    "History"
+  ],
+  "relations": [
+    [
+      "Shaki Museum of History and Local Lore",
+      "has main subject",
+      "Archaeology"
+    ],
+    [
+      "Shaki Museum of History and Local Lore",
+      "is located in",
+      "Azerbaijan"
+    ],
+    [
+      "Shaki Museum of History and Local Lore",
+      "was established in",
+      "1925"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has main subject",
+    "was established in"
+  ]
+}

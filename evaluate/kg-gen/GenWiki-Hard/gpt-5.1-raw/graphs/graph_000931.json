@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Karnataka",
+    "India",
+    "Indiranagar Sangeetha Sabha",
+    "ISS",
+    "school for Indian classical music and dance",
+    "dance",
+    "Indian classical music",
+    "Indiranagar",
+    "Bangalore"
+  ],
+  "relations": [
+    [
+      "Bangalore",
+      "is located in",
+      "Karnataka"
+    ],
+    [
+      "Indiranagar Sangeetha Sabha",
+      "is located in",
+      "Indiranagar"
+    ],
+    [
+      "Indiranagar Sangeetha Sabha",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "ISS",
+      "is also known as",
+      "Indiranagar Sangeetha Sabha"
+    ],
+    [
+      "Indiranagar",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "school for Indian classical music and dance",
+      "is for",
+      "dance"
+    ],
+    [
+      "Indiranagar Sangeetha Sabha",
+      "is also known as",
+      "ISS"
+    ],
+    [
+      "school for Indian classical music and dance",
+      "is for",
+      "Indian classical music"
+    ],
+    [
+      "Karnataka",
+      "is located in",
+      "India"
+    ],
+    [
+      "Indiranagar Sangeetha Sabha",
+      "is a",
+      "school for Indian classical music and dance"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is located in",
+    "is a",
+    "is for"
+  ]
+}

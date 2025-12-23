@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "village",
+    "Serbia",
+    "municipality of Prokuplje",
+    "69 people",
+    "population",
+    "2002 census",
+    "Prokuplje",
+    "Rastovnica"
+  ],
+  "relations": [
+    [
+      "population",
+      "is",
+      "69 people"
+    ],
+    [
+      "Rastovnica",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "Rastovnica",
+      "is a",
+      "village"
+    ],
+    [
+      "Rastovnica",
+      "is in",
+      "municipality of Prokuplje"
+    ],
+    [
+      "Rastovnica",
+      "has population of",
+      "69 people"
+    ],
+    [
+      "municipality of Prokuplje",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "Rastovnica",
+      "has",
+      "population"
+    ],
+    [
+      "2002 census",
+      "reports",
+      "population"
+    ],
+    [
+      "2002 census",
+      "reports population of",
+      "69 people"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has",
+    "has population of",
+    "is in",
+    "reports population of",
+    "is a",
+    "reports"
+  ]
+}

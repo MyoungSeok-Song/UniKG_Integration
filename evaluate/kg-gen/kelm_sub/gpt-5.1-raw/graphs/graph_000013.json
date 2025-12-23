@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Oise",
+    "Saint-Maur",
+    "population",
+    "385"
+  ],
+  "relations": [
+    [
+      "population",
+      "is",
+      "385"
+    ],
+    [
+      "Saint-Maur",
+      "has population",
+      "385"
+    ],
+    [
+      "population",
+      "of",
+      "Saint-Maur"
+    ],
+    [
+      "Saint-Maur",
+      "is in",
+      "Oise"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "is in",
+    "is",
+    "of"
+  ]
+}

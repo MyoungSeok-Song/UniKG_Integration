@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "singer",
+    "Los Angeles",
+    "stage actress",
+    "Debbie Gravitte",
+    "September 29, 1954",
+    "United States",
+    "film actress"
+  ],
+  "relations": [
+    [
+      "Debbie Gravitte",
+      "was born on",
+      "September 29, 1954"
+    ],
+    [
+      "Debbie Gravitte",
+      "is a",
+      "stage actress"
+    ],
+    [
+      "Debbie Gravitte",
+      "was born on",
+      "United States"
+    ],
+    [
+      "Debbie Gravitte",
+      "was born on",
+      "Los Angeles"
+    ],
+    [
+      "Debbie Gravitte",
+      "is a",
+      "film actress"
+    ],
+    [
+      "Debbie Gravitte",
+      "is a",
+      "singer"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on"
+  ]
+}

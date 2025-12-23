@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "province San Marcos",
+    "Peru",
+    "Pedro Galvez District",
+    "seven districts",
+    "San Marcos"
+  ],
+  "relations": [
+    [
+      "Pedro Galvez District",
+      "are districts of",
+      "province San Marcos"
+    ],
+    [
+      "province San Marcos",
+      "is in",
+      "Peru"
+    ],
+    [
+      "seven districts",
+      "are districts of",
+      "province San Marcos"
+    ],
+    [
+      "Pedro Galvez District",
+      "is one of",
+      "seven districts"
+    ],
+    [
+      "province San Marcos",
+      "has name",
+      "San Marcos"
+    ]
+  ],
+  "edges": [
+    "are districts of",
+    "is one of",
+    "is in",
+    "has name"
+  ]
+}

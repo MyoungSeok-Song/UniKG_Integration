@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Thurleigh",
+    "EGBF",
+    "MotorSport Vision",
+    "aerodrome",
+    "Bedford Aerodrome",
+    "ICAO location identifier"
+  ],
+  "relations": [
+    [
+      "ICAO location identifier",
+      "is for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is in",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is operated by",
+      "MotorSport Vision"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "is operated by",
+    "has ICAO location identifier",
+    "is in"
+  ]
+}

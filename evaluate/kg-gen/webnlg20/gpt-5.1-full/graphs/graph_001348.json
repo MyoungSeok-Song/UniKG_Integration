@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Pools of Light",
+    "Brian Kelly",
+    "Afterplay",
+    "Expect a Miracle"
+  ],
+  "relations": [
+    [
+      "Afterplay",
+      "comes after",
+      "Pools of Light"
+    ],
+    [
+      "Expect a Miracle",
+      "preceded",
+      "Afterplay"
+    ],
+    [
+      "Afterplay",
+      "comes after",
+      "Expect a Miracle"
+    ],
+    [
+      "Pools of Light",
+      "preceded",
+      "Afterplay"
+    ],
+    [
+      "Afterplay",
+      "is an album by",
+      "Brian Kelly"
+    ]
+  ],
+  "edges": [
+    "comes after",
+    "is an album by",
+    "preceded"
+  ]
+}

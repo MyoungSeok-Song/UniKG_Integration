@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Nevada",
+    "Mahogany Hills",
+    "landform",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Mahogany Hills",
+      "is a",
+      "landform"
+    ],
+    [
+      "Mahogany Hills",
+      "located in",
+      "Nevada"
+    ],
+    [
+      "Nevada",
+      "located in",
+      "United States"
+    ],
+    [
+      "Mahogany Hills",
+      "located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

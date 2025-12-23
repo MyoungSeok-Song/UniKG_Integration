@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "US men's national football team",
+    "Abry Jones",
+    "Fort Gordon",
+    "United States",
+    "American football player",
+    "September 8, 1991"
+  ],
+  "relations": [
+    [
+      "Abry Jones",
+      "is",
+      "American football player"
+    ],
+    [
+      "Abry Jones",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Abry Jones",
+      "was born in",
+      "Fort Gordon"
+    ],
+    [
+      "Abry Jones",
+      "was a member of",
+      "US men's national football team"
+    ],
+    [
+      "Abry Jones",
+      "was born on",
+      "September 8, 1991"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "was a member of",
+    "is"
+  ]
+}

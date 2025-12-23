@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "mathematics",
+    "professional field",
+    "Olga Bondareva"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "has professional field",
+      "mathematics"
+    ],
+    [
+      "professional field",
+      "of",
+      "Olga Bondareva"
+    ],
+    [
+      "professional field",
+      "is",
+      "mathematics"
+    ]
+  ],
+  "edges": [
+    "has professional field",
+    "is",
+    "of"
+  ]
+}

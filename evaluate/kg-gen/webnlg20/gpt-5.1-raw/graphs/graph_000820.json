@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Nurhan Atasoy",
+    "official language of Turkey",
+    "Resadiye",
+    "currency of Turkey",
+    "Turkish",
+    "Turkish lira",
+    "Turkey"
+  ],
+  "relations": [
+    [
+      "currency of Turkey",
+      "is",
+      "Turkish lira"
+    ],
+    [
+      "Turkey",
+      "has currency concept",
+      "currency of Turkey"
+    ],
+    [
+      "official language of Turkey",
+      "is",
+      "Turkish"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Resadiye"
+    ],
+    [
+      "Turkey",
+      "has currency",
+      "Turkish lira"
+    ],
+    [
+      "Resadiye",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "Turkey",
+      "has official language concept",
+      "official language of Turkey"
+    ],
+    [
+      "Turkey",
+      "has official language",
+      "Turkish"
+    ]
+  ],
+  "edges": [
+    "has official language",
+    "has currency concept",
+    "is in",
+    "has official language concept",
+    "was born in",
+    "is",
+    "has currency"
+  ]
+}

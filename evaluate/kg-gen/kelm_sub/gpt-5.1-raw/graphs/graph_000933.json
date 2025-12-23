@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Romania",
+    "mouth",
+    "Ploștini",
+    "Arieş River",
+    "river",
+    "tributary",
+    "Mătișești River"
+  ],
+  "relations": [
+    [
+      "Ploștini",
+      "has tributary",
+      "Mătișești River"
+    ],
+    [
+      "Ploștini",
+      "is a",
+      "river"
+    ],
+    [
+      "Ploștini",
+      "has mouth in",
+      "Arieş River"
+    ],
+    [
+      "Ploștini",
+      "is in",
+      "Romania"
+    ],
+    [
+      "mouth",
+      "is in",
+      "Arieş River"
+    ],
+    [
+      "Mătișești River",
+      "is a",
+      "tributary"
+    ]
+  ],
+  "edges": [
+    "has mouth in",
+    "is in",
+    "is a",
+    "has tributary"
+  ]
+}

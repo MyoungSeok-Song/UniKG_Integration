@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "village",
+    "Norway",
+    "Akershus",
+    "Rustadbruk"
+  ],
+  "relations": [
+    [
+      "Rustadbruk",
+      "is a",
+      "village"
+    ],
+    [
+      "Rustadbruk",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Akershus",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Rustadbruk",
+      "is in",
+      "Akershus"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

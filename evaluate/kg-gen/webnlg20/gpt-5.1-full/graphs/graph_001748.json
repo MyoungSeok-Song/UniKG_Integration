@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "English Without Tears",
+    "producer",
+    "writer",
+    "Anatole de Grunwald"
+  ],
+  "relations": [
+    [
+      "Anatole de Grunwald",
+      "is writer of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is producer of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is",
+      "writer"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is",
+      "producer"
+    ]
+  ],
+  "edges": [
+    "is writer of",
+    "is producer of",
+    "is"
+  ]
+}

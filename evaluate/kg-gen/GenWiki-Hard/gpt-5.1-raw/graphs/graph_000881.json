@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Toll Group",
+    "TGL",
+    "integrated logistics solutions",
+    "Asia Pacific region",
+    "Toll Global Logistics"
+  ],
+  "relations": [
+    [
+      "integrated logistics solutions",
+      "are provided across",
+      "Asia Pacific region"
+    ],
+    [
+      "Toll Global Logistics",
+      "is a division of",
+      "Toll Group"
+    ],
+    [
+      "Toll Global Logistics",
+      "provides",
+      "integrated logistics solutions"
+    ],
+    [
+      "TGL",
+      "provides",
+      "integrated logistics solutions"
+    ],
+    [
+      "TGL",
+      "is also known as",
+      "Toll Global Logistics"
+    ],
+    [
+      "TGL",
+      "is a division of",
+      "Toll Group"
+    ],
+    [
+      "Toll Global Logistics",
+      "is also known as",
+      "TGL"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "are provided across",
+    "is a division of",
+    "provides"
+  ]
+}

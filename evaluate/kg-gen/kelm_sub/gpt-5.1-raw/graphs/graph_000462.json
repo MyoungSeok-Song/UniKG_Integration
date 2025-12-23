@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "transport company",
+    "Chemins de Fer de Provence",
+    "metre-gauge railway"
+  ],
+  "relations": [
+    [
+      "Chemins de Fer de Provence",
+      "is a",
+      "transport company"
+    ],
+    [
+      "Chemins de Fer de Provence",
+      "uses",
+      "metre-gauge railway"
+    ]
+  ],
+  "edges": [
+    "uses",
+    "is a"
+  ]
+}

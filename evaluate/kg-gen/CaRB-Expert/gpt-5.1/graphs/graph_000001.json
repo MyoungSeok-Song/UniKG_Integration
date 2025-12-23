@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "someone living alone",
+    "households",
+    "individuals",
+    "someone living alone who was 65 years of age or older",
+    "65 years of age or older",
+    "23.8 % of all households",
+    "13.0 %"
+  ],
+  "relations": [
+    [
+      "13.0 %",
+      "had",
+      "someone living alone who was 65 years of age or older"
+    ],
+    [
+      "someone living alone who was 65 years of age or older",
+      "was",
+      "65 years of age or older"
+    ],
+    [
+      "23.8 % of all households",
+      "were made up of",
+      "individuals"
+    ],
+    [
+      "someone living alone who was 65 years of age or older",
+      "is",
+      "someone living alone"
+    ],
+    [
+      "23.8 % of all households",
+      "is a percentage of",
+      "households"
+    ],
+    [
+      "households",
+      "are",
+      "households"
+    ],
+    [
+      "someone living alone",
+      "has age",
+      "65 years of age or older"
+    ]
+  ],
+  "edges": [
+    "were made up of",
+    "was",
+    "is a percentage of",
+    "are",
+    "had",
+    "has age",
+    "is"
+  ]
+}

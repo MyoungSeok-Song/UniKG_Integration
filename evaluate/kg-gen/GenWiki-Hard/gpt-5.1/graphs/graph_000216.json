@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "Norway",
+    "highest mountain",
+    "Storheia",
+    "Trondheim",
+    "municipality of Trondheim",
+    "Bymarka",
+    "Trøndelag county"
+  ],
+  "relations": [
+    [
+      "Bymarka",
+      "is in",
+      "municipality of Trondheim"
+    ],
+    [
+      "Bymarka",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Storheia",
+      "is highest mountain in",
+      "Bymarka"
+    ],
+    [
+      "Bymarka",
+      "is in",
+      "Trøndelag county"
+    ],
+    [
+      "Storheia",
+      "is",
+      "highest mountain"
+    ],
+    [
+      "Trøndelag county",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Trondheim",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Trondheim",
+      "is in",
+      "Trøndelag county"
+    ],
+    [
+      "municipality of Trondheim",
+      "is in",
+      "Norway"
+    ],
+    [
+      "municipality of Trondheim",
+      "is in",
+      "Trøndelag county"
+    ],
+    [
+      "Storheia",
+      "is in",
+      "Bymarka"
+    ],
+    [
+      "municipality of Trondheim",
+      "is municipality of",
+      "Trondheim"
+    ]
+  ],
+  "edges": [
+    "is highest mountain in",
+    "is municipality of",
+    "is",
+    "is in"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "music teacher",
+    "23 February 1963",
+    "composer",
+    "Brooklyn",
+    "United States",
+    "Marcus Rojas",
+    "jazz musician"
+  ],
+  "relations": [
+    [
+      "Marcus Rojas",
+      "was born in",
+      "Brooklyn"
+    ],
+    [
+      "Marcus Rojas",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Marcus Rojas",
+      "is a",
+      "music teacher"
+    ],
+    [
+      "Marcus Rojas",
+      "is a",
+      "jazz musician"
+    ],
+    [
+      "Marcus Rojas",
+      "was born on",
+      "23 February 1963"
+    ],
+    [
+      "Marcus Rojas",
+      "is a",
+      "composer"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

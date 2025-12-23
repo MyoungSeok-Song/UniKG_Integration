@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "Kent",
+    "Leigh UTC",
+    "University Technical College",
+    "England",
+    "September 2014",
+    "Dartford",
+    "Dartford area",
+    "UTC",
+    "The Leigh UTC"
+  ],
+  "relations": [
+    [
+      "Leigh UTC",
+      "is a",
+      "University Technical College"
+    ],
+    [
+      "Leigh UTC",
+      "is a",
+      "UTC"
+    ],
+    [
+      "UTC",
+      "stands for",
+      "University Technical College"
+    ],
+    [
+      "Kent",
+      "is in",
+      "England"
+    ],
+    [
+      "The Leigh UTC",
+      "is a",
+      "University Technical College"
+    ],
+    [
+      "The Leigh UTC",
+      "is a",
+      "UTC"
+    ],
+    [
+      "Dartford area",
+      "is in",
+      "Kent"
+    ],
+    [
+      "The Leigh UTC",
+      "serves",
+      "Dartford area"
+    ],
+    [
+      "The Leigh UTC",
+      "opened in",
+      "September 2014"
+    ]
+  ],
+  "edges": [
+    "stands for",
+    "opened in",
+    "is in",
+    "is a",
+    "serves"
+  ]
+}

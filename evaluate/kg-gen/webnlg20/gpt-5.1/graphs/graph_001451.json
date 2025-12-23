@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "cinematographer",
+    "It's Great to be Young",
+    "movie",
+    "£282,838",
+    "Cyril Frankel",
+    "director",
+    "94 minutes",
+    "Gilbert Taylor",
+    "main roles",
+    "1956",
+    "John Mills"
+  ],
+  "relations": [
+    [
+      "Gilbert Taylor",
+      "had role",
+      "cinematographer"
+    ],
+    [
+      "John Mills",
+      "had role type",
+      "main roles"
+    ],
+    [
+      "It's Great to be Young",
+      "grossed",
+      "£282,838"
+    ],
+    [
+      "Cyril Frankel",
+      "had role",
+      "director"
+    ],
+    [
+      "Gilbert Taylor",
+      "was cinematographer of",
+      "It's Great to be Young"
+    ],
+    [
+      "It's Great to be Young",
+      "had director",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "Cyril Frankel",
+      "was director of",
+      "It's Great to be Young"
+    ],
+    [
+      "It's Great to be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's Great to be Young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "Cecil Parker",
+      "had role type",
+      "main roles"
+    ],
+    [
+      "Cecil Parker",
+      "acted in",
+      "It's Great to be Young"
+    ],
+    [
+      "John Mills",
+      "acted in",
+      "It's Great to be Young"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was cinematographer of",
+    "had role type",
+    "acted in",
+    "grossed",
+    "was released in",
+    "had director",
+    "had role",
+    "was director of",
+    "has duration"
+  ]
+}

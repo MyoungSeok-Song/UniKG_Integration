@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Gümüşdere",
+    "UTC 03:00 time zone",
+    "Pazaryeri",
+    "Gümüşdere, Pazaryeri",
+    "UTC 03:00",
+    "time zone"
+  ],
+  "relations": [
+    [
+      "Gümüşdere, Pazaryeri",
+      "is located in",
+      "UTC 03:00 time zone"
+    ],
+    [
+      "Gümüşdere",
+      "is in",
+      "Pazaryeri"
+    ],
+    [
+      "UTC 03:00",
+      "is a",
+      "time zone"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is located in"
+  ]
+}

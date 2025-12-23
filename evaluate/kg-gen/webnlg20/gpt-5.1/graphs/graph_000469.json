@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Liberal Party",
+    "12/06/1898",
+    "Philippines",
+    "Quezon",
+    "GMA New Media",
+    "web services"
+  ],
+  "relations": [
+    [
+      "Quezon",
+      "is dominated by",
+      "Liberal Party"
+    ],
+    [
+      "GMA New Media",
+      "produces",
+      "web services"
+    ],
+    [
+      "GMA New Media",
+      "was founded on",
+      "12/06/1898"
+    ],
+    [
+      "GMA New Media",
+      "is located in",
+      "Quezon"
+    ],
+    [
+      "Quezon",
+      "is in",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "is dominated by",
+    "is located in",
+    "produces",
+    "is in",
+    "was founded on"
+  ]
+}

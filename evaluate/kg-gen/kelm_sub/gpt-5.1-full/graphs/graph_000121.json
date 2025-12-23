@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Rienzi",
+    "work of art",
+    "5 parts",
+    "parts"
+  ],
+  "relations": [
+    [
+      "Rienzi",
+      "has",
+      "5 parts"
+    ],
+    [
+      "5 parts",
+      "is",
+      "parts"
+    ],
+    [
+      "Rienzi",
+      "is",
+      "work of art"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has"
+  ]
+}

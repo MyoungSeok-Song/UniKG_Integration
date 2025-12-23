@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Harry Carey",
+    "IMDb",
+    "Progressive Motion Picture Company",
+    "film",
+    "McVeagh of the South Seas",
+    "1878",
+    "0004319"
+  ],
+  "relations": [
+    [
+      "film",
+      "stars",
+      "Harry Carey"
+    ],
+    [
+      "film",
+      "was produced by",
+      "Progressive Motion Picture Company"
+    ],
+    [
+      "0004319",
+      "is registered in",
+      "IMDb"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "has IMDb ID",
+      "0004319"
+    ],
+    [
+      "Harry Carey",
+      "was born in",
+      "1878"
+    ],
+    [
+      "Harry Carey",
+      "stars",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "film"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "was produced by",
+      "Progressive Motion Picture Company"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "was born in",
+    "was produced by",
+    "has IMDb ID",
+    "is registered in",
+    "is a"
+  ]
+}

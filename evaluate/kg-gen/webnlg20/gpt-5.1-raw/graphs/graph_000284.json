@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "$30,955",
+    "Super Capers",
+    "98-minute-long movie",
+    "Lionsgate",
+    "Ray Griggs",
+    "Tom Lister Jr.",
+    "movie",
+    "film"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "grossed",
+      "$30,955"
+    ],
+    [
+      "film",
+      "grossed",
+      "$30,955"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "movie"
+    ],
+    [
+      "Ray Griggs",
+      "directed",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Lister Jr."
+    ],
+    [
+      "Super Capers",
+      "is",
+      "98-minute-long movie"
+    ],
+    [
+      "film",
+      "stars",
+      "Tom Lister Jr."
+    ],
+    [
+      "film",
+      "is",
+      "98-minute-long movie"
+    ],
+    [
+      "film",
+      "refers to",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "is distributed by",
+      "Lionsgate"
+    ],
+    [
+      "film",
+      "is distributed by",
+      "Lionsgate"
+    ],
+    [
+      "film",
+      "is",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "directed",
+    "grossed",
+    "is",
+    "refers to",
+    "stars",
+    "is distributed by"
+  ]
+}

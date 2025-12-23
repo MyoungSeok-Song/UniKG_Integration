@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "woman",
+    "human being",
+    "Dallas",
+    "Tiffany Hendra",
+    "Tiffany"
+  ],
+  "relations": [
+    [
+      "Tiffany Hendra",
+      "lives in",
+      "Dallas"
+    ],
+    [
+      "Tiffany Hendra",
+      "has name",
+      "Tiffany"
+    ],
+    [
+      "Tiffany Hendra",
+      "is a",
+      "human being"
+    ],
+    [
+      "Tiffany Hendra",
+      "is a",
+      "woman"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "lives in",
+    "is a"
+  ]
+}

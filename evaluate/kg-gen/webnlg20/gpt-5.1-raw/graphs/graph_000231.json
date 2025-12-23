@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Harold French",
+    "Nicholas Brodszky",
+    "Anatole de Grunwald",
+    "Alan Jaggs",
+    "English Without Tears"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "is edited by",
+      "Alan Jaggs"
+    ],
+    [
+      "English Without Tears",
+      "is composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "is directed by",
+      "Harold French"
+    ],
+    [
+      "English Without Tears",
+      "is directed by",
+      "Alan Jaggs"
+    ],
+    [
+      "English Without Tears",
+      "is edited by",
+      "Harold French"
+    ]
+  ],
+  "edges": [
+    "is directed by",
+    "is produced by",
+    "is composed by",
+    "is edited by"
+  ]
+}

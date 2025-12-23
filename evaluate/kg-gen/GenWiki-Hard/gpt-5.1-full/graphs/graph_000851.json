@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Ontario",
+    "Mark C. MacKinnon",
+    "Guelph",
+    "Guardians of Order",
+    "1996",
+    "Canadian company"
+  ],
+  "relations": [
+    [
+      "Guelph",
+      "is in",
+      "Ontario"
+    ],
+    [
+      "Guardians of Order",
+      "is a",
+      "Canadian company"
+    ],
+    [
+      "Guardians of Order",
+      "was founded in",
+      "Guelph"
+    ],
+    [
+      "Guardians of Order",
+      "was founded in",
+      "Mark C. MacKinnon"
+    ],
+    [
+      "Guardians of Order",
+      "was founded in",
+      "1996"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded in",
+    "is in"
+  ]
+}

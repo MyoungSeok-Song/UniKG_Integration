@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "village",
+    "Norway",
+    "\"Namsskogan\"",
+    "Trøndelag",
+    "Brekkvasselv"
+  ],
+  "relations": [
+    [
+      "village",
+      "is in",
+      "\"Namsskogan\""
+    ],
+    [
+      "Brekkvasselv",
+      "is in",
+      "Trøndelag"
+    ],
+    [
+      "Brekkvasselv",
+      "is a",
+      "village"
+    ],
+    [
+      "Brekkvasselv",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Brekkvasselv",
+      "is in",
+      "\"Namsskogan\""
+    ],
+    [
+      "\"Namsskogan\"",
+      "is in",
+      "Trøndelag"
+    ],
+    [
+      "Trøndelag",
+      "is in",
+      "Norway"
+    ],
+    [
+      "\"Namsskogan\"",
+      "is in",
+      "Norway"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

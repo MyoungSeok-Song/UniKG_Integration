@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Torino Film Festival",
+    "27th Torino Film Festival",
+    "Italy",
+    "2008",
+    "26th Torino Film Festival"
+  ],
+  "relations": [
+    [
+      "26th Torino Film Festival",
+      "was followed by",
+      "27th Torino Film Festival"
+    ],
+    [
+      "27th Torino Film Festival",
+      "is edition of",
+      "Torino Film Festival"
+    ],
+    [
+      "26th Torino Film Festival",
+      "was held in country",
+      "Italy"
+    ],
+    [
+      "26th Torino Film Festival",
+      "is edition of",
+      "Torino Film Festival"
+    ],
+    [
+      "26th Torino Film Festival",
+      "was held in year",
+      "2008"
+    ],
+    [
+      "27th Torino Film Festival",
+      "followed",
+      "26th Torino Film Festival"
+    ]
+  ],
+  "edges": [
+    "is edition of",
+    "followed",
+    "was held in year",
+    "was followed by",
+    "was held in country"
+  ]
+}

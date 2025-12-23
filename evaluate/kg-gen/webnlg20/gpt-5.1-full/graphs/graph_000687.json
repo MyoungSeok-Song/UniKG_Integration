@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "leadership title",
+    "India",
+    "Chief Justice"
+  ],
+  "relations": [
+    [
+      "Chief Justice",
+      "is in",
+      "India"
+    ],
+    [
+      "leadership title",
+      "is in",
+      "India"
+    ],
+    [
+      "Chief Justice",
+      "is a",
+      "leadership title"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

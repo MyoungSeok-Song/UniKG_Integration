@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Jack Gwillim",
+    "Sarah-Jane Gwillim",
+    "David Gwillim",
+    "human being",
+    "David"
+  ],
+  "relations": [
+    [
+      "David Gwillim",
+      "has father",
+      "Jack Gwillim"
+    ],
+    [
+      "Sarah-Jane Gwillim",
+      "has sister",
+      "David Gwillim"
+    ],
+    [
+      "David Gwillim",
+      "has full name",
+      "David"
+    ],
+    [
+      "Jack Gwillim",
+      "is father of",
+      "David Gwillim"
+    ],
+    [
+      "David Gwillim",
+      "is a",
+      "human being"
+    ],
+    [
+      "David Gwillim",
+      "has sister",
+      "Sarah-Jane Gwillim"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has father",
+    "is father of",
+    "has sister",
+    "has full name"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "west Oxford",
+    "railway bridge",
+    "Sheepwash Channel Railway Bridge",
+    "Oxford railway station",
+    "Oxford",
+    "England",
+    "Sheepwash Channel"
+  ],
+  "relations": [
+    [
+      "Sheepwash Channel Railway Bridge",
+      "is over",
+      "Sheepwash Channel"
+    ],
+    [
+      "Sheepwash Channel Railway Bridge",
+      "is north of",
+      "Oxford railway station"
+    ],
+    [
+      "Sheepwash Channel Railway Bridge",
+      "is in",
+      "west Oxford"
+    ],
+    [
+      "Sheepwash Channel Railway Bridge",
+      "is in",
+      "England"
+    ],
+    [
+      "Sheepwash Channel Railway Bridge",
+      "is a",
+      "railway bridge"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is north of",
+    "is over"
+  ]
+}

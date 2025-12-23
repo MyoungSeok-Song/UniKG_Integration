@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Asteraceae",
+    "Pseudatteria cladodes",
+    "Pseudatteria",
+    "family Asteraceae",
+    "species of flowering plant",
+    "flowering plant",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "taxon",
+      "is also",
+      "Pseudatteria"
+    ],
+    [
+      "Pseudatteria cladodes",
+      "is in family",
+      "family Asteraceae"
+    ],
+    [
+      "family Asteraceae",
+      "is",
+      "Asteraceae"
+    ],
+    [
+      "species of flowering plant",
+      "is",
+      "flowering plant"
+    ],
+    [
+      "Pseudatteria cladodes",
+      "is",
+      "species of flowering plant"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "is",
+    "is also"
+  ]
+}

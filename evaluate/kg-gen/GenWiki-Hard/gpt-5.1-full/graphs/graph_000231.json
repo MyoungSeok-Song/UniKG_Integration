@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Vennur",
+    "Thrissur district",
+    "village",
+    "India",
+    "Kerala",
+    "Thrissur"
+  ],
+  "relations": [
+    [
+      "Vennur",
+      "is in",
+      "India"
+    ],
+    [
+      "Thrissur district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Vennur",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Vennur",
+      "is in",
+      "Thrissur district"
+    ],
+    [
+      "Kerala",
+      "refers to",
+      "Kerala"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Vennur",
+      "is a",
+      "village"
+    ],
+    [
+      "Thrissur district",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "is in"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "2015 season",
+    "Vila Nova Futebol Clube",
+    "champions",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C league"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "play in",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "have been champions of",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "play in",
+      "2015 season"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "are",
+      "champions"
+    ]
+  ],
+  "edges": [
+    "play in",
+    "are",
+    "have been champions of"
+  ]
+}

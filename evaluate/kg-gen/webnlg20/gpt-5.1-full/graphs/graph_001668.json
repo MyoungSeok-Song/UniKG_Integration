@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Buick",
+    "Pontiac Rageous",
+    "1997",
+    "United States",
+    "car",
+    "Pontiac"
+  ],
+  "relations": [
+    [
+      "Buick",
+      "is successor of",
+      "Pontiac"
+    ],
+    [
+      "Pontiac",
+      "has successor",
+      "Buick"
+    ],
+    [
+      "Pontiac Rageous",
+      "was manufactured by",
+      "Pontiac"
+    ],
+    [
+      "Pontiac Rageous",
+      "went into production in",
+      "1997"
+    ],
+    [
+      "Pontiac",
+      "was founded in",
+      "United States"
+    ],
+    [
+      "Pontiac Rageous",
+      "is a",
+      "car"
+    ]
+  ],
+  "edges": [
+    "went into production in",
+    "was manufactured by",
+    "was founded in",
+    "is successor of",
+    "has successor",
+    "is a"
+  ]
+}

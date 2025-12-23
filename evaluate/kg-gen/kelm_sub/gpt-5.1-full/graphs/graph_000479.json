@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "organization",
+    "1943",
+    "the use of group psychotherapy",
+    "American Group Psychotherapy Association"
+  ],
+  "relations": [
+    [
+      "the use of group psychotherapy",
+      "is use of",
+      "the use of group psychotherapy"
+    ],
+    [
+      "American Group Psychotherapy Association",
+      "promotes",
+      "the use of group psychotherapy"
+    ],
+    [
+      "American Group Psychotherapy Association",
+      "is an",
+      "organization"
+    ],
+    [
+      "American Group Psychotherapy Association",
+      "was founded in",
+      "1943"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is an",
+    "is use of",
+    "promotes"
+  ]
+}

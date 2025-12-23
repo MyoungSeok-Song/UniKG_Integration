@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "San Sebastian",
+    "El Salvador",
+    "municipalities"
+  ],
+  "relations": [
+    [
+      "municipalities",
+      "are of",
+      "El Salvador"
+    ],
+    [
+      "San Sebastian",
+      "is one of the",
+      "municipalities"
+    ],
+    [
+      "San Sebastian",
+      "is in",
+      "El Salvador"
+    ]
+  ],
+  "edges": [
+    "is one of the",
+    "are of",
+    "is in"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "genre",
+    "rock",
+    "musical subgenre",
+    "Bootleg Series Volume I: The Quine Tapes",
+    "proto-punk"
+  ],
+  "relations": [
+    [
+      "rock",
+      "has musical subgenre",
+      "proto-punk"
+    ],
+    [
+      "Bootleg Series Volume I: The Quine Tapes",
+      "has genre",
+      "rock"
+    ],
+    [
+      "proto-punk",
+      "is a",
+      "musical subgenre"
+    ]
+  ],
+  "edges": [
+    "has musical subgenre",
+    "has genre",
+    "is a"
+  ]
+}

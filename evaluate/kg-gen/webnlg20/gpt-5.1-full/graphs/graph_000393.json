@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "dessert",
+    "cookie",
+    "Bionico",
+    "Mexico",
+    "dish"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "cookie",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ],
+    [
+      "Bionico",
+      "served for",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "served for",
+    "found in",
+    "is a"
+  ]
+}

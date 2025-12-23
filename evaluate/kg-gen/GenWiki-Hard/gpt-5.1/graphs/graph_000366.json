@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Seoul International Music Fair",
+    "Korea",
+    "Seoul",
+    "Stein",
+    "No Brain",
+    "Seoul International Music Fair ( Mu : Con )",
+    "Mu : Con"
+  ],
+  "relations": [
+    [
+      "Stein",
+      "visited",
+      "Korea"
+    ],
+    [
+      "Seoul International Music Fair ( Mu : Con )",
+      "takes place in",
+      "Korea"
+    ],
+    [
+      "Seoul International Music Fair ( Mu : Con )",
+      "takes place in",
+      "Seoul"
+    ],
+    [
+      "Stein",
+      "visited Korea for",
+      "Seoul International Music Fair ( Mu : Con )"
+    ],
+    [
+      "Seoul International Music Fair ( Mu : Con )",
+      "is also known as",
+      "Mu : Con"
+    ],
+    [
+      "Stein",
+      "visited",
+      "No Brain"
+    ],
+    [
+      "Stein",
+      "visited",
+      "Seoul"
+    ],
+    [
+      "Seoul International Music Fair ( Mu : Con )",
+      "is also known as",
+      "Seoul International Music Fair"
+    ]
+  ],
+  "edges": [
+    "takes place in",
+    "visited Korea for",
+    "is also known as",
+    "visited"
+  ]
+}

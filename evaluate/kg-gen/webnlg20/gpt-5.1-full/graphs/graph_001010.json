@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "January 1, 1942",
+    "Brandon Carter",
+    "University of Cambridge",
+    "Penrose diagram",
+    "1942"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born in year",
+      "1942"
+    ],
+    [
+      "Brandon Carter",
+      "created",
+      "Penrose diagram"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1, 1942"
+    ],
+    [
+      "Brandon Carter",
+      "graduated from",
+      "University of Cambridge"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "created",
+    "graduated from",
+    "was born in year"
+  ]
+}

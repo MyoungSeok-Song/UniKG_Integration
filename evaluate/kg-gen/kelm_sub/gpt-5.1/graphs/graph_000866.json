@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "species of fish",
+    "parent taxon",
+    "Petaloconchus",
+    "Petaloconchus varians"
+  ],
+  "relations": [
+    [
+      "Petaloconchus varians",
+      "is the parent taxon of",
+      "Petaloconchus"
+    ],
+    [
+      "Petaloconchus varians",
+      "is a",
+      "species of fish"
+    ]
+  ],
+  "edges": [
+    "is the parent taxon of",
+    "is a"
+  ]
+}

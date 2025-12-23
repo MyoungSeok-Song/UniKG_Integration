@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Charlie Colin",
+    "band",
+    "Train",
+    "former band mate",
+    "band Train"
+  ],
+  "relations": [
+    [
+      "band Train",
+      "is a",
+      "band"
+    ],
+    [
+      "Charlie Colin",
+      "is former band mate of",
+      "band Train"
+    ],
+    [
+      "band Train",
+      "is named",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is former band mate of",
+    "is named"
+  ]
+}

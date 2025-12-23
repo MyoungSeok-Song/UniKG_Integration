@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Hubei",
+    "People's Republic of China",
+    "Zaoyang",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "is from",
+      "People's Republic of China"
+    ],
+    [
+      "Zaoyang",
+      "is in",
+      "Hubei"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Hubei"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is from",
+    "is in"
+  ]
+}

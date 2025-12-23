@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Emmitt Peters",
+    "sled dog racing",
+    "2000 Iditarod",
+    "October 1, 1940",
+    "musher",
+    "man",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Emmitt Peters",
+      "is a",
+      "man"
+    ],
+    [
+      "Emmitt Peters",
+      "competes in",
+      "sled dog racing"
+    ],
+    [
+      "Emmitt Peters",
+      "was born on",
+      "United States"
+    ],
+    [
+      "Emmitt Peters",
+      "is a",
+      "musher"
+    ],
+    [
+      "2000 Iditarod",
+      "is a competition in",
+      "sled dog racing"
+    ],
+    [
+      "Emmitt Peters",
+      "competed in",
+      "2000 Iditarod"
+    ],
+    [
+      "Emmitt Peters",
+      "was born on",
+      "October 1, 1940"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a competition in",
+    "competed in",
+    "is a",
+    "competes in"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "J.R.R. Tolkien",
+    "July 29, 1954"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "July 29, 1954",
+      "is the release date of",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "is the release date of",
+      "July 29, 1954"
+    ],
+    [
+      "J.R.R. Tolkien",
+      "was written by",
+      "The Fellowship of the Ring"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "is the release date of"
+  ]
+}

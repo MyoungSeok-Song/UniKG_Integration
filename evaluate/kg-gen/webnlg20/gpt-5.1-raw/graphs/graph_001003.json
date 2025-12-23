@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "club",
+    "17,000 members",
+    "Campeonato Brasileiro Série C league",
+    "Alvinegro",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Campeonato Brasileiro Série C league",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is a",
+      "club"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "represents",
+      "17,000 members"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is also known as",
+      "Alvinegro"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "is in",
+    "is a",
+    "is also known as",
+    "represents"
+  ]
+}

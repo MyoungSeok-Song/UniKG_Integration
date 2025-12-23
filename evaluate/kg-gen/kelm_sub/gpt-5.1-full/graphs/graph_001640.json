@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Candace Award",
+    "Johnnie Colemon",
+    "human being",
+    "Wiley College",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Johnnie Colemon",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Johnnie Colemon",
+      "is a",
+      "human being"
+    ],
+    [
+      "Johnnie Colemon",
+      "was awarded",
+      "Candace Award"
+    ],
+    [
+      "Johnnie Colemon",
+      "attended",
+      "Wiley College"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was awarded",
+    "attended",
+    "was born in"
+  ]
+}

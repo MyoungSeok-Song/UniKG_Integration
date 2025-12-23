@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "human being",
+    "Statutory auditor",
+    "Amyas Morse",
+    "Morse"
+  ],
+  "relations": [
+    [
+      "Amyas Morse",
+      "has surname",
+      "Morse"
+    ],
+    [
+      "Morse",
+      "is surname of",
+      "Amyas Morse"
+    ],
+    [
+      "Amyas Morse",
+      "is a",
+      "human being"
+    ],
+    [
+      "Amyas Morse",
+      "is a",
+      "Statutory auditor"
+    ]
+  ],
+  "edges": [
+    "has surname",
+    "is a",
+    "is surname of"
+  ]
+}

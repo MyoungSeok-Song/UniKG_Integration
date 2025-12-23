@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "species",
+    "Orthotylus",
+    "taxon",
+    "Orthotylus obscurus"
+  ],
+  "relations": [
+    [
+      "Orthotylus obscurus",
+      "is a",
+      "species"
+    ],
+    [
+      "Orthotylus obscurus",
+      "is a species of",
+      "Orthotylus"
+    ],
+    [
+      "Orthotylus obscurus",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a species of",
+    "is a"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Zhané",
+    "1994",
+    "debut album",
+    "American R & B group",
+    "song",
+    "Groove Thang"
+  ],
+  "relations": [
+    [
+      "debut album",
+      "was released in",
+      "1994"
+    ],
+    [
+      "Groove Thang",
+      "was recorded by",
+      "Zhané"
+    ],
+    [
+      "Groove Thang",
+      "was recorded by",
+      "debut album"
+    ],
+    [
+      "Groove Thang",
+      "is a",
+      "song"
+    ],
+    [
+      "Zhané",
+      "is an",
+      "American R & B group"
+    ]
+  ],
+  "edges": [
+    "was recorded by",
+    "is an",
+    "was released in",
+    "is a"
+  ]
+}

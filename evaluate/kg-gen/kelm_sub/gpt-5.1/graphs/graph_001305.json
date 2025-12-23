@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "science",
+    "livestock",
+    "Animal husbandry",
+    "economic activity",
+    "agriculture"
+  ],
+  "relations": [
+    [
+      "Animal husbandry",
+      "is part of",
+      "agriculture"
+    ],
+    [
+      "economic activity",
+      "produces",
+      "livestock"
+    ],
+    [
+      "Animal husbandry",
+      "is a",
+      "science"
+    ],
+    [
+      "agriculture",
+      "is sub-class of",
+      "economic activity"
+    ]
+  ],
+  "edges": [
+    "produces",
+    "is sub-class of",
+    "is part of",
+    "is a"
+  ]
+}

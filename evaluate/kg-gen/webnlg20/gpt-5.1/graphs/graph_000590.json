@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Pools of Light",
+    "compilation album",
+    "54:56",
+    "Expect a Miracle",
+    "Brian Kelly"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "54:56"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "compilation album"
+    ],
+    [
+      "Expect a Miracle",
+      "was released after",
+      "Pools of Light"
+    ],
+    [
+      "Brian Kelly",
+      "is author of",
+      "Expect a Miracle"
+    ]
+  ],
+  "edges": [
+    "was released after",
+    "is a",
+    "has runtime",
+    "is author of"
+  ]
+}

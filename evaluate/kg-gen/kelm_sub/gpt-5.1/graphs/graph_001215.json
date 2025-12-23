@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "TV series",
+    "ZDF",
+    "Rappelkiste",
+    "German language",
+    "30 September 1973"
+  ],
+  "relations": [
+    [
+      "Rappelkiste",
+      "began airing on",
+      "30 September 1973"
+    ],
+    [
+      "30 September 1973",
+      "is air date of",
+      "Rappelkiste"
+    ],
+    [
+      "TV series",
+      "began airing on",
+      "30 September 1973"
+    ],
+    [
+      "TV series",
+      "has language",
+      "German language"
+    ],
+    [
+      "Rappelkiste",
+      "broadcasts",
+      "ZDF"
+    ],
+    [
+      "ZDF",
+      "broadcasts",
+      "Rappelkiste"
+    ],
+    [
+      "German language",
+      "is in language",
+      "Rappelkiste"
+    ],
+    [
+      "Rappelkiste",
+      "is in language",
+      "German language"
+    ],
+    [
+      "TV series",
+      "broadcasts",
+      "ZDF"
+    ],
+    [
+      "30 September 1973",
+      "is air date of",
+      "TV series"
+    ],
+    [
+      "Rappelkiste",
+      "is a",
+      "TV series"
+    ]
+  ],
+  "edges": [
+    "broadcasts",
+    "began airing on",
+    "has language",
+    "is a",
+    "is in language",
+    "is air date of"
+  ]
+}

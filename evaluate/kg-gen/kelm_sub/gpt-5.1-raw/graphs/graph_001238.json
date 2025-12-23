@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Mystery Writers of America",
+    "Edgar Award",
+    "1946",
+    "United States",
+    "Edgar Allan Poe",
+    "literary award"
+  ],
+  "relations": [
+    [
+      "Edgar Award",
+      "is a",
+      "literary award"
+    ],
+    [
+      "Edgar Award",
+      "is named after",
+      "Edgar Allan Poe"
+    ],
+    [
+      "Edgar Award",
+      "is in",
+      "United States"
+    ],
+    [
+      "Edgar Award",
+      "is conferred by",
+      "Mystery Writers of America"
+    ],
+    [
+      "Edgar Award",
+      "was established in",
+      "1946"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is named after",
+    "is conferred by",
+    "is a",
+    "is in"
+  ]
+}

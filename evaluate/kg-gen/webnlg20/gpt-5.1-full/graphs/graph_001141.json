@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "former band member",
+    "Lou Reed",
+    "band",
+    "the Velvet Underground"
+  ],
+  "relations": [
+    [
+      "former band member",
+      "of",
+      "the Velvet Underground"
+    ],
+    [
+      "Lou Reed",
+      "is",
+      "former band member"
+    ],
+    [
+      "Lou Reed",
+      "is former band member of",
+      "the Velvet Underground"
+    ]
+  ],
+  "edges": [
+    "is former band member of",
+    "is",
+    "of"
+  ]
+}

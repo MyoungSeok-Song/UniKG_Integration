@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Madurai Kamaraj University",
+    "Charle",
+    "Alagappa University",
+    "Tamil language",
+    "human being",
+    "Tamil language speaker",
+    "1982"
+  ],
+  "relations": [
+    [
+      "Charle",
+      "graduated from",
+      "Madurai Kamaraj University"
+    ],
+    [
+      "Charle",
+      "graduated from",
+      "Alagappa University"
+    ],
+    [
+      "Charle",
+      "is a",
+      "Tamil language speaker"
+    ],
+    [
+      "Charle",
+      "is a",
+      "human being"
+    ],
+    [
+      "Charle",
+      "started working in",
+      "1982"
+    ],
+    [
+      "Charle",
+      "speaks",
+      "Tamil language"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "graduated from",
+    "speaks",
+    "started working in"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Pointon",
+    "Lincolnshire",
+    "Bourne",
+    "small village",
+    "South Kesteven district",
+    "7 miles (11.3 km)",
+    "England"
+  ],
+  "relations": [
+    [
+      "Pointon",
+      "is north from",
+      "Bourne"
+    ],
+    [
+      "Pointon",
+      "is a",
+      "small village"
+    ],
+    [
+      "Pointon",
+      "is at distance of",
+      "7 miles (11.3 km)"
+    ],
+    [
+      "Pointon",
+      "is in",
+      "South Kesteven district"
+    ],
+    [
+      "South Kesteven district",
+      "is in",
+      "Lincolnshire"
+    ],
+    [
+      "Lincolnshire",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is north from",
+    "is at distance of",
+    "is in"
+  ]
+}

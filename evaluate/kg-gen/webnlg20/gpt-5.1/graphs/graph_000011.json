@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Darlington town",
+    "01325",
+    "area code",
+    "Darlington",
+    "area code of 01325"
+  ],
+  "relations": [
+    [
+      "Darlington town",
+      "has",
+      "area code of 01325"
+    ],
+    [
+      "area code",
+      "has value",
+      "01325"
+    ],
+    [
+      "Darlington town",
+      "has area code",
+      "01325"
+    ],
+    [
+      "Darlington town",
+      "has",
+      "area code"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has area code",
+    "has value"
+  ]
+}

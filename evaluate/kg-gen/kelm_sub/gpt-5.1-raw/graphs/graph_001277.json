@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Daniel Defoe",
+    "novel",
+    "Colonel Jack",
+    "1722",
+    "Great Britain"
+  ],
+  "relations": [
+    [
+      "Daniel Defoe",
+      "wrote",
+      "Colonel Jack"
+    ],
+    [
+      "Colonel Jack",
+      "is a",
+      "novel"
+    ],
+    [
+      "Colonel Jack",
+      "was published in",
+      "1722"
+    ],
+    [
+      "Colonel Jack",
+      "was published in",
+      "Great Britain"
+    ],
+    [
+      "Colonel Jack",
+      "was written by",
+      "Daniel Defoe"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was written by",
+    "wrote",
+    "was published in"
+  ]
+}

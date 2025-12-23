@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Tom Lister Jr.",
+    "film",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Lister Jr."
+    ]
+  ],
+  "edges": [
+    "is a",
+    "stars"
+  ]
+}

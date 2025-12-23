@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Year of No Light",
+    "sludge metal",
+    "hardcore punk",
+    "Nord",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "is in genre",
+      "sludge metal"
+    ],
+    [
+      "sludge metal",
+      "originated from",
+      "hardcore punk"
+    ],
+    [
+      "Nord",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in genre",
+    "originated from",
+    "is by"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "infrared source galaxy",
+    "constellation Virgo",
+    "March 15, 1784",
+    "William Herschel",
+    "NGC 4606",
+    "Virgo"
+  ],
+  "relations": [
+    [
+      "NGC 4606",
+      "is a",
+      "infrared source galaxy"
+    ],
+    [
+      "NGC 4606",
+      "was discovered on",
+      "March 15, 1784"
+    ],
+    [
+      "constellation Virgo",
+      "refers to",
+      "Virgo"
+    ],
+    [
+      "William Herschel",
+      "discovered",
+      "NGC 4606"
+    ],
+    [
+      "NGC 4606",
+      "is in the constellation",
+      "Virgo"
+    ]
+  ],
+  "edges": [
+    "is in the constellation",
+    "refers to",
+    "discovered",
+    "is a",
+    "was discovered on"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "aerodrome",
+    "runway surface",
+    "surface",
+    "runway",
+    "concrete",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "runway surface",
+      "is made of",
+      "concrete"
+    ],
+    [
+      "runway surface",
+      "is part of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has part",
+      "runway surface"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is made of",
+    "has part"
+  ]
+}

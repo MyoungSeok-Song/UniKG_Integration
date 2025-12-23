@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "July 28th, 1944",
+    "Alan Jaggs",
+    "89-minute film",
+    "Harold French",
+    "film editor",
+    "Nicholas Brodszky",
+    "English Without Tears",
+    "Anatole de Grunwald",
+    "music composer"
+  ],
+  "relations": [
+    [
+      "Alan Jaggs",
+      "was",
+      "film editor"
+    ],
+    [
+      "film editor",
+      "was the role of",
+      "Alan Jaggs"
+    ],
+    [
+      "English Without Tears",
+      "was directed by",
+      "Harold French"
+    ],
+    [
+      "Nicholas Brodszky",
+      "was",
+      "music composer"
+    ],
+    [
+      "English Without Tears",
+      "was released on",
+      "July 28th, 1944"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "music composer",
+      "was the role of",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "is",
+      "89-minute film"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was the role of",
+    "was",
+    "was directed by",
+    "was released on",
+    "was written by"
+  ]
+}

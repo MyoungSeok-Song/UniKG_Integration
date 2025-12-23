@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "province of Gauteng",
+    "south-east",
+    "town",
+    "6 km",
+    "town some 6 km south-east of Germiston",
+    "Elsburg",
+    "Ekurhuleni",
+    "Gauteng",
+    "Germiston",
+    "South Africa"
+  ],
+  "relations": [
+    [
+      "6 km",
+      "is distance from",
+      "Germiston"
+    ],
+    [
+      "6 km",
+      "is in direction",
+      "south-east"
+    ],
+    [
+      "Elsburg",
+      "is in",
+      "South Africa"
+    ],
+    [
+      "town some 6 km south-east of Germiston",
+      "is at distance",
+      "6 km"
+    ],
+    [
+      "Elsburg",
+      "is in",
+      "Ekurhuleni"
+    ],
+    [
+      "Elsburg",
+      "is in",
+      "Gauteng"
+    ],
+    [
+      "town some 6 km south-east of Germiston",
+      "is south-east of",
+      "Germiston"
+    ],
+    [
+      "south-east",
+      "is direction from",
+      "Germiston"
+    ],
+    [
+      "Elsburg",
+      "is a",
+      "town"
+    ],
+    [
+      "Elsburg",
+      "is a",
+      "town some 6 km south-east of Germiston"
+    ]
+  ],
+  "edges": [
+    "is in direction",
+    "is in",
+    "is distance from",
+    "is a",
+    "is direction from",
+    "is at distance",
+    "is south-east of"
+  ]
+}

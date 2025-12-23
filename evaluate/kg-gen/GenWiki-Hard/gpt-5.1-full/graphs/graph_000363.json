@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Ontario",
+    "Metrolinx",
+    "Bowmanville GO Station",
+    "Bowmanville",
+    "train station",
+    "GO Transit"
+  ],
+  "relations": [
+    [
+      "Bowmanville",
+      "refers to",
+      "Bowmanville"
+    ],
+    [
+      "Bowmanville GO Station",
+      "to be built by",
+      "Metrolinx"
+    ],
+    [
+      "Bowmanville GO Station",
+      "is in",
+      "Bowmanville"
+    ],
+    [
+      "Bowmanville",
+      "is in",
+      "Ontario"
+    ],
+    [
+      "Bowmanville GO Station",
+      "is",
+      "train station"
+    ],
+    [
+      "Bowmanville GO Station",
+      "is GO Transit train station of",
+      "GO Transit"
+    ]
+  ],
+  "edges": [
+    "to be built by",
+    "refers to",
+    "is",
+    "is in",
+    "is GO Transit train station of"
+  ]
+}

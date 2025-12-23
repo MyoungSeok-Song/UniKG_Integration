@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "heptathlon",
+    "Eleme",
+    "Summer Olympics",
+    "1924 Summer Olympics",
+    "Elemér Somfay"
+  ],
+  "relations": [
+    [
+      "Elemér Somfay",
+      "competed at",
+      "1924 Summer Olympics"
+    ],
+    [
+      "Elemér Somfay",
+      "was born as",
+      "Eleme"
+    ],
+    [
+      "Elemér Somfay",
+      "competed at",
+      "heptathlon"
+    ],
+    [
+      "1924 Summer Olympics",
+      "is a type of",
+      "Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "competed at",
+    "is a type of",
+    "was born as"
+  ]
+}

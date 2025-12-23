@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Justin Whalin",
+    "running time",
+    "Super Capers",
+    "film",
+    "98 minutes"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is",
+      "film"
+    ],
+    [
+      "running time",
+      "is",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "has running time",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Justin Whalin"
+    ]
+  ],
+  "edges": [
+    "is",
+    "stars",
+    "has running time"
+  ]
+}

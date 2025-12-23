@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "RahMoc Enterprises",
+    "auto racing team",
+    "United States"
+  ],
+  "relations": [
+    [
+      "RahMoc Enterprises",
+      "is based in",
+      "United States"
+    ],
+    [
+      "auto racing team",
+      "is based in",
+      "United States"
+    ],
+    [
+      "RahMoc Enterprises",
+      "is",
+      "auto racing team"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "is"
+  ]
+}

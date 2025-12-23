@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Overijssel",
+    "Balkbrug",
+    "village",
+    "Dutch",
+    "Dedemsvaart",
+    "Hardenberg"
+  ],
+  "relations": [
+    [
+      "Balkbrug",
+      "is located in",
+      "municipality Hardenberg"
+    ],
+    [
+      "Balkbrug",
+      "is a",
+      "village"
+    ],
+    [
+      "Balkbrug",
+      "is located in",
+      "Hardenberg"
+    ],
+    [
+      "Balkbrug",
+      "is located in",
+      "Overijssel"
+    ],
+    [
+      "Balkbrug",
+      "is about 5 km west of",
+      "Dedemsvaart"
+    ],
+    [
+      "Overijssel",
+      "is a",
+      "Overijssel"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "is about 5 km west of"
+  ]
+}

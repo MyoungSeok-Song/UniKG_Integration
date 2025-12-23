@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "allies",
+    "Cherusci",
+    "Arminius",
+    "leader of the Cherusci and allies"
+  ],
+  "relations": [
+    [
+      "leader of the Cherusci and allies",
+      "leads",
+      "allies"
+    ],
+    [
+      "Arminius",
+      "is",
+      "leader of the Cherusci and allies"
+    ],
+    [
+      "leader of the Cherusci and allies",
+      "leads",
+      "Cherusci"
+    ]
+  ],
+  "edges": [
+    "is",
+    "leads"
+  ]
+}

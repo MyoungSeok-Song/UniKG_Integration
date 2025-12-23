@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "actor",
+    "USA",
+    "8 February 1974",
+    "poker player",
+    "Alaska",
+    "Joshua Morrow",
+    "Juneau, Alaska, USA"
+  ],
+  "relations": [
+    [
+      "Juneau, Alaska, USA",
+      "includes",
+      "Juneau"
+    ],
+    [
+      "Joshua Morrow",
+      "is a",
+      "poker player"
+    ],
+    [
+      "Juneau, Alaska, USA",
+      "includes",
+      "USA"
+    ],
+    [
+      "Joshua Morrow",
+      "is a",
+      "actor"
+    ],
+    [
+      "Joshua Morrow",
+      "was born in",
+      "8 February 1974"
+    ],
+    [
+      "Joshua Morrow",
+      "was born in",
+      "USA"
+    ],
+    [
+      "Juneau, Alaska, USA",
+      "includes",
+      "Alaska"
+    ],
+    [
+      "Alaska",
+      "is in",
+      "USA"
+    ],
+    [
+      "Joshua Morrow",
+      "was born in",
+      "Juneau"
+    ],
+    [
+      "Joshua Morrow",
+      "was born in",
+      "Alaska"
+    ],
+    [
+      "Juneau",
+      "is in",
+      "Alaska"
+    ],
+    [
+      "Joshua Morrow",
+      "was born in",
+      "Juneau, Alaska, USA"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was born in",
+    "includes"
+  ]
+}

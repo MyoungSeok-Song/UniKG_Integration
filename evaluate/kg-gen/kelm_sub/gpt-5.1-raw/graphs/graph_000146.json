@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Shifty Adventures in Nookie Wood",
+    "tracklist",
+    "Living with You"
+  ],
+  "relations": [
+    [
+      "tracklist",
+      "is",
+      "Living with You"
+    ],
+    [
+      "Shifty Adventures in Nookie Wood",
+      "has tracklist",
+      "Living with You"
+    ],
+    [
+      "tracklist",
+      "of",
+      "Shifty Adventures in Nookie Wood"
+    ]
+  ],
+  "edges": [
+    "has tracklist",
+    "is",
+    "of"
+  ]
+}

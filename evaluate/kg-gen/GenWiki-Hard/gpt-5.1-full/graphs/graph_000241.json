@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Syrian Private University campus",
+    "250,000 m2",
+    "24 km",
+    "Syrian Private University",
+    "Damascus",
+    "54-acre",
+    "Daraa International Highway"
+  ],
+  "relations": [
+    [
+      "Syrian Private University campus",
+      "has area",
+      "250,000 m2"
+    ],
+    [
+      "Damascus",
+      "is away from",
+      "24 km"
+    ],
+    [
+      "54-acre",
+      "is equivalent area to",
+      "250,000 m2"
+    ],
+    [
+      "Syrian Private University campus",
+      "is away from",
+      "24 km"
+    ],
+    [
+      "Syrian Private University campus",
+      "is away from",
+      "Damascus"
+    ],
+    [
+      "Syrian Private University campus",
+      "has area",
+      "54-acre"
+    ],
+    [
+      "Syrian Private University campus",
+      "is campus of",
+      "Syrian Private University"
+    ],
+    [
+      "Syrian Private University campus",
+      "is on",
+      "Daraa International Highway"
+    ]
+  ],
+  "edges": [
+    "has area",
+    "is campus of",
+    "is on",
+    "is equivalent area to",
+    "is away from"
+  ]
+}

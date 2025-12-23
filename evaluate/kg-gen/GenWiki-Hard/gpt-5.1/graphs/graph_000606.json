@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "K-pop musician",
+    "second studio album",
+    "song",
+    "G-Dragon",
+    "Niliria",
+    "American recording artist",
+    "2013",
+    "Missy Elliott"
+  ],
+  "relations": [
+    [
+      "Missy Elliott",
+      "is an",
+      "American recording artist"
+    ],
+    [
+      "Niliria",
+      "is a",
+      "song"
+    ],
+    [
+      "K-pop musician",
+      "refers to",
+      "G-Dragon"
+    ],
+    [
+      "Niliria",
+      "features",
+      "Missy Elliott"
+    ],
+    [
+      "song",
+      "is by",
+      "K-pop musician"
+    ],
+    [
+      "Niliria",
+      "is from",
+      "second studio album"
+    ],
+    [
+      "second studio album",
+      "is from",
+      "2013"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "refers to",
+    "features",
+    "is by",
+    "is from",
+    "is a"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Helsinki",
+    "Finland",
+    "HELCOM Secretariat"
+  ],
+  "relations": [
+    [
+      "HELCOM Secretariat",
+      "is located in",
+      "Helsinki"
+    ],
+    [
+      "Helsinki",
+      "is in",
+      "Finland"
+    ],
+    [
+      "HELCOM Secretariat",
+      "is located in",
+      "Finland"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "$108,600,000",
+    "S.A. corporation",
+    "10,252 people",
+    "subsidiary",
+    "Mantecorp",
+    "Hypermarcas",
+    "Brazil",
+    "net income",
+    "Sao Paulo"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is a",
+      "S.A. corporation"
+    ],
+    [
+      "net income",
+      "is a",
+      "$108,600,000"
+    ],
+    [
+      "Mantecorp",
+      "is a",
+      "subsidiary"
+    ],
+    [
+      "Hypermarcas",
+      "employs",
+      "10,252 people"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Sao Paulo"
+    ],
+    [
+      "Hypermarcas",
+      "has net income of",
+      "$108,600,000"
+    ],
+    [
+      "Hypermarcas",
+      "owns",
+      "Mantecorp"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Brazil"
+    ]
+  ],
+  "edges": [
+    "employs",
+    "owns",
+    "is located in",
+    "has net income of",
+    "is a"
+  ]
+}

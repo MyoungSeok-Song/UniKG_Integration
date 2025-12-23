@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "species",
+    "Aspergillus iizukae",
+    "taxon",
+    "Aspergillus"
+  ],
+  "relations": [
+    [
+      "Aspergillus iizukae",
+      "is a",
+      "species"
+    ],
+    [
+      "Aspergillus iizukae",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Aspergillus iizukae",
+      "is a species of",
+      "Aspergillus"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a species of"
+  ]
+}

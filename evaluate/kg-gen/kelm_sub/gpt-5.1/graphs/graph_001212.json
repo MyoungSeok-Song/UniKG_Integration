@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Haute-Savoie",
+    "mountain",
+    "Europe",
+    "France",
+    "Aiguilles du Diable",
+    "Mont Blanc massif"
+  ],
+  "relations": [
+    [
+      "Aiguilles du Diable",
+      "is in",
+      "Haute-Savoie"
+    ],
+    [
+      "Haute-Savoie",
+      "is in",
+      "France"
+    ],
+    [
+      "Haute-Savoie",
+      "is in",
+      "Europe"
+    ],
+    [
+      "Aiguilles du Diable",
+      "is in",
+      "France"
+    ],
+    [
+      "Aiguilles du Diable",
+      "is in",
+      "Europe"
+    ],
+    [
+      "Mont Blanc massif",
+      "is in",
+      "Haute-Savoie"
+    ],
+    [
+      "France",
+      "is in",
+      "Europe"
+    ],
+    [
+      "Aiguilles du Diable",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Mont Blanc massif",
+      "is in",
+      "France"
+    ],
+    [
+      "Aiguilles du Diable",
+      "is in",
+      "Mont Blanc massif"
+    ],
+    [
+      "Mont Blanc massif",
+      "is in",
+      "Europe"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

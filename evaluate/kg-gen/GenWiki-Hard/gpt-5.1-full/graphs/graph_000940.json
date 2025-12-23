@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Gulbenkian Park",
+    "Gulbenkian Garden",
+    "Portugal",
+    "Lisbon"
+  ],
+  "relations": [
+    [
+      "Gulbenkian Park",
+      "located in",
+      "Lisbon"
+    ],
+    [
+      "Gulbenkian Park",
+      "also known as",
+      "Gulbenkian Garden"
+    ],
+    [
+      "Lisbon",
+      "located in",
+      "Portugal"
+    ],
+    [
+      "Gulbenkian Garden",
+      "located in",
+      "Portugal"
+    ],
+    [
+      "Gulbenkian Park",
+      "located in",
+      "Portugal"
+    ],
+    [
+      "Gulbenkian Garden",
+      "located in",
+      "Lisbon"
+    ]
+  ],
+  "edges": [
+    "also known as",
+    "located in"
+  ]
+}

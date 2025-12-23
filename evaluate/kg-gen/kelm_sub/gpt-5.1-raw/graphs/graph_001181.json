@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "He",
+    "his name",
+    "Bangalore",
+    "Alwar Balasubramaniam",
+    "human being"
+  ],
+  "relations": [
+    [
+      "He",
+      "is known as",
+      "Alwar Balasubramaniam"
+    ],
+    [
+      "Alwar Balasubramaniam",
+      "lives in",
+      "Bangalore"
+    ],
+    [
+      "his name",
+      "refers to",
+      "Alwar Balasubramaniam"
+    ],
+    [
+      "He",
+      "refers to",
+      "Alwar Balasubramaniam"
+    ],
+    [
+      "Alwar Balasubramaniam",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is known as",
+    "is a",
+    "lives in",
+    "refers to"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "entities": [
+    "vocalist",
+    "Vancouver",
+    "bands",
+    "Vancouver bands",
+    "Tobey Black",
+    "guitarist",
+    "punk rock",
+    "Maow",
+    "indie rock",
+    "Canadian",
+    "musician",
+    "The Gay"
+  ],
+  "relations": [
+    [
+      "Tobey Black",
+      "is a member of",
+      "The Gay"
+    ],
+    [
+      "Tobey Black",
+      "is a vocalist for",
+      "The Gay"
+    ],
+    [
+      "Maow",
+      "is a",
+      "bands"
+    ],
+    [
+      "The Gay",
+      "is a",
+      "bands"
+    ],
+    [
+      "Tobey Black",
+      "is a",
+      "Canadian"
+    ],
+    [
+      "Vancouver bands",
+      "is a subset of",
+      "bands"
+    ],
+    [
+      "Tobey Black",
+      "is a",
+      "indie rock"
+    ],
+    [
+      "Tobey Black",
+      "is a",
+      "musician"
+    ],
+    [
+      "Tobey Black",
+      "is a member of",
+      "Maow"
+    ],
+    [
+      "Tobey Black",
+      "is a guitarist for",
+      "The Gay"
+    ],
+    [
+      "Tobey Black",
+      "is a vocalist for",
+      "Maow"
+    ],
+    [
+      "Tobey Black",
+      "is a guitarist for",
+      "Maow"
+    ],
+    [
+      "The Gay",
+      "is one of",
+      "Vancouver bands"
+    ],
+    [
+      "Vancouver bands",
+      "are located in",
+      "Vancouver"
+    ],
+    [
+      "Tobey Black",
+      "has been a",
+      "guitarist"
+    ],
+    [
+      "Tobey Black",
+      "is a",
+      "punk rock"
+    ],
+    [
+      "Tobey Black",
+      "has been a",
+      "vocalist"
+    ],
+    [
+      "Maow",
+      "is one of",
+      "Vancouver bands"
+    ]
+  ],
+  "edges": [
+    "are located in",
+    "is a subset of",
+    "is a vocalist for",
+    "has been a",
+    "is a",
+    "is one of",
+    "is a member of",
+    "is a guitarist for"
+  ]
+}

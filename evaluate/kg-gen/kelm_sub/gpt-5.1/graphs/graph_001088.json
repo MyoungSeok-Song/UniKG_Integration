@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Queensland",
+    "Kentville",
+    "Australia",
+    "Lockyer Valley"
+  ],
+  "relations": [
+    [
+      "Kentville",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Lockyer Valley",
+      "is in",
+      "Queensland"
+    ],
+    [
+      "Queensland",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Kentville",
+      "is in",
+      "Lockyer Valley"
+    ],
+    [
+      "Kentville",
+      "is in",
+      "Queensland"
+    ],
+    [
+      "Lockyer Valley",
+      "is in",
+      "Australia"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

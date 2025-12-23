@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "Winter Olympics",
+    "snowboarder",
+    "December 9, 1994",
+    "Regina",
+    "Saskatchewan",
+    "Canada",
+    "2014 Winter Olympics",
+    "men's snowboard event",
+    "Mark McMorris"
+  ],
+  "relations": [
+    [
+      "Mark McMorris",
+      "competed in",
+      "men's snowboard event"
+    ],
+    [
+      "Mark McMorris",
+      "was born on",
+      "December 9, 1994"
+    ],
+    [
+      "Mark McMorris",
+      "competed in",
+      "2014 Winter Olympics"
+    ],
+    [
+      "Winter Olympics",
+      "includes event",
+      "men's snowboard event"
+    ],
+    [
+      "Mark McMorris",
+      "was born in",
+      "Regina"
+    ],
+    [
+      "Mark McMorris",
+      "was born in",
+      "Saskatchewan"
+    ],
+    [
+      "Mark McMorris",
+      "represented",
+      "Canada"
+    ],
+    [
+      "Mark McMorris",
+      "is a",
+      "snowboarder"
+    ],
+    [
+      "Mark McMorris",
+      "competed at",
+      "Winter Olympics"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "represented",
+    "includes event",
+    "was born in",
+    "is a",
+    "competed at",
+    "was born on"
+  ]
+}

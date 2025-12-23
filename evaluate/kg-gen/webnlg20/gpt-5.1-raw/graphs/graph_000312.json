@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "absolute magnitude",
+    "11.5",
+    "1249.6 days",
+    "418476000000.0",
+    "1147 Stavropolis",
+    "apoapsis",
+    "asteroid",
+    "orbital period"
+  ],
+  "relations": [
+    [
+      "orbital period",
+      "of",
+      "asteroid"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has absolute magnitude",
+      "11.5"
+    ],
+    [
+      "absolute magnitude",
+      "has value",
+      "11.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "is a",
+      "asteroid"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6 days"
+    ],
+    [
+      "orbital period",
+      "has value",
+      "1249.6 days"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has absolute magnitude",
+    "has orbital period",
+    "has value",
+    "of",
+    "has apoapsis"
+  ]
+}

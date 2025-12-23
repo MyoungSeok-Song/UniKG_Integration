@@ -1,0 +1,108 @@
+{
+  "entities": [
+    "conversational context",
+    "utterance features",
+    "four-participants face-to-face meetings",
+    "Bayesian Network classifiers",
+    "Naive Bayes classifiers",
+    "gaze",
+    "classifiers' performances",
+    "dialogue act",
+    "results",
+    "classifiers",
+    "addressee identification",
+    "addressee",
+    "speaker's gaze information",
+    "utterance",
+    "conversational context features",
+    "meeting context"
+  ],
+  "relations": [
+    [
+      "classifiers",
+      "perform best with",
+      "conversational context"
+    ],
+    [
+      "meeting context",
+      "is about",
+      "meeting context"
+    ],
+    [
+      "meeting context",
+      "can aid",
+      "classifiers' performances"
+    ],
+    [
+      "Naive Bayes classifiers",
+      "are used for",
+      "addressee identification"
+    ],
+    [
+      "addressee",
+      "is predicted based on",
+      "utterance"
+    ],
+    [
+      "addressee",
+      "is predicted based on",
+      "gaze"
+    ],
+    [
+      "Bayesian Network classifiers",
+      "are used for",
+      "addressee identification"
+    ],
+    [
+      "addressee identification",
+      "occurs in",
+      "four-participants face-to-face meetings"
+    ],
+    [
+      "addressee",
+      "is predicted based on",
+      "conversational context features"
+    ],
+    [
+      "classifiers",
+      "perform best with",
+      "speaker's gaze information"
+    ],
+    [
+      "classifiers",
+      "perform best with",
+      "utterance features"
+    ],
+    [
+      "addressee",
+      "is of",
+      "dialogue act"
+    ],
+    [
+      "classifiers",
+      "show little gain from",
+      "meeting context"
+    ],
+    [
+      "classifiers' performances",
+      "is of",
+      "classifiers"
+    ],
+    [
+      "results",
+      "are on",
+      "addressee identification"
+    ]
+  ],
+  "edges": [
+    "perform best with",
+    "are on",
+    "can aid",
+    "are used for",
+    "occurs in",
+    "is of",
+    "is predicted based on",
+    "is about",
+    "show little gain from"
+  ]
+}

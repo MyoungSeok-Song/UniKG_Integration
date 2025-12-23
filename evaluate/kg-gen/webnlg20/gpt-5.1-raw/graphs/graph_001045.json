@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "American",
+    "Apollo 14",
+    "crew member",
+    "California",
+    "New Hampshire",
+    "Alan Shepard",
+    "November 18, 1923"
+  ],
+  "relations": [
+    [
+      "Apollo 14",
+      "has crew member",
+      "Alan Shepard"
+    ],
+    [
+      "Alan Shepard",
+      "served as",
+      "crew member"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "has nationality",
+      "American"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "November 18, 1923"
+    ],
+    [
+      "crew member",
+      "of mission",
+      "Apollo 14"
+    ],
+    [
+      "Alan Shepard",
+      "was crew member of",
+      "Apollo 14"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "died in",
+    "was crew member of",
+    "was born on",
+    "has crew member",
+    "of mission",
+    "was born in",
+    "served as"
+  ]
+}

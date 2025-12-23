@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Cyril Frankel",
+    "1956 movie It's Great to Be Young",
+    "1956",
+    "Cecil Parker"
+  ],
+  "relations": [
+    [
+      "Cecil Parker",
+      "starred in",
+      "1956 movie It's Great to Be Young"
+    ],
+    [
+      "1956 movie It's Great to Be Young",
+      "released in",
+      "1956"
+    ],
+    [
+      "1956 movie It's Great to Be Young",
+      "is",
+      "1956 movie It's Great to Be Young"
+    ],
+    [
+      "1956 movie It's Great to Be Young",
+      "directed by",
+      "Cyril Frankel"
+    ]
+  ],
+  "edges": [
+    "is",
+    "starred in",
+    "directed by",
+    "released in"
+  ]
+}

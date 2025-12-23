@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "awards",
+    "Game of Thrones",
+    "list of awards and nominations received by Game of Thrones",
+    "award",
+    "nominations"
+  ],
+  "relations": [
+    [
+      "list of awards and nominations received by Game of Thrones",
+      "includes",
+      "awards"
+    ],
+    [
+      "list of awards and nominations received by Game of Thrones",
+      "includes",
+      "award"
+    ],
+    [
+      "list of awards and nominations received by Game of Thrones",
+      "includes",
+      "nominations"
+    ],
+    [
+      "awards",
+      "are received by",
+      "Game of Thrones"
+    ],
+    [
+      "nominations",
+      "are received by",
+      "Game of Thrones"
+    ]
+  ],
+  "edges": [
+    "are received by",
+    "includes"
+  ]
+}

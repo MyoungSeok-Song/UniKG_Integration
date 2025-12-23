@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "United States Army",
+    "USA",
+    "field artillery regiment",
+    "29th Field Artillery Regiment",
+    "National Army",
+    "1918"
+  ],
+  "relations": [
+    [
+      "29th Field Artillery Regiment",
+      "was first constituted in",
+      "1918"
+    ],
+    [
+      "United States Army",
+      "is of country",
+      "USA"
+    ],
+    [
+      "29th Field Artillery Regiment",
+      "is a",
+      "field artillery regiment"
+    ],
+    [
+      "29th Field Artillery Regiment",
+      "was first constituted in",
+      "National Army"
+    ],
+    [
+      "National Army",
+      "is of country",
+      "USA"
+    ],
+    [
+      "29th Field Artillery Regiment",
+      "is a unit of",
+      "United States Army"
+    ]
+  ],
+  "edges": [
+    "is of country",
+    "is a",
+    "is a unit of",
+    "was first constituted in"
+  ]
+}

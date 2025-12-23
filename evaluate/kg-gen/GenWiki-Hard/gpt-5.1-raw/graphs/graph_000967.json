@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Seocho-gu",
+    "major office park",
+    "Seoul",
+    "South Korea",
+    "Samsung Town",
+    "삼성타운"
+  ],
+  "relations": [
+    [
+      "Samsung Town",
+      "is a",
+      "major office park"
+    ],
+    [
+      "Seocho-gu",
+      "is located in",
+      "Seoul"
+    ],
+    [
+      "Samsung Town",
+      "has Korean name",
+      "삼성타운"
+    ],
+    [
+      "Samsung Town",
+      "is located in",
+      "Seoul"
+    ],
+    [
+      "Samsung Town",
+      "is located in",
+      "South Korea"
+    ],
+    [
+      "Samsung Town",
+      "is located in",
+      "Seocho-gu"
+    ],
+    [
+      "Seoul",
+      "is located in",
+      "South Korea"
+    ],
+    [
+      "major office park",
+      "is located in",
+      "Seocho-gu"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has Korean name",
+    "is a"
+  ]
+}

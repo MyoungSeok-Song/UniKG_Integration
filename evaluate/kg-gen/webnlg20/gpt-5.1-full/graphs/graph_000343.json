@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "2000000",
+    "Ray Griggs",
+    "Super Capers",
+    "Adam West"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was led by",
+      "Adam West"
+    ],
+    [
+      "Super Capers",
+      "has budget",
+      "2000000"
+    ],
+    [
+      "Super Capers",
+      "was written by",
+      "Ray Griggs"
+    ],
+    [
+      "Super Capers",
+      "was directed by",
+      "Ray Griggs"
+    ]
+  ],
+  "edges": [
+    "was led by",
+    "was directed by",
+    "has budget",
+    "was written by"
+  ]
+}

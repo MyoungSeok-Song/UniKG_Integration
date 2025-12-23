@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Lumsden-Morse",
+    "Legislative Assembly of Saskatchewan",
+    "Canada",
+    "Saskatchewan",
+    "provincial electoral district"
+  ],
+  "relations": [
+    [
+      "Lumsden-Morse",
+      "is a",
+      "provincial electoral district"
+    ],
+    [
+      "Legislative Assembly of Saskatchewan",
+      "is in",
+      "Saskatchewan"
+    ],
+    [
+      "Saskatchewan",
+      "is in",
+      "Canada"
+    ],
+    [
+      "provincial electoral district",
+      "is for",
+      "Legislative Assembly of Saskatchewan"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "is a",
+    "is in"
+  ]
+}

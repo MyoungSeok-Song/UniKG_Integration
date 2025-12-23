@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "Upper Keuper",
+    "Keuper"
+  ],
+  "relations": [
+    [
+      "Keuper",
+      "has subgroup",
+      "Upper Keuper"
+    ],
+    [
+      "Upper Keuper",
+      "is subgroup of",
+      "Keuper"
+    ]
+  ],
+  "edges": [
+    "is subgroup of",
+    "has subgroup"
+  ]
+}

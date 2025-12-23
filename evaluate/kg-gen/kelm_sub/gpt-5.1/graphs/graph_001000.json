@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Nadeem Siddique",
+    "Pakistani",
+    "Pakistani television show",
+    "Urdu",
+    "Meri Ladli",
+    "television show"
+  ],
+  "relations": [
+    [
+      "Pakistani television show",
+      "is produced in",
+      "Urdu"
+    ],
+    [
+      "Meri Ladli",
+      "is produced in",
+      "Urdu"
+    ],
+    [
+      "Meri Ladli",
+      "is",
+      "Pakistani television show"
+    ],
+    [
+      "Meri Ladli",
+      "is directed by",
+      "Nadeem Siddique"
+    ],
+    [
+      "Pakistani television show",
+      "is directed by",
+      "Nadeem Siddique"
+    ],
+    [
+      "Meri Ladli",
+      "is",
+      "television show"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is produced in",
+    "is directed by"
+  ]
+}

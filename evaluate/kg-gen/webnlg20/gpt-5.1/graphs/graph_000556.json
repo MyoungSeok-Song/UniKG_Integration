@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "coupe",
+    "1997",
+    "production",
+    "Pontiac Rageous coupe"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous coupe",
+      "went into",
+      "production"
+    ],
+    [
+      "Pontiac Rageous coupe",
+      "went into production in",
+      "1997"
+    ]
+  ],
+  "edges": [
+    "went into",
+    "went into production in"
+  ]
+}

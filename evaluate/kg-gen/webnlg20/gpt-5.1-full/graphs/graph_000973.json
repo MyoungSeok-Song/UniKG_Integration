@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "ethnic group",
+    "USA",
+    "African Americans"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "USA"
+    ],
+    [
+      "USA",
+      "has ethnic group",
+      "African Americans"
+    ],
+    [
+      "Ruth Ribicoff",
+      "was married to",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "ethnic group",
+      "includes",
+      "African Americans"
+    ],
+    [
+      "African Americans",
+      "are an ethnic group in",
+      "USA"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was married to",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "died in",
+      "USA"
+    ],
+    [
+      "African Americans",
+      "are a type of",
+      "ethnic group"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "includes",
+    "are a type of",
+    "died in",
+    "has ethnic group",
+    "are an ethnic group in",
+    "was married to"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Shehan de Silva",
+    "30 October 1992",
+    "country",
+    "human",
+    "1992-10-30",
+    "cricket",
+    "man"
+  ],
+  "relations": [
+    [
+      "Shehan de Silva",
+      "was born on",
+      "30 October 1992"
+    ],
+    [
+      "Shehan de Silva",
+      "played cricket for",
+      "country"
+    ],
+    [
+      "Shehan de Silva",
+      "is a",
+      "man"
+    ],
+    [
+      "Shehan de Silva",
+      "played",
+      "cricket"
+    ],
+    [
+      "Shehan de Silva",
+      "instance of",
+      "human"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "instance of",
+    "is a",
+    "played cricket for",
+    "played"
+  ]
+}

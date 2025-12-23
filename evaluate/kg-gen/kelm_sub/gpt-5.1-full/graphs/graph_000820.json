@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "species",
+    "taxon",
+    "snout moth",
+    "Bucculatrix niveella"
+  ],
+  "relations": [
+    [
+      "Bucculatrix niveella",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Bucculatrix niveella",
+      "is a species of",
+      "snout moth"
+    ],
+    [
+      "Bucculatrix niveella",
+      "is a",
+      "species"
+    ],
+    [
+      "species",
+      "of",
+      "snout moth"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "is a species of"
+  ]
+}

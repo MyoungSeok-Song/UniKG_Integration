@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Arista Records",
+    "Qkumba Zoo",
+    "1996",
+    "The Child (Inside)"
+  ],
+  "relations": [
+    [
+      "1996",
+      "is release year of",
+      "The Child (Inside)"
+    ],
+    [
+      "Arista Records",
+      "released",
+      "The Child (Inside)"
+    ],
+    [
+      "Qkumba Zoo",
+      "released single",
+      "The Child (Inside)"
+    ],
+    [
+      "The Child (Inside)",
+      "is a single by",
+      "Qkumba Zoo"
+    ],
+    [
+      "The Child (Inside)",
+      "was released on",
+      "Arista Records"
+    ],
+    [
+      "The Child (Inside)",
+      "was released in",
+      "1996"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is a single by",
+    "released",
+    "was released on",
+    "released single",
+    "is release year of"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Columbia Records",
+    "Mermaid",
+    "Train",
+    "Sony Music Entertainment",
+    "Sony Corporation"
+  ],
+  "relations": [
+    [
+      "Train",
+      "is also known as",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Sony Corporation",
+      "is also known as",
+      "Sony Corporation"
+    ],
+    [
+      "Mermaid",
+      "is also known as",
+      "Mermaid"
+    ],
+    [
+      "Columbia Records",
+      "is also known as",
+      "Columbia Records"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Sony Music Entertainment",
+      "is owned by",
+      "Sony Corporation"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Columbia Records"
+    ]
+  ],
+  "edges": [
+    "is by",
+    "is owned by",
+    "was released under",
+    "is also known as"
+  ]
+}

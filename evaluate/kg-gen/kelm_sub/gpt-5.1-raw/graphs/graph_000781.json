@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Helicophanta ibaraoensis",
+    "parent taxon",
+    "species",
+    "Helicophanta"
+  ],
+  "relations": [
+    [
+      "species",
+      "of",
+      "Helicophanta"
+    ],
+    [
+      "Helicophanta ibaraoensis",
+      "is species of",
+      "Helicophanta"
+    ],
+    [
+      "Helicophanta ibaraoensis",
+      "is a",
+      "species"
+    ],
+    [
+      "Helicophanta",
+      "is parent taxon of",
+      "Helicophanta"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "Helicophanta"
+    ],
+    [
+      "Helicophanta",
+      "is a",
+      "parent taxon"
+    ]
+  ],
+  "edges": [
+    "is species of",
+    "is a",
+    "is parent taxon of",
+    "of"
+  ]
+}

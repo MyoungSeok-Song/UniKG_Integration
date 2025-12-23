@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "The Big Lemon",
+    "Tom Druitt",
+    "2007"
+  ],
+  "relations": [
+    [
+      "The Big Lemon",
+      "was founded in",
+      "2007"
+    ],
+    [
+      "2007",
+      "is founding year of",
+      "The Big Lemon"
+    ],
+    [
+      "The Big Lemon",
+      "was founded by",
+      "Tom Druitt"
+    ],
+    [
+      "Tom Druitt",
+      "founded",
+      "The Big Lemon"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "founded",
+    "was founded by",
+    "is founding year of"
+  ]
+}

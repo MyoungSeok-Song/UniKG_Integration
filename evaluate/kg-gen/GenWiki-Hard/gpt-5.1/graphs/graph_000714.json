@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Al Khabr",
+    "Ahwar",
+    "Shabwah Governorate",
+    "southern Yemen",
+    "Ataq",
+    "Yemen",
+    "village"
+  ],
+  "relations": [
+    [
+      "Al Khabr",
+      "is in",
+      "Shabwah Governorate"
+    ],
+    [
+      "Al Khabr",
+      "is south of",
+      "Ataq"
+    ],
+    [
+      "Al Khabr",
+      "is in",
+      "southern Yemen"
+    ],
+    [
+      "Al Khabr",
+      "is in",
+      "Yemen"
+    ],
+    [
+      "Al Khabr",
+      "is a",
+      "village"
+    ],
+    [
+      "Al Khabr",
+      "is northeast of",
+      "Ahwar"
+    ],
+    [
+      "southern Yemen",
+      "is part of",
+      "Yemen"
+    ],
+    [
+      "Shabwah Governorate",
+      "is in",
+      "southern Yemen"
+    ]
+  ],
+  "edges": [
+    "is northeast of",
+    "is south of",
+    "is a",
+    "is part of",
+    "is in"
+  ]
+}

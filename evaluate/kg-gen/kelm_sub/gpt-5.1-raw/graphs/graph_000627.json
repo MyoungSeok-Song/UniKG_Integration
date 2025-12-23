@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "family Serrodes",
+    "fish",
+    "Serrodes malgassica",
+    "Serrodes"
+  ],
+  "relations": [
+    [
+      "fish",
+      "has species",
+      "Serrodes malgassica"
+    ],
+    [
+      "family Serrodes",
+      "includes species",
+      "Serrodes malgassica"
+    ],
+    [
+      "Serrodes malgassica",
+      "is a species of",
+      "fish"
+    ],
+    [
+      "Serrodes",
+      "is family of",
+      "Serrodes malgassica"
+    ],
+    [
+      "Serrodes malgassica",
+      "is in family",
+      "Serrodes"
+    ],
+    [
+      "Serrodes malgassica",
+      "is in family",
+      "family Serrodes"
+    ]
+  ],
+  "edges": [
+    "has species",
+    "is family of",
+    "includes species",
+    "is in family",
+    "is a species of"
+  ]
+}

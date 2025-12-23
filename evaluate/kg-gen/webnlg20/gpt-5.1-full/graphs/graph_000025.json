@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "applications",
+    "entertainment industry",
+    "GMA New Media",
+    "Philippines"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "offers",
+      "applications"
+    ],
+    [
+      "GMA New Media",
+      "is located in",
+      "Philippines"
+    ],
+    [
+      "applications",
+      "are offered in",
+      "entertainment industry"
+    ]
+  ],
+  "edges": [
+    "offers",
+    "is located in"
+  ]
+}

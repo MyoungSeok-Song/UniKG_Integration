@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Niscemi",
+    "Italy",
+    "Sicily",
+    "Caltanissetta",
+    "province of Caltanissetta",
+    "little town"
+  ],
+  "relations": [
+    [
+      "province of Caltanissetta",
+      "is in",
+      "Sicily"
+    ],
+    [
+      "Niscemi",
+      "is a",
+      "little town"
+    ],
+    [
+      "Niscemi",
+      "is in",
+      "province of Caltanissetta"
+    ],
+    [
+      "Niscemi",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Caltanissetta",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Niscemi",
+      "is in",
+      "Sicily"
+    ],
+    [
+      "Caltanissetta",
+      "is in",
+      "Sicily"
+    ],
+    [
+      "province of Caltanissetta",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Sicily",
+      "is in",
+      "Italy"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

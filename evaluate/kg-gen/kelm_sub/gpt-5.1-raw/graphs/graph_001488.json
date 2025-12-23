@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "coach",
+    "football",
+    "man",
+    "athlete",
+    "Dave Burgering",
+    "sport of football",
+    "Michigan State University",
+    "human being"
+  ],
+  "relations": [
+    [
+      "sport of football",
+      "is",
+      "football"
+    ],
+    [
+      "Dave Burgering",
+      "is a",
+      "human being"
+    ],
+    [
+      "Dave Burgering",
+      "attended",
+      "Michigan State University"
+    ],
+    [
+      "Dave Burgering",
+      "is an",
+      "athlete"
+    ],
+    [
+      "Dave Burgering",
+      "is a",
+      "coach"
+    ],
+    [
+      "coach",
+      "in",
+      "sport of football"
+    ],
+    [
+      "Dave Burgering",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is a",
+    "attended",
+    "in",
+    "is"
+  ]
+}

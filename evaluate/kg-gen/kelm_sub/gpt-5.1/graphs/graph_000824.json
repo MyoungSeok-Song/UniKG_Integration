@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "the country",
+    "location of education",
+    "education",
+    "Romania"
+  ],
+  "relations": [
+    [
+      "education",
+      "is provided in",
+      "the country"
+    ],
+    [
+      "Romania",
+      "is",
+      "location of education"
+    ],
+    [
+      "location of education",
+      "of",
+      "education"
+    ],
+    [
+      "Romania",
+      "is",
+      "the country"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is provided in",
+    "of"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "radio station",
+    "KJBS-LP",
+    "United States",
+    "Arkansas",
+    "2004"
+  ],
+  "relations": [
+    [
+      "KJBS-LP",
+      "is in",
+      "Arkansas"
+    ],
+    [
+      "KJBS-LP",
+      "is a",
+      "radio station"
+    ],
+    [
+      "KJBS-LP",
+      "was created in",
+      "2004"
+    ],
+    [
+      "Arkansas",
+      "is in",
+      "United States"
+    ],
+    [
+      "KJBS-LP",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was created in"
+  ]
+}

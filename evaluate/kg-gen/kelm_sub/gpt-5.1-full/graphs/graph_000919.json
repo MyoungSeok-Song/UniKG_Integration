@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "river",
+    "headwaters",
+    "France",
+    "tributaries",
+    "Somme",
+    "Evoissons",
+    "Selle"
+  ],
+  "relations": [
+    [
+      "Selle",
+      "is in",
+      "France"
+    ],
+    [
+      "Evoissons",
+      "are tributaries of",
+      "Selle"
+    ],
+    [
+      "Evoissons",
+      "are",
+      "tributaries"
+    ],
+    [
+      "Selle",
+      "is a",
+      "river"
+    ],
+    [
+      "Selle",
+      "has headwaters",
+      "Somme"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has headwaters",
+    "is in",
+    "are tributaries of",
+    "are"
+  ]
+}

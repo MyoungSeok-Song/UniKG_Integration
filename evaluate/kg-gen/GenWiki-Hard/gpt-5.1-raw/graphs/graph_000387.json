@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "German",
+    "26 November 1838",
+    "conductor",
+    "Ludwig Bussler",
+    "18 January 1900",
+    "critic",
+    "musical instructor",
+    "Berlin"
+  ],
+  "relations": [
+    [
+      "Ludwig Bussler",
+      "died on",
+      "18 January 1900"
+    ],
+    [
+      "Ludwig Bussler",
+      "was born in",
+      "Berlin"
+    ],
+    [
+      "Ludwig Bussler",
+      "has occupation",
+      "musical instructor"
+    ],
+    [
+      "Ludwig Bussler",
+      "has nationality",
+      "German"
+    ],
+    [
+      "Ludwig Bussler",
+      "was born on",
+      "26 November 1838"
+    ],
+    [
+      "Ludwig Bussler",
+      "has occupation",
+      "conductor"
+    ],
+    [
+      "Ludwig Bussler",
+      "has occupation",
+      "critic"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has occupation",
+    "has nationality",
+    "died on",
+    "was born in"
+  ]
+}

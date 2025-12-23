@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Ohio",
+    "USA",
+    "June 1, 1985",
+    "U.S. women's team",
+    "basketball player",
+    "Springfield, Ohio, USA",
+    "Amanda Jackson"
+  ],
+  "relations": [
+    [
+      "Springfield, Ohio, USA",
+      "is in",
+      "Ohio"
+    ],
+    [
+      "Ohio",
+      "is in",
+      "USA"
+    ],
+    [
+      "basketball player",
+      "for team",
+      "U.S. women's team"
+    ],
+    [
+      "Amanda Jackson",
+      "was born in",
+      "Springfield, Ohio, USA"
+    ],
+    [
+      "USA",
+      "refers to",
+      "USA"
+    ],
+    [
+      "Springfield, Ohio, USA",
+      "refers to",
+      "Springfield, Ohio, USA"
+    ],
+    [
+      "Amanda Jackson",
+      "was born in",
+      "June 1, 1985"
+    ],
+    [
+      "Amanda Jackson",
+      "was",
+      "basketball player"
+    ],
+    [
+      "U.S. women's team",
+      "represents",
+      "USA"
+    ],
+    [
+      "Springfield, Ohio, USA",
+      "is in",
+      "USA"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was",
+    "for team",
+    "refers to",
+    "is in",
+    "represents"
+  ]
+}

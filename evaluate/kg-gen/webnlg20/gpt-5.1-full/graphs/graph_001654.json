@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "postgraduate students",
+    "India",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "campus address",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "Bangalore",
+    "Bangalore-560090",
+    "Hessarghatta Main Road"
+  ],
+  "relations": [
+    [
+      "campus address",
+      "includes",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "campus address",
+      "includes",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "postgraduate students"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "campus address",
+      "includes",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "postgraduate students",
+      "are",
+      "postgraduate students"
+    ],
+    [
+      "campus address",
+      "includes",
+      "Bangalore-560090"
+    ],
+    [
+      "campus address",
+      "includes",
+      "India"
+    ]
+  ],
+  "edges": [
+    "are",
+    "is affiliated with",
+    "has",
+    "includes"
+  ]
+}

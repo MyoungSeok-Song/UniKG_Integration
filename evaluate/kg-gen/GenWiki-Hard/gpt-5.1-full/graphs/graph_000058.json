@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "1950s",
+    "21 February 1942",
+    "movie actress",
+    "29 August 2008",
+    "1980s",
+    "Hindi",
+    "Marathi cinema",
+    "Marathi",
+    "Jayshree Gadkar"
+  ],
+  "relations": [
+    [
+      "Jayshree Gadkar",
+      "active from",
+      "1950s"
+    ],
+    [
+      "Jayshree Gadkar",
+      "occupation",
+      "movie actress"
+    ],
+    [
+      "Jayshree Gadkar",
+      "active until",
+      "1980s"
+    ],
+    [
+      "Jayshree Gadkar",
+      "died on",
+      "29 August 2008"
+    ],
+    [
+      "Jayshree Gadkar",
+      "worked in language",
+      "Hindi"
+    ],
+    [
+      "Jayshree Gadkar",
+      "was a star of",
+      "Marathi cinema"
+    ],
+    [
+      "Jayshree Gadkar",
+      "worked in language",
+      "Marathi"
+    ],
+    [
+      "Marathi cinema",
+      "had star",
+      "Jayshree Gadkar"
+    ],
+    [
+      "Jayshree Gadkar",
+      "was born on",
+      "21 February 1942"
+    ]
+  ],
+  "edges": [
+    "worked in language",
+    "active until",
+    "was a star of",
+    "died on",
+    "occupation",
+    "active from",
+    "was born on",
+    "had star"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "California",
+    "November 18th 1923",
+    "M.A.",
+    "NWC",
+    "1957",
+    "Alan Shepard",
+    "New Hampshire"
+  ],
+  "relations": [
+    [
+      "M.A.",
+      "awarded degree",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "New Hampshire"
+    ],
+    [
+      "NWC",
+      "awarded degree",
+      "M.A."
+    ],
+    [
+      "Alan Shepard",
+      "awarded degree",
+      "1957"
+    ],
+    [
+      "Alan Shepard",
+      "awarded degree",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "November 18th 1923"
+    ],
+    [
+      "Alan Shepard",
+      "awarded degree",
+      "M.A."
+    ]
+  ],
+  "edges": [
+    "awarded degree",
+    "died in",
+    "was born on"
+  ]
+}

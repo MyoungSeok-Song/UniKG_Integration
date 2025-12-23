@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "record producer",
+    "Robopop",
+    "composer",
+    "man",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Robopop",
+      "is a",
+      "human being"
+    ],
+    [
+      "Robopop",
+      "is a",
+      "composer"
+    ],
+    [
+      "Robopop",
+      "is a",
+      "record producer"
+    ],
+    [
+      "man",
+      "is a",
+      "human being"
+    ],
+    [
+      "Robopop",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "is a"
+  ]
+}

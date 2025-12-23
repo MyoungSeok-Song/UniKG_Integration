@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Bible",
+    "chapter",
+    "Lamentations 1",
+    "Lamentations 2",
+    "Book of Lamentations",
+    "Lamentations 3"
+  ],
+  "relations": [
+    [
+      "Lamentations 2",
+      "is a chapter of",
+      "Book of Lamentations"
+    ],
+    [
+      "Lamentations 2",
+      "is the sequel to",
+      "Lamentations 1"
+    ],
+    [
+      "Lamentations 2",
+      "is a",
+      "chapter"
+    ],
+    [
+      "Lamentations 3",
+      "follows",
+      "Lamentations 2"
+    ],
+    [
+      "Book of Lamentations",
+      "is in",
+      "Bible"
+    ]
+  ],
+  "edges": [
+    "is a chapter of",
+    "is a",
+    "follows",
+    "is the sequel to",
+    "is in"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "record labels",
+    "E-Vinyl",
+    "post-metal",
+    "Nord",
+    "album",
+    "Year of No Light",
+    "Crucial Blast"
+  ],
+  "relations": [
+    [
+      "record labels",
+      "include",
+      "E-Vinyl"
+    ],
+    [
+      "Nord",
+      "is album of",
+      "Year of No Light"
+    ],
+    [
+      "Year of No Light",
+      "has album",
+      "Nord"
+    ],
+    [
+      "Crucial Blast",
+      "is record label of",
+      "Nord"
+    ],
+    [
+      "album",
+      "has record label",
+      "Crucial Blast"
+    ],
+    [
+      "record labels",
+      "include",
+      "Crucial Blast"
+    ],
+    [
+      "Nord",
+      "is in genre",
+      "post-metal"
+    ],
+    [
+      "album",
+      "has record label",
+      "E-Vinyl"
+    ],
+    [
+      "album",
+      "has genre",
+      "post-metal"
+    ],
+    [
+      "E-Vinyl",
+      "is record label of",
+      "Nord"
+    ],
+    [
+      "album",
+      "is by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is record label of",
+    "has album",
+    "is in genre",
+    "has genre",
+    "is by",
+    "is album of",
+    "is",
+    "has record label",
+    "include"
+  ]
+}

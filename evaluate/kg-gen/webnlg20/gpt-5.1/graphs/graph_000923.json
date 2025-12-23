@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "sludge metal",
+    "album",
+    "Year of No Light",
+    "Nord"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "has genre",
+      "sludge metal"
+    ],
+    [
+      "Nord",
+      "is an album by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "is an album by"
+  ]
+}

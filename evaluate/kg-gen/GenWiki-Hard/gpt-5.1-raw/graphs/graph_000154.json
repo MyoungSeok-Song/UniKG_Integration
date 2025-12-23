@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Vijaya Jaywant",
+    "1934",
+    "Gujarat",
+    "Vijaya Mehta",
+    "Baroda"
+  ],
+  "relations": [
+    [
+      "Baroda",
+      "is located in",
+      "Gujarat"
+    ],
+    [
+      "Vijaya Mehta",
+      "was born as",
+      "Vijaya Jaywant"
+    ],
+    [
+      "Vijaya Mehta",
+      "was born in",
+      "Baroda"
+    ],
+    [
+      "Vijaya Mehta",
+      "was born in",
+      "1934"
+    ],
+    [
+      "Vijaya Mehta",
+      "was born in",
+      "Gujarat"
+    ]
+  ],
+  "edges": [
+    "was born as",
+    "is located in",
+    "was born in"
+  ]
+}

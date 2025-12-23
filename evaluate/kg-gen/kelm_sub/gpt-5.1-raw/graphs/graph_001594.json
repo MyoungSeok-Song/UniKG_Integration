@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Mike Renzi",
+    "Providence, Rhode Island",
+    "Providence",
+    "April 28, 1946",
+    "Rhode Island",
+    "pianist",
+    "songwriter",
+    "jazz musician"
+  ],
+  "relations": [
+    [
+      "Mike Renzi",
+      "was born on",
+      "April 28, 1946"
+    ],
+    [
+      "Mike Renzi",
+      "is a",
+      "jazz musician"
+    ],
+    [
+      "Mike Renzi",
+      "was born in",
+      "Providence, Rhode Island"
+    ],
+    [
+      "Mike Renzi",
+      "is a",
+      "songwriter"
+    ],
+    [
+      "Mike Renzi",
+      "is a",
+      "pianist"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

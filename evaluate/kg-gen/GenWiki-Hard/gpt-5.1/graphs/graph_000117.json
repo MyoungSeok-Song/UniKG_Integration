@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "Northeast",
+    "Altaneira",
+    "Northeast region of Brazil",
+    "Northeast region",
+    "state of Ceará",
+    "Ceará",
+    "Brazil",
+    "municipality"
+  ],
+  "relations": [
+    [
+      "Altaneira",
+      "is in",
+      "Northeast region"
+    ],
+    [
+      "Altaneira",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Northeast region of Brazil",
+      "is a region of",
+      "Brazil"
+    ],
+    [
+      "Northeast",
+      "refers to",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Northeast region",
+      "refers to",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Altaneira",
+      "is in",
+      "state of Ceará"
+    ],
+    [
+      "state of Ceará",
+      "is in",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Altaneira",
+      "is in",
+      "Ceará"
+    ],
+    [
+      "Ceará",
+      "is in",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Altaneira",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Altaneira",
+      "is in",
+      "Northeast region of Brazil"
+    ]
+  ],
+  "edges": [
+    "is a region of",
+    "is a",
+    "refers to",
+    "is in"
+  ]
+}

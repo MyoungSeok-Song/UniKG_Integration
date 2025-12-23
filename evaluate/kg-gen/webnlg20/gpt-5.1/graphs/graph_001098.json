@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "currency",
+    "Mexicans",
+    "Mexico",
+    "Mexican peso",
+    "dish",
+    "dessert",
+    "sour cream",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "dish",
+      "is served as",
+      "dessert"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "Mexican peso"
+    ],
+    [
+      "currency",
+      "is a",
+      "Mexican peso"
+    ],
+    [
+      "currency",
+      "used in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ],
+    [
+      "sour cream",
+      "is used to make",
+      "dish"
+    ],
+    [
+      "Mexican peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served as",
+      "dessert"
+    ],
+    [
+      "sour cream",
+      "is used to make",
+      "Bionico"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "used in",
+    "is currency of",
+    "is inhabited by",
+    "is served as",
+    "is used to make",
+    "has currency"
+  ]
+}

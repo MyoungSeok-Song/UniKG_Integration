@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "academic",
+    "male",
+    "human beings",
+    "K. Satyanarayana",
+    "1908"
+  ],
+  "relations": [
+    [
+      "K. Satyanarayana",
+      "was born in",
+      "1908"
+    ],
+    [
+      "K. Satyanarayana",
+      "is",
+      "male"
+    ],
+    [
+      "K. Satyanarayana",
+      "studies",
+      "human beings"
+    ],
+    [
+      "K. Satyanarayana",
+      "is a",
+      "academic"
+    ]
+  ],
+  "edges": [
+    "studies",
+    "was born in",
+    "is a",
+    "is"
+  ]
+}

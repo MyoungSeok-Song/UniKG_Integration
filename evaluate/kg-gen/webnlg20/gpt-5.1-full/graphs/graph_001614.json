@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "dessert",
+    "food",
+    "Sandesh",
+    "Bionico",
+    "Mexico",
+    "dish",
+    "confectionery dessert"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "confectionery dessert",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ],
+    [
+      "Bionico",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "food",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "dish",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "Sandesh",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Sandesh",
+      "is a",
+      "confectionery dessert"
+    ]
+  ],
+  "edges": [
+    "is served for",
+    "is found in",
+    "is a"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Super Capers",
+    "Adam West",
+    "1989",
+    "Tom Sizemore"
+  ],
+  "relations": [
+    [
+      "Tom Sizemore",
+      "starred in",
+      "Super Capers"
+    ],
+    [
+      "Tom Sizemore",
+      "began acting in",
+      "1989"
+    ],
+    [
+      "Adam West",
+      "starred in",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "began acting in",
+    "starred in"
+  ]
+}

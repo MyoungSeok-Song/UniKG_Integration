@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "woman",
+    "27 March 1974",
+    "human",
+    "actress",
+    "Chennai",
+    "Roopa Sree"
+  ],
+  "relations": [
+    [
+      "Roopa Sree",
+      "is a",
+      "actress"
+    ],
+    [
+      "Roopa Sree",
+      "was born on",
+      "27 March 1974"
+    ],
+    [
+      "Roopa Sree",
+      "is a",
+      "woman"
+    ],
+    [
+      "Roopa Sree",
+      "is a",
+      "human"
+    ],
+    [
+      "Roopa Sree",
+      "was born on",
+      "Chennai"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

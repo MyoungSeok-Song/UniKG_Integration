@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Thomas Cook Airlines",
+    "Thomas Cook Airlines Canada",
+    "Quebec",
+    "Canadian charter brand",
+    "Montreal",
+    "Canada"
+  ],
+  "relations": [
+    [
+      "Thomas Cook Airlines Canada",
+      "was the Canadian charter brand of",
+      "Thomas Cook Airlines"
+    ],
+    [
+      "Montreal",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Thomas Cook Airlines Canada",
+      "was based in",
+      "Canada"
+    ],
+    [
+      "Quebec",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Thomas Cook Airlines Canada",
+      "was based in",
+      "Montreal"
+    ],
+    [
+      "Montreal",
+      "is in",
+      "Quebec"
+    ],
+    [
+      "Thomas Cook Airlines Canada",
+      "was based in",
+      "Quebec"
+    ]
+  ],
+  "edges": [
+    "was based in",
+    "was the Canadian charter brand of",
+    "is in"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Germany",
+    "Tarbek",
+    "Segeberg",
+    "municipality",
+    "district of Segeberg",
+    "Schleswig-Holstein"
+  ],
+  "relations": [
+    [
+      "Tarbek",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Tarbek",
+      "is in",
+      "district of Segeberg"
+    ],
+    [
+      "Tarbek",
+      "is in",
+      "Schleswig-Holstein"
+    ],
+    [
+      "Tarbek",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Schleswig-Holstein",
+      "is in",
+      "Germany"
+    ],
+    [
+      "district of Segeberg",
+      "is in",
+      "Schleswig-Holstein"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

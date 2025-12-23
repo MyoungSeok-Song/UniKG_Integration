@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "doctoral students",
+    "University of Burgundy",
+    "1299",
+    "number of doctoral students"
+  ],
+  "relations": [
+    [
+      "number of doctoral students",
+      "refers to",
+      "doctoral students"
+    ],
+    [
+      "number of doctoral students",
+      "in",
+      "University of Burgundy"
+    ],
+    [
+      "number of doctoral students",
+      "is",
+      "1299"
+    ]
+  ],
+  "edges": [
+    "in",
+    "is",
+    "refers to"
+  ]
+}

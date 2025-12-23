@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Japan",
+    "Sako Station",
+    "elevated train station",
+    "Tokushima",
+    "1935"
+  ],
+  "relations": [
+    [
+      "Sako Station",
+      "is located in",
+      "Japan"
+    ],
+    [
+      "Sako Station",
+      "was opened in",
+      "1935"
+    ],
+    [
+      "Tokushima",
+      "is located in",
+      "Japan"
+    ],
+    [
+      "Sako Station",
+      "is a",
+      "elevated train station"
+    ],
+    [
+      "Sako Station",
+      "is located in",
+      "Tokushima"
+    ]
+  ],
+  "edges": [
+    "was opened in",
+    "is a",
+    "is located in"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Robinson",
+    "the novel Robinson",
+    "Robinson (name)",
+    "Robinson, a disambiguation page",
+    "a fictional character",
+    "the film adaptation"
+  ],
+  "relations": [
+    [
+      "a fictional character",
+      "appears in",
+      "the film adaptation"
+    ],
+    [
+      "Robinson",
+      "is the name of",
+      "Robinson (name)"
+    ],
+    [
+      "Robinson",
+      "is the name of",
+      "Robinson, a disambiguation page"
+    ],
+    [
+      "the film adaptation",
+      "is an adaptation of",
+      "the novel Robinson"
+    ],
+    [
+      "Robinson",
+      "is the name of",
+      "a fictional character"
+    ]
+  ],
+  "edges": [
+    "appears in",
+    "is an adaptation of",
+    "is the name of"
+  ]
+}

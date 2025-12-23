@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "runway length of 1095",
+    "Bedford Aerodrome",
+    "Thurleigh",
+    "MotorSport Vision",
+    "runway",
+    "Bedford Autodrome",
+    "1095"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has",
+      "runway"
+    ],
+    [
+      "runway length of 1095",
+      "has value",
+      "1095"
+    ],
+    [
+      "runway",
+      "has runway length",
+      "runway length of 1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is operated by",
+      "MotorSport Vision"
+    ],
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "runway length of 1095"
+    ]
+  ],
+  "edges": [
+    "has runway length",
+    "serves",
+    "is operated by",
+    "has",
+    "has value",
+    "is located in"
+  ]
+}

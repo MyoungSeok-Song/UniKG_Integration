@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "found footage",
+    "Bedaux expedition",
+    "research expedition",
+    "film",
+    "technique"
+  ],
+  "relations": [
+    [
+      "found footage",
+      "was a technique used to",
+      "film"
+    ],
+    [
+      "found footage",
+      "was a",
+      "technique"
+    ],
+    [
+      "technique",
+      "was used to",
+      "film"
+    ],
+    [
+      "Bedaux expedition",
+      "was a",
+      "research expedition"
+    ]
+  ],
+  "edges": [
+    "was used to",
+    "was a technique used to",
+    "was a"
+  ]
+}

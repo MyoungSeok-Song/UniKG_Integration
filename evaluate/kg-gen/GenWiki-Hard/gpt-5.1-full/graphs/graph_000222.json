@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "village",
+    "Teignbridge",
+    "South Devon",
+    "England",
+    "Combeinteignhead"
+  ],
+  "relations": [
+    [
+      "Combeinteignhead",
+      "is a",
+      "village"
+    ],
+    [
+      "Teignbridge",
+      "is located in",
+      "South Devon"
+    ],
+    [
+      "Combeinteignhead",
+      "is located in",
+      "Teignbridge"
+    ],
+    [
+      "village",
+      "is located in",
+      "Teignbridge"
+    ],
+    [
+      "Combeinteignhead",
+      "is also known as",
+      "Combeinteignhead"
+    ],
+    [
+      "South Devon",
+      "is located in",
+      "England"
+    ],
+    [
+      "Combeinteignhead",
+      "is located in",
+      "South Devon"
+    ],
+    [
+      "Combeinteignhead",
+      "is located in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is also known as",
+    "is located in"
+  ]
+}

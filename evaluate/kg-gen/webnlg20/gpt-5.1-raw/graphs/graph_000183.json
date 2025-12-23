@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "Super Capers",
+    "Ray Griggs",
+    "writer",
+    "film Super Capers",
+    "Director Ray Griggs",
+    "Tom Sizemore",
+    "1974",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Ray Griggs",
+      "born in",
+      "1974"
+    ],
+    [
+      "Director Ray Griggs",
+      "refers to",
+      "Ray Griggs"
+    ],
+    [
+      "film Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Ray Griggs",
+      "has role",
+      "writer"
+    ],
+    [
+      "Ray Griggs",
+      "is writer of",
+      "film Super Capers"
+    ],
+    [
+      "writer",
+      "of",
+      "film Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "film Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "writer",
+      "of",
+      "Super Capers"
+    ],
+    [
+      "Ray Griggs",
+      "is writer of",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "has role",
+    "is writer of",
+    "refers to",
+    "of",
+    "stars"
+  ]
+}

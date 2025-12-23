@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Yale University",
+    "Carson Kreitzer",
+    "playwright",
+    "human being",
+    "American",
+    "writer"
+  ],
+  "relations": [
+    [
+      "Carson Kreitzer",
+      "is",
+      "human being"
+    ],
+    [
+      "Carson Kreitzer",
+      "is",
+      "playwright"
+    ],
+    [
+      "Carson Kreitzer",
+      "is",
+      "writer"
+    ],
+    [
+      "Carson Kreitzer",
+      "graduated from",
+      "Yale University"
+    ],
+    [
+      "Carson Kreitzer",
+      "is",
+      "American"
+    ]
+  ],
+  "edges": [
+    "is",
+    "graduated from"
+  ]
+}

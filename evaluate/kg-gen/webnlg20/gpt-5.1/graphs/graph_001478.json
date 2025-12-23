@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "American",
+    "United States Navy",
+    "California",
+    "New Hampshire",
+    "purple finch",
+    "Distinguished Service Medal",
+    "November 18, 1923"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "New Hampshire",
+      "is home to",
+      "purple finch"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "was awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "November 18, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "was",
+      "American"
+    ],
+    [
+      "Distinguished Service Medal",
+      "was awarded",
+      "United States Navy"
+    ]
+  ],
+  "edges": [
+    "was awarded",
+    "is home to",
+    "was",
+    "died in",
+    "was born in"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Gulkevichi",
+    "Russian",
+    "Russian football player",
+    "Ekaterina Bratko",
+    "women's national football team",
+    "17 November 1993"
+  ],
+  "relations": [
+    [
+      "women's national football team",
+      "has player",
+      "Ekaterina Bratko"
+    ],
+    [
+      "Ekaterina Bratko",
+      "was born on",
+      "17 November 1993"
+    ],
+    [
+      "Ekaterina Bratko",
+      "plays for",
+      "women's national football team"
+    ],
+    [
+      "Ekaterina Bratko",
+      "is a",
+      "Russian football player"
+    ],
+    [
+      "Ekaterina Bratko",
+      "was born on",
+      "Gulkevichi"
+    ],
+    [
+      "Ekaterina Bratko",
+      "has nationality",
+      "Russian"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "has player",
+    "has nationality",
+    "is a",
+    "plays for"
+  ]
+}

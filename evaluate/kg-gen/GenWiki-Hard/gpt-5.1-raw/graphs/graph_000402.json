@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Hajji Amir Khan Sabri",
+    "National Legislature",
+    "Khost Province",
+    "Wolesi Jirga",
+    "Afghanistan",
+    "lower house",
+    "2005"
+  ],
+  "relations": [
+    [
+      "Hajji Amir Khan Sabri",
+      "was elected to represent",
+      "Khost Province"
+    ],
+    [
+      "Wolesi Jirga",
+      "is",
+      "lower house"
+    ],
+    [
+      "Hajji Amir Khan Sabri",
+      "was elected in",
+      "2005"
+    ],
+    [
+      "National Legislature",
+      "is legislature of",
+      "Afghanistan"
+    ],
+    [
+      "Hajji Amir Khan Sabri",
+      "was elected to",
+      "Wolesi Jirga"
+    ],
+    [
+      "Wolesi Jirga",
+      "belongs to",
+      "Afghanistan"
+    ],
+    [
+      "Wolesi Jirga",
+      "is part of",
+      "National Legislature"
+    ],
+    [
+      "lower house",
+      "is part of",
+      "National Legislature"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is",
+    "is legislature of",
+    "was elected to",
+    "was elected to represent",
+    "belongs to",
+    "was elected in"
+  ]
+}

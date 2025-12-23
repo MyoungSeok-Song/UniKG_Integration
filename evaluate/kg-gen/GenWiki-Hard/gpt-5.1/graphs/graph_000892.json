@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "family of sports motorcycles",
+    "sports motorcycles",
+    "Suzuki GSX-R750",
+    "motorcycles",
+    "Suzuki",
+    "Suzuki's GSX-R series of motorcycles",
+    "GSX-R series"
+  ],
+  "relations": [
+    [
+      "Suzuki's GSX-R series of motorcycles",
+      "is by",
+      "Suzuki"
+    ],
+    [
+      "GSX-R series",
+      "is a series of",
+      "motorcycles"
+    ],
+    [
+      "Suzuki GSX-R750",
+      "is from",
+      "Suzuki's GSX-R series of motorcycles"
+    ],
+    [
+      "Suzuki's GSX-R series of motorcycles",
+      "is a series of",
+      "motorcycles"
+    ],
+    [
+      "Suzuki's GSX-R series of motorcycles",
+      "is a",
+      "GSX-R series"
+    ],
+    [
+      "Suzuki GSX-R750",
+      "is a",
+      "family of sports motorcycles"
+    ],
+    [
+      "family of sports motorcycles",
+      "is a type of",
+      "sports motorcycles"
+    ]
+  ],
+  "edges": [
+    "is by",
+    "is from",
+    "is a type of",
+    "is a series of",
+    "is a"
+  ]
+}

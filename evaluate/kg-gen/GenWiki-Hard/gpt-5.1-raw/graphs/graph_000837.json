@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Hato Mayor province",
+    "town",
+    "Guayabo Dulce",
+    "Dominican Republic",
+    "Hato Mayor"
+  ],
+  "relations": [
+    [
+      "Guayabo Dulce",
+      "is a",
+      "town"
+    ],
+    [
+      "Guayabo Dulce",
+      "is in",
+      "Hato Mayor province"
+    ],
+    [
+      "Guayabo Dulce",
+      "is in",
+      "Dominican Republic"
+    ],
+    [
+      "Hato Mayor province",
+      "is in",
+      "Dominican Republic"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

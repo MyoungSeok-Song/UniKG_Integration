@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "running back",
+    "Miles Sanders",
+    "human",
+    "Penn State Nittany Lions",
+    "Sanders",
+    "surname"
+  ],
+  "relations": [
+    [
+      "running back",
+      "plays for",
+      "Penn State Nittany Lions"
+    ],
+    [
+      "Miles Sanders",
+      "is a",
+      "running back"
+    ],
+    [
+      "Miles Sanders",
+      "has surname",
+      "Sanders"
+    ],
+    [
+      "Miles Sanders",
+      "plays for",
+      "Penn State Nittany Lions"
+    ],
+    [
+      "Miles Sanders",
+      "is a",
+      "human"
+    ],
+    [
+      "Sanders",
+      "is surname of",
+      "Miles Sanders"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "is a",
+    "has surname",
+    "is surname of"
+  ]
+}

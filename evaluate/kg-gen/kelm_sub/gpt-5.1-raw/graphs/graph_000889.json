@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Telangana",
+    "village",
+    "Nellibanda",
+    "India"
+  ],
+  "relations": [
+    [
+      "Nellibanda",
+      "is a",
+      "village"
+    ],
+    [
+      "Telangana",
+      "located in",
+      "India"
+    ],
+    [
+      "Nellibanda",
+      "located in",
+      "Telangana"
+    ],
+    [
+      "Nellibanda",
+      "located in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

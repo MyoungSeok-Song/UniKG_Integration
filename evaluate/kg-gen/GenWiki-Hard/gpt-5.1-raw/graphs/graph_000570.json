@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Bologna",
+    "1160",
+    "Parisius",
+    "Treviso"
+  ],
+  "relations": [
+    [
+      "Parisius",
+      "was born in",
+      "Treviso"
+    ],
+    [
+      "Parisius",
+      "was born in",
+      "Bologna"
+    ],
+    [
+      "Parisius",
+      "was born in year",
+      "1160"
+    ]
+  ],
+  "edges": [
+    "was born in year",
+    "was born in"
+  ]
+}

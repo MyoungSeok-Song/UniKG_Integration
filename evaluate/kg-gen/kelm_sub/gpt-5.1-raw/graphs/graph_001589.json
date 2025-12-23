@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "TV series",
+    "1988",
+    "Zhang Ruoyun",
+    "Beijing",
+    "man of many talents",
+    "film actor"
+  ],
+  "relations": [
+    [
+      "Zhang Ruoyun",
+      "is a",
+      "man of many talents"
+    ],
+    [
+      "Zhang Ruoyun",
+      "is a",
+      "film actor"
+    ],
+    [
+      "Zhang Ruoyun",
+      "was born in",
+      "Beijing"
+    ],
+    [
+      "Zhang Ruoyun",
+      "has appeared in",
+      "TV series"
+    ],
+    [
+      "Zhang Ruoyun",
+      "was born in",
+      "1988"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "has appeared in"
+  ]
+}

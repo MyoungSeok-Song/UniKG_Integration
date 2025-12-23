@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "ICAO location identifier",
+    "Al Asad Airbase",
+    "United States Air Force"
+  ],
+  "relations": [
+    [
+      "Al Asad Airbase",
+      "uses as ICAO location identifier",
+      "Al Asad Airbase"
+    ],
+    [
+      "Al Asad Airbase",
+      "is",
+      "ICAO location identifier"
+    ],
+    [
+      "United States Air Force",
+      "operates",
+      "Al Asad Airbase"
+    ]
+  ],
+  "edges": [
+    "is",
+    "operates",
+    "uses as ICAO location identifier"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "1604.0",
+    "population density",
+    "UTC offset -6 timezone",
+    "elevation above the sea level",
+    "sea level",
+    "1147.0",
+    "UTC offset -6",
+    "timezone",
+    "elevation"
+  ],
+  "relations": [
+    [
+      "elevation above the sea level",
+      "is for",
+      "Ciudad Ayala"
+    ],
+    [
+      "population density",
+      "is for",
+      "Ciudad Ayala"
+    ],
+    [
+      "elevation above the sea level",
+      "is measured from",
+      "sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in timezone",
+      "UTC offset -6 timezone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has elevation above the sea level",
+      "1147.0"
+    ]
+  ],
+  "edges": [
+    "is measured from",
+    "is in timezone",
+    "has elevation above the sea level",
+    "is for",
+    "has population density"
+  ]
+}

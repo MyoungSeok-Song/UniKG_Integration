@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "village",
+    "Little Witley",
+    "Malvern Hills District",
+    "England",
+    "civil parish",
+    "county of Worcestershire",
+    "Worcestershire"
+  ],
+  "relations": [
+    [
+      "county of Worcestershire",
+      "located in",
+      "England"
+    ],
+    [
+      "Little Witley",
+      "is a",
+      "village"
+    ],
+    [
+      "Malvern Hills District",
+      "located in",
+      "county of Worcestershire"
+    ],
+    [
+      "Little Witley",
+      "located in",
+      "Malvern Hills District"
+    ],
+    [
+      "Little Witley",
+      "located in",
+      "county of Worcestershire"
+    ],
+    [
+      "Little Witley",
+      "is a",
+      "civil parish"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

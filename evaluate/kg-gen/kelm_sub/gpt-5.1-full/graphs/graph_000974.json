@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "given name",
+    "1970",
+    "Stephen",
+    "human being",
+    "Stephen Purdy"
+  ],
+  "relations": [
+    [
+      "Stephen Purdy",
+      "was born in",
+      "1970"
+    ],
+    [
+      "Stephen Purdy",
+      "has given name",
+      "Stephen"
+    ],
+    [
+      "Stephen",
+      "is a",
+      "given name"
+    ],
+    [
+      "Stephen Purdy",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a",
+    "was born in"
+  ]
+}

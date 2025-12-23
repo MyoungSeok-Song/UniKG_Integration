@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "product",
+    "Male",
+    "Northrop University",
+    "businessperson",
+    "United States",
+    "entrepreneur",
+    "Randeep Grewal",
+    "1953"
+  ],
+  "relations": [
+    [
+      "Randeep Grewal",
+      "is an",
+      "entrepreneur"
+    ],
+    [
+      "Randeep Grewal",
+      "was born in year",
+      "1953"
+    ],
+    [
+      "Randeep Grewal",
+      "attended",
+      "Northrop University"
+    ],
+    [
+      "Randeep Grewal",
+      "is a",
+      "businessperson"
+    ],
+    [
+      "Randeep Grewal",
+      "was born in country",
+      "United States"
+    ],
+    [
+      "Male",
+      "is a",
+      "product"
+    ],
+    [
+      "Randeep Grewal",
+      "created product",
+      "Male"
+    ]
+  ],
+  "edges": [
+    "created product",
+    "was born in year",
+    "is an",
+    "was born in country",
+    "is a",
+    "attended"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Australia",
+    "Queensland",
+    "state of Queensland",
+    "Point Parker"
+  ],
+  "relations": [
+    [
+      "state of Queensland",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Queensland",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Point Parker",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Point Parker",
+      "is located in",
+      "Queensland"
+    ],
+    [
+      "Point Parker",
+      "is located in",
+      "state of Queensland"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in"
+  ]
+}

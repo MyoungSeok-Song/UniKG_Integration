@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "earlier garage rock sound",
+    "garage rock sound",
+    "musical genre",
+    "stylistic origin",
+    "punk blues"
+  ],
+  "relations": [
+    [
+      "stylistic origin",
+      "of",
+      "punk blues"
+    ],
+    [
+      "stylistic origin",
+      "lies in",
+      "earlier garage rock sound"
+    ],
+    [
+      "earlier garage rock sound",
+      "is a",
+      "garage rock sound"
+    ],
+    [
+      "punk blues",
+      "is a",
+      "musical genre"
+    ]
+  ],
+  "edges": [
+    "of",
+    "lies in",
+    "is a"
+  ]
+}

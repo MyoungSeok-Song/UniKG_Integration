@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "writer",
+    "woman",
+    "poet",
+    "Jill Bauman",
+    "Brooklyn",
+    "artist",
+    "US"
+  ],
+  "relations": [
+    [
+      "Jill Bauman",
+      "is a",
+      "poet"
+    ],
+    [
+      "Jill Bauman",
+      "was born in",
+      "US"
+    ],
+    [
+      "Jill Bauman",
+      "is a",
+      "artist"
+    ],
+    [
+      "Jill Bauman",
+      "is a",
+      "writer"
+    ],
+    [
+      "Jill Bauman",
+      "was born in",
+      "Brooklyn"
+    ],
+    [
+      "Jill Bauman",
+      "is a",
+      "woman"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is a"
+  ]
+}

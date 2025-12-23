@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Kerala",
+    "Kozhikode district",
+    "Narippatta"
+  ],
+  "relations": [
+    [
+      "Kozhikode district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Narippatta",
+      "is a",
+      "village"
+    ],
+    [
+      "Narippatta",
+      "is in",
+      "India"
+    ],
+    [
+      "Narippatta",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Narippatta",
+      "is in",
+      "Kozhikode district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

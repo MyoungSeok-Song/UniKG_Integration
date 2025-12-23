@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "human settlement",
+    "Karyala",
+    "Punjab",
+    "Pakistan",
+    "Chakwal District"
+  ],
+  "relations": [
+    [
+      "Chakwal District",
+      "is located in",
+      "Pakistan"
+    ],
+    [
+      "Karyala",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Karyala",
+      "is located in",
+      "Punjab"
+    ],
+    [
+      "Punjab",
+      "is located in",
+      "Pakistan"
+    ],
+    [
+      "Karyala",
+      "is located in",
+      "Chakwal District"
+    ],
+    [
+      "Chakwal District",
+      "is located in",
+      "Punjab"
+    ],
+    [
+      "Karyala",
+      "is located in",
+      "Pakistan"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

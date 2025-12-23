@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Brenda Jackson",
+    "writer",
+    "woman",
+    "United States",
+    "Florida",
+    "1953",
+    "novelist"
+  ],
+  "relations": [
+    [
+      "Brenda Jackson",
+      "was born in",
+      "1953"
+    ],
+    [
+      "Brenda Jackson",
+      "was born in",
+      "Florida"
+    ],
+    [
+      "Brenda Jackson",
+      "is a",
+      "novelist"
+    ],
+    [
+      "Brenda Jackson",
+      "is a",
+      "woman"
+    ],
+    [
+      "Florida",
+      "is in",
+      "United States"
+    ],
+    [
+      "Brenda Jackson",
+      "is a",
+      "writer"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born in",
+    "is a"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Take it Off album",
+    "Turn Me On",
+    "extended play song",
+    "Wharton Tiers",
+    "American band the Honeymoon Killers",
+    "album Turn Me On",
+    "Take It Off!",
+    "the Honeymoon Killers",
+    "'Til Death Do Us Part"
+  ],
+  "relations": [
+    [
+      "American band the Honeymoon Killers",
+      "produced",
+      "Take It Off!"
+    ],
+    [
+      "Take It Off!",
+      "is followed by",
+      "'Til Death Do Us Part"
+    ],
+    [
+      "album Turn Me On",
+      "was followed by",
+      "Take it Off album"
+    ],
+    [
+      "American band the Honeymoon Killers",
+      "is",
+      "the Honeymoon Killers"
+    ],
+    [
+      "Take It Off!",
+      "has producer",
+      "American band the Honeymoon Killers"
+    ],
+    [
+      "Take it Off album",
+      "is",
+      "Take It Off!"
+    ],
+    [
+      "album Turn Me On",
+      "was produced by",
+      "Wharton Tiers"
+    ],
+    [
+      "'Til Death Do Us Part",
+      "is",
+      "extended play song"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "was followed by",
+    "was produced by",
+    "produced",
+    "is",
+    "has producer"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Thurleigh",
+    "place",
+    "Bedford Autodrome",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "serves place",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "located in",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Autodrome",
+      "is a",
+      "place"
+    ]
+  ],
+  "edges": [
+    "serves place",
+    "is a",
+    "located in"
+  ]
+}

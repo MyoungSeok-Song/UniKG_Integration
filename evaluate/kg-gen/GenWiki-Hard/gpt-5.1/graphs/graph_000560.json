@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Pliocene",
+    "Texas",
+    "Camp Rice Formation",
+    "geologic formation",
+    "fossils",
+    "Pleistocene"
+  ],
+  "relations": [
+    [
+      "fossils",
+      "of age",
+      "Pleistocene"
+    ],
+    [
+      "Camp Rice Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Camp Rice Formation",
+      "is in",
+      "Texas"
+    ],
+    [
+      "fossils",
+      "of age",
+      "Pliocene"
+    ],
+    [
+      "Camp Rice Formation",
+      "is a",
+      "geologic formation"
+    ]
+  ],
+  "edges": [
+    "of age",
+    "is a",
+    "preserves",
+    "is in"
+  ]
+}

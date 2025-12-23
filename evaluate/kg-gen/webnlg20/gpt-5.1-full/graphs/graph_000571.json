@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Chinabank",
+    "capital city",
+    "Insular Government",
+    "Manila",
+    "Philippine Islands",
+    "publicly traded company"
+  ],
+  "relations": [
+    [
+      "Chinabank",
+      "was founded at the time of",
+      "Manila"
+    ],
+    [
+      "Insular Government",
+      "is government of",
+      "Philippine Islands"
+    ],
+    [
+      "Chinabank",
+      "was founded at the time of",
+      "Insular Government"
+    ],
+    [
+      "Manila",
+      "is a",
+      "capital city"
+    ],
+    [
+      "Chinabank",
+      "is a",
+      "publicly traded company"
+    ]
+  ],
+  "edges": [
+    "was founded at the time of",
+    "is government of",
+    "is a"
+  ]
+}

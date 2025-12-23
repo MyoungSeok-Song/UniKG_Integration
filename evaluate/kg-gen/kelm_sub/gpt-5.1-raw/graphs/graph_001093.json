@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "association football league",
+    "2013--14 Jordan League",
+    "2014-2015 season",
+    "Jordan League",
+    "Jordan"
+  ],
+  "relations": [
+    [
+      "2013--14 Jordan League",
+      "is in",
+      "2014-2015 season"
+    ],
+    [
+      "2014-2015 season",
+      "includes",
+      "2013--14 Jordan League"
+    ],
+    [
+      "Jordan League",
+      "is in",
+      "Jordan"
+    ],
+    [
+      "Jordan League",
+      "is a",
+      "association football league"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "includes",
+    "is a"
+  ]
+}

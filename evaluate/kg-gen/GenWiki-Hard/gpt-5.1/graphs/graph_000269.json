@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Ganga",
+    "Parvati",
+    "Shiva",
+    "Ragini",
+    "Himavat",
+    "river goddess",
+    "wife of Shiva"
+  ],
+  "relations": [
+    [
+      "Ganga",
+      "is",
+      "river goddess"
+    ],
+    [
+      "Himavat",
+      "father of",
+      "Parvati"
+    ],
+    [
+      "wife of Shiva",
+      "wife of",
+      "Shiva"
+    ],
+    [
+      "Parvati",
+      "is",
+      "wife of Shiva"
+    ],
+    [
+      "Parvati",
+      "wife of",
+      "Shiva"
+    ],
+    [
+      "Himavat",
+      "father of",
+      "Ganga"
+    ],
+    [
+      "Himavat",
+      "father of",
+      "Ragini"
+    ],
+    [
+      "wife of Shiva",
+      "is",
+      "Parvati"
+    ]
+  ],
+  "edges": [
+    "father of",
+    "wife of",
+    "is"
+  ]
+}

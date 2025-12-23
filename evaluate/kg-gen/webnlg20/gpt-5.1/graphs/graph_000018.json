@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "Bangalore - 560090",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Bangalore",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Dr. G. P. Prabhukumar",
+    "Visvesvaraya Technological University",
+    "director",
+    "560090",
+    "India",
+    "Hessarghatta Main Road"
+  ],
+  "relations": [
+    [
+      "Dr. G. P. Prabhukumar",
+      "is director of",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "director",
+      "of",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore - 560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "India"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Soldevanahalli"
+    ],
+    [
+      "Bangalore - 560090",
+      "is in",
+      "India"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Dr. G. P. Prabhukumar",
+      "is",
+      "director"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Hessarghatta Main Road"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of",
+    "is director of",
+    "is located in",
+    "is affiliated with",
+    "is in"
+  ]
+}

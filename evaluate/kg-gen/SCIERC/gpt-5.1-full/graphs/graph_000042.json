@@ -1,0 +1,141 @@
+{
+  "entities": [
+    "learners",
+    "heuristic principles",
+    "success rates of approx 90 %",
+    "Horn clauses",
+    "rule-based learning algorithm",
+    "clauses",
+    "memory-based system",
+    "domain independent features",
+    "TiMBL",
+    "dialogue",
+    "predicates",
+    "machine learning approach",
+    "SLIPPER",
+    "probabilistic Horn clauses",
+    "features",
+    "predictive power",
+    "rules",
+    "corpus-based sample",
+    "bare slice disambiguation",
+    "machine learning algorithms",
+    "input dataset"
+  ],
+  "relations": [
+    [
+      "features",
+      "have",
+      "predictive power"
+    ],
+    [
+      "learners",
+      "include",
+      "SLIPPER"
+    ],
+    [
+      "probabilistic Horn clauses",
+      "have",
+      "predicates"
+    ],
+    [
+      "domain independent features",
+      "uses",
+      "input dataset"
+    ],
+    [
+      "predictive power",
+      "belong to",
+      "features"
+    ],
+    [
+      "machine learning approach",
+      "is used in",
+      "dialogue"
+    ],
+    [
+      "predicates",
+      "uses",
+      "domain independent features"
+    ],
+    [
+      "machine learning algorithms",
+      "include",
+      "TiMBL"
+    ],
+    [
+      "machine learning approach",
+      "is applied to",
+      "bare slice disambiguation"
+    ],
+    [
+      "predicates",
+      "belong to",
+      "clauses"
+    ],
+    [
+      "learners",
+      "yield",
+      "success rates of approx 90 %"
+    ],
+    [
+      "TiMBL",
+      "is a",
+      "memory-based system"
+    ],
+    [
+      "rules",
+      "resemble",
+      "Horn clauses"
+    ],
+    [
+      "heuristic principles",
+      "are extracted from",
+      "corpus-based sample"
+    ],
+    [
+      "heuristic principles",
+      "are formulated as",
+      "probabilistic Horn clauses"
+    ],
+    [
+      "machine learning approach",
+      "uses",
+      "machine learning algorithms"
+    ],
+    [
+      "learners",
+      "include",
+      "TiMBL"
+    ],
+    [
+      "machine learning algorithms",
+      "include",
+      "SLIPPER"
+    ],
+    [
+      "SLIPPER",
+      "is a",
+      "rule-based learning algorithm"
+    ],
+    [
+      "rules",
+      "are learnt from",
+      "features"
+    ]
+  ],
+  "edges": [
+    "include",
+    "yield",
+    "are formulated as",
+    "is a",
+    "uses",
+    "are extracted from",
+    "is applied to",
+    "is used in",
+    "resemble",
+    "have",
+    "belong to",
+    "are learnt from"
+  ]
+}

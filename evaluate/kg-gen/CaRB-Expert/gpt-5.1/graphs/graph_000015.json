@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "match",
+    "feud",
+    "Keibler",
+    "Jillian Hall",
+    "short absence",
+    "Velocity"
+  ],
+  "relations": [
+    [
+      "Jillian Hall",
+      "competed in",
+      "match"
+    ],
+    [
+      "Keibler",
+      "returned after",
+      "short absence"
+    ],
+    [
+      "match",
+      "took place on",
+      "Velocity"
+    ],
+    [
+      "Keibler",
+      "lost",
+      "match"
+    ],
+    [
+      "Jillian Hall",
+      "was involved in",
+      "feud"
+    ],
+    [
+      "feud",
+      "involved",
+      "Keibler"
+    ],
+    [
+      "feud",
+      "led to",
+      "match"
+    ],
+    [
+      "Keibler",
+      "competed in",
+      "match"
+    ],
+    [
+      "Keibler",
+      "began",
+      "feud"
+    ],
+    [
+      "feud",
+      "involved",
+      "Jillian Hall"
+    ],
+    [
+      "short absence",
+      "preceded",
+      "feud"
+    ]
+  ],
+  "edges": [
+    "was involved in",
+    "led to",
+    "returned after",
+    "preceded",
+    "involved",
+    "competed in",
+    "took place on",
+    "began",
+    "lost"
+  ]
+}

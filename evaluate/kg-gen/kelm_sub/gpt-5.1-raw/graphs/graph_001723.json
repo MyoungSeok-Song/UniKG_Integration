@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "July 3, 1995",
+    "Miami Marlins",
+    "Cisco College",
+    "pitcher",
+    "Robert Dugger",
+    "professional baseball player",
+    "man of letters"
+  ],
+  "relations": [
+    [
+      "Robert Dugger",
+      "attended",
+      "Cisco College"
+    ],
+    [
+      "Robert Dugger",
+      "was born on",
+      "July 3, 1995"
+    ],
+    [
+      "Robert Dugger",
+      "is a",
+      "pitcher"
+    ],
+    [
+      "Cisco College",
+      "was attended by",
+      "Robert Dugger"
+    ],
+    [
+      "Miami Marlins",
+      "has pitcher",
+      "Robert Dugger"
+    ],
+    [
+      "July 3, 1995",
+      "is birth date of",
+      "Robert Dugger"
+    ],
+    [
+      "Robert Dugger",
+      "is a",
+      "professional baseball player"
+    ],
+    [
+      "Robert Dugger",
+      "is a pitcher for",
+      "Miami Marlins"
+    ],
+    [
+      "Robert Dugger",
+      "is a",
+      "man of letters"
+    ]
+  ],
+  "edges": [
+    "has pitcher",
+    "was attended by",
+    "is birth date of",
+    "is a",
+    "attended",
+    "was born on",
+    "is a pitcher for"
+  ]
+}

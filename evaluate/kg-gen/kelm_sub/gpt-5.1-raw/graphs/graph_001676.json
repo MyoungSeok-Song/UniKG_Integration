@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "The Man from U.S.A.",
+    "Juilliard School",
+    "1976",
+    "The Man from U.N.C.A.",
+    "Nick Mennell",
+    "United States",
+    "American film actor"
+  ],
+  "relations": [
+    [
+      "Nick Mennell",
+      "born in year",
+      "1976"
+    ],
+    [
+      "Nick Mennell",
+      "known for role in",
+      "The Man from U.S.A."
+    ],
+    [
+      "Nick Mennell",
+      "is a",
+      "American film actor"
+    ],
+    [
+      "Nick Mennell",
+      "known for role in",
+      "The Man from U.N.C.A."
+    ],
+    [
+      "Nick Mennell",
+      "born in country",
+      "United States"
+    ],
+    [
+      "Nick Mennell",
+      "attended",
+      "Juilliard School"
+    ]
+  ],
+  "edges": [
+    "born in country",
+    "born in year",
+    "is a",
+    "attended",
+    "known for role in"
+  ]
+}

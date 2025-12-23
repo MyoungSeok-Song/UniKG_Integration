@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Montevideo",
+    "female singer",
+    "Diane Denoir",
+    "January 21, 1947",
+    "Uruguay"
+  ],
+  "relations": [
+    [
+      "Montevideo",
+      "is in",
+      "Uruguay"
+    ],
+    [
+      "Diane Denoir",
+      "was born in",
+      "Montevideo"
+    ],
+    [
+      "Diane Denoir",
+      "was born on",
+      "January 21, 1947"
+    ],
+    [
+      "Diane Denoir",
+      "is a",
+      "female singer"
+    ],
+    [
+      "Diane Denoir",
+      "is from",
+      "Uruguay"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was born in",
+    "is a",
+    "is in",
+    "was born on"
+  ]
+}

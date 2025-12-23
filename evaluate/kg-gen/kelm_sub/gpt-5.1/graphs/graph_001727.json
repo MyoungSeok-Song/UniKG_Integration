@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "University of South Alabama",
+    "films",
+    "man",
+    "real name",
+    "television director",
+    "alumnus",
+    "Dan Povenmire",
+    "voice actor"
+  ],
+  "relations": [
+    [
+      "Dan Povenmire",
+      "has performed in",
+      "films"
+    ],
+    [
+      "Dan Povenmire",
+      "has",
+      "real name"
+    ],
+    [
+      "Dan Povenmire",
+      "is an",
+      "alumnus"
+    ],
+    [
+      "Dan Povenmire",
+      "is",
+      "voice actor"
+    ],
+    [
+      "alumnus",
+      "of",
+      "University of South Alabama"
+    ],
+    [
+      "Dan Povenmire",
+      "is",
+      "television director"
+    ],
+    [
+      "real name",
+      "is",
+      "Dan Povenmire"
+    ],
+    [
+      "Dan Povenmire",
+      "is",
+      "man"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is an",
+    "has",
+    "of",
+    "has performed in"
+  ]
+}

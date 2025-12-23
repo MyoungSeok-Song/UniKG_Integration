@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Philippine Entertainment Portal",
+    "subsidiary",
+    "Digify, Inc.",
+    "GMA Network",
+    "Felipe Gozon",
+    "entertainment company",
+    "GMA New Media"
+  ],
+  "relations": [
+    [
+      "subsidiary",
+      "of",
+      "GMA Network"
+    ],
+    [
+      "GMA New Media",
+      "is a",
+      "subsidiary"
+    ],
+    [
+      "GMA New Media",
+      "owns",
+      "Philippine Entertainment Portal"
+    ],
+    [
+      "GMA New Media",
+      "is a subsidiary of",
+      "GMA Network"
+    ],
+    [
+      "GMA New Media",
+      "owns",
+      "Digify, Inc."
+    ],
+    [
+      "GMA New Media",
+      "is led by",
+      "Felipe Gozon"
+    ],
+    [
+      "GMA New Media",
+      "is a",
+      "entertainment company"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "of",
+    "is led by",
+    "owns",
+    "is a subsidiary of"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "2001-02 season of the Korean Basketball League",
+    "Korean Basketball League",
+    "season",
+    "league"
+  ],
+  "relations": [
+    [
+      "league",
+      "played",
+      "2001-02 season of the Korean Basketball League"
+    ],
+    [
+      "2001-02 season of the Korean Basketball League",
+      "is season of",
+      "Korean Basketball League"
+    ],
+    [
+      "league",
+      "refers to",
+      "Korean Basketball League"
+    ],
+    [
+      "2001-02 season of the Korean Basketball League",
+      "refers to",
+      "2001-02 season of the Korean Basketball League"
+    ],
+    [
+      "2001-02 season of the Korean Basketball League",
+      "is a",
+      "season"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is season of",
+    "played",
+    "is a"
+  ]
+}

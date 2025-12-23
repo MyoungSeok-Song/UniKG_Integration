@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "New York",
+    "state of New York",
+    "Tech Valley High School",
+    "United States",
+    "2005"
+  ],
+  "relations": [
+    [
+      "Tech Valley High School",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Tech Valley High School",
+      "was established in",
+      "2005"
+    ],
+    [
+      "Tech Valley High School",
+      "is located in",
+      "state of New York"
+    ],
+    [
+      "state of New York",
+      "is in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is in",
+    "is located in"
+  ]
+}

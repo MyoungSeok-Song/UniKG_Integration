@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "proto-punk band",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "rock album"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is a",
+      "rock album"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is also known as",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "The Velvet Underground",
+      "is a",
+      "proto-punk band"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was produced by",
+      "The Velvet Underground"
+    ]
+  ],
+  "edges": [
+    "was produced by",
+    "is a",
+    "is also known as"
+  ]
+}

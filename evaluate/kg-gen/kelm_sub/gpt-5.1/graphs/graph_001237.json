@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "human body",
+    "Tessa Spencer Pryse",
+    "1939",
+    "female body",
+    "Tessa",
+    "artist"
+  ],
+  "relations": [
+    [
+      "Tessa Spencer Pryse",
+      "uses name",
+      "Tessa"
+    ],
+    [
+      "Tessa",
+      "is name of",
+      "Tessa Spencer Pryse"
+    ],
+    [
+      "Tessa",
+      "represents",
+      "female body"
+    ],
+    [
+      "Tessa Spencer Pryse",
+      "is an",
+      "artist"
+    ],
+    [
+      "Tessa",
+      "uses",
+      "human body"
+    ],
+    [
+      "Tessa",
+      "is an",
+      "artist"
+    ],
+    [
+      "Tessa Spencer Pryse",
+      "born in",
+      "1939"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "born in",
+    "uses name",
+    "represents",
+    "uses",
+    "is name of"
+  ]
+}

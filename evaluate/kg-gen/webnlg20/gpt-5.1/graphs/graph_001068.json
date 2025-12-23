@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Lady Anne Monson",
+    "total area",
+    "Pranab Mukherjee",
+    "32875900000000",
+    "Kingdom of England",
+    "leader of India",
+    "India",
+    "British nationality"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "lived in",
+      "Kingdom of England"
+    ],
+    [
+      "total area",
+      "value",
+      "32875900000000"
+    ],
+    [
+      "Lady Anne Monson",
+      "resided in",
+      "India"
+    ],
+    [
+      "Pranab Mukherjee",
+      "is",
+      "leader of India"
+    ],
+    [
+      "leader of India",
+      "refers to country",
+      "India"
+    ],
+    [
+      "Lady Anne Monson",
+      "held nationality",
+      "British nationality"
+    ],
+    [
+      "total area",
+      "applies to",
+      "India"
+    ],
+    [
+      "India",
+      "has total area",
+      "32875900000000"
+    ]
+  ],
+  "edges": [
+    "has total area",
+    "is",
+    "applies to",
+    "lived in",
+    "refers to country",
+    "value",
+    "held nationality",
+    "resided in"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "entities": [
+    "state-of-the-art",
+    "distributed representations within CNNs",
+    "Object Recognition task",
+    "large and challenging multi-view datasets",
+    "deep architectures",
+    "object category representations",
+    "pose information",
+    "CNN architectures",
+    "view-invariant representation",
+    "object category recognition",
+    "object pose information",
+    "Convolutional Neural Networks (CNN)",
+    "task of simultaneous object recognition and pose estimation",
+    "object pose estimation",
+    "layers of various CNN models",
+    "Deep learning methods"
+  ],
+  "relations": [
+    [
+      "distributed representations within CNNs",
+      "represent",
+      "object pose information"
+    ],
+    [
+      "distributed representations within CNNs",
+      "represent",
+      "object category representations"
+    ],
+    [
+      "object pose information",
+      "contradicts with",
+      "object category representations"
+    ],
+    [
+      "CNN architectures",
+      "are adapted to",
+      "task of simultaneous object recognition and pose estimation"
+    ],
+    [
+      "state-of-the-art",
+      "is outperformed on",
+      "large and challenging multi-view datasets"
+    ],
+    [
+      "Deep learning methods",
+      "achieve success in",
+      "object category recognition"
+    ],
+    [
+      "task of simultaneous object recognition and pose estimation",
+      "includes",
+      "object pose estimation"
+    ],
+    [
+      "Object Recognition task",
+      "has dichotomy between",
+      "object category recognition"
+    ],
+    [
+      "object pose estimation",
+      "receives less attention than",
+      "object category recognition"
+    ],
+    [
+      "large and challenging multi-view datasets",
+      "are used to evaluate against",
+      "state-of-the-art"
+    ],
+    [
+      "Convolutional Neural Networks (CNN)",
+      "have",
+      "CNN architectures"
+    ],
+    [
+      "layers of various CNN models",
+      "includes",
+      "distributed representations within CNNs"
+    ],
+    [
+      "layers of various CNN models",
+      "are part of",
+      "CNN architectures"
+    ],
+    [
+      "object pose estimation",
+      "uses",
+      "Deep learning methods"
+    ],
+    [
+      "deep architectures",
+      "focus on",
+      "object category recognition"
+    ],
+    [
+      "Object Recognition task",
+      "has dichotomy between",
+      "object pose estimation"
+    ],
+    [
+      "task of simultaneous object recognition and pose estimation",
+      "includes",
+      "object category recognition"
+    ],
+    [
+      "object pose estimation",
+      "requires",
+      "pose information"
+    ],
+    [
+      "object pose estimation",
+      "focus on",
+      "object category recognition"
+    ],
+    [
+      "object category recognition",
+      "necessitates",
+      "view-invariant representation"
+    ]
+  ],
+  "edges": [
+    "is outperformed on",
+    "has dichotomy between",
+    "contradicts with",
+    "includes",
+    "uses",
+    "represent",
+    "are adapted to",
+    "are part of",
+    "achieve success in",
+    "focus on",
+    "receives less attention than",
+    "requires",
+    "have",
+    "are used to evaluate against"
+  ]
+}

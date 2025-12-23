@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "film",
+    "Louis Levy",
+    "It's great to Be Young",
+    "music composer"
+  ],
+  "relations": [
+    [
+      "Louis Levy",
+      "is",
+      "music composer"
+    ],
+    [
+      "Louis Levy",
+      "is music composer for",
+      "It's great to Be Young"
+    ],
+    [
+      "It's great to Be Young",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is",
+    "is music composer for"
+  ]
+}

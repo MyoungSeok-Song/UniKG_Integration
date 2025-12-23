@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Bedford Aerodrome",
+    "runway",
+    "runway 08/26",
+    "The Bedford Aerodrome",
+    "08/26"
+  ],
+  "relations": [
+    [
+      "runway 08/26",
+      "is a",
+      "runway"
+    ],
+    [
+      "08/26",
+      "designates",
+      "runway 08/26"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "has runway named",
+      "08/26"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "has",
+      "runway"
+    ],
+    [
+      "The Bedford Aerodrome",
+      "has runway named",
+      "runway 08/26"
+    ]
+  ],
+  "edges": [
+    "designates",
+    "is a",
+    "has runway named",
+    "has"
+  ]
+}

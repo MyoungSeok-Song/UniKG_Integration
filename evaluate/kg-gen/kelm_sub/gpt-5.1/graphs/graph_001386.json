@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "California Institute of Technology",
+    "SonBinh Nguyen",
+    "chemist",
+    "human",
+    "man",
+    "United States",
+    "Mr. Nguyen"
+  ],
+  "relations": [
+    [
+      "SonBinh Nguyen",
+      "is from",
+      "United States"
+    ],
+    [
+      "SonBinh Nguyen",
+      "is a",
+      "human"
+    ],
+    [
+      "SonBinh Nguyen",
+      "same as",
+      "Mr. Nguyen"
+    ],
+    [
+      "SonBinh Nguyen",
+      "graduated from",
+      "California Institute of Technology"
+    ],
+    [
+      "SonBinh Nguyen",
+      "is a",
+      "chemist"
+    ],
+    [
+      "Mr. Nguyen",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "same as",
+    "graduated from",
+    "is a",
+    "is from"
+  ]
+}

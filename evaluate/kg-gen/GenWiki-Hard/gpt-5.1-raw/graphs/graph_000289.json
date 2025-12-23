@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "town",
+    "Udalguri district",
+    "Assam",
+    "Harisinga",
+    "north-eastern India",
+    "Indian state",
+    "north-eastern Indian state of Assam"
+  ],
+  "relations": [
+    [
+      "Harisinga",
+      "is in",
+      "Udalguri district"
+    ],
+    [
+      "Udalguri district",
+      "is in",
+      "Assam"
+    ],
+    [
+      "Udalguri district",
+      "is in",
+      "north-eastern Indian state of Assam"
+    ],
+    [
+      "Harisinga",
+      "is in",
+      "Assam"
+    ],
+    [
+      "Harisinga",
+      "is a",
+      "town"
+    ],
+    [
+      "Assam",
+      "is in",
+      "north-eastern India"
+    ],
+    [
+      "Assam",
+      "is described as",
+      "north-eastern Indian state of Assam"
+    ],
+    [
+      "Harisinga",
+      "is in",
+      "north-eastern Indian state of Assam"
+    ],
+    [
+      "north-eastern Indian state of Assam",
+      "is in",
+      "north-eastern India"
+    ],
+    [
+      "Assam",
+      "is an",
+      "Indian state"
+    ],
+    [
+      "north-eastern Indian state of Assam",
+      "is a",
+      "Indian state"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is an",
+    "is a",
+    "is described as"
+  ]
+}

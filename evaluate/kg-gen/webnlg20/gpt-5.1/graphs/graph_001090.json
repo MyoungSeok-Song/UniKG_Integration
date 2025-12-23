@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Train",
+    "Warner Music Group",
+    "record label",
+    "record label Warner Music Group",
+    "band Train"
+  ],
+  "relations": [
+    [
+      "band Train",
+      "were signed to",
+      "Warner Music Group"
+    ],
+    [
+      "record label Warner Music Group",
+      "is a",
+      "Warner Music Group"
+    ],
+    [
+      "Train",
+      "is a",
+      "band Train"
+    ],
+    [
+      "Warner Music Group",
+      "is a",
+      "record label"
+    ],
+    [
+      "record label Warner Music Group",
+      "is a",
+      "record label"
+    ],
+    [
+      "band Train",
+      "were signed to",
+      "record label Warner Music Group"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "were signed to"
+  ]
+}

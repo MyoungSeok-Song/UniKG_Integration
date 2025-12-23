@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "Amund Bjorklund",
+    "Train",
+    "December 27, 2017",
+    "\"three minutes and sixteen seconds\"",
+    "John Lennon",
+    "This'll Be My Year",
+    "Espen Lind"
+  ],
+  "relations": [
+    [
+      "This'll Be My Year",
+      "is followed by",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Mermaid",
+      "has duration",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "Imagine",
+      "is preceded by",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "was released on",
+      "December 27, 2017"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Amund Bjorklund"
+    ],
+    [
+      "Mermaid",
+      "is a song by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is preceded by",
+      "This'll Be My Year"
+    ],
+    [
+      "Imagine",
+      "is a song by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "is a song by",
+    "has duration",
+    "is preceded by",
+    "was released on",
+    "is followed by",
+    "was written by"
+  ]
+}

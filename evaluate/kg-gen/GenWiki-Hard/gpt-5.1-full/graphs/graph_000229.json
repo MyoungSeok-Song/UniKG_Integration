@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "1955",
+    "Washington",
+    "Kristiansand",
+    "long-distance motorcyclist",
+    "Norway",
+    "Seattle, Washington",
+    "Helge Pedersen"
+  ],
+  "relations": [
+    [
+      "Helge Pedersen",
+      "is a",
+      "long-distance motorcyclist"
+    ],
+    [
+      "Helge Pedersen",
+      "born in",
+      "1955"
+    ],
+    [
+      "Seattle, Washington",
+      "located in",
+      "Washington"
+    ],
+    [
+      "Helge Pedersen",
+      "from",
+      "Kristiansand"
+    ],
+    [
+      "Helge Pedersen",
+      "from",
+      "Norway"
+    ],
+    [
+      "Helge Pedersen",
+      "resides in",
+      "Seattle, Washington"
+    ],
+    [
+      "Kristiansand",
+      "located in",
+      "Norway"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "resides in",
+    "born in",
+    "from",
+    "located in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "compilation album",
+    "54:56",
+    "runtime of 54:56",
+    "Expect a Miracle",
+    "Brian Kelly"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "was produced by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "compilation album"
+    ],
+    [
+      "Expect a Miracle",
+      "has",
+      "runtime of 54:56"
+    ],
+    [
+      "runtime of 54:56",
+      "equals",
+      "54:56"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is a",
+    "equals",
+    "was produced by"
+  ]
+}

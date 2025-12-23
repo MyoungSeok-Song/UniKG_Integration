@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Pennsylvania",
+    "United States leadership team",
+    "AmeriGas",
+    "Paul Ryan",
+    "King of Prussia, Pennsylvania",
+    "census-designated place",
+    "King of Prussia",
+    "United States leadership team members",
+    "United States",
+    "all United States regions"
+  ],
+  "relations": [
+    [
+      "King of Prussia",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "all United States regions",
+      "are regions of",
+      "United States"
+    ],
+    [
+      "Paul Ryan",
+      "is one of",
+      "United States leadership team members"
+    ],
+    [
+      "King of Prussia, Pennsylvania",
+      "is a",
+      "census-designated place"
+    ],
+    [
+      "AmeriGas",
+      "is located in",
+      "King of Prussia, Pennsylvania"
+    ],
+    [
+      "Paul Ryan",
+      "is member of",
+      "United States leadership team"
+    ],
+    [
+      "AmeriGas",
+      "serves",
+      "all United States regions"
+    ],
+    [
+      "United States leadership team",
+      "is leadership team of",
+      "United States"
+    ],
+    [
+      "United States leadership team members",
+      "is member of",
+      "United States leadership team"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "is a",
+    "is member of",
+    "is one of",
+    "is located in",
+    "is leadership team of",
+    "are regions of"
+  ]
+}

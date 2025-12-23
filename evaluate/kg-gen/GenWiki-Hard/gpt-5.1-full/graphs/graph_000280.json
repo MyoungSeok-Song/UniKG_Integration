@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Bolivia",
+    "Puerto Villarroel",
+    "central Bolivia",
+    "Cochabamba Department"
+  ],
+  "relations": [
+    [
+      "Puerto Villarroel",
+      "is in",
+      "Cochabamba Department"
+    ],
+    [
+      "Cochabamba Department",
+      "is in",
+      "central Bolivia"
+    ],
+    [
+      "central Bolivia",
+      "is in",
+      "Bolivia"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

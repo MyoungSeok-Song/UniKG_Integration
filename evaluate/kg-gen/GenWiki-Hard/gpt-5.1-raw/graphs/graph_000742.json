@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Piedras Gordas",
+    "Panama",
+    "Coclé Province",
+    "corregimiento",
+    "La Pintada District"
+  ],
+  "relations": [
+    [
+      "La Pintada District",
+      "is in",
+      "Coclé Province"
+    ],
+    [
+      "Piedras Gordas",
+      "is a",
+      "corregimiento"
+    ],
+    [
+      "Piedras Gordas",
+      "is in",
+      "La Pintada District"
+    ],
+    [
+      "Piedras Gordas",
+      "is in",
+      "Panama"
+    ],
+    [
+      "Coclé Province",
+      "is in",
+      "Panama"
+    ],
+    [
+      "Piedras Gordas",
+      "is in",
+      "Coclé Province"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

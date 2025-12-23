@@ -1,0 +1,281 @@
+{
+  "entities": [
+    "sampled parameter space",
+    "state-of-the-art trackers",
+    "candidate targets",
+    "numerical optimization problem",
+    "challenging airborne videos",
+    "parameter space",
+    "numerical hybrid local and global mode-seeking tracker",
+    "Kalman filter",
+    "Monte Carlo approach",
+    "black-box measure of similarity",
+    "similarity measure",
+    "visual object tracking",
+    "local optimization",
+    "translation",
+    "total occlusion",
+    "airborne videos",
+    "future frames",
+    "object model",
+    "estimate of object parameters",
+    "rotation",
+    "frame to frame",
+    "large camera motions",
+    "tracking failures",
+    "local tracker",
+    "model",
+    "partial occlusion",
+    "exhaustive search",
+    "normal tracking conditions",
+    "stochastic sampling",
+    "ASA",
+    "heavy occlusion",
+    "global optimization problem",
+    "local tracking",
+    "cluster analysis",
+    "Adaptive Simulated Annealing",
+    "VIVID benchmark datasets",
+    "prediction techniques",
+    "local modes",
+    "object detection",
+    "object",
+    "scale",
+    "local deterministic search"
+  ],
+  "relations": [
+    [
+      "numerical hybrid local and global mode-seeking tracker",
+      "include",
+      "local tracker"
+    ],
+    [
+      "tracking failures",
+      "are recovered from by",
+      "object detection"
+    ],
+    [
+      "numerical hybrid local and global mode-seeking tracker",
+      "is validated on",
+      "challenging airborne videos"
+    ],
+    [
+      "object",
+      "can undergo",
+      "partial occlusion"
+    ],
+    [
+      "challenging airborne videos",
+      "are a type of",
+      "airborne videos"
+    ],
+    [
+      "challenging airborne videos",
+      "exhibit",
+      "heavy occlusion"
+    ],
+    [
+      "ASA",
+      "is a",
+      "Monte Carlo approach"
+    ],
+    [
+      "challenging airborne videos",
+      "exhibit",
+      "large camera motions"
+    ],
+    [
+      "cluster analysis",
+      "is used to redetect",
+      "object"
+    ],
+    [
+      "parameter space",
+      "include",
+      "scale"
+    ],
+    [
+      "ASA",
+      "stochastically samples",
+      "parameter space"
+    ],
+    [
+      "local modes",
+      "is a mode of",
+      "similarity measure"
+    ],
+    [
+      "local optimization",
+      "is used under",
+      "normal tracking conditions"
+    ],
+    [
+      "global optimization problem",
+      "is solved via",
+      "Adaptive Simulated Annealing"
+    ],
+    [
+      "Kalman filter",
+      "does not provide a good",
+      "estimate of object parameters"
+    ],
+    [
+      "object",
+      "can undergo",
+      "total occlusion"
+    ],
+    [
+      "black-box measure of similarity",
+      "is between",
+      "model"
+    ],
+    [
+      "numerical hybrid local and global mode-seeking tracker",
+      "outperforms",
+      "state-of-the-art trackers"
+    ],
+    [
+      "numerical hybrid local and global mode-seeking tracker",
+      "are evaluated on",
+      "VIVID benchmark datasets"
+    ],
+    [
+      "ASA",
+      "is faster than",
+      "exhaustive search"
+    ],
+    [
+      "cluster analysis",
+      "is used to renew",
+      "local tracker"
+    ],
+    [
+      "parameter space",
+      "include",
+      "translation"
+    ],
+    [
+      "prediction techniques",
+      "include",
+      "Kalman filter"
+    ],
+    [
+      "normal tracking conditions",
+      "occur when",
+      "object"
+    ],
+    [
+      "visual object tracking",
+      "is considered as",
+      "numerical optimization problem"
+    ],
+    [
+      "local tracking",
+      "is a form of",
+      "local optimization"
+    ],
+    [
+      "ASA",
+      "avoids becoming trapped at",
+      "local modes"
+    ],
+    [
+      "local tracking",
+      "is prone to",
+      "tracking failures"
+    ],
+    [
+      "similarity measure",
+      "is defined on",
+      "parameter space"
+    ],
+    [
+      "state-of-the-art trackers",
+      "are evaluated on",
+      "VIVID benchmark datasets"
+    ],
+    [
+      "estimate of object parameters",
+      "is for",
+      "future frames"
+    ],
+    [
+      "parameter space",
+      "include",
+      "rotation"
+    ],
+    [
+      "cluster analysis",
+      "is applied on",
+      "sampled parameter space"
+    ],
+    [
+      "black-box measure of similarity",
+      "is between",
+      "candidate targets"
+    ],
+    [
+      "object model",
+      "is given with",
+      "black-box measure of similarity"
+    ],
+    [
+      "local optimization",
+      "is used to track",
+      "local modes"
+    ],
+    [
+      "object detection",
+      "is considered as",
+      "global optimization problem"
+    ],
+    [
+      "Adaptive Simulated Annealing",
+      "is abbreviated as",
+      "ASA"
+    ],
+    [
+      "Monte Carlo approach",
+      "contrasts with",
+      "local deterministic search"
+    ],
+    [
+      "normal tracking conditions",
+      "involve visibility from",
+      "frame to frame"
+    ]
+  ],
+  "edges": [
+    "avoids becoming trapped at",
+    "contrasts with",
+    "is faster than",
+    "is a",
+    "does not provide a good",
+    "is abbreviated as",
+    "are a type of",
+    "are recovered from by",
+    "is a form of",
+    "is between",
+    "occur when",
+    "is used to redetect",
+    "is applied on",
+    "is a mode of",
+    "is used to renew",
+    "outperforms",
+    "are evaluated on",
+    "is validated on",
+    "is solved via",
+    "is given with",
+    "is used to track",
+    "is defined on",
+    "exhibit",
+    "is considered as",
+    "can undergo",
+    "stochastically samples",
+    "is used under",
+    "involve visibility from",
+    "is prone to",
+    "is for",
+    "include"
+  ]
+}

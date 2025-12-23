@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Mannheim Harbour",
+    "Mannheim",
+    "Germany",
+    "port"
+  ],
+  "relations": [
+    [
+      "Mannheim Harbour",
+      "is a",
+      "port"
+    ],
+    [
+      "Mannheim Harbour",
+      "is in",
+      "Mannheim"
+    ],
+    [
+      "Mannheim Harbour",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Mannheim",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

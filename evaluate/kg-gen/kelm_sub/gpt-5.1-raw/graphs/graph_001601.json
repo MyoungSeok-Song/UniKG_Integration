@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "writer",
+    "model",
+    "Niki Karimi",
+    "photographer",
+    "female",
+    "film actress"
+  ],
+  "relations": [
+    [
+      "Niki Karimi",
+      "is a",
+      "female"
+    ],
+    [
+      "Niki Karimi",
+      "is a",
+      "film actress"
+    ],
+    [
+      "Niki Karimi",
+      "is a",
+      "model"
+    ],
+    [
+      "Niki Karimi",
+      "is a",
+      "writer"
+    ],
+    [
+      "Niki Karimi",
+      "is a",
+      "photographer"
+    ]
+  ],
+  "edges": [
+    "is a"
+  ]
+}

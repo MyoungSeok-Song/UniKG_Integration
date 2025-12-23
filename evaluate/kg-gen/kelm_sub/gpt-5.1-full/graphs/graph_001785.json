@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "journalist",
+    "Gerald Loeb Award",
+    "Women's Press Association",
+    "United States",
+    "Carol Remond",
+    "Miami University"
+  ],
+  "relations": [
+    [
+      "Carol Remond",
+      "is a",
+      "journalist"
+    ],
+    [
+      "Carol Remond",
+      "was awarded",
+      "Gerald Loeb Award"
+    ],
+    [
+      "Carol Remond",
+      "is a member of",
+      "Women's Press Association"
+    ],
+    [
+      "Carol Remond",
+      "is from",
+      "United States"
+    ],
+    [
+      "Carol Remond",
+      "graduated from",
+      "Miami University"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was awarded",
+    "graduated from",
+    "is a member of",
+    "is from"
+  ]
+}

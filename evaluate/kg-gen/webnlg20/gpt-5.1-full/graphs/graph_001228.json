@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "1776-02-18",
+    "Darlington",
+    "January 1, 1726",
+    "George Monson",
+    "Kingdom of England",
+    "Lady Anne Monson"
+  ],
+  "relations": [
+    [
+      "Darlington",
+      "is located in",
+      "Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born on",
+      "January 1, 1726"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "1776-02-18"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born on",
+      "Darlington"
+    ],
+    [
+      "Lady Anne Monson",
+      "was spouse of",
+      "George Monson"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "died on",
+    "was spouse of",
+    "was born on"
+  ]
+}

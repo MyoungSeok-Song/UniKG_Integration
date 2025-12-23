@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Unterberg",
+    "Austria",
+    "Tyrol",
+    "mountain",
+    "Kitzbuhel Alps",
+    "Tyrol state",
+    "Brixental"
+  ],
+  "relations": [
+    [
+      "mountain",
+      "located in",
+      "Brixental"
+    ],
+    [
+      "mountain",
+      "located in",
+      "Kitzbuhel Alps"
+    ],
+    [
+      "Unterberg",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Unterberg",
+      "located in",
+      "Kitzbuhel Alps"
+    ],
+    [
+      "Unterberg",
+      "located in",
+      "Austria"
+    ],
+    [
+      "mountain",
+      "located in",
+      "Austria"
+    ],
+    [
+      "Brixental",
+      "located in",
+      "Tyrol state"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "is a"
+  ]
+}

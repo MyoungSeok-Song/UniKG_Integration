@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "village",
+    "Huddington",
+    "England",
+    "Worcestershire"
+  ],
+  "relations": [
+    [
+      "Huddington",
+      "is in",
+      "England"
+    ],
+    [
+      "Huddington",
+      "is a",
+      "village"
+    ],
+    [
+      "Huddington",
+      "is in",
+      "Worcestershire"
+    ],
+    [
+      "Worcestershire",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

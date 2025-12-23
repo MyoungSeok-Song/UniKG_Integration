@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "album",
+    "Soul Sounds",
+    "1969",
+    "CC Rides Again",
+    "Chris Clark",
+    "rhythm and blues"
+  ],
+  "relations": [
+    [
+      "CC Rides Again",
+      "by",
+      "Chris Clark"
+    ],
+    [
+      "CC Rides Again",
+      "has genre",
+      "rhythm and blues"
+    ],
+    [
+      "CC Rides Again",
+      "is",
+      "album"
+    ],
+    [
+      "CC Rides Again",
+      "released in",
+      "1969"
+    ],
+    [
+      "CC Rides Again",
+      "is follow up to",
+      "Soul Sounds"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has genre",
+    "by",
+    "released in",
+    "is follow up to"
+  ]
+}

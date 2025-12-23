@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "2900 University of Burgundy staff members",
+    "University of Burgundy",
+    "16,800 undergraduate students",
+    "Dijon"
+  ],
+  "relations": [
+    [
+      "2900 University of Burgundy staff members",
+      "are in",
+      "Dijon"
+    ],
+    [
+      "2900 University of Burgundy staff members",
+      "are part of",
+      "University of Burgundy"
+    ],
+    [
+      "16,800 undergraduate students",
+      "are at",
+      "University of Burgundy"
+    ],
+    [
+      "16,800 undergraduate students",
+      "are in",
+      "Dijon"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "2900 University of Burgundy staff members",
+      "service",
+      "16,800 undergraduate students"
+    ]
+  ],
+  "edges": [
+    "are in",
+    "are part of",
+    "are at",
+    "service",
+    "is located in"
+  ]
+}

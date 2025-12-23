@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Forres railway station",
+    "Forres",
+    "Moray",
+    "Scotland"
+  ],
+  "relations": [
+    [
+      "Forres railway station",
+      "is in",
+      "Forres"
+    ],
+    [
+      "Forres",
+      "is in",
+      "Scotland"
+    ],
+    [
+      "Forres railway station",
+      "is in",
+      "Scotland"
+    ],
+    [
+      "Moray",
+      "is in",
+      "Scotland"
+    ],
+    [
+      "Forres railway station",
+      "is in",
+      "Moray"
+    ],
+    [
+      "Forres",
+      "is in",
+      "Moray"
+    ],
+    [
+      "Forres railway station",
+      "serves",
+      "Forres"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "is in"
+  ]
+}

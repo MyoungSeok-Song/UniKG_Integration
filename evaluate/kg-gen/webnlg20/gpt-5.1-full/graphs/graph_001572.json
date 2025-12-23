@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Year of No Light",
+    "sludge metal",
+    "Live at Roadburn 2008",
+    "Nord",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is in genre",
+      "sludge metal"
+    ],
+    [
+      "album",
+      "produced by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "is a",
+      "album"
+    ],
+    [
+      "Nord",
+      "produced by",
+      "Year of No Light"
+    ],
+    [
+      "album",
+      "is in genre",
+      "sludge metal"
+    ],
+    [
+      "album",
+      "was followed by",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Nord",
+      "was followed by",
+      "Live at Roadburn 2008"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is in genre",
+    "produced by",
+    "is a"
+  ]
+}

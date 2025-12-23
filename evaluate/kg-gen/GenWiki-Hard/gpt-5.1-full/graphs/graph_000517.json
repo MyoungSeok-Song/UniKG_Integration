@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Corophiidea",
+    "1345 genera",
+    "Caprellida",
+    "three subfamilies",
+    "Caprellidae",
+    "Caprelloidea"
+  ],
+  "relations": [
+    [
+      "1345 genera",
+      "is classified under",
+      "three subfamilies"
+    ],
+    [
+      "Caprellidae",
+      "contains",
+      "three subfamilies"
+    ],
+    [
+      "Caprellidae",
+      "contains",
+      "1345 genera"
+    ],
+    [
+      "Caprelloidea",
+      "is classified under",
+      "Caprellida"
+    ],
+    [
+      "Caprellida",
+      "is classified under",
+      "Corophiidea"
+    ],
+    [
+      "Caprellidae",
+      "is classified under",
+      "Caprelloidea"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "is classified under"
+  ]
+}

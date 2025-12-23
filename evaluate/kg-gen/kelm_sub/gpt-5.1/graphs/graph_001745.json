@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "United Kingdom",
+    "London",
+    "Roy Travers",
+    "1883",
+    "film actor",
+    "man"
+  ],
+  "relations": [
+    [
+      "Roy Travers",
+      "was a",
+      "man"
+    ],
+    [
+      "Roy Travers",
+      "was born in",
+      "1883"
+    ],
+    [
+      "Roy Travers",
+      "was a",
+      "film actor"
+    ],
+    [
+      "Roy Travers",
+      "was born in",
+      "London"
+    ],
+    [
+      "London",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Roy Travers",
+      "was born in",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is in",
+    "was a"
+  ]
+}

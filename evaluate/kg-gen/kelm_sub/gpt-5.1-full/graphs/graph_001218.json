@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "artist",
+    "1824",
+    "human",
+    "Pio Siotto",
+    "man"
+  ],
+  "relations": [
+    [
+      "Pio Siotto",
+      "has genre",
+      "human"
+    ],
+    [
+      "Pio Siotto",
+      "was born in",
+      "1824"
+    ],
+    [
+      "Pio Siotto",
+      "is a",
+      "artist"
+    ],
+    [
+      "Pio Siotto",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "has genre"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Maranhão",
+    "Brejo",
+    "municipality",
+    "Northeast region of Brazil",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Northeast region of Brazil",
+      "is",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Brejo",
+      "is in",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Brejo",
+      "is",
+      "municipality"
+    ],
+    [
+      "Brejo",
+      "is in",
+      "Maranhão"
+    ],
+    [
+      "Maranhão",
+      "is in",
+      "Northeast region of Brazil"
+    ],
+    [
+      "Northeast region of Brazil",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Brejo",
+      "is in",
+      "Brazil"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in"
+  ]
+}

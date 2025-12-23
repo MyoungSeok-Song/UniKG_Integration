@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "the Army",
+    "Bill Pocock",
+    "Bedminster St Francis"
+  ],
+  "relations": [
+    [
+      "Bill Pocock",
+      "joined",
+      "the Army"
+    ],
+    [
+      "Bill Pocock",
+      "played locally for",
+      "Bedminster St Francis"
+    ]
+  ],
+  "edges": [
+    "played locally for",
+    "joined"
+  ]
+}

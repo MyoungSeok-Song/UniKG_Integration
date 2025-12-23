@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Rodrigo Duterte",
+    "leaders of the country",
+    "headquarters",
+    "Aquilino Pimentel III",
+    "country",
+    "Quezon City",
+    "Philippines",
+    "GMA New Media",
+    "GMA New Media's headquarters"
+  ],
+  "relations": [
+    [
+      "Quezon City",
+      "is in",
+      "Philippines"
+    ],
+    [
+      "Aquilino Pimentel III",
+      "is a",
+      "leaders of the country"
+    ],
+    [
+      "GMA New Media's headquarters",
+      "is a",
+      "headquarters"
+    ],
+    [
+      "leaders of the country",
+      "of",
+      "country"
+    ],
+    [
+      "GMA New Media's headquarters",
+      "are located in",
+      "Quezon City"
+    ],
+    [
+      "GMA New Media's headquarters",
+      "are located in",
+      "Philippines"
+    ],
+    [
+      "GMA New Media",
+      "has headquarters",
+      "GMA New Media's headquarters"
+    ],
+    [
+      "Rodrigo Duterte",
+      "is a",
+      "leaders of the country"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "of",
+    "are located in",
+    "is in",
+    "has headquarters"
+  ]
+}

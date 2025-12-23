@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "company",
+    "mobile applications",
+    "GMA New Media",
+    "Felipe Gozon"
+  ],
+  "relations": [
+    [
+      "Felipe Gozon",
+      "is key person in",
+      "GMA New Media"
+    ],
+    [
+      "GMA New Media",
+      "makes",
+      "mobile applications"
+    ],
+    [
+      "GMA New Media",
+      "is a",
+      "company"
+    ]
+  ],
+  "edges": [
+    "is key person in",
+    "makes",
+    "is a"
+  ]
+}

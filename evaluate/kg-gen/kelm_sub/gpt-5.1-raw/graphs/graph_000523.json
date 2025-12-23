@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Holgate Road Carriage Works",
+    "Chiltern Railways",
+    "British Rail Class 165",
+    "York"
+  ],
+  "relations": [
+    [
+      "British Rail Class 165",
+      "manufactured in",
+      "York"
+    ],
+    [
+      "British Rail Class 165",
+      "operated by",
+      "Chiltern Railways"
+    ],
+    [
+      "British Rail Class 165",
+      "manufactured at",
+      "Holgate Road Carriage Works"
+    ],
+    [
+      "Holgate Road Carriage Works",
+      "located in",
+      "York"
+    ]
+  ],
+  "edges": [
+    "manufactured in",
+    "manufactured at",
+    "operated by",
+    "located in"
+  ]
+}

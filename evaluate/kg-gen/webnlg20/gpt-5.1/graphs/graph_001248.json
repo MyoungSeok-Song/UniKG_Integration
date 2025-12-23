@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "230:05",
+    "Universal Music Group",
+    "Polydor Records",
+    "record label",
+    "The Bootleg Series Volume 1: The Quine Tapes",
+    "2001-10-16",
+    "album",
+    "total runtime"
+  ],
+  "relations": [
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released under",
+      "Universal Music Group"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "has total runtime",
+      "230:05"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released on",
+      "2001-10-16"
+    ],
+    [
+      "album",
+      "has total runtime",
+      "230:05"
+    ],
+    [
+      "total runtime",
+      "is a",
+      "230:05"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "is an",
+      "album"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released under",
+      "Polydor Records"
+    ]
+  ],
+  "edges": [
+    "was released under",
+    "is a",
+    "was released on",
+    "has total runtime",
+    "is an"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Hong Kong",
+    "Yu Hiu Tung",
+    "2010 Asian Games",
+    "February 5th 1984",
+    "tennis player",
+    "male"
+  ],
+  "relations": [
+    [
+      "Yu Hiu Tung",
+      "was born in",
+      "Hong Kong"
+    ],
+    [
+      "Yu Hiu Tung",
+      "was born in",
+      "February 5th 1984"
+    ],
+    [
+      "Yu Hiu Tung",
+      "is",
+      "tennis player"
+    ],
+    [
+      "Yu Hiu Tung",
+      "is",
+      "male"
+    ],
+    [
+      "Yu Hiu Tung",
+      "competed in",
+      "2010 Asian Games"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "is",
+    "was born in"
+  ]
+}

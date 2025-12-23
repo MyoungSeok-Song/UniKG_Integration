@@ -1,0 +1,86 @@
+{
+  "entities": [
+    "Caprellidae",
+    "Caprelloidea",
+    "1345 genera",
+    "infraorder Caprellida",
+    "superfamily Caprelloidea",
+    "Corophiidea",
+    "three subfamilies",
+    "suborder Corophiidea",
+    "Caprellida"
+  ],
+  "relations": [
+    [
+      "superfamily Caprelloidea",
+      "belongs to",
+      "infraorder Caprellida"
+    ],
+    [
+      "Caprellidae",
+      "is classified under",
+      "superfamily Caprelloidea"
+    ],
+    [
+      "infraorder Caprellida",
+      "belongs to",
+      "suborder Corophiidea"
+    ],
+    [
+      "Caprellidae",
+      "is classified under",
+      "Caprelloidea"
+    ],
+    [
+      "superfamily Caprelloidea",
+      "belongs to",
+      "Caprellida"
+    ],
+    [
+      "Caprellidae",
+      "contains",
+      "three subfamilies"
+    ],
+    [
+      "Caprellida",
+      "belongs to",
+      "Corophiidea"
+    ],
+    [
+      "1345 genera",
+      "are in",
+      "three subfamilies"
+    ],
+    [
+      "Caprellidae",
+      "contains",
+      "1345 genera"
+    ],
+    [
+      "Caprellida",
+      "belongs to",
+      "suborder Corophiidea"
+    ],
+    [
+      "Caprelloidea",
+      "belongs to",
+      "Caprellida"
+    ],
+    [
+      "Caprelloidea",
+      "belongs to",
+      "infraorder Caprellida"
+    ],
+    [
+      "infraorder Caprellida",
+      "belongs to",
+      "Corophiidea"
+    ]
+  ],
+  "edges": [
+    "is classified under",
+    "belongs to",
+    "contains",
+    "are in"
+  ]
+}

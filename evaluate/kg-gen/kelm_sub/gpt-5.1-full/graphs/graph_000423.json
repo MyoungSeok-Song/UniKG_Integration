@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "season",
+    "championship",
+    "field hockey",
+    "Great Britain Super League",
+    "field hockey league",
+    "sport"
+  ],
+  "relations": [
+    [
+      "championship",
+      "is played in",
+      "Great Britain Super League"
+    ],
+    [
+      "field hockey league",
+      "is a league for",
+      "field hockey"
+    ],
+    [
+      "sport",
+      "has a",
+      "season"
+    ],
+    [
+      "field hockey",
+      "is a",
+      "sport"
+    ],
+    [
+      "Great Britain Super League",
+      "is a",
+      "field hockey league"
+    ]
+  ],
+  "edges": [
+    "has a",
+    "is a",
+    "is played in",
+    "is a league for"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "United States",
+    "Aaron Turner",
+    "post-metal music",
+    "1995",
+    "U.S.",
+    "band Twilight",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "band Twilight",
+      "plays",
+      "post-metal music"
+    ],
+    [
+      "Aaron Turner",
+      "played with",
+      "band Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "is originally from",
+      "U.S."
+    ],
+    [
+      "Aaron Turner",
+      "started performing in",
+      "1995"
+    ],
+    [
+      "Twilight",
+      "plays",
+      "post-metal music"
+    ],
+    [
+      "Aaron Turner",
+      "played",
+      "post-metal music"
+    ]
+  ],
+  "edges": [
+    "started performing in",
+    "plays",
+    "is originally from",
+    "played",
+    "played with"
+  ]
+}

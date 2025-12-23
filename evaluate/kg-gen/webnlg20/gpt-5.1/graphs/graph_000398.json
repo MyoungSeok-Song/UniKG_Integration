@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "pop-rock band Train",
+    "Columbia Records",
+    "Train",
+    "pop-rock band",
+    "3.16 minutes",
+    "song Mermaid",
+    "December 27, 2012",
+    "song",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "song Mermaid",
+      "released on",
+      "December 27, 2012"
+    ],
+    [
+      "song Mermaid",
+      "written by",
+      "pop-rock band Train"
+    ],
+    [
+      "Columbia Records",
+      "released on",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "lasts",
+      "3.16 minutes"
+    ],
+    [
+      "Columbia Records",
+      "released on",
+      "song Mermaid"
+    ],
+    [
+      "Mermaid",
+      "released on",
+      "December 27, 2012"
+    ],
+    [
+      "pop-rock band Train",
+      "is a",
+      "pop-rock band"
+    ],
+    [
+      "song Mermaid",
+      "written by",
+      "Train"
+    ],
+    [
+      "song Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "song Mermaid",
+      "lasts",
+      "3.16 minutes"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "lasts",
+    "released on",
+    "written by"
+  ]
+}

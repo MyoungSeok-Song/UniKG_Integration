@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "May 19, 1986",
+    "men",
+    "United States",
+    "music",
+    "William Clark Green",
+    "singer",
+    "songwriter"
+  ],
+  "relations": [
+    [
+      "William Clark Green",
+      "was born on",
+      "May 19, 1986"
+    ],
+    [
+      "music",
+      "is for",
+      "men"
+    ],
+    [
+      "William Clark Green",
+      "is a",
+      "songwriter"
+    ],
+    [
+      "William Clark Green",
+      "is a",
+      "singer"
+    ],
+    [
+      "William Clark Green",
+      "was born in",
+      "United States"
+    ],
+    [
+      "William Clark Green",
+      "performs",
+      "music"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "performs",
+    "was born in",
+    "is a",
+    "was born on"
+  ]
+}

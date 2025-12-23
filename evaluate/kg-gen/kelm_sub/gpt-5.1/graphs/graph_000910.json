@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "bronze medal",
+    "human being",
+    "swimming",
+    "1972 Summer Olympics",
+    "breaststroke",
+    "Wijda Mazereeuw"
+  ],
+  "relations": [
+    [
+      "Wijda Mazereeuw",
+      "competed in",
+      "swimming"
+    ],
+    [
+      "bronze medal",
+      "in",
+      "breaststroke"
+    ],
+    [
+      "Wijda Mazereeuw",
+      "competed in",
+      "1972 Summer Olympics"
+    ],
+    [
+      "Wijda Mazereeuw",
+      "won",
+      "bronze medal"
+    ],
+    [
+      "Wijda Mazereeuw",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "won",
+    "competed in",
+    "in",
+    "is a"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Punk rock",
+    "rock band",
+    "2000",
+    "American rock band",
+    "1905"
+  ],
+  "relations": [
+    [
+      "1905",
+      "has genre",
+      "Punk rock"
+    ],
+    [
+      "1905",
+      "was formed in",
+      "2000"
+    ],
+    [
+      "1905",
+      "is",
+      "American rock band"
+    ],
+    [
+      "1905",
+      "is",
+      "rock band"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has genre",
+    "was formed in"
+  ]
+}

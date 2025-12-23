@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "The BBC",
+    "Steve Bright",
+    "April 15th, 1986",
+    "Broadcasting House",
+    "Bananaman",
+    "Bill Oddie",
+    "London"
+  ],
+  "relations": [
+    [
+      "The BBC",
+      "last aired",
+      "Bananaman"
+    ],
+    [
+      "The BBC",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "Bananaman",
+      "last aired",
+      "April 15th, 1986"
+    ],
+    [
+      "The BBC",
+      "last aired",
+      "April 15th, 1986"
+    ],
+    [
+      "The BBC",
+      "is located in",
+      "London"
+    ],
+    [
+      "Steve Bright",
+      "created",
+      "Bananaman"
+    ],
+    [
+      "Bill Oddie",
+      "starred in",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "last aired",
+    "created",
+    "is located in",
+    "starred in"
+  ]
+}

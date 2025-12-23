@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "photographer",
+    "1871",
+    "387.63",
+    "Liselotte Grschebina",
+    "German Empire",
+    "population density",
+    "Israeli nationality",
+    "first of January 1871",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "first of January 1871",
+      "is in year",
+      "1871"
+    ],
+    [
+      "German Empire",
+      "was founded on",
+      "first of January 1871"
+    ],
+    [
+      "Liselotte Grschebina",
+      "is a",
+      "photographer"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli nationality"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "German Empire"
+    ],
+    [
+      "Israel",
+      "has population density",
+      "387.63"
+    ],
+    [
+      "population density",
+      "has value",
+      "387.63"
+    ]
+  ],
+  "edges": [
+    "was founded on",
+    "was born in",
+    "has population density",
+    "has nationality",
+    "has value",
+    "is in year",
+    "is a"
+  ]
+}

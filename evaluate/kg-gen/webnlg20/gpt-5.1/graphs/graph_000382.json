@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Imagine",
+    "Train",
+    "the John Lennon song Imagine",
+    "The Train song Mermaid",
+    "Mermaid",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "The Train song Mermaid",
+      "is song by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "The Train song Mermaid",
+      "is followed by",
+      "the John Lennon song Imagine"
+    ],
+    [
+      "Imagine",
+      "is song by",
+      "John Lennon"
+    ],
+    [
+      "the John Lennon song Imagine",
+      "is song by",
+      "John Lennon"
+    ],
+    [
+      "The Train song Mermaid",
+      "refers to",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "is song by",
+      "Train"
+    ],
+    [
+      "the John Lennon song Imagine",
+      "refers to",
+      "Imagine"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is followed by",
+    "is song by"
+  ]
+}

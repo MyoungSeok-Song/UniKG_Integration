@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "type species",
+    "genus of moths",
+    "Hagnagora",
+    "Hagnagora buckleyi",
+    "moths",
+    "Geometridae"
+  ],
+  "relations": [
+    [
+      "Hagnagora",
+      "is in the family",
+      "Geometridae"
+    ],
+    [
+      "Hagnagora",
+      "is",
+      "genus of moths"
+    ],
+    [
+      "genus of moths",
+      "is a genus of",
+      "moths"
+    ],
+    [
+      "Hagnagora",
+      "has type species",
+      "Hagnagora buckleyi"
+    ],
+    [
+      "type species",
+      "is",
+      "Hagnagora buckleyi"
+    ]
+  ],
+  "edges": [
+    "has type species",
+    "is a genus of",
+    "is",
+    "is in the family"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "surname",
+    "Alberto Saiani",
+    "Aline Miller",
+    "spouse",
+    "biomolecular engineering",
+    "human being",
+    "Miller"
+  ],
+  "relations": [
+    [
+      "Aline Miller",
+      "has spouse",
+      "Alberto Saiani"
+    ],
+    [
+      "Aline Miller",
+      "has surname",
+      "Miller"
+    ],
+    [
+      "Aline Miller",
+      "is a",
+      "human being"
+    ],
+    [
+      "Aline Miller",
+      "works in the field of",
+      "biomolecular engineering"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "works in the field of",
+    "has spouse",
+    "has surname"
+  ]
+}

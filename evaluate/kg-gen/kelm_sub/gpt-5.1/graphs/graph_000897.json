@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "species",
+    "Ceratocystis pilifera",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Ceratocystis pilifera",
+      "is a",
+      "species"
+    ],
+    [
+      "taxon",
+      "of",
+      "Ceratocystis pilifera"
+    ],
+    [
+      "Ceratocystis pilifera",
+      "is taxon of",
+      "Ceratocystis pilifera"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is taxon of",
+    "is a"
+  ]
+}

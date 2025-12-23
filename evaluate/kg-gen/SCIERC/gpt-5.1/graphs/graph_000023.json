@@ -1,0 +1,215 @@
+{
+  "entities": [
+    "overfitting",
+    "real data sets",
+    "kernel SVM",
+    "linear SVM",
+    "experiments",
+    "wide margin",
+    "negative examples",
+    "positive half space",
+    "small number of training examples",
+    "training examples",
+    "structure of the class",
+    "10 negative examples",
+    "prior on the distribution of natural images",
+    "natural images",
+    "10 positive examples",
+    "positive examples",
+    "distribution of natural images",
+    "background",
+    "object detection",
+    "separating hyperplane",
+    "SVMs",
+    "resulting detectors",
+    "support vector machines",
+    "probability to contain natural images",
+    "detectors",
+    "class"
+  ],
+  "relations": [
+    [
+      "linear SVM",
+      "is trained on",
+      "10 negative examples"
+    ],
+    [
+      "resulting detectors",
+      "depend on",
+      "training examples"
+    ],
+    [
+      "experiments",
+      "evaluate",
+      "resulting detectors"
+    ],
+    [
+      "prior on the distribution of natural images",
+      "is incorporated by constraining",
+      "separating hyperplane"
+    ],
+    [
+      "natural images",
+      "are",
+      "background"
+    ],
+    [
+      "experiments",
+      "are conducted on",
+      "real data sets"
+    ],
+    [
+      "probability to contain natural images",
+      "is probability to contain",
+      "natural images"
+    ],
+    [
+      "structure of the class",
+      "is structure of",
+      "class"
+    ],
+    [
+      "object detection",
+      "is studied when given",
+      "small number of training examples"
+    ],
+    [
+      "resulting detectors",
+      "is more robust to",
+      "training examples"
+    ],
+    [
+      "kernel SVM",
+      "is trained on",
+      "10 positive examples"
+    ],
+    [
+      "resulting detectors",
+      "are",
+      "detectors"
+    ],
+    [
+      "detectors",
+      "are used for",
+      "object detection"
+    ],
+    [
+      "kernel SVM",
+      "is trained on",
+      "10 negative examples"
+    ],
+    [
+      "resulting detectors",
+      "substantially improves",
+      "kernel SVM"
+    ],
+    [
+      "positive half space",
+      "corresponds to",
+      "separating hyperplane"
+    ],
+    [
+      "resulting detectors",
+      "substantially improves",
+      "linear SVM"
+    ],
+    [
+      "positive half space",
+      "has low",
+      "probability to contain natural images"
+    ],
+    [
+      "prior on the distribution of natural images",
+      "is based on",
+      "distribution of natural images"
+    ],
+    [
+      "SVMs",
+      "are known to be robust to",
+      "overfitting"
+    ],
+    [
+      "distribution of natural images",
+      "is distribution of",
+      "natural images"
+    ],
+    [
+      "prior on the distribution of natural images",
+      "is incorporated into",
+      "support vector machines"
+    ],
+    [
+      "small number of training examples",
+      "are a type of",
+      "training examples"
+    ],
+    [
+      "resulting detectors",
+      "are a type of",
+      "detectors"
+    ],
+    [
+      "separating hyperplane",
+      "yields",
+      "wide margin"
+    ],
+    [
+      "10 positive examples",
+      "are",
+      "positive examples"
+    ],
+    [
+      "10 negative examples",
+      "are",
+      "negative examples"
+    ],
+    [
+      "SVMs",
+      "are a type of",
+      "support vector machines"
+    ],
+    [
+      "prior on the distribution of natural images",
+      "is incorporated into",
+      "SVMs"
+    ],
+    [
+      "training examples",
+      "do not represent well",
+      "structure of the class"
+    ],
+    [
+      "prior on the distribution of natural images",
+      "is incorporated by constraining",
+      "positive half space"
+    ],
+    [
+      "linear SVM",
+      "is trained on",
+      "10 positive examples"
+    ]
+  ],
+  "edges": [
+    "is incorporated by constraining",
+    "are",
+    "are a type of",
+    "is studied when given",
+    "depend on",
+    "are conducted on",
+    "do not represent well",
+    "is more robust to",
+    "substantially improves",
+    "is incorporated into",
+    "is structure of",
+    "has low",
+    "is based on",
+    "is distribution of",
+    "is trained on",
+    "yields",
+    "are known to be robust to",
+    "evaluate",
+    "is probability to contain",
+    "are used for",
+    "corresponds to"
+  ]
+}

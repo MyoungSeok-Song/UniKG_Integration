@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "total area of water",
+    "New Jersey",
+    "3,544 square kilometers",
+    "water in New Jersey"
+  ],
+  "relations": [
+    [
+      "total area of water",
+      "is",
+      "3,544 square kilometers"
+    ],
+    [
+      "total area of water",
+      "refers to",
+      "water in New Jersey"
+    ],
+    [
+      "water in New Jersey",
+      "is in",
+      "New Jersey"
+    ],
+    [
+      "water in New Jersey",
+      "has total area",
+      "3,544 square kilometers"
+    ]
+  ],
+  "edges": [
+    "has total area",
+    "is",
+    "is in",
+    "refers to"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Expo Line",
+    "SkyTrain system",
+    "1985",
+    "Nanaimo station"
+  ],
+  "relations": [
+    [
+      "SkyTrain system",
+      "is now known as",
+      "Expo Line"
+    ],
+    [
+      "Nanaimo station",
+      "was opened in",
+      "1985"
+    ],
+    [
+      "Nanaimo station",
+      "was opened as part of",
+      "SkyTrain system"
+    ]
+  ],
+  "edges": [
+    "was opened as part of",
+    "is now known as",
+    "was opened in"
+  ]
+}

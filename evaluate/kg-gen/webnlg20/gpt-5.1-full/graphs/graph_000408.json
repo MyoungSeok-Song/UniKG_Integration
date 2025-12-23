@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "Sarah Teale",
+    "83.0"
+  ],
+  "relations": [
+    [
+      "Sarah Teale",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "is same person as",
+      "Sarah Teale"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has duration",
+      "83.0"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "has duration",
+    "is same person as"
+  ]
+}

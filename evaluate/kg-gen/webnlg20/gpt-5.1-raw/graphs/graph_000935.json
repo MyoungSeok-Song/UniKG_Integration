@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Punk blues",
+    "Turn Me On",
+    "drum kit",
+    "album Turn Me On",
+    "genre"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "has genre",
+      "Punk blues"
+    ],
+    [
+      "album Turn Me On",
+      "has genre",
+      "Punk blues"
+    ],
+    [
+      "Punk blues",
+      "is a",
+      "genre"
+    ],
+    [
+      "Punk blues",
+      "is the genre of",
+      "album Turn Me On"
+    ],
+    [
+      "Punk blues",
+      "is the genre of",
+      "Turn Me On"
+    ],
+    [
+      "Punk blues",
+      "usually uses",
+      "drum kit"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "usually uses",
+    "is the genre of"
+  ]
+}

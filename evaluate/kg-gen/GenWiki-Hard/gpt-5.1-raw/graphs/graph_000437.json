@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "1792",
+    "Islington",
+    "Ann Pitt",
+    "1799",
+    "daughter",
+    "natural causes",
+    "London"
+  ],
+  "relations": [
+    [
+      "Ann Pitt",
+      "went to live with",
+      "daughter"
+    ],
+    [
+      "Ann Pitt",
+      "retired in",
+      "1792"
+    ],
+    [
+      "daughter",
+      "lived in",
+      "Islington"
+    ],
+    [
+      "Ann Pitt",
+      "died in",
+      "London"
+    ],
+    [
+      "Ann Pitt",
+      "died from",
+      "natural causes"
+    ],
+    [
+      "Ann Pitt",
+      "died in year",
+      "1799"
+    ]
+  ],
+  "edges": [
+    "died in",
+    "died from",
+    "retired in",
+    "died in year",
+    "went to live with",
+    "lived in"
+  ]
+}

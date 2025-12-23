@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Aquarius",
+    "asterism",
+    "astronomy",
+    "constellation of Aquarius",
+    "celestial stream",
+    "Aquarius Stream"
+  ],
+  "relations": [
+    [
+      "Aquarius Stream",
+      "is in the field of",
+      "astronomy"
+    ],
+    [
+      "Aquarius Stream",
+      "is an",
+      "asterism"
+    ],
+    [
+      "Aquarius Stream",
+      "is a",
+      "celestial stream"
+    ],
+    [
+      "constellation of Aquarius",
+      "is the constellation of",
+      "Aquarius"
+    ],
+    [
+      "Aquarius Stream",
+      "is in the",
+      "constellation of Aquarius"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is in the",
+    "is the constellation of",
+    "is a",
+    "is in the field of"
+  ]
+}

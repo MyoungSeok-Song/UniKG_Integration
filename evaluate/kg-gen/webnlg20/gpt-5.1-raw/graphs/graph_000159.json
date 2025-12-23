@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "July 28th, 1944",
+    "89 minute movie",
+    "Terence Rattigan",
+    "Nicholas Brodszky",
+    "Alan Jaggs",
+    "English Without Tears",
+    "film",
+    "music"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "was released on",
+      "July 28th, 1944"
+    ],
+    [
+      "Alan Jaggs",
+      "was editor of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "is",
+      "89 minute movie"
+    ],
+    [
+      "music",
+      "is for",
+      "film"
+    ],
+    [
+      "Nicholas Brodszky",
+      "wrote",
+      "music"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Terence Rattigan"
+    ]
+  ],
+  "edges": [
+    "was editor of",
+    "was written by",
+    "was released on",
+    "is",
+    "is for",
+    "wrote"
+  ]
+}

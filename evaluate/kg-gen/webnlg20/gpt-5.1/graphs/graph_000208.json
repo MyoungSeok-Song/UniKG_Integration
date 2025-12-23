@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "MotorSport Vision",
+    "Peter Ogden",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "MotorSport Vision",
+      "operates",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Peter Ogden",
+      "was founder of",
+      "MotorSport Vision"
+    ]
+  ],
+  "edges": [
+    "was founder of",
+    "operates"
+  ]
+}

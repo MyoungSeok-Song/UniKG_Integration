@@ -1,0 +1,173 @@
+{
+  "entities": [
+    "kernels",
+    "experimental results",
+    "binary products",
+    "binary-binary partial matrix-vector multiplication",
+    "analog array",
+    "analog summation of binary products",
+    "high-resolution parallel inner-product computation",
+    "image processing",
+    "random modulation scheme",
+    "high-density analog array",
+    "low-resolution analog-to-digital conversion",
+    "highly correlated inputs",
+    "low-power analog array",
+    "random statistics",
+    "CID/DRAM analog array prototype",
+    "real image data",
+    "very high dimensions",
+    "mixed-signal paradigm",
+    "externally digital architecture",
+    "full digital resolution",
+    "0.5 μm CMOS",
+    "near-Bernoulli statistics"
+  ],
+  "relations": [
+    [
+      "low-power analog array",
+      "is a",
+      "analog array"
+    ],
+    [
+      "analog array",
+      "performs",
+      "binary-binary partial matrix-vector multiplication"
+    ],
+    [
+      "high-density analog array",
+      "is a",
+      "analog array"
+    ],
+    [
+      "high-resolution parallel inner-product computation",
+      "is suitable for implementation of",
+      "kernels"
+    ],
+    [
+      "mixed-signal paradigm",
+      "is presented for",
+      "high-resolution parallel inner-product computation"
+    ],
+    [
+      "analog summation of binary products",
+      "involves",
+      "binary products"
+    ],
+    [
+      "full digital resolution",
+      "is maintained with",
+      "low-resolution analog-to-digital conversion"
+    ],
+    [
+      "full digital resolution",
+      "is owing to",
+      "random statistics"
+    ],
+    [
+      "near-Bernoulli statistics",
+      "occur for",
+      "highly correlated inputs"
+    ],
+    [
+      "CID/DRAM analog array prototype",
+      "is implemented in",
+      "0.5 μm CMOS"
+    ],
+    [
+      "mixed-signal paradigm",
+      "is suitable for efficient implementation of",
+      "kernels"
+    ],
+    [
+      "CID/DRAM analog array prototype",
+      "is a",
+      "analog array"
+    ],
+    [
+      "random modulation scheme",
+      "operates on",
+      "highly correlated inputs"
+    ],
+    [
+      "real image data",
+      "are used in",
+      "experimental results"
+    ],
+    [
+      "low-power analog array",
+      "performs",
+      "binary-binary partial matrix-vector multiplication"
+    ],
+    [
+      "random modulation scheme",
+      "produces",
+      "near-Bernoulli statistics"
+    ],
+    [
+      "externally digital architecture",
+      "contains",
+      "analog array"
+    ],
+    [
+      "high-resolution parallel inner-product computation",
+      "is in",
+      "very high dimensions"
+    ],
+    [
+      "externally digital architecture",
+      "has core",
+      "low-power analog array"
+    ],
+    [
+      "high-density analog array",
+      "performs",
+      "binary-binary partial matrix-vector multiplication"
+    ],
+    [
+      "mixed-signal paradigm",
+      "is suitable for",
+      "image processing"
+    ],
+    [
+      "random statistics",
+      "occur for",
+      "analog summation of binary products"
+    ],
+    [
+      "externally digital architecture",
+      "has core",
+      "high-density analog array"
+    ],
+    [
+      "experimental results",
+      "are from",
+      "CID/DRAM analog array prototype"
+    ],
+    [
+      "kernels",
+      "are used in",
+      "image processing"
+    ]
+  ],
+  "edges": [
+    "contains",
+    "is suitable for",
+    "is a",
+    "occur for",
+    "has core",
+    "is presented for",
+    "is suitable for efficient implementation of",
+    "are from",
+    "involves",
+    "operates on",
+    "is maintained with",
+    "is owing to",
+    "are used in",
+    "performs",
+    "is implemented in",
+    "produces",
+    "is in",
+    "is suitable for implementation of"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "entities": [
+    "paper",
+    "labelled bracket F-score of 76.2",
+    "smoothing",
+    "suffix analysis",
+    "interplay between smoothing and parsing results",
+    "parsing results",
+    "unlexicalized parser",
+    "previously reported results",
+    "German",
+    "NEGRA corpus",
+    "use of smoothing",
+    "accuracy of the model"
+  ],
+  "relations": [
+    [
+      "smoothing",
+      "influences",
+      "parsing results"
+    ],
+    [
+      "unlexicalized parser",
+      "employs",
+      "suffix analysis"
+    ],
+    [
+      "labelled bracket F-score of 76.2",
+      "is reported on",
+      "NEGRA corpus"
+    ],
+    [
+      "labelled bracket F-score of 76.2",
+      "is higher than",
+      "previously reported results"
+    ],
+    [
+      "use of smoothing",
+      "occurs in",
+      "unlexicalized parser"
+    ],
+    [
+      "interplay between smoothing and parsing results",
+      "involves",
+      "smoothing"
+    ],
+    [
+      "paper",
+      "presents",
+      "unlexicalized parser"
+    ],
+    [
+      "unlexicalized parser",
+      "employs",
+      "smoothing"
+    ],
+    [
+      "previously reported results",
+      "are on",
+      "NEGRA corpus"
+    ],
+    [
+      "paper",
+      "reports results on",
+      "NEGRA corpus"
+    ],
+    [
+      "unlexicalized parser",
+      "is for language",
+      "German"
+    ],
+    [
+      "accuracy of the model",
+      "is related to",
+      "use of smoothing"
+    ],
+    [
+      "use of smoothing",
+      "allows examination of",
+      "interplay between smoothing and parsing results"
+    ],
+    [
+      "unlexicalized parser",
+      "achieves",
+      "labelled bracket F-score of 76.2"
+    ],
+    [
+      "interplay between smoothing and parsing results",
+      "involves",
+      "parsing results"
+    ]
+  ],
+  "edges": [
+    "is reported on",
+    "is related to",
+    "are on",
+    "is for language",
+    "achieves",
+    "influences",
+    "involves",
+    "is higher than",
+    "occurs in",
+    "reports results on",
+    "employs",
+    "allows examination of",
+    "presents"
+  ]
+}

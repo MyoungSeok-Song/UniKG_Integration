@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "EMD SD75I",
+    "1999",
+    "1996",
+    "General Motors",
+    "diesel-electric locomotive",
+    "General Motors Electro-Motive Division"
+  ],
+  "relations": [
+    [
+      "EMD SD75I",
+      "production started in",
+      "1996"
+    ],
+    [
+      "General Motors Electro-Motive Division",
+      "abbreviated as",
+      "General Motors Electro-Motive Division"
+    ],
+    [
+      "EMD SD75I",
+      "is a",
+      "diesel-electric locomotive"
+    ],
+    [
+      "EMD SD75I",
+      "produced by",
+      "General Motors Electro-Motive Division"
+    ],
+    [
+      "General Motors Electro-Motive Division",
+      "is a division of",
+      "General Motors"
+    ],
+    [
+      "EMD SD75I",
+      "production ended in",
+      "1999"
+    ]
+  ],
+  "edges": [
+    "abbreviated as",
+    "is a",
+    "production ended in",
+    "production started in",
+    "is a division of",
+    "produced by"
+  ]
+}

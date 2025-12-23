@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "northern Spain",
+    "Sierra de la Cabrera",
+    "Spain",
+    "mountain range"
+  ],
+  "relations": [
+    [
+      "northern Spain",
+      "is part of",
+      "Spain"
+    ],
+    [
+      "Sierra de la Cabrera",
+      "is a",
+      "mountain range"
+    ],
+    [
+      "Sierra de la Cabrera",
+      "is in",
+      "northern Spain"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Hattingley",
+    "small hamlet",
+    "Hampshire",
+    "England",
+    "East Hampshire district"
+  ],
+  "relations": [
+    [
+      "Hampshire",
+      "is in",
+      "England"
+    ],
+    [
+      "East Hampshire district",
+      "is in",
+      "Hampshire"
+    ],
+    [
+      "Hattingley",
+      "is in",
+      "East Hampshire district"
+    ],
+    [
+      "Hattingley",
+      "is a",
+      "small hamlet"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

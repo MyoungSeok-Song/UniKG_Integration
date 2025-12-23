@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Stade Municipal Dr. Edmard Lama",
+    "association football club",
+    "France",
+    "home ground",
+    "ASC Rémire",
+    "French Guiana Honor Division"
+  ],
+  "relations": [
+    [
+      "ASC Rémire",
+      "home ground",
+      "Stade Municipal Dr. Edmard Lama"
+    ],
+    [
+      "ASC Rémire",
+      "is from",
+      "France"
+    ],
+    [
+      "ASC Rémire",
+      "plays in",
+      "French Guiana Honor Division"
+    ],
+    [
+      "ASC Rémire",
+      "is",
+      "association football club"
+    ]
+  ],
+  "edges": [
+    "home ground",
+    "is",
+    "plays in",
+    "is from"
+  ]
+}

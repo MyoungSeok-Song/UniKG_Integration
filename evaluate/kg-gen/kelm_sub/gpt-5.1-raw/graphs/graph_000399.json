@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "human beings",
+    "Premonstratensians",
+    "Jan van der Lans",
+    "Premonstratensians order"
+  ],
+  "relations": [
+    [
+      "Premonstratensians",
+      "is order of",
+      "human beings"
+    ],
+    [
+      "Jan van der Lans",
+      "is member of",
+      "Premonstratensians"
+    ],
+    [
+      "Jan van der Lans",
+      "is member of",
+      "Premonstratensians order"
+    ],
+    [
+      "Premonstratensians order",
+      "is order of",
+      "human beings"
+    ]
+  ],
+  "edges": [
+    "is order of",
+    "is member of"
+  ]
+}

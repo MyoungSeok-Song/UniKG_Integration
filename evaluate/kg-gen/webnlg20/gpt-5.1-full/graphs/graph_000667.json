@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "June 1st, 2009",
+    "Mason School of Business",
+    "The College of William and Mary",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "hosts tenants including",
+      "Mason School of Business"
+    ],
+    [
+      "The College of William and Mary",
+      "owns",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was completed on",
+      "June 1st, 2009"
+    ]
+  ],
+  "edges": [
+    "owns",
+    "hosts tenants including",
+    "was completed on"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Rhine",
+    "stream",
+    "Bach an der Frohndelle",
+    "Rhine basin",
+    "Odenwaldkreis",
+    "Crumbach",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Odenwaldkreis",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Rhine basin",
+      "is basin of",
+      "Rhine"
+    ],
+    [
+      "Bach an der Frohndelle",
+      "is a",
+      "stream"
+    ],
+    [
+      "Bach an der Frohndelle",
+      "is located in",
+      "Odenwaldkreis"
+    ],
+    [
+      "Bach an der Frohndelle",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Bach an der Frohndelle",
+      "has mouth at",
+      "Crumbach"
+    ],
+    [
+      "Bach an der Frohndelle",
+      "is part of",
+      "Rhine basin"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is part of",
+    "has mouth at",
+    "is basin of",
+    "is located in"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "October 13th, 1964",
+    "Shenzhou 6 mission",
+    "Shenzhou 10 mission",
+    "Hubei province",
+    "Hubei",
+    "China",
+    "People's Republic of China",
+    "Zaoyang",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13th, 1964"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 10 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Zaoyang",
+      "is in",
+      "Hubei province"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ],
+    [
+      "Hubei province",
+      "is in",
+      "People's Republic of China"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was born on",
+    "was part of",
+    "is in"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "León Krauze",
+    "Leon Krauze",
+    "human being",
+    "Daniel Krauze",
+    "Enrique Krauze",
+    "New York University"
+  ],
+  "relations": [
+    [
+      "León Krauze",
+      "is a",
+      "human being"
+    ],
+    [
+      "León Krauze",
+      "studied at",
+      "New York University"
+    ],
+    [
+      "Leon Krauze",
+      "has father",
+      "Enrique Krauze"
+    ],
+    [
+      "León Krauze",
+      "was born as",
+      "Leon Krauze"
+    ],
+    [
+      "Leon Krauze",
+      "has brother",
+      "Daniel Krauze"
+    ]
+  ],
+  "edges": [
+    "has brother",
+    "was born as",
+    "studied at",
+    "is a",
+    "has father"
+  ]
+}

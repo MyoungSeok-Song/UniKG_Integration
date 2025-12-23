@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Germany",
+    "north of Hesse",
+    "Hesse",
+    "Waldeck-Frankenberg",
+    "district"
+  ],
+  "relations": [
+    [
+      "Waldeck-Frankenberg",
+      "is in",
+      "north of Hesse"
+    ],
+    [
+      "north of Hesse",
+      "is part of",
+      "Hesse"
+    ],
+    [
+      "Waldeck-Frankenberg",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Waldeck-Frankenberg",
+      "is in",
+      "Hesse"
+    ],
+    [
+      "Waldeck-Frankenberg",
+      "is a",
+      "district"
+    ],
+    [
+      "Hesse",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

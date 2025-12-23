@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Germany",
+    "municipality",
+    "Vulkaneifel district",
+    "collective municipality",
+    "Rhineland-Palatinate",
+    "Rockeskyll"
+  ],
+  "relations": [
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Rockeskyll",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Rockeskyll",
+      "is in",
+      "Vulkaneifel district"
+    ],
+    [
+      "Rockeskyll",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Vulkaneifel district",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Rockeskyll",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Vulkaneifel district",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

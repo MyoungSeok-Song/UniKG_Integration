@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Italy",
+    "400 metres",
+    "11 January 1986",
+    "track and field sprinter",
+    "Claudio Licciardello",
+    "Catania"
+  ],
+  "relations": [
+    [
+      "Claudio Licciardello",
+      "born in",
+      "Catania"
+    ],
+    [
+      "Claudio Licciardello",
+      "is a",
+      "track and field sprinter"
+    ],
+    [
+      "Claudio Licciardello",
+      "from",
+      "Italy"
+    ],
+    [
+      "Claudio Licciardello",
+      "specializes in",
+      "400 metres"
+    ],
+    [
+      "Claudio Licciardello",
+      "born in",
+      "11 January 1986"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "is a",
+    "specializes in",
+    "from"
+  ]
+}

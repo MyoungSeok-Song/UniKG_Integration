@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Windows games",
+    "Microsoft Windows",
+    "S"
+  ],
+  "relations": [
+    [
+      "Windows games",
+      "is",
+      "S"
+    ],
+    [
+      "PC games for Microsoft Windows",
+      "are for",
+      "Microsoft Windows"
+    ],
+    [
+      "Windows games",
+      "is a list of",
+      "PC games for Microsoft Windows"
+    ]
+  ],
+  "edges": [
+    "are for",
+    "is a list of",
+    "is"
+  ]
+}

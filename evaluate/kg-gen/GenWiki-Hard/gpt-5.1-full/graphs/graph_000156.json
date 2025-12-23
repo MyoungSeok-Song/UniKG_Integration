@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Birkali",
+    "village",
+    "Rajasthan",
+    "India"
+  ],
+  "relations": [
+    [
+      "Birkali",
+      "is a",
+      "village"
+    ],
+    [
+      "Rajasthan",
+      "refers to",
+      "Rajasthan"
+    ],
+    [
+      "Birkali",
+      "is in",
+      "Rajasthan"
+    ],
+    [
+      "Rajasthan",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "is in"
+  ]
+}

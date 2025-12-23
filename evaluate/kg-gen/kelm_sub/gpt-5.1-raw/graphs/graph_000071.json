@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "flag bearer",
+    "2016 Summer Olympics",
+    "Liberia",
+    "Emmanuel Matadi"
+  ],
+  "relations": [
+    [
+      "Emmanuel Matadi",
+      "was",
+      "flag bearer"
+    ],
+    [
+      "Emmanuel Matadi",
+      "was flag bearer at",
+      "2016 Summer Olympics"
+    ],
+    [
+      "Emmanuel Matadi",
+      "was flag bearer for",
+      "Liberia"
+    ],
+    [
+      "flag bearer",
+      "for",
+      "Liberia"
+    ],
+    [
+      "flag bearer",
+      "at",
+      "2016 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "for",
+    "at",
+    "was",
+    "was flag bearer at",
+    "was flag bearer for"
+  ]
+}

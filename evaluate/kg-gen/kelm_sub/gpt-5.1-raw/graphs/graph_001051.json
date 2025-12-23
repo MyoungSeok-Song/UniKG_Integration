@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Brian",
+    "family name",
+    "man",
+    "human being",
+    "Brian Huggins"
+  ],
+  "relations": [
+    [
+      "Brian Huggins",
+      "has family name",
+      "Brian Huggins"
+    ],
+    [
+      "Brian Huggins",
+      "has name",
+      "Brian"
+    ],
+    [
+      "Brian Huggins",
+      "is a",
+      "man"
+    ],
+    [
+      "Brian Huggins",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "has family name",
+    "is a"
+  ]
+}

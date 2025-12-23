@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Hungarian",
+    "Tatabánya",
+    "Hungary",
+    "female speed skater",
+    "Andrea Keszler",
+    "Hungarian national team",
+    "short track speed skater",
+    "July 28th 1989"
+  ],
+  "relations": [
+    [
+      "Andrea Keszler",
+      "is",
+      "Hungarian"
+    ],
+    [
+      "Andrea Keszler",
+      "is a",
+      "female speed skater"
+    ],
+    [
+      "Andrea Keszler",
+      "was born in",
+      "Tatabánya"
+    ],
+    [
+      "Andrea Keszler",
+      "was born on",
+      "July 28th 1989"
+    ],
+    [
+      "Andrea Keszler",
+      "is a",
+      "short track speed skater"
+    ],
+    [
+      "Andrea Keszler",
+      "is a member of",
+      "Hungarian national team"
+    ]
+  ],
+  "edges": [
+    "is a member of",
+    "was born in",
+    "is a",
+    "was born on",
+    "is"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "tributary",
+    "Inn",
+    "drainage basin",
+    "Danube",
+    "Tyrol",
+    "Austria",
+    "Whiteenbach"
+  ],
+  "relations": [
+    [
+      "Whiteenbach",
+      "is in drainage basin of",
+      "Danube"
+    ],
+    [
+      "Inn",
+      "flows into",
+      "Inn"
+    ],
+    [
+      "Inn",
+      "is in",
+      "Tyrol"
+    ],
+    [
+      "Tyrol",
+      "is in",
+      "Austria"
+    ],
+    [
+      "Inn",
+      "flows into",
+      "Whiteenbach"
+    ],
+    [
+      "Inn",
+      "is in",
+      "Austria"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is in drainage basin of",
+    "flows into"
+  ]
+}

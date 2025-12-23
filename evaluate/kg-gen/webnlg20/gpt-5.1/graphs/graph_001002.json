@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Hypermarcas",
+    "drugs",
+    "Brazil",
+    "January 1, 2001"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "was founded on",
+      "January 1, 2001"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "has main product",
+      "drugs"
+    ]
+  ],
+  "edges": [
+    "was founded on",
+    "is located in",
+    "has main product"
+  ]
+}

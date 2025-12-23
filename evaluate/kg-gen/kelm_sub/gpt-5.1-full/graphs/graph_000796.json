@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Riddle High School",
+    "United States",
+    "Oregon",
+    "city of Oregon"
+  ],
+  "relations": [
+    [
+      "city of Oregon",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Riddle High School",
+      "is located in",
+      "city of Oregon"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Malaysia",
+    "suburb",
+    "Penang",
+    "city of Seberang Perai",
+    "Seberang Perai",
+    "Nibong Tebal"
+  ],
+  "relations": [
+    [
+      "Nibong Tebal",
+      "is in",
+      "Penang"
+    ],
+    [
+      "city of Seberang Perai",
+      "is in",
+      "Penang"
+    ],
+    [
+      "Nibong Tebal",
+      "is in",
+      "Malaysia"
+    ],
+    [
+      "Nibong Tebal",
+      "is a",
+      "suburb"
+    ],
+    [
+      "Penang",
+      "is in",
+      "Malaysia"
+    ],
+    [
+      "Nibong Tebal",
+      "is a suburb of",
+      "city of Seberang Perai"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a suburb of",
+    "is a"
+  ]
+}

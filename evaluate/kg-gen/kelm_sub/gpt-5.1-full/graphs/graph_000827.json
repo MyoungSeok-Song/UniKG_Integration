@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "species",
+    "Chrysoscota",
+    "Chrysoscota brunnea",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "Chrysoscota brunnea",
+      "is a species of",
+      "Chrysoscota"
+    ],
+    [
+      "Chrysoscota",
+      "is a",
+      "parent taxon"
+    ],
+    [
+      "Chrysoscota brunnea",
+      "is a",
+      "species"
+    ],
+    [
+      "Chrysoscota",
+      "is a parent taxon of",
+      "Chrysoscota"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a parent taxon of",
+    "is a species of"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Leningrad",
+    "Mathematics",
+    "Olga Bondareva",
+    "economist",
+    "Leningrad State University",
+    "city",
+    "USSR"
+  ],
+  "relations": [
+    [
+      "Leningrad",
+      "is in",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Leningrad"
+    ],
+    [
+      "Olga Bondareva",
+      "studied at",
+      "Leningrad State University"
+    ],
+    [
+      "Olga Bondareva",
+      "studied to become",
+      "economist"
+    ],
+    [
+      "Leningrad",
+      "is a",
+      "city"
+    ],
+    [
+      "city",
+      "is in",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "is a professional in",
+      "Mathematics"
+    ]
+  ],
+  "edges": [
+    "is a professional in",
+    "was born in",
+    "is a",
+    "is in",
+    "studied at",
+    "studied to become"
+  ]
+}

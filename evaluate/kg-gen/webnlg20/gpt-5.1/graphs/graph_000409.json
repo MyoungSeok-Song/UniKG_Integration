@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "HBO",
+    "Tom Simon",
+    "the film 'Death on a Factory Farm'",
+    "Death on a Factory Farm"
+  ],
+  "relations": [
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was broadcasted by",
+      "HBO"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "the film 'Death on a Factory Farm'"
+    ],
+    [
+      "the film 'Death on a Factory Farm'",
+      "was broadcasted by",
+      "HBO"
+    ]
+  ],
+  "edges": [
+    "directed",
+    "was broadcasted by"
+  ]
+}

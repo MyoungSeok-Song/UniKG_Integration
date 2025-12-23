@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "pop rock",
+    "Imagine",
+    "Happy Xmas (War Is Over)",
+    "The Train song Mermaid",
+    "Train",
+    "genre of pop rock",
+    "release of Imagine",
+    "John Lennon",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "release of Imagine",
+      "is release of",
+      "Imagine"
+    ],
+    [
+      "genre of pop rock",
+      "refers to",
+      "pop rock"
+    ],
+    [
+      "The Train song Mermaid",
+      "belongs to genre",
+      "genre of pop rock"
+    ],
+    [
+      "release of Imagine",
+      "was followed by",
+      "Happy Xmas (War Is Over)"
+    ],
+    [
+      "The Train song Mermaid",
+      "belongs to genre",
+      "pop rock"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "belongs to genre",
+    "is by",
+    "is release of",
+    "refers to"
+  ]
+}

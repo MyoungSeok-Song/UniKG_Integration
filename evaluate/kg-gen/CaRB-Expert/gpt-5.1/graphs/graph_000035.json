@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "intimate relationships",
+    "environmental factors",
+    "strength of intimate relationships"
+  ],
+  "relations": [
+    [
+      "environmental factors",
+      "contribute heavily to",
+      "strength of intimate relationships"
+    ],
+    [
+      "strength of intimate relationships",
+      "is attribute of",
+      "intimate relationships"
+    ]
+  ],
+  "edges": [
+    "contribute heavily to",
+    "is attribute of"
+  ]
+}

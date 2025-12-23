@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Bollywood",
+    "Adi Irani",
+    "Bollywood films",
+    "actor",
+    "Indian"
+  ],
+  "relations": [
+    [
+      "Bollywood films",
+      "are associated with",
+      "Bollywood"
+    ],
+    [
+      "Adi Irani",
+      "is",
+      "Indian"
+    ],
+    [
+      "Adi Irani",
+      "is",
+      "actor"
+    ],
+    [
+      "Adi Irani",
+      "has worked in",
+      "Bollywood films"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has worked in",
+    "are associated with"
+  ]
+}

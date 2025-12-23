@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "2019-20 UEFA Europa League",
+    "48",
+    "participants",
+    "number"
+  ],
+  "relations": [
+    [
+      "participants",
+      "have number",
+      "48"
+    ],
+    [
+      "participants",
+      "are in",
+      "2019-20 UEFA Europa League"
+    ],
+    [
+      "number",
+      "is of",
+      "participants"
+    ],
+    [
+      "number",
+      "equals",
+      "48"
+    ]
+  ],
+  "edges": [
+    "are in",
+    "have number",
+    "equals"
+  ]
+}

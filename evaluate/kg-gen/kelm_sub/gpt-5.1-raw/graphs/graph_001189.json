@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "3rd Wildflower Film Awards",
+    "April 7, 2016",
+    "Wildflower Film Awards",
+    "2nd Wildflower Film Awards"
+  ],
+  "relations": [
+    [
+      "3rd Wildflower Film Awards",
+      "were presented on",
+      "April 7, 2016"
+    ],
+    [
+      "3rd Wildflower Film Awards",
+      "were preceded by",
+      "2nd Wildflower Film Awards"
+    ],
+    [
+      "2nd Wildflower Film Awards",
+      "preceded",
+      "3rd Wildflower Film Awards"
+    ]
+  ],
+  "edges": [
+    "were preceded by",
+    "were presented on",
+    "preceded"
+  ]
+}

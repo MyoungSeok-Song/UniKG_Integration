@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Crucial Blast Label",
+    "Nord",
+    "June 9th 2006",
+    "Year of No light",
+    "Crucial Blast",
+    "sludge metal",
+    "post-metal",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "has genre",
+      "sludge metal"
+    ],
+    [
+      "Year of No light",
+      "was released under label",
+      "Crucial Blast Label"
+    ],
+    [
+      "Year of No light",
+      "release date",
+      "June 9th 2006"
+    ],
+    [
+      "Year of No light",
+      "is a",
+      "album"
+    ],
+    [
+      "Nord",
+      "has album",
+      "Year of No light"
+    ],
+    [
+      "Nord",
+      "releases",
+      "post-metal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has album",
+    "release date",
+    "has genre",
+    "was released under label",
+    "releases"
+  ]
+}

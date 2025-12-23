@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Supreme Federal Court",
+    "Brazil",
+    "healthcare products",
+    "pharmaceutical drugs",
+    "Hypermarcas",
+    "Sao Paulo",
+    "President of the Supreme Federal Court"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is located in",
+      "Sao Paulo"
+    ],
+    [
+      "President of the Supreme Federal Court",
+      "is a leader in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "produces",
+      "pharmaceutical drugs"
+    ],
+    [
+      "President of the Supreme Federal Court",
+      "is president of",
+      "Supreme Federal Court"
+    ],
+    [
+      "Sao Paulo",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "produces",
+      "healthcare products"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a leader in",
+    "produces",
+    "is president of"
+  ]
+}

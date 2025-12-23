@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Back 'n the Day",
+    "First Round Knock Out",
+    "1996",
+    "Dr. Dre",
+    "Concrete Roots"
+  ],
+  "relations": [
+    [
+      "First Round Knock Out",
+      "was preceded by",
+      "Concrete Roots"
+    ],
+    [
+      "Dr. Dre",
+      "released",
+      "First Round Knock Out"
+    ],
+    [
+      "First Round Knock Out",
+      "was released in",
+      "1996"
+    ],
+    [
+      "First Round Knock Out",
+      "was followed by",
+      "Back 'n the Day"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "was followed by",
+    "released",
+    "was preceded by"
+  ]
+}

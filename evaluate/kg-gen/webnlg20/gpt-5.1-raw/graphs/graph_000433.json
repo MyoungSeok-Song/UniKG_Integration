@@ -1,0 +1,109 @@
+{
+  "entities": [
+    "Thurleigh",
+    "Bedford Autodrome",
+    "1,095",
+    "83.2 meters above sea level",
+    "EGBF",
+    "concrete",
+    "runway length",
+    "MotorSport Vision",
+    "operating organization",
+    "aerodrome",
+    "Bedford Aerodrome",
+    "ICAO location identifier"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "EGBF",
+      "is ICAO location identifier of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organization of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "operating organization",
+      "is called",
+      "MotorSport Vision"
+    ],
+    [
+      "runway length",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has operating organization",
+      "MotorSport Vision"
+    ],
+    [
+      "ICAO location identifier",
+      "value",
+      "EGBF"
+    ],
+    [
+      "aerodrome",
+      "refers to",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "runway surface is",
+      "concrete"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is at elevation",
+      "83.2 meters above sea level"
+    ],
+    [
+      "operating organization",
+      "of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "1,095"
+    ]
+  ],
+  "edges": [
+    "is operating organization of",
+    "for",
+    "has runway length",
+    "is located in",
+    "has operating organization",
+    "has ICAO location identifier",
+    "is at elevation",
+    "is called",
+    "of",
+    "serves",
+    "refers to",
+    "is ICAO location identifier of",
+    "runway surface is",
+    "value"
+  ]
+}

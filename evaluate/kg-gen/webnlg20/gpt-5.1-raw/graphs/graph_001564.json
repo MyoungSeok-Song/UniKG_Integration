@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "the Kingdom of England",
+    "Lady Anne Monson",
+    "January 1, 1726",
+    "Darlington"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Darlington"
+    ],
+    [
+      "Darlington",
+      "is in",
+      "the Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "the Kingdom of England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born on",
+      "January 1, 1726"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was born on",
+    "is in"
+  ]
+}

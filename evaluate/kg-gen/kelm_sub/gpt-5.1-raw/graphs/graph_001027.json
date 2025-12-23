@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Morocco",
+    "Driouch Province",
+    "rural commune",
+    "Dar El Kebdani"
+  ],
+  "relations": [
+    [
+      "Dar El Kebdani",
+      "is in",
+      "Morocco"
+    ],
+    [
+      "Driouch Province",
+      "is in",
+      "Morocco"
+    ],
+    [
+      "Dar El Kebdani",
+      "is in",
+      "Driouch Province"
+    ],
+    [
+      "Dar El Kebdani",
+      "is a",
+      "rural commune"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

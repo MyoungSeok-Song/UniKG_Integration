@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "song",
+    "Mermaid",
+    "Train"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "is written by",
+      "Train"
+    ],
+    [
+      "song",
+      "is written by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is written by",
+    "is a"
+  ]
+}

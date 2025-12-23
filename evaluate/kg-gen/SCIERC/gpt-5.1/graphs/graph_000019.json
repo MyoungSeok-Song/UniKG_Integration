@@ -1,0 +1,173 @@
+{
+  "entities": [
+    "speech signals",
+    "natural speech signals",
+    "separation method",
+    "blind separation",
+    "epochs",
+    "varying variances",
+    "blind separation of underdetermined instantaneous mixtures of independent signals",
+    "independent signals",
+    "piecewise stationary signals",
+    "nonstationarity of the original signals",
+    "separated signals",
+    "separation accuracy",
+    "underdetermined instantaneous mixtures",
+    "first-order autoregressive model",
+    "previous works",
+    "original signals",
+    "Cramér-Rao lower bound",
+    "state-of-the-art methods",
+    "i.i.d. signals"
+  ],
+  "relations": [
+    [
+      "underdetermined instantaneous mixtures",
+      "contain",
+      "independent signals"
+    ],
+    [
+      "blind separation of underdetermined instantaneous mixtures of independent signals",
+      "involves",
+      "independent signals"
+    ],
+    [
+      "separation method",
+      "produces",
+      "separated signals"
+    ],
+    [
+      "natural speech signals",
+      "are modeled by",
+      "first-order autoregressive model"
+    ],
+    [
+      "blind separation of underdetermined instantaneous mixtures of independent signals",
+      "involves",
+      "underdetermined instantaneous mixtures"
+    ],
+    [
+      "separation method",
+      "approaches",
+      "Cramér-Rao lower bound"
+    ],
+    [
+      "first-order autoregressive model",
+      "is appropriate for",
+      "natural speech signals"
+    ],
+    [
+      "blind separation",
+      "operates on",
+      "independent signals"
+    ],
+    [
+      "first-order autoregressive model",
+      "is appropriate for",
+      "blind separation"
+    ],
+    [
+      "separation method",
+      "is applied to",
+      "natural speech signals"
+    ],
+    [
+      "blind separation",
+      "operates on",
+      "underdetermined instantaneous mixtures"
+    ],
+    [
+      "previous works",
+      "assume",
+      "i.i.d. signals"
+    ],
+    [
+      "state-of-the-art methods",
+      "are outperformed in",
+      "separation accuracy"
+    ],
+    [
+      "natural speech signals",
+      "are a type of",
+      "speech signals"
+    ],
+    [
+      "i.i.d. signals",
+      "are contrasted with",
+      "first-order autoregressive model"
+    ],
+    [
+      "original signals",
+      "are assumed to be",
+      "piecewise stationary signals"
+    ],
+    [
+      "separated signals",
+      "obey",
+      "first-order autoregressive model"
+    ],
+    [
+      "original signals",
+      "have property",
+      "nonstationarity of the original signals"
+    ],
+    [
+      "piecewise stationary signals",
+      "have",
+      "varying variances"
+    ],
+    [
+      "separation method",
+      "achieves",
+      "separation accuracy"
+    ],
+    [
+      "separation accuracy",
+      "is better than",
+      "state-of-the-art methods"
+    ],
+    [
+      "blind separation of underdetermined instantaneous mixtures of independent signals",
+      "are a type of",
+      "blind separation"
+    ],
+    [
+      "separation method",
+      "is nearly statistically efficient relative to",
+      "Cramér-Rao lower bound"
+    ],
+    [
+      "varying variances",
+      "occur in",
+      "epochs"
+    ],
+    [
+      "blind separation of underdetermined instantaneous mixtures of independent signals",
+      "relies on",
+      "nonstationarity of the original signals"
+    ]
+  ],
+  "edges": [
+    "assume",
+    "approaches",
+    "are a type of",
+    "are outperformed in",
+    "achieves",
+    "operates on",
+    "are modeled by",
+    "contain",
+    "have property",
+    "occur in",
+    "relies on",
+    "is appropriate for",
+    "are contrasted with",
+    "are assumed to be",
+    "have",
+    "is applied to",
+    "involves",
+    "is better than",
+    "is nearly statistically efficient relative to",
+    "obey",
+    "produces"
+  ]
+}

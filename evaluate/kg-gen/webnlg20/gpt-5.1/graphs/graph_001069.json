@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Ray Griggs",
+    "Super Capers",
+    "Adam West",
+    "$30,955"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "starred",
+      "Adam West"
+    ],
+    [
+      "Super Capers",
+      "was written and directed by",
+      "Ray Griggs"
+    ],
+    [
+      "Super Capers",
+      "made",
+      "$30,955"
+    ]
+  ],
+  "edges": [
+    "made",
+    "starred",
+    "was written and directed by"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Aaron Turner",
+    "electric guitar",
+    "Massachusetts",
+    "band",
+    "post metal musician",
+    "musician",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "played with",
+      "Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "is a",
+      "post metal musician"
+    ],
+    [
+      "Aaron Turner",
+      "plays",
+      "electric guitar"
+    ],
+    [
+      "post metal musician",
+      "is a",
+      "musician"
+    ],
+    [
+      "Aaron Turner",
+      "was born in",
+      "Massachusetts"
+    ],
+    [
+      "Twilight",
+      "is a",
+      "band"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "played with",
+    "is a",
+    "plays"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Edison",
+    "unincorporated community",
+    "New Jersey",
+    "Oak Tree",
+    "Edison, New Jersey",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Oak Tree",
+      "located in",
+      "Edison, New Jersey"
+    ],
+    [
+      "Edison, New Jersey",
+      "located in",
+      "United States"
+    ],
+    [
+      "Edison, New Jersey",
+      "located in",
+      "New Jersey"
+    ],
+    [
+      "New Jersey",
+      "located in",
+      "United States"
+    ],
+    [
+      "Oak Tree",
+      "is an",
+      "unincorporated community"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "located in"
+  ]
+}

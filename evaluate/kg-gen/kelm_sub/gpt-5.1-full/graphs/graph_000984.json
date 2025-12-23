@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Mount Lendenfeld",
+    "New Zealand",
+    "mountain",
+    "Canterbury, New Zealand",
+    "Southern Alps"
+  ],
+  "relations": [
+    [
+      "Mount Lendenfeld",
+      "is located in",
+      "Southern Alps"
+    ],
+    [
+      "Mount Lendenfeld",
+      "is located in",
+      "Canterbury, New Zealand"
+    ],
+    [
+      "Southern Alps",
+      "is located in",
+      "New Zealand"
+    ],
+    [
+      "Mount Lendenfeld",
+      "is a",
+      "mountain"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

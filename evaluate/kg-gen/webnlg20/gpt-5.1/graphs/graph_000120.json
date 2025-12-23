@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Turkey",
+    "residents",
+    "demonym",
+    "Turk"
+  ],
+  "relations": [
+    [
+      "demonym",
+      "for",
+      "residents"
+    ],
+    [
+      "residents",
+      "of",
+      "Turkey"
+    ],
+    [
+      "Turk",
+      "is",
+      "demonym"
+    ],
+    [
+      "Turk",
+      "is the demonym for",
+      "residents"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is the demonym for",
+    "for",
+    "of"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Wilcote",
+    "miles (5.6 km)",
+    "hamlet",
+    "Witney",
+    "Oxfordshire",
+    "England"
+  ],
+  "relations": [
+    [
+      "Oxfordshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Wilcote",
+      "is north of",
+      "Witney"
+    ],
+    [
+      "Wilcote",
+      "is in",
+      "Oxfordshire"
+    ],
+    [
+      "Wilcote",
+      "is in",
+      "England"
+    ],
+    [
+      "Wilcote",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Wilcote",
+      "is about",
+      "miles (5.6 km)"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is about",
+    "is a",
+    "is north of"
+  ]
+}

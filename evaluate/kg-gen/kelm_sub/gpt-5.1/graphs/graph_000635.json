@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Fritsla",
+    "urban area",
+    "Mark Municipality",
+    "Sweden"
+  ],
+  "relations": [
+    [
+      "Fritsla",
+      "is a",
+      "urban area"
+    ],
+    [
+      "Mark Municipality",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Fritsla",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Fritsla",
+      "is in",
+      "Mark Municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

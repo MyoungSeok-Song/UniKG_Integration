@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Victoria",
+    "Shelford Girls' Grammar",
+    "Australia",
+    "private school",
+    "1898"
+  ],
+  "relations": [
+    [
+      "Shelford Girls' Grammar",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Shelford Girls' Grammar",
+      "is located in",
+      "Victoria"
+    ],
+    [
+      "Shelford Girls' Grammar",
+      "is a",
+      "private school"
+    ],
+    [
+      "Shelford Girls' Grammar",
+      "was established in",
+      "1898"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "was established in"
+  ]
+}

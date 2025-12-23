@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Amersfoort",
+    "Nijkerk",
+    "hamlet",
+    "municipality of Nijkerk",
+    "Gelderland",
+    "Holk",
+    "Dutch province of Gelderland"
+  ],
+  "relations": [
+    [
+      "municipality of Nijkerk",
+      "is",
+      "Nijkerk"
+    ],
+    [
+      "Holk",
+      "is in",
+      "Dutch province of Gelderland"
+    ],
+    [
+      "Holk",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Holk",
+      "lies about 7 km northeast of",
+      "Amersfoort"
+    ],
+    [
+      "Holk",
+      "is part of",
+      "municipality of Nijkerk"
+    ],
+    [
+      "Gelderland",
+      "is a",
+      "Dutch province of Gelderland"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is",
+    "is in",
+    "is a",
+    "lies about 7 km northeast of"
+  ]
+}

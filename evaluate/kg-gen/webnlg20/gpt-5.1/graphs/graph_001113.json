@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "first of January 1871",
+    "German Empire",
+    "founding date"
+  ],
+  "relations": [
+    [
+      "German Empire",
+      "has founding date",
+      "first of January 1871"
+    ],
+    [
+      "founding date",
+      "of",
+      "German Empire"
+    ],
+    [
+      "founding date",
+      "is",
+      "first of January 1871"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has founding date",
+    "of"
+  ]
+}

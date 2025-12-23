@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "orthodontist",
+    "family",
+    "William J. Clark",
+    "name",
+    "human being",
+    "man"
+  ],
+  "relations": [
+    [
+      "William J. Clark",
+      "is",
+      "orthodontist"
+    ],
+    [
+      "William J. Clark",
+      "is",
+      "man"
+    ],
+    [
+      "name",
+      "of",
+      "family"
+    ],
+    [
+      "William J. Clark",
+      "is",
+      "name"
+    ],
+    [
+      "William J. Clark",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is"
+  ]
+}

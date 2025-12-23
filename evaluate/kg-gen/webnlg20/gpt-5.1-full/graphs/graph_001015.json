@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "January 1, 1942",
+    "doctoral advisor",
+    "Brandon Carter",
+    "Dennis William Sciama",
+    "England"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1, 1942"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Dennis William Sciama",
+      "was doctoral advisor of",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "England"
+    ]
+  ],
+  "edges": [
+    "had doctoral advisor",
+    "was doctoral advisor of",
+    "was born on"
+  ]
+}

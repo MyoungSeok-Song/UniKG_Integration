@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Detroit",
+    "area of 370.03 square kilometers",
+    "Pontiac Rageous assembly line",
+    "Pontiac Rageous"
+  ],
+  "relations": [
+    [
+      "area of 370.03 square kilometers",
+      "has value",
+      "area of 370.03 square kilometers"
+    ],
+    [
+      "Pontiac Rageous assembly line",
+      "is assembly line of",
+      "Pontiac Rageous"
+    ],
+    [
+      "Detroit",
+      "encompasses",
+      "area of 370.03 square kilometers"
+    ],
+    [
+      "Pontiac Rageous assembly line",
+      "is in",
+      "Detroit"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is assembly line of",
+    "encompasses",
+    "has value"
+  ]
+}

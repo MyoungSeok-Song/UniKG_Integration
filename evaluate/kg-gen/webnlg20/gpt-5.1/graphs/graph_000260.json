@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Nurhan Atasoy",
+    "Turkey",
+    "Recep Tayyip Erdoğan",
+    "Prime Minister of Turkey",
+    "president of Turkey",
+    "former Prime Minister of Turkey",
+    "current president",
+    "Binali Yıldırım"
+  ],
+  "relations": [
+    [
+      "Binali Yıldırım",
+      "served under",
+      "Recep Tayyip Erdoğan"
+    ],
+    [
+      "Binali Yıldırım",
+      "was",
+      "former Prime Minister of Turkey"
+    ],
+    [
+      "former Prime Minister of Turkey",
+      "of",
+      "Turkey"
+    ],
+    [
+      "Recep Tayyip Erdoğan",
+      "is",
+      "current president"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "is",
+    "served under",
+    "of",
+    "was",
+    "was born in"
+  ]
+}

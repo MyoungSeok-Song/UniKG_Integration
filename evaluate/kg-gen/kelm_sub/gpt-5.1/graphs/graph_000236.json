@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "rating",
+    "Guliskhan Nakhbayeva",
+    "Elo",
+    "2344"
+  ],
+  "relations": [
+    [
+      "Guliskhan Nakhbayeva",
+      "has rating on",
+      "Elo"
+    ],
+    [
+      "rating",
+      "on system",
+      "Elo"
+    ],
+    [
+      "rating",
+      "has value",
+      "2344"
+    ],
+    [
+      "Guliskhan Nakhbayeva",
+      "has rating on",
+      "2344"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "on system",
+    "has rating on"
+  ]
+}

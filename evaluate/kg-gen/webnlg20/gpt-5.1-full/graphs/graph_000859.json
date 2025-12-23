@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Pontiac Rageous assembly line",
+    "Pontiac Rageous",
+    "Detroit"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "has assembly line",
+      "Pontiac Rageous assembly line"
+    ],
+    [
+      "Pontiac Rageous assembly line",
+      "is in",
+      "Detroit"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has assembly line"
+  ]
+}

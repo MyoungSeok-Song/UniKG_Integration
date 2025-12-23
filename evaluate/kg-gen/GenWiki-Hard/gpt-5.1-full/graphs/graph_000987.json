@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Jurassic period",
+    "France",
+    "geologic formation",
+    "Creully Limestone",
+    "fossils"
+  ],
+  "relations": [
+    [
+      "Creully Limestone",
+      "is in",
+      "France"
+    ],
+    [
+      "Creully Limestone",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Creully Limestone",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Jurassic period"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "preserves",
+    "date back to",
+    "is in"
+  ]
+}

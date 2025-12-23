@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "English",
+    "surname",
+    "human being",
+    "Melbourne Football Club",
+    "Lynden Dunn"
+  ],
+  "relations": [
+    [
+      "Lynden Dunn",
+      "has surname",
+      "Lynden Dunn"
+    ],
+    [
+      "Lynden Dunn",
+      "is a",
+      "human being"
+    ],
+    [
+      "Lynden Dunn",
+      "plays for",
+      "Melbourne Football Club"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "plays for",
+    "has surname"
+  ]
+}

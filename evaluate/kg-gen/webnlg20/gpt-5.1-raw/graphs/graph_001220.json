@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Old Man Gloom",
+    "black metal music",
+    "Aaron Turner's black metal music",
+    "Aaron Turner"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "is associated with",
+      "Aaron Turner's black metal music"
+    ],
+    [
+      "Aaron Turner",
+      "played for",
+      "Old Man Gloom"
+    ],
+    [
+      "Aaron Turner's black metal music",
+      "is a type of",
+      "black metal music"
+    ],
+    [
+      "Old Man Gloom",
+      "is featured in",
+      "Aaron Turner's black metal music"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is featured in",
+    "is a type of",
+    "is associated with"
+  ]
+}

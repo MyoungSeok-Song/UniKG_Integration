@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "NZ289147",
+    "North East of England",
+    "Darlington",
+    "Lady Anne Monson",
+    "England"
+  ],
+  "relations": [
+    [
+      "Darlington",
+      "has grid reference",
+      "NZ289147"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "England"
+    ],
+    [
+      "Darlington",
+      "is in",
+      "England"
+    ],
+    [
+      "Lady Anne Monson",
+      "was born in",
+      "Darlington"
+    ],
+    [
+      "Darlington",
+      "is in",
+      "North East of England"
+    ],
+    [
+      "North East of England",
+      "is part of",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born in",
+    "has grid reference",
+    "is part of"
+  ]
+}

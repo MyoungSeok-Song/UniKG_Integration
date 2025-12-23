@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "$108,600,000",
+    "subsidiary",
+    "S.A. corporation",
+    "January 1, 2001",
+    "net income of $108,600,000",
+    "Mantecorp",
+    "pharmaceutical company",
+    "Hypermarcas"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is a",
+      "pharmaceutical company"
+    ],
+    [
+      "Mantecorp",
+      "is a",
+      "subsidiary"
+    ],
+    [
+      "Hypermarcas",
+      "has subsidiary",
+      "Mantecorp"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "January 1, 2001"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "S.A. corporation"
+    ],
+    [
+      "Mantecorp",
+      "is subsidiary of",
+      "Hypermarcas"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "net income of $108,600,000"
+    ],
+    [
+      "Hypermarcas",
+      "has net income of",
+      "$108,600,000"
+    ]
+  ],
+  "edges": [
+    "has net income of",
+    "has subsidiary",
+    "is a",
+    "is subsidiary of",
+    "has",
+    "was founded on"
+  ]
+}

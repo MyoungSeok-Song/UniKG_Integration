@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "state of Kerala",
+    "Palakkad district",
+    "Kerala",
+    "Palakkad",
+    "Tarur-II"
+  ],
+  "relations": [
+    [
+      "Tarur-II",
+      "is a",
+      "village"
+    ],
+    [
+      "Tarur-II",
+      "is in",
+      "Palakkad district"
+    ],
+    [
+      "Tarur-II",
+      "is in",
+      "India"
+    ],
+    [
+      "state of Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Palakkad district",
+      "is in",
+      "state of Kerala"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

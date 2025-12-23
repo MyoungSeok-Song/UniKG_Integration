@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "country Israel",
+    "State of Israel",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "country Israel",
+      "has full name",
+      "State of Israel"
+    ],
+    [
+      "State of Israel",
+      "is full name of",
+      "country Israel"
+    ],
+    [
+      "country Israel",
+      "is",
+      "Israel"
+    ],
+    [
+      "Israel",
+      "is",
+      "country Israel"
+    ]
+  ],
+  "edges": [
+    "has full name",
+    "is",
+    "is full name of"
+  ]
+}

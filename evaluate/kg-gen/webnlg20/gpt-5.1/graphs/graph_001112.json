@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Nurhan Atasoy",
+    "January 1st 1934",
+    "Turkey"
+  ],
+  "relations": [
+    [
+      "January 1st 1934",
+      "is date of birth of",
+      "Nurhan Atasoy"
+    ],
+    [
+      "Turkey",
+      "is birthplace of",
+      "Nurhan Atasoy"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "January 1st 1934"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "is birthplace of",
+    "was born on",
+    "is date of birth of"
+  ]
+}

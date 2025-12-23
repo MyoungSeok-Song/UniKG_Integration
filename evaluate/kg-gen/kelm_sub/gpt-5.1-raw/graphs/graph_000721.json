@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Alabama",
+    "this article",
+    "The United States",
+    "Split Mountain",
+    "United States",
+    "Split Mountain, Alabama",
+    "location of Split Mountain"
+  ],
+  "relations": [
+    [
+      "The United States",
+      "is the location of",
+      "Split Mountain, Alabama"
+    ],
+    [
+      "this article",
+      "lists",
+      "location of Split Mountain"
+    ],
+    [
+      "location of Split Mountain",
+      "is the location of",
+      "Split Mountain"
+    ]
+  ],
+  "edges": [
+    "is the location of",
+    "lists"
+  ]
+}

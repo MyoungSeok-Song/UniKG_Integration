@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "mountain",
+    "Germany",
+    "Entenbühl",
+    "Bavaria"
+  ],
+  "relations": [
+    [
+      "Entenbühl",
+      "is in",
+      "Bavaria"
+    ],
+    [
+      "Entenbühl",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Bavaria",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Entenbühl",
+      "is a",
+      "mountain"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

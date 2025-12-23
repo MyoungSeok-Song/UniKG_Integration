@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Hilmi Güner",
+    "Ottoman Army soldiers",
+    "Ottoman Army",
+    "Battle of Baku",
+    "Baku Turkish Martyrs' Memorial",
+    "Hüseyin Bütüner"
+  ],
+  "relations": [
+    [
+      "Baku Turkish Martyrs' Memorial",
+      "was designed by",
+      "Hilmi Güner"
+    ],
+    [
+      "Ottoman Army soldiers",
+      "were killed in",
+      "Battle of Baku"
+    ],
+    [
+      "Baku Turkish Martyrs' Memorial",
+      "is dedicated to",
+      "Ottoman Army soldiers"
+    ],
+    [
+      "Baku Turkish Martyrs' Memorial",
+      "was designed by",
+      "Hüseyin Bütüner"
+    ],
+    [
+      "Ottoman Army soldiers",
+      "are soldiers of",
+      "Ottoman Army"
+    ],
+    [
+      "Baku Turkish Martyrs' Memorial",
+      "commemorates deaths in",
+      "Battle of Baku"
+    ]
+  ],
+  "edges": [
+    "are soldiers of",
+    "commemorates deaths in",
+    "is dedicated to",
+    "was designed by",
+    "were killed in"
+  ]
+}

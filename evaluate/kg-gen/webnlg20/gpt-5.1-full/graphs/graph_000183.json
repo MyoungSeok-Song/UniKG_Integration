@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "writer",
+    "Super Capers",
+    "Tom Sizemore",
+    "Ray Griggs",
+    "Michael Rooker",
+    "1974"
+  ],
+  "relations": [
+    [
+      "Ray Griggs",
+      "refers to",
+      "Ray Griggs"
+    ],
+    [
+      "Ray Griggs",
+      "has role",
+      "writer"
+    ],
+    [
+      "Ray Griggs",
+      "born in",
+      "1974"
+    ],
+    [
+      "writer",
+      "of",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Ray Griggs",
+      "is writer of",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "stars",
+    "has role",
+    "refers to",
+    "is writer of",
+    "of"
+  ]
+}

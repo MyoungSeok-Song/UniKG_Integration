@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "Mumbai",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Soldevanahalli",
+    "status of Technical Campus",
+    "Dr. G.P. Prabhukumar",
+    "All India Council for Technical Education in Mumbai",
+    "Bangalore",
+    "Bangalore - 560090",
+    "Acharya Institute of Technology in Bangalore",
+    "Technical Campus",
+    "Hessarghatta Main Road",
+    "director"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "is in",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "is in",
+      "Soldevanahalli"
+    ],
+    [
+      "Dr. G.P. Prabhukumar",
+      "is director of",
+      "Acharya Institute of Technology in Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "received",
+      "status of Technical Campus"
+    ],
+    [
+      "All India Council for Technical Education in Mumbai",
+      "gave status of Technical Campus to",
+      "Acharya Institute of Technology in Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "is in",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "is",
+      "Acharya Institute of Technology in Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "is in",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "All India Council for Technical Education in Mumbai",
+      "is",
+      "All India Council for Technical Education in Mumbai"
+    ],
+    [
+      "All India Council for Technical Education in Mumbai",
+      "gave",
+      "status of Technical Campus"
+    ],
+    [
+      "status of Technical Campus",
+      "is status of",
+      "Technical Campus"
+    ],
+    [
+      "Bangalore - 560090",
+      "is in",
+      "Bangalore"
+    ],
+    [
+      "status of Technical Campus",
+      "is",
+      "status of Technical Campus"
+    ],
+    [
+      "Acharya Institute of Technology in Bangalore",
+      "is in",
+      "Bangalore - 560090"
+    ],
+    [
+      "Dr. G.P. Prabhukumar",
+      "is",
+      "director"
+    ],
+    [
+      "All India Council for Technical Education in Mumbai",
+      "is in",
+      "Mumbai"
+    ]
+  ],
+  "edges": [
+    "gave",
+    "received",
+    "is director of",
+    "is",
+    "is status of",
+    "gave status of Technical Campus to",
+    "is in"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "leading role",
+    "It's Great to be Young",
+    "movie",
+    "Cyril Frankel",
+    "main role",
+    "film",
+    "Ted Willis",
+    "1956",
+    "2005",
+    "John Mills",
+    "1956 film It's Great to be Young"
+  ],
+  "relations": [
+    [
+      "1956 film It's Great to be Young",
+      "is a",
+      "It's Great to be Young"
+    ],
+    [
+      "movie",
+      "is a",
+      "film"
+    ],
+    [
+      "John Mills",
+      "played",
+      "leading role"
+    ],
+    [
+      "Cecil Parker",
+      "had",
+      "main role"
+    ],
+    [
+      "John Mills",
+      "died in",
+      "2005"
+    ],
+    [
+      "leading role",
+      "in",
+      "1956 film It's Great to be Young"
+    ],
+    [
+      "1956 film It's Great to be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "movie",
+      "was written by",
+      "Ted Willis"
+    ],
+    [
+      "movie",
+      "is a",
+      "1956 film It's Great to be Young"
+    ],
+    [
+      "main role",
+      "in",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "in",
+    "was directed by",
+    "played",
+    "had",
+    "died in",
+    "was written by"
+  ]
+}

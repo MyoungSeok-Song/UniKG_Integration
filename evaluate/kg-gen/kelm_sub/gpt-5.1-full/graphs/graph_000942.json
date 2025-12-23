@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "River Neath",
+    "United Kingdom",
+    "river",
+    "Wales",
+    "River Dulais"
+  ],
+  "relations": [
+    [
+      "River Dulais",
+      "is a",
+      "river"
+    ],
+    [
+      "River Dulais",
+      "flows into",
+      "River Neath"
+    ],
+    [
+      "River Dulais",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "River Dulais",
+      "is in",
+      "Wales"
+    ],
+    [
+      "Wales",
+      "is in",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "flows into"
+  ]
+}

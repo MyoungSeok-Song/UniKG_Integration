@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Usas Escarpment",
+    "Antarctica",
+    "mountain",
+    "Mount Galla"
+  ],
+  "relations": [
+    [
+      "Mount Galla",
+      "located in",
+      "Antarctica"
+    ],
+    [
+      "Mount Galla",
+      "part of",
+      "Usas Escarpment"
+    ],
+    [
+      "Mount Galla",
+      "is a",
+      "mountain"
+    ]
+  ],
+  "edges": [
+    "part of",
+    "located in",
+    "is a"
+  ]
+}

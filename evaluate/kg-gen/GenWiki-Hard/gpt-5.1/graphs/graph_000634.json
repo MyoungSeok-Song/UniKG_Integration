@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Minas Gerais",
+    "Southeast region of Brazil",
+    "Santana de Cataguases",
+    "Southeast region",
+    "Brazil",
+    "municipality"
+  ],
+  "relations": [
+    [
+      "Southeast region of Brazil",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Santana de Cataguases",
+      "is in",
+      "Minas Gerais"
+    ],
+    [
+      "Minas Gerais",
+      "is in",
+      "Southeast region of Brazil"
+    ],
+    [
+      "Southeast region",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Southeast region of Brazil",
+      "is a",
+      "Southeast region"
+    ],
+    [
+      "Santana de Cataguases",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

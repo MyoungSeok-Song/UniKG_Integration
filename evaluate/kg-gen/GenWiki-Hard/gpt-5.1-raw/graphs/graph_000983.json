@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Pennine Alps",
+    "Valais",
+    "Le Moine",
+    "mountain",
+    "Bourg Saint Pierre",
+    "canton of Valais",
+    "Switzerland"
+  ],
+  "relations": [
+    [
+      "canton of Valais",
+      "is in",
+      "Switzerland"
+    ],
+    [
+      "Le Moine",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Le Moine",
+      "is a mountain of",
+      "Pennine Alps"
+    ],
+    [
+      "Valais",
+      "is in",
+      "Switzerland"
+    ],
+    [
+      "Le Moine",
+      "is situated east of",
+      "Bourg Saint Pierre"
+    ],
+    [
+      "Le Moine",
+      "is in",
+      "Switzerland"
+    ],
+    [
+      "Bourg Saint Pierre",
+      "is in",
+      "canton of Valais"
+    ],
+    [
+      "Le Moine",
+      "is in",
+      "canton of Valais"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is situated east of",
+    "is a",
+    "is a mountain of"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "songs",
+    "Harold French",
+    "Nicholas Brodszky",
+    "Anatole de Grunwald",
+    "English Without Tears"
+  ],
+  "relations": [
+    [
+      "Nicholas Brodszky",
+      "was composer of",
+      "songs"
+    ],
+    [
+      "English Without Tears",
+      "was directed by",
+      "Harold French"
+    ],
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "has songs composed by",
+      "Nicholas Brodszky"
+    ]
+  ],
+  "edges": [
+    "was directed by",
+    "has songs composed by",
+    "was composer of",
+    "was produced by"
+  ]
+}

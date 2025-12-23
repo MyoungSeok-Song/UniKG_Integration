@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Texas",
+    "United States of America",
+    "United States",
+    "Houston",
+    "Navarro County",
+    "Rice",
+    "city of Houston"
+  ],
+  "relations": [
+    [
+      "Rice",
+      "is located in",
+      "Texas"
+    ],
+    [
+      "Rice",
+      "is located in",
+      "city of Houston"
+    ],
+    [
+      "Rice",
+      "is located in",
+      "Navarro County"
+    ],
+    [
+      "Rice",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

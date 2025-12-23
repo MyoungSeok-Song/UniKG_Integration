@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "outfielder",
+    "Chicago White Sox",
+    "San Diego Padres",
+    "human being",
+    "Blake Tekotte"
+  ],
+  "relations": [
+    [
+      "Blake Tekotte",
+      "is a",
+      "human being"
+    ],
+    [
+      "Blake Tekotte",
+      "played for",
+      "San Diego Padres"
+    ],
+    [
+      "Blake Tekotte",
+      "is a",
+      "outfielder"
+    ],
+    [
+      "Blake Tekotte",
+      "played for",
+      "Chicago White Sox"
+    ],
+    [
+      "Blake Tekotte",
+      "has real name",
+      "Blake Tekotte"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is a",
+    "has real name"
+  ]
+}

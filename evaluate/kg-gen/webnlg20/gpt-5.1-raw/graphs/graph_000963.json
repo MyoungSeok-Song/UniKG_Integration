@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "Hessarghatta Main Road",
+    "All India Council for Technical Education of Mumbai",
+    "Acharya Institute of Technology",
+    "academic staff",
+    "Soldevanahalli",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "500 employees",
+    "Dr. G.P. Prabhukumar",
+    "Bangalore – 560090",
+    "Visvesvaraya Technological University of Belgaum",
+    "Technical Campus"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is at",
+      "Soldevanahalli"
+    ],
+    [
+      "500 employees",
+      "are at",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University of Belgaum"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is at",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is a",
+      "Technical Campus"
+    ],
+    [
+      "Technical Campus",
+      "is designated by",
+      "All India Council for Technical Education of Mumbai"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is at",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "500 employees",
+      "make up",
+      "academic staff"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is at",
+      "Bangalore – 560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is directed by",
+      "Dr. G.P. Prabhukumar"
+    ],
+    [
+      "academic staff",
+      "are at",
+      "Acharya Institute of Technology"
+    ]
+  ],
+  "edges": [
+    "are at",
+    "is a",
+    "make up",
+    "is directed by",
+    "is at",
+    "is designated by",
+    "is affiliated with"
+  ]
+}

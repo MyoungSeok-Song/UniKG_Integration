@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Record Year",
+    "heartbreak",
+    "Eric Church",
+    "Billy Dukes",
+    "the single",
+    "a streak",
+    "the songwriting"
+  ],
+  "relations": [
+    [
+      "a streak",
+      "remains intact with",
+      "Record Year"
+    ],
+    [
+      "Billy Dukes",
+      "reviewed",
+      "the single"
+    ],
+    [
+      "Billy Dukes",
+      "praised",
+      "the songwriting"
+    ],
+    [
+      "Eric Church",
+      "has never sung",
+      "heartbreak"
+    ]
+  ],
+  "edges": [
+    "has never sung",
+    "remains intact with",
+    "praised",
+    "reviewed"
+  ]
+}

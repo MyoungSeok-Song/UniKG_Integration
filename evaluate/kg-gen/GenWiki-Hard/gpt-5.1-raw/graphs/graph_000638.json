@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Germany",
+    "north of Thuringia",
+    "district",
+    "Thuringia",
+    "Unstrut-Hainich-Kreis"
+  ],
+  "relations": [
+    [
+      "Thuringia",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Unstrut-Hainich-Kreis",
+      "is in",
+      "north of Thuringia"
+    ],
+    [
+      "north of Thuringia",
+      "is part of",
+      "Thuringia"
+    ],
+    [
+      "Unstrut-Hainich-Kreis",
+      "is a",
+      "district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

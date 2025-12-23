@@ -1,0 +1,87 @@
+{
+  "entities": [
+    "Chinnakkada",
+    "one National highway",
+    "busy junction",
+    "5 city roads",
+    "Kerala",
+    "India",
+    "traffic roundabout",
+    "Kollam"
+  ],
+  "relations": [
+    [
+      "busy junction",
+      "is where",
+      "5 city roads"
+    ],
+    [
+      "Chinnakkada",
+      "is",
+      "busy junction"
+    ],
+    [
+      "5 city roads",
+      "interconnect at",
+      "traffic roundabout"
+    ],
+    [
+      "busy junction",
+      "has",
+      "traffic roundabout"
+    ],
+    [
+      "Chinnakkada",
+      "has",
+      "traffic roundabout"
+    ],
+    [
+      "Kollam",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Chinnakkada",
+      "is also known as",
+      "Chinnakkada"
+    ],
+    [
+      "one National highway",
+      "interconnect at",
+      "traffic roundabout"
+    ],
+    [
+      "Kollam",
+      "is in",
+      "Kollam"
+    ],
+    [
+      "Chinnakkada",
+      "is considered as",
+      "Chinnakkada"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "busy junction",
+      "is where",
+      "one National highway"
+    ],
+    [
+      "Chinnakkada",
+      "is in",
+      "Kollam"
+    ]
+  ],
+  "edges": [
+    "is considered as",
+    "interconnect at",
+    "is",
+    "is in",
+    "has",
+    "is also known as"
+  ]
+}

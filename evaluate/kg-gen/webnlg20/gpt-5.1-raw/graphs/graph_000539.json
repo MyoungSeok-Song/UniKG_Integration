@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "HBO's former name",
+    "HBO",
+    "The Green Channel"
+  ],
+  "relations": [
+    [
+      "HBO",
+      "had former name",
+      "The Green Channel"
+    ],
+    [
+      "The Green Channel",
+      "was former name of",
+      "HBO"
+    ]
+  ],
+  "edges": [
+    "had former name",
+    "was former name of"
+  ]
+}

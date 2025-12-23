@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Jón Gnarr",
+    "Icelandic",
+    "film",
+    "Gnarr",
+    "Iceland",
+    "documentary film",
+    "2010"
+  ],
+  "relations": [
+    [
+      "film",
+      "is made in",
+      "Icelandic"
+    ],
+    [
+      "Gnarr",
+      "is a",
+      "documentary film"
+    ],
+    [
+      "Gnarr",
+      "is from year",
+      "2010"
+    ],
+    [
+      "Gnarr",
+      "is a",
+      "film"
+    ],
+    [
+      "Gnarr",
+      "stars",
+      "Jón Gnarr"
+    ],
+    [
+      "Jón Gnarr",
+      "is from",
+      "Iceland"
+    ],
+    [
+      "Gnarr",
+      "is made in",
+      "Icelandic"
+    ]
+  ],
+  "edges": [
+    "is from year",
+    "is from",
+    "stars",
+    "is a",
+    "is made in"
+  ]
+}

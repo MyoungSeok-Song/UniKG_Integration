@@ -1,0 +1,143 @@
+{
+  "entities": [
+    "results of the experiment",
+    "linguistic tools",
+    "cooccurrence statistics",
+    "experiment",
+    "anaphora references",
+    "corpus",
+    "cooccurrence patterns",
+    "pronoun \"it\"",
+    "output of other linguistic tools",
+    "manual acquisition",
+    "references of the pronoun \"it\"",
+    "sentences",
+    "statistics",
+    "semantic constraints",
+    "broad domains",
+    "disambiguation tool",
+    "syntactic ambiguities",
+    "automatic scheme",
+    "large corpus"
+  ],
+  "relations": [
+    [
+      "manual acquisition",
+      "is of",
+      "semantic constraints"
+    ],
+    [
+      "statistics",
+      "reflect",
+      "semantic constraints"
+    ],
+    [
+      "results of the experiment",
+      "show",
+      "cooccurrence statistics"
+    ],
+    [
+      "cooccurrence statistics",
+      "reflect",
+      "semantic constraints"
+    ],
+    [
+      "semantic constraints",
+      "are used to disambiguate",
+      "anaphora references"
+    ],
+    [
+      "references of the pronoun \"it\"",
+      "are",
+      "sentences"
+    ],
+    [
+      "statistics",
+      "are used to disambiguate",
+      "syntactic ambiguities"
+    ],
+    [
+      "statistics",
+      "are on",
+      "output of other linguistic tools"
+    ],
+    [
+      "cooccurrence patterns",
+      "are",
+      "large corpus"
+    ],
+    [
+      "references of the pronoun \"it\"",
+      "are",
+      "pronoun \"it\""
+    ],
+    [
+      "statistics",
+      "are on",
+      "cooccurrence patterns"
+    ],
+    [
+      "cooccurrence statistics",
+      "are",
+      "statistics"
+    ],
+    [
+      "automatic scheme",
+      "was implemented by gathering",
+      "statistics"
+    ],
+    [
+      "cooccurrence statistics",
+      "provide a basis for",
+      "disambiguation tool"
+    ],
+    [
+      "automatic scheme",
+      "collects",
+      "statistics"
+    ],
+    [
+      "statistics",
+      "are used to disambiguate",
+      "anaphora references"
+    ],
+    [
+      "semantic constraints",
+      "are used to disambiguate",
+      "syntactic ambiguities"
+    ],
+    [
+      "sentences",
+      "are from",
+      "corpus"
+    ],
+    [
+      "semantic constraints",
+      "are",
+      "broad domains"
+    ],
+    [
+      "experiment",
+      "was performed to resolve",
+      "references of the pronoun \"it\""
+    ],
+    [
+      "output of other linguistic tools",
+      "is of",
+      "linguistic tools"
+    ]
+  ],
+  "edges": [
+    "collects",
+    "was performed to resolve",
+    "provide a basis for",
+    "was implemented by gathering",
+    "are from",
+    "are on",
+    "show",
+    "are",
+    "is of",
+    "are used to disambiguate",
+    "reflect"
+  ]
+}

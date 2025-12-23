@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Bangladesh",
+    "Sunamganj District",
+    "Sunamganj Sadar Upazila"
+  ],
+  "relations": [
+    [
+      "Sunamganj District",
+      "is located in",
+      "Bangladesh"
+    ],
+    [
+      "Sunamganj Sadar Upazila",
+      "is located in",
+      "Bangladesh"
+    ],
+    [
+      "Sunamganj Sadar Upazila",
+      "is located in",
+      "Sunamganj District"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

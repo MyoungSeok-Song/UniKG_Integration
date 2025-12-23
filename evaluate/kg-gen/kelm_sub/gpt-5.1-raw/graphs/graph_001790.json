@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Chicago",
+    "MC Tree G",
+    "United States",
+    "English",
+    "human being",
+    "rapper"
+  ],
+  "relations": [
+    [
+      "MC Tree G",
+      "speaks",
+      "English"
+    ],
+    [
+      "MC Tree G",
+      "is a",
+      "rapper"
+    ],
+    [
+      "MC Tree G",
+      "is a",
+      "human being"
+    ],
+    [
+      "MC Tree G",
+      "was born in",
+      "Chicago"
+    ],
+    [
+      "MC Tree G",
+      "was born in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "speaks",
+    "was born in",
+    "is a"
+  ]
+}

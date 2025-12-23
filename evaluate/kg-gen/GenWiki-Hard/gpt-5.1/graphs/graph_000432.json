@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "county",
+    "Kenya",
+    "Nyanza Province",
+    "former Nyanza Province",
+    "Nyamira County"
+  ],
+  "relations": [
+    [
+      "Nyamira County",
+      "is in",
+      "former Nyanza Province"
+    ],
+    [
+      "Nyamira County",
+      "is a",
+      "county"
+    ],
+    [
+      "Nyamira County",
+      "is in",
+      "Kenya"
+    ],
+    [
+      "former Nyanza Province",
+      "is in",
+      "Kenya"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

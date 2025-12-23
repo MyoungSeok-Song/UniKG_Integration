@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "genre",
+    "Turn Me On",
+    "Noise pop",
+    "noise rock",
+    "fusion genre"
+  ],
+  "relations": [
+    [
+      "noise rock",
+      "is a",
+      "genre"
+    ],
+    [
+      "Turn Me On",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "noise rock",
+      "is genre of",
+      "Turn Me On"
+    ],
+    [
+      "Noise pop",
+      "is a",
+      "fusion genre"
+    ],
+    [
+      "fusion genre",
+      "has elements from",
+      "noise rock"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "Turn Me On"
+    ]
+  ],
+  "edges": [
+    "has elements from",
+    "has genre",
+    "is a"
+  ]
+}

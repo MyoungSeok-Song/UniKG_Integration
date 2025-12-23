@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Sinquerim",
+    "village",
+    "Bardez",
+    "India",
+    "North Goa",
+    "Goa"
+  ],
+  "relations": [
+    [
+      "Sinquerim",
+      "is a",
+      "village"
+    ],
+    [
+      "Sinquerim",
+      "is located in",
+      "Bardez"
+    ],
+    [
+      "North Goa",
+      "is located in",
+      "India"
+    ],
+    [
+      "Bardez",
+      "is located in",
+      "North Goa"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "1986",
+    "It's Great to be Young",
+    "1956 movie",
+    "Cyril Frankel",
+    "Max Benedict",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "It's Great to be Young",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "Max Benedict",
+      "died in",
+      "1986"
+    ],
+    [
+      "It's Great to be Young",
+      "music composed by",
+      "Louis Levy"
+    ],
+    [
+      "1956 movie",
+      "music composed by",
+      "Louis Levy"
+    ],
+    [
+      "1956 movie",
+      "was edited by",
+      "Max Benedict"
+    ],
+    [
+      "1956 movie",
+      "was directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to be Young",
+      "was edited by",
+      "Max Benedict"
+    ],
+    [
+      "It's Great to be Young",
+      "is",
+      "1956 movie"
+    ]
+  ],
+  "edges": [
+    "is",
+    "music composed by",
+    "was directed by",
+    "was edited by",
+    "died in"
+  ]
+}

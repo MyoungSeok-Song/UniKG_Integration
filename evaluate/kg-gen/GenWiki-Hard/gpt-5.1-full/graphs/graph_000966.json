@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Honda XL350R",
+    "1984–1985",
+    "dual-sport motorcycle",
+    "Honda"
+  ],
+  "relations": [
+    [
+      "Honda XL350R",
+      "made",
+      "Honda"
+    ],
+    [
+      "Honda",
+      "made",
+      "Honda XL350R"
+    ],
+    [
+      "Honda XL350R",
+      "made",
+      "1984–1985"
+    ],
+    [
+      "Honda XL350R",
+      "is a",
+      "dual-sport motorcycle"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "made"
+  ]
+}

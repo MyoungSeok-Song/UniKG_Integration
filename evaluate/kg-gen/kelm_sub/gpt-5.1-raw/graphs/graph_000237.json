@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Haudainville",
+    "town",
+    "Dieue-sur-Meuse",
+    "commune"
+  ],
+  "relations": [
+    [
+      "town",
+      "is in",
+      "commune"
+    ],
+    [
+      "Haudainville",
+      "is in",
+      "Dieue-sur-Meuse"
+    ],
+    [
+      "Haudainville",
+      "is a",
+      "town"
+    ],
+    [
+      "Dieue-sur-Meuse",
+      "is a",
+      "commune"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

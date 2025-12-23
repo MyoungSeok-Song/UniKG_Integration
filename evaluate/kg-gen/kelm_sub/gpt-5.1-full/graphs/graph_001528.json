@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "label",
+    "Khaled",
+    "album",
+    "2005",
+    "Ya-Rayi",
+    "2004",
+    "Universal Records",
+    "performer",
+    "Wrasse Records"
+  ],
+  "relations": [
+    [
+      "album",
+      "is signed to label",
+      "Universal Records"
+    ],
+    [
+      "album",
+      "was recorded on label",
+      "Wrasse Records"
+    ],
+    [
+      "Khaled",
+      "is a",
+      "performer"
+    ],
+    [
+      "Ya-Rayi",
+      "is a",
+      "album"
+    ],
+    [
+      "Ya-Rayi",
+      "was released in",
+      "2004"
+    ],
+    [
+      "Wrasse Records",
+      "is a",
+      "label"
+    ],
+    [
+      "Khaled",
+      "is performer of",
+      "Ya-Rayi"
+    ],
+    [
+      "Ya-Rayi",
+      "was released in",
+      "2005"
+    ],
+    [
+      "Universal Records",
+      "is a",
+      "label"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is signed to label",
+    "was released in",
+    "was recorded on label",
+    "is performer of"
+  ]
+}

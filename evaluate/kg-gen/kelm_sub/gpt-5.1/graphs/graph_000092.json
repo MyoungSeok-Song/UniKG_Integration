@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Narbief",
+    "Doubs",
+    "administrative territory"
+  ],
+  "relations": [
+    [
+      "Narbief",
+      "is",
+      "administrative territory"
+    ],
+    [
+      "administrative territory",
+      "of",
+      "Doubs"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of"
+  ]
+}

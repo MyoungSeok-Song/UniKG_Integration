@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Lisbet Lundquist",
+    "Danish",
+    "25 March 1943",
+    "film actress"
+  ],
+  "relations": [
+    [
+      "Lisbet Lundquist",
+      "is a",
+      "Danish"
+    ],
+    [
+      "Lisbet Lundquist",
+      "was born on",
+      "25 March 1943"
+    ],
+    [
+      "Lisbet Lundquist",
+      "is a",
+      "film actress"
+    ],
+    [
+      "Danish",
+      "is the nationality of",
+      "Lisbet Lundquist"
+    ],
+    [
+      "film actress",
+      "is the occupation of",
+      "Lisbet Lundquist"
+    ]
+  ],
+  "edges": [
+    "is the nationality of",
+    "was born on",
+    "is the occupation of",
+    "is a"
+  ]
+}

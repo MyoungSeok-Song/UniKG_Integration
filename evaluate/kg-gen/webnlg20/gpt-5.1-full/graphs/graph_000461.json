@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Aleksandr Prudnikov",
+    "Rashid Rakhimov",
+    "FC Terek Grozny",
+    "February 24th, 1989"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "February 24th, 1989"
+    ],
+    [
+      "Rashid Rakhimov",
+      "managed",
+      "FC Terek Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Terek Grozny"
+    ],
+    [
+      "FC Terek Grozny",
+      "was managed by",
+      "Rashid Rakhimov"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "was managed by",
+    "managed",
+    "was born on"
+  ]
+}

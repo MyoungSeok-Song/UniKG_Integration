@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "city",
+    "Ciudad Ayala",
+    "council-manager",
+    "government type",
+    "government"
+  ],
+  "relations": [
+    [
+      "government type",
+      "is in",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager"
+    ],
+    [
+      "government type",
+      "is",
+      "council-manager"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "has government type"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "human being",
+    "Spanish",
+    "Argentina",
+    "Vicente Padula"
+  ],
+  "relations": [
+    [
+      "Vicente Padula",
+      "has name",
+      "Vicente Padula"
+    ],
+    [
+      "Vicente Padula",
+      "speaks",
+      "Spanish"
+    ],
+    [
+      "Vicente Padula",
+      "is a",
+      "human being"
+    ],
+    [
+      "Vicente Padula",
+      "is from",
+      "Argentina"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "is from",
+    "is a",
+    "speaks"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Aysén del General Carlos Ibáñez del Campo Region",
+    "Steffen Glacier",
+    "Northern Patagonian Ice Field",
+    "Chile"
+  ],
+  "relations": [
+    [
+      "Northern Patagonian Ice Field",
+      "is located in",
+      "Chile"
+    ],
+    [
+      "Steffen Glacier",
+      "is located in",
+      "Aysén del General Carlos Ibáñez del Campo Region"
+    ],
+    [
+      "Northern Patagonian Ice Field",
+      "is located in",
+      "Aysén del General Carlos Ibáñez del Campo Region"
+    ],
+    [
+      "Steffen Glacier",
+      "is an outlet glacier of",
+      "Northern Patagonian Ice Field"
+    ],
+    [
+      "Aysén del General Carlos Ibáñez del Campo Region",
+      "is a region of",
+      "Chile"
+    ],
+    [
+      "Steffen Glacier",
+      "is located in",
+      "Chile"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a region of",
+    "is an outlet glacier of"
+  ]
+}

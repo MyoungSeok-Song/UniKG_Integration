@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "movie actor",
+    "Cyril Bruce",
+    "McVeagh of the South Seas",
+    "1878",
+    "Harry Carey"
+  ],
+  "relations": [
+    [
+      "Cyril Bruce",
+      "directed",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "starred in",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "is a",
+      "movie actor"
+    ],
+    [
+      "Harry Carey",
+      "was born in",
+      "1878"
+    ],
+    [
+      "Harry Carey",
+      "directed",
+      "McVeagh of the South Seas"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "directed",
+    "starred in",
+    "was born in"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Jászapáti District",
+    "Hungary",
+    "Jászapáti",
+    "town",
+    "capital"
+  ],
+  "relations": [
+    [
+      "Jászapáti",
+      "is in",
+      "Hungary"
+    ],
+    [
+      "Jászapáti",
+      "is",
+      "capital"
+    ],
+    [
+      "Jászapáti",
+      "is a",
+      "town"
+    ],
+    [
+      "Jászapáti",
+      "is in",
+      "Jászapáti District"
+    ],
+    [
+      "Jászapáti District",
+      "has capital",
+      "Jászapáti"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has capital",
+    "is",
+    "is a"
+  ]
+}

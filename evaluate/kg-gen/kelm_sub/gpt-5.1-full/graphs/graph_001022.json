@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Tel Aviv",
+    "Tel Aviv Zoo",
+    "Israel",
+    "1938"
+  ],
+  "relations": [
+    [
+      "Tel Aviv Zoo",
+      "is located in",
+      "Tel Aviv"
+    ],
+    [
+      "Tel Aviv Zoo",
+      "was established in",
+      "1938"
+    ],
+    [
+      "Tel Aviv",
+      "is located in",
+      "Israel"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is located in"
+  ]
+}

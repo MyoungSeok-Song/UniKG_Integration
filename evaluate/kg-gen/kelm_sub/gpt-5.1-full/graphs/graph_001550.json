@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "singer",
+    "11 June 1944",
+    "children's writer",
+    "The Bronx",
+    "Roscoe Orman",
+    "New York",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Roscoe Orman",
+      "is from",
+      "United States"
+    ],
+    [
+      "Roscoe Orman",
+      "is a",
+      "singer"
+    ],
+    [
+      "The Bronx",
+      "is in",
+      "New York"
+    ],
+    [
+      "Roscoe Orman",
+      "is a",
+      "children's writer"
+    ],
+    [
+      "Roscoe Orman",
+      "was born in",
+      "11 June 1944"
+    ],
+    [
+      "Roscoe Orman",
+      "was born in",
+      "The Bronx"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was born in",
+    "is from"
+  ]
+}

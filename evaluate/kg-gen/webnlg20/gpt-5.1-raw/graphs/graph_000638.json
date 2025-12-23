@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "time zone",
+    "Ciudad Ayala",
+    "1604.0",
+    "Pacific Daylight Time",
+    "population density",
+    "Pacific Standard Time Zone"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has time zone",
+      "Pacific Daylight Time"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has time zone",
+      "Pacific Standard Time Zone"
+    ],
+    [
+      "population density",
+      "of",
+      "Ciudad Ayala"
+    ],
+    [
+      "time zone",
+      "of",
+      "Ciudad Ayala"
+    ]
+  ],
+  "edges": [
+    "has population density",
+    "of",
+    "has time zone"
+  ]
+}

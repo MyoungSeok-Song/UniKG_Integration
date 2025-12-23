@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "currency",
+    "Mexicans",
+    "Mexico",
+    "food",
+    "Mexican peso",
+    "dish",
+    "dessert",
+    "Bionico",
+    "Guadalajara"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "inhabited by",
+      "Mexicans"
+    ],
+    [
+      "Bionico",
+      "is",
+      "food"
+    ],
+    [
+      "food",
+      "found in",
+      "Guadalajara"
+    ],
+    [
+      "currency",
+      "is",
+      "Mexican peso"
+    ],
+    [
+      "food",
+      "found in",
+      "Mexico"
+    ],
+    [
+      "currency",
+      "in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "served for",
+      "dessert"
+    ],
+    [
+      "Guadalajara",
+      "in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is",
+      "dish"
+    ]
+  ],
+  "edges": [
+    "is",
+    "found in",
+    "in",
+    "served for",
+    "inhabited by"
+  ]
+}

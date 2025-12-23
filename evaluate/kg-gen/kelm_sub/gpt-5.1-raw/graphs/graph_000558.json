@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "free software OpenOMR",
+    "software",
+    "free software",
+    "GNU General Public License",
+    "OpenOMR"
+  ],
+  "relations": [
+    [
+      "OpenOMR",
+      "is a type of",
+      "software"
+    ],
+    [
+      "OpenOMR",
+      "is released under",
+      "GNU General Public License"
+    ],
+    [
+      "free software",
+      "is a type of",
+      "software"
+    ],
+    [
+      "free software OpenOMR",
+      "is released under",
+      "GNU General Public License"
+    ],
+    [
+      "OpenOMR",
+      "is a type of",
+      "free software"
+    ],
+    [
+      "free software OpenOMR",
+      "refers to",
+      "OpenOMR"
+    ],
+    [
+      "free software OpenOMR",
+      "is a type of",
+      "free software"
+    ]
+  ],
+  "edges": [
+    "is released under",
+    "refers to",
+    "is a type of"
+  ]
+}

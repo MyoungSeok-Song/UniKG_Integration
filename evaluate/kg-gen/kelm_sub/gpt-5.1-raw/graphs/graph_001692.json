@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "American actor",
+    "male actor",
+    "Aaron Takahashi",
+    "actor",
+    "family name",
+    "Takahashi",
+    "American",
+    "male",
+    "Aaron",
+    "given name"
+  ],
+  "relations": [
+    [
+      "Aaron Takahashi",
+      "is",
+      "male actor"
+    ],
+    [
+      "Aaron Takahashi",
+      "has given name",
+      "Aaron"
+    ],
+    [
+      "Aaron Takahashi",
+      "is",
+      "American actor"
+    ],
+    [
+      "Aaron Takahashi",
+      "has family name",
+      "Takahashi"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is",
+    "has family name"
+  ]
+}

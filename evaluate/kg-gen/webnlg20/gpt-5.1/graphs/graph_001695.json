@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "eng",
+    "ISO 639-2",
+    "language code",
+    "English language"
+  ],
+  "relations": [
+    [
+      "English language",
+      "has language code",
+      "eng"
+    ],
+    [
+      "language code",
+      "uses standard",
+      "ISO 639-2"
+    ]
+  ],
+  "edges": [
+    "uses standard",
+    "has language code"
+  ]
+}

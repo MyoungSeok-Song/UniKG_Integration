@@ -1,0 +1,186 @@
+{
+  "entities": [
+    "sentence",
+    "NIST",
+    "entailment",
+    "paraphrase classification",
+    "MT evaluation techniques",
+    "BLEU",
+    "WER",
+    "models",
+    "word matches",
+    "features",
+    "paraphrase classification accuracy",
+    "semantic equivalence",
+    "part of speech information",
+    "words",
+    "classifiers",
+    "machine translation evaluation",
+    "non-matches",
+    "PER",
+    "MT evaluation",
+    "classification method based on PER",
+    "experiments",
+    "standard MT evaluation methods",
+    "sentence-level semantic equivalence classification"
+  ],
+  "relations": [
+    [
+      "standard MT evaluation methods",
+      "include",
+      "WER"
+    ],
+    [
+      "word matches",
+      "occur in",
+      "sentence"
+    ],
+    [
+      "models",
+      "are used in",
+      "experiments"
+    ],
+    [
+      "features",
+      "are useful for",
+      "entailment"
+    ],
+    [
+      "classifiers",
+      "predict",
+      "semantic equivalence"
+    ],
+    [
+      "standard MT evaluation methods",
+      "are applied to building",
+      "classifiers"
+    ],
+    [
+      "features",
+      "are useful for",
+      "paraphrase classification"
+    ],
+    [
+      "standard MT evaluation methods",
+      "include",
+      "NIST"
+    ],
+    [
+      "machine translation evaluation",
+      "is abbreviated as",
+      "MT evaluation"
+    ],
+    [
+      "classification method based on PER",
+      "is based on",
+      "PER"
+    ],
+    [
+      "MT evaluation techniques",
+      "produce",
+      "features"
+    ],
+    [
+      "classification method based on PER",
+      "leverages",
+      "part of speech information"
+    ],
+    [
+      "paraphrase classification accuracy",
+      "is improved over",
+      "models"
+    ],
+    [
+      "classification method based on PER",
+      "improves",
+      "paraphrase classification accuracy"
+    ],
+    [
+      "standard MT evaluation methods",
+      "include",
+      "PER"
+    ],
+    [
+      "MT evaluation techniques",
+      "are used for",
+      "machine translation evaluation"
+    ],
+    [
+      "MT evaluation",
+      "is related to",
+      "sentence-level semantic equivalence classification"
+    ],
+    [
+      "standard MT evaluation methods",
+      "include",
+      "BLEU"
+    ],
+    [
+      "part of speech information",
+      "is information of",
+      "words"
+    ],
+    [
+      "classification method based on PER",
+      "outperforms",
+      "models"
+    ],
+    [
+      "classifiers",
+      "predict",
+      "entailment"
+    ],
+    [
+      "words",
+      "contribute to",
+      "word matches"
+    ],
+    [
+      "non-matches",
+      "occur in",
+      "sentence"
+    ],
+    [
+      "classifiers",
+      "are built using",
+      "standard MT evaluation methods"
+    ],
+    [
+      "machine translation evaluation",
+      "is closely related to",
+      "sentence-level semantic equivalence classification"
+    ],
+    [
+      "words",
+      "contribute to",
+      "non-matches"
+    ],
+    [
+      "standard MT evaluation methods",
+      "are a type of",
+      "MT evaluation techniques"
+    ]
+  ],
+  "edges": [
+    "is closely related to",
+    "is based on",
+    "is abbreviated as",
+    "contribute to",
+    "predict",
+    "leverages",
+    "is improved over",
+    "produce",
+    "occur in",
+    "is information of",
+    "are used in",
+    "is related to",
+    "are a type of",
+    "are built using",
+    "improves",
+    "are applied to building",
+    "include",
+    "are useful for",
+    "outperforms",
+    "are used for"
+  ]
+}

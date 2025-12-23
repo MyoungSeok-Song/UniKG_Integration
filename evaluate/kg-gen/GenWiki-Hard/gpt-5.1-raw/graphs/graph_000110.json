@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "coastal village",
+    "Lincolnshire",
+    "Marshchapel",
+    "England",
+    "civil parish",
+    "East Lindsey district"
+  ],
+  "relations": [
+    [
+      "Marshchapel",
+      "is in",
+      "England"
+    ],
+    [
+      "Marshchapel",
+      "is in",
+      "East Lindsey district"
+    ],
+    [
+      "Marshchapel",
+      "is a",
+      "civil parish"
+    ],
+    [
+      "Lincolnshire",
+      "is in",
+      "England"
+    ],
+    [
+      "East Lindsey district",
+      "is in",
+      "Lincolnshire"
+    ],
+    [
+      "Marshchapel",
+      "is in",
+      "Lincolnshire"
+    ],
+    [
+      "Marshchapel",
+      "is a",
+      "coastal village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

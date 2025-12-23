@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Madrid",
+    "Getafe",
+    "Spain",
+    "ICAO",
+    "Getafe Air Base",
+    "military airbase"
+  ],
+  "relations": [
+    [
+      "Getafe Air Base",
+      "located in",
+      "Getafe"
+    ],
+    [
+      "Madrid",
+      "located in",
+      "Spain"
+    ],
+    [
+      "Getafe Air Base",
+      "has ICAO code",
+      "Getafe Air Base"
+    ],
+    [
+      "Getafe Air Base",
+      "is a",
+      "military airbase"
+    ],
+    [
+      "Getafe Air Base",
+      "located in",
+      "Spain"
+    ],
+    [
+      "Getafe",
+      "south of",
+      "Madrid"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "located in",
+    "south of",
+    "is a"
+  ]
+}

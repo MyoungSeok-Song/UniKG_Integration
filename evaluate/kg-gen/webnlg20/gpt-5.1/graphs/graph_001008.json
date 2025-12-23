@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "It's Great to be Young",
+    "music composer",
+    "film",
+    "November 20, 1894",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "Louis Levy",
+      "is music composer for",
+      "It's Great to be Young"
+    ],
+    [
+      "Louis Levy",
+      "was born on",
+      "November 20, 1894"
+    ],
+    [
+      "Louis Levy",
+      "is music composer for",
+      "film"
+    ],
+    [
+      "It's Great to be Young",
+      "is",
+      "film"
+    ],
+    [
+      "Louis Levy",
+      "is",
+      "music composer"
+    ],
+    [
+      "music composer",
+      "for",
+      "It's Great to be Young"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born on",
+    "for",
+    "is music composer for"
+  ]
+}

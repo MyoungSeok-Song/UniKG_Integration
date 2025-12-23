@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "pop rock song",
+    "Train",
+    "Mermaid",
+    "three minutes and sixteen seconds"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "pop rock song"
+    ],
+    [
+      "Mermaid",
+      "has length",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has length",
+    "is by"
+  ]
+}

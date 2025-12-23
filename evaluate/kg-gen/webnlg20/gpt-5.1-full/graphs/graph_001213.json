@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Leinster",
+    "Swords",
+    "Trane",
+    "building materials producer",
+    "01-01-1913",
+    "Dublin"
+  ],
+  "relations": [
+    [
+      "Swords",
+      "is in",
+      "Dublin"
+    ],
+    [
+      "Trane",
+      "was founded on",
+      "Swords"
+    ],
+    [
+      "Dublin",
+      "is part of",
+      "Leinster"
+    ],
+    [
+      "Trane",
+      "is a",
+      "building materials producer"
+    ],
+    [
+      "Trane",
+      "was founded on",
+      "Dublin"
+    ],
+    [
+      "Trane",
+      "was founded on",
+      "01-01-1913"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "was founded on",
+    "is a"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "cosmetics",
+    "Hypermarcas",
+    "company",
+    "January 1, 2001"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is a",
+      "company"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "January 1, 2001"
+    ],
+    [
+      "Hypermarcas",
+      "produces",
+      "cosmetics"
+    ]
+  ],
+  "edges": [
+    "produces",
+    "is a",
+    "was founded on"
+  ]
+}

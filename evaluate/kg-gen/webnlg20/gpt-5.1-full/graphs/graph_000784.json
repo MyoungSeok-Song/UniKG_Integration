@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "418476000000.0",
+    "apoapsis",
+    "418476000000.0 apoapsis",
+    "1147 Stavropolis",
+    "Grigory Neujmin"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0 apoapsis"
+    ],
+    [
+      "Grigory Neujmin",
+      "discovered",
+      "1147 Stavropolis"
+    ],
+    [
+      "418476000000.0 apoapsis",
+      "is type of",
+      "apoapsis"
+    ],
+    [
+      "418476000000.0 apoapsis",
+      "has value",
+      "418476000000.0"
+    ]
+  ],
+  "edges": [
+    "discovered",
+    "is type of",
+    "has value",
+    "has apoapsis"
+  ]
+}

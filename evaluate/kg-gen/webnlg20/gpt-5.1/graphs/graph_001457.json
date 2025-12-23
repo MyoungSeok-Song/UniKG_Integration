@@ -1,0 +1,26 @@
+{
+  "entities": [
+    "204.0 meters above sea level",
+    "204.0 meters",
+    "sea level",
+    "La Crosse Wisconsin",
+    "La Crosse",
+    "Wisconsin"
+  ],
+  "relations": [
+    [
+      "La Crosse Wisconsin",
+      "is",
+      "204.0 meters above sea level"
+    ],
+    [
+      "204.0 meters",
+      "is above",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is above"
+  ]
+}

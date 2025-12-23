@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "state of Tyrol",
+    "Danube",
+    "Inn",
+    "Austria",
+    "river Whiteenbach",
+    "Tyrol",
+    "Whiteenbach",
+    "tributary",
+    "drainage basin",
+    "river Inn"
+  ],
+  "relations": [
+    [
+      "river Whiteenbach",
+      "is in drainage basin of",
+      "Danube"
+    ],
+    [
+      "river Inn",
+      "is located in",
+      "Austria"
+    ],
+    [
+      "river Inn",
+      "is located in",
+      "state of Tyrol"
+    ],
+    [
+      "Tyrol",
+      "is in",
+      "Austria"
+    ],
+    [
+      "Inn",
+      "is tributary of",
+      "river Whiteenbach"
+    ],
+    [
+      "Inn",
+      "flows into",
+      "Inn"
+    ],
+    [
+      "river Inn",
+      "is located in",
+      "Tyrol"
+    ],
+    [
+      "state of Tyrol",
+      "is in",
+      "Austria"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "flows into",
+    "is tributary of",
+    "is in",
+    "is in drainage basin of"
+  ]
+}

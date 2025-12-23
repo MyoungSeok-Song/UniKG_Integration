@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Winter Olympics",
+    "Winnipeg",
+    "2014",
+    "1975",
+    "Canada",
+    "2014 Winter Olympics",
+    "curler",
+    "Jill Officer",
+    "female"
+  ],
+  "relations": [
+    [
+      "2014 Winter Olympics",
+      "took place in",
+      "2014"
+    ],
+    [
+      "Jill Officer",
+      "is",
+      "female"
+    ],
+    [
+      "Jill Officer",
+      "was born in",
+      "Winnipeg"
+    ],
+    [
+      "Jill Officer",
+      "was born in",
+      "Canada"
+    ],
+    [
+      "Jill Officer",
+      "is a",
+      "curler"
+    ],
+    [
+      "Jill Officer",
+      "was born in",
+      "1975"
+    ],
+    [
+      "2014 Winter Olympics",
+      "is a",
+      "Winter Olympics"
+    ],
+    [
+      "Jill Officer",
+      "competed at",
+      "2014 Winter Olympics"
+    ]
+  ],
+  "edges": [
+    "took place in",
+    "was born in",
+    "is a",
+    "competed at",
+    "is"
+  ]
+}

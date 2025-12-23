@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "Mermaid",
+    "Amund Bjorklund",
+    "Dec. 27th, 2012",
+    "3.16 minutes",
+    "train song",
+    "This'll Be My Year",
+    "Espen Lind",
+    "song"
+  ],
+  "relations": [
+    [
+      "This'll Be My Year",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Mermaid",
+      "lasts",
+      "3.16 minutes"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "was written by",
+      "Amund Bjorklund"
+    ],
+    [
+      "Mermaid",
+      "was preceded by",
+      "This'll Be My Year"
+    ],
+    [
+      "train song",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "train song"
+    ],
+    [
+      "Mermaid",
+      "was released on",
+      "Dec. 27th, 2012"
+    ]
+  ],
+  "edges": [
+    "lasts",
+    "was released on",
+    "was preceded by",
+    "was written by",
+    "is a"
+  ]
+}

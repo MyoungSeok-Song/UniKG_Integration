@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "list of episodes",
+    "episodes",
+    "TV series",
+    "Bituing Walang Ningning"
+  ],
+  "relations": [
+    [
+      "list of episodes",
+      "is of",
+      "Bituing Walang Ningning"
+    ],
+    [
+      "episodes",
+      "are of",
+      "Bituing Walang Ningning"
+    ],
+    [
+      "Bituing Walang Ningning",
+      "is",
+      "TV series"
+    ],
+    [
+      "episodes",
+      "are episodes of",
+      "TV series"
+    ],
+    [
+      "list of episodes",
+      "is list of",
+      "episodes"
+    ]
+  ],
+  "edges": [
+    "are episodes of",
+    "is of",
+    "are of",
+    "is list of",
+    "is"
+  ]
+}

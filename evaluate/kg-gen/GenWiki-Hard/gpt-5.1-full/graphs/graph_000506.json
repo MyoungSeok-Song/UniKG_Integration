@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "company",
+    "1975",
+    "Shaul Olmert",
+    "co-founder",
+    "Playbuzz",
+    "Israeli",
+    "President",
+    "entrepreneur",
+    "business executive",
+    "online content publishing platform"
+  ],
+  "relations": [
+    [
+      "Shaul Olmert",
+      "born in year",
+      "1975"
+    ],
+    [
+      "Shaul Olmert",
+      "is",
+      "entrepreneur"
+    ],
+    [
+      "Shaul Olmert",
+      "is",
+      "Israeli"
+    ],
+    [
+      "Shaul Olmert",
+      "co-founded",
+      "Playbuzz"
+    ],
+    [
+      "Playbuzz",
+      "is",
+      "online content publishing platform"
+    ],
+    [
+      "Playbuzz",
+      "has co-founder",
+      "Shaul Olmert"
+    ],
+    [
+      "Shaul Olmert",
+      "serves as",
+      "President"
+    ],
+    [
+      "President",
+      "of",
+      "company"
+    ],
+    [
+      "Shaul Olmert",
+      "is",
+      "co-founder"
+    ],
+    [
+      "Shaul Olmert",
+      "is",
+      "business executive"
+    ]
+  ],
+  "edges": [
+    "has co-founder",
+    "born in year",
+    "is",
+    "serves as",
+    "of",
+    "co-founded"
+  ]
+}

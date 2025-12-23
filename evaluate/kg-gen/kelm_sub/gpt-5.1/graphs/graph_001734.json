@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Japan",
+    "rikishi",
+    "Futen'o Izumi",
+    "Nihon University",
+    "August 28, 1980",
+    "Kumamoto Prefecture",
+    "man"
+  ],
+  "relations": [
+    [
+      "Futen'o Izumi",
+      "is a",
+      "rikishi"
+    ],
+    [
+      "Futen'o Izumi",
+      "graduated from",
+      "Nihon University"
+    ],
+    [
+      "Futen'o Izumi",
+      "is a",
+      "man"
+    ],
+    [
+      "Futen'o Izumi",
+      "was born on",
+      "Japan"
+    ],
+    [
+      "Futen'o Izumi",
+      "was born on",
+      "August 28, 1980"
+    ],
+    [
+      "Futen'o Izumi",
+      "was born on",
+      "Kumamoto Prefecture"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "graduated from",
+    "is a"
+  ]
+}

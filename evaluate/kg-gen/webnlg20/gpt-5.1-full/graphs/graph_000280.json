@@ -1,0 +1,88 @@
+{
+  "entities": [
+    "3 minutes and 16 seconds",
+    "Mermaid",
+    "John Lennon song Imagine",
+    "This'll be my year",
+    "reggae",
+    "Train",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is followed by",
+      "John Lennon song Imagine"
+    ],
+    [
+      "This'll be my year",
+      "is title of",
+      "This'll be my year"
+    ],
+    [
+      "Mermaid",
+      "is title of",
+      "Mermaid"
+    ],
+    [
+      "This'll be my year",
+      "has title",
+      "This'll be my year"
+    ],
+    [
+      "Mermaid",
+      "is written in",
+      "reggae"
+    ],
+    [
+      "Mermaid",
+      "has length",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "reggae",
+      "relates to",
+      "reggae"
+    ],
+    [
+      "Imagine",
+      "is title of",
+      "John Lennon song Imagine"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "John Lennon song Imagine",
+      "has title",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "was made next to",
+      "This'll be my year"
+    ],
+    [
+      "John Lennon song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Mermaid",
+      "has title",
+      "Mermaid"
+    ]
+  ],
+  "edges": [
+    "is written in",
+    "is title of",
+    "was made next to",
+    "has length",
+    "relates to",
+    "has title",
+    "is followed by",
+    "is by"
+  ]
+}

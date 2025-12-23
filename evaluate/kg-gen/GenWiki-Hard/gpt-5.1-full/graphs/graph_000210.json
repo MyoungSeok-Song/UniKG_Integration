@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Laos",
+    "Attopu Province",
+    "Phouvong District",
+    "village",
+    "south-eastern Laos",
+    "Ban Phokandong"
+  ],
+  "relations": [
+    [
+      "Ban Phokandong",
+      "is located in",
+      "south-eastern Laos"
+    ],
+    [
+      "Phouvong District",
+      "is located in",
+      "Attopu Province"
+    ],
+    [
+      "Ban Phokandong",
+      "is located in",
+      "Phouvong District"
+    ],
+    [
+      "Ban Phokandong",
+      "is located in",
+      "Attopu Province"
+    ],
+    [
+      "Ban Phokandong",
+      "is located in",
+      "Laos"
+    ],
+    [
+      "south-eastern Laos",
+      "is part of",
+      "Laos"
+    ],
+    [
+      "Ban Phokandong",
+      "is a",
+      "village"
+    ],
+    [
+      "Attopu Province",
+      "is located in",
+      "south-eastern Laos"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is part of",
+    "is located in"
+  ]
+}

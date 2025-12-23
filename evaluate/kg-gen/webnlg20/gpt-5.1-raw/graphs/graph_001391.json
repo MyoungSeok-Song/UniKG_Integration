@@ -1,0 +1,98 @@
+{
+  "entities": [
+    "university",
+    "2900 member staff",
+    "1299 doctoral students",
+    "staff",
+    "doctoral students",
+    "The University of Burgundy",
+    "Dijon",
+    "University of Burgundy"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "serves",
+      "1299 doctoral students"
+    ],
+    [
+      "staff",
+      "belongs to",
+      "University of Burgundy"
+    ],
+    [
+      "staff",
+      "belongs to",
+      "The University of Burgundy"
+    ],
+    [
+      "The University of Burgundy",
+      "has",
+      "2900 member staff"
+    ],
+    [
+      "The University of Burgundy",
+      "serves",
+      "1299 doctoral students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "2900 member staff"
+    ],
+    [
+      "university",
+      "serves",
+      "1299 doctoral students"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "The University of Burgundy",
+      "is",
+      "University of Burgundy"
+    ],
+    [
+      "university",
+      "has",
+      "2900 member staff"
+    ],
+    [
+      "2900 member staff",
+      "is",
+      "staff"
+    ],
+    [
+      "University of Burgundy",
+      "is a",
+      "university"
+    ],
+    [
+      "1299 doctoral students",
+      "are",
+      "doctoral students"
+    ],
+    [
+      "university",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "The University of Burgundy",
+      "is located in",
+      "Dijon"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is a",
+    "has",
+    "is located in",
+    "is",
+    "serves",
+    "are"
+  ]
+}

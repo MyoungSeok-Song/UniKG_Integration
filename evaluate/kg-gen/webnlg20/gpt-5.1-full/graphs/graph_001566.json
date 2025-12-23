@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "British national",
+    "capital",
+    "Winchester",
+    "Lady Anne Monson",
+    "England"
+  ],
+  "relations": [
+    [
+      "England",
+      "had capital",
+      "Winchester"
+    ],
+    [
+      "Lady Anne Monson",
+      "lived in",
+      "England"
+    ],
+    [
+      "Winchester",
+      "is",
+      "capital"
+    ],
+    [
+      "Lady Anne Monson",
+      "is",
+      "British national"
+    ]
+  ],
+  "edges": [
+    "had capital",
+    "is",
+    "lived in"
+  ]
+}

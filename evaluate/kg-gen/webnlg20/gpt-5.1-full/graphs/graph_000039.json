@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Harry Carey",
+    "McVeagh of the South Seas",
+    "movie",
+    "1878"
+  ],
+  "relations": [
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "movie"
+    ],
+    [
+      "Harry Carey",
+      "was born in",
+      "1878"
+    ],
+    [
+      "Harry Carey",
+      "starred in",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey",
+      "wrote",
+      "McVeagh of the South Seas"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "starred in",
+    "is a",
+    "wrote"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "album",
+    "More You Becomes You",
+    "Liam Hayes",
+    "record label",
+    "1998",
+    "Control System",
+    "Fed"
+  ],
+  "relations": [
+    [
+      "More You Becomes You",
+      "was released in",
+      "1998"
+    ],
+    [
+      "Control System",
+      "is a",
+      "record label"
+    ],
+    [
+      "More You Becomes You",
+      "was followed by",
+      "Fed"
+    ],
+    [
+      "More You Becomes You",
+      "is an",
+      "album"
+    ],
+    [
+      "Liam Hayes",
+      "is performer of",
+      "More You Becomes You"
+    ],
+    [
+      "Liam Hayes",
+      "was signed to",
+      "Control System"
+    ],
+    [
+      "Liam Hayes",
+      "was signed to",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is an",
+    "was signed to",
+    "is a",
+    "was released in",
+    "is performer of"
+  ]
+}

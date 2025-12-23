@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Ang Nan",
+    "grandson",
+    "vice king Outey",
+    "Preah Keo II",
+    "1674",
+    "Ayutthaya Kingdom",
+    "vice king",
+    "Outey"
+  ],
+  "relations": [
+    [
+      "Ang Nan",
+      "is grandson of",
+      "Outey"
+    ],
+    [
+      "Ang Nan",
+      "is grandson of",
+      "vice king Outey"
+    ],
+    [
+      "Ang Nan",
+      "was driven out in year",
+      "1674"
+    ],
+    [
+      "vice king Outey",
+      "has title",
+      "vice king"
+    ],
+    [
+      "Preah Keo II",
+      "drove out",
+      "Ang Nan"
+    ],
+    [
+      "Preah Keo II",
+      "drove out in year",
+      "1674"
+    ],
+    [
+      "Ayutthaya Kingdom",
+      "helped",
+      "Preah Keo II"
+    ]
+  ],
+  "edges": [
+    "drove out in year",
+    "drove out",
+    "helped",
+    "is grandson of",
+    "was driven out in year",
+    "has title"
+  ]
+}

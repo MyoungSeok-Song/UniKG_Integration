@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "reservoir",
+    "Lebenstedt",
+    "Salzgitter",
+    "Salzgittersee",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Salzgittersee",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Salzgittersee",
+      "is a",
+      "reservoir"
+    ],
+    [
+      "Salzgittersee",
+      "is in",
+      "Salzgitter"
+    ],
+    [
+      "Salzgittersee",
+      "is in",
+      "Lebenstedt"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

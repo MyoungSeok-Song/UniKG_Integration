@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "government type",
+    "-6",
+    "population density",
+    "Ciudad Ayala",
+    "council manager",
+    "UTC offset",
+    "1604",
+    "city"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "has UTC offset",
+      "-6"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "1604"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council manager"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "government type",
+      "in",
+      "city"
+    ]
+  ],
+  "edges": [
+    "has UTC offset",
+    "in",
+    "has population density",
+    "has government type",
+    "is a"
+  ]
+}

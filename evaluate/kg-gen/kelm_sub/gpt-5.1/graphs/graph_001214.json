@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "parish",
+    "capital",
+    "Latvia",
+    "Ramata Parish",
+    "Mazsalaca Municipality",
+    "Ramata",
+    "1945"
+  ],
+  "relations": [
+    [
+      "Ramata Parish",
+      "is in",
+      "Latvia"
+    ],
+    [
+      "Ramata Parish",
+      "is located in",
+      "Mazsalaca Municipality"
+    ],
+    [
+      "Ramata Parish",
+      "has capital",
+      "Ramata"
+    ],
+    [
+      "Ramata Parish",
+      "was established in",
+      "1945"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in",
+    "has capital",
+    "was established in"
+  ]
+}

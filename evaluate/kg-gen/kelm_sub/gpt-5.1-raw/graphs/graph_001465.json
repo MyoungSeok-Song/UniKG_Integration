@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "DIW Records",
+    "bassist",
+    "Walt Dickerson",
+    "Richard Davis",
+    "Persia My Dear",
+    "Tenderness",
+    "drummer",
+    "album",
+    "1987"
+  ],
+  "relations": [
+    [
+      "Persia My Dear",
+      "is",
+      "album"
+    ],
+    [
+      "Persia My Dear",
+      "was released on",
+      "DIW Records"
+    ],
+    [
+      "Persia My Dear",
+      "is follow up to",
+      "Tenderness"
+    ],
+    [
+      "Walt Dickerson",
+      "is",
+      "drummer"
+    ],
+    [
+      "Tenderness",
+      "is",
+      "album"
+    ],
+    [
+      "Persia My Dear",
+      "was released in",
+      "1987"
+    ],
+    [
+      "Persia My Dear",
+      "was recorded by",
+      "Walt Dickerson"
+    ],
+    [
+      "Persia My Dear",
+      "was recorded by",
+      "Richard Davis"
+    ],
+    [
+      "Richard Davis",
+      "is",
+      "bassist"
+    ]
+  ],
+  "edges": [
+    "was recorded by",
+    "was released in",
+    "was released on",
+    "is follow up to",
+    "is"
+  ]
+}

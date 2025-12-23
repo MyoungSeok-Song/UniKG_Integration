@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "book",
+    "Fremantle",
+    "Great Temptation",
+    "English language"
+  ],
+  "relations": [
+    [
+      "Fremantle",
+      "is",
+      "Fremantle"
+    ],
+    [
+      "Great Temptation",
+      "has language",
+      "English language"
+    ],
+    [
+      "Great Temptation",
+      "is",
+      "book"
+    ],
+    [
+      "Great Temptation",
+      "was produced by",
+      "Fremantle"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was produced by",
+    "has language"
+  ]
+}

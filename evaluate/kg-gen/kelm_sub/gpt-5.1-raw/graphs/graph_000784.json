@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "protected area",
+    "Azerbaijan",
+    "1968",
+    "Pirgulu State Reserve"
+  ],
+  "relations": [
+    [
+      "Pirgulu State Reserve",
+      "is a",
+      "protected area"
+    ],
+    [
+      "Pirgulu State Reserve",
+      "was created in",
+      "1968"
+    ],
+    [
+      "Azerbaijan",
+      "contains",
+      "Pirgulu State Reserve"
+    ],
+    [
+      "Pirgulu State Reserve",
+      "is located in",
+      "Azerbaijan"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "contains",
+    "was created in"
+  ]
+}

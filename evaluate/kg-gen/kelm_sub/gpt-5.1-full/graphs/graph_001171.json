@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Canada",
+    "Napaktulik Lake",
+    "lake",
+    "Kivalliq region"
+  ],
+  "relations": [
+    [
+      "Napaktulik Lake",
+      "located in",
+      "Kivalliq region"
+    ],
+    [
+      "Kivalliq region",
+      "part of",
+      "Canada"
+    ],
+    [
+      "Napaktulik Lake",
+      "is a",
+      "lake"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "part of",
+    "located in"
+  ]
+}

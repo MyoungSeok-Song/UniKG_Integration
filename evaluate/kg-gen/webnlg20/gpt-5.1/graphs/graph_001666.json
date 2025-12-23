@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Volume I",
+    "Polydor Records",
+    "record label",
+    "Universal Musical Group",
+    "The Bootleg Series",
+    "The Bootleg Series Volume I: The Quine Tapes",
+    "The Quine Tapes",
+    "The Velvet Underground"
+  ],
+  "relations": [
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "is recorded under",
+      "Universal Musical Group"
+    ],
+    [
+      "Universal Musical Group",
+      "is a",
+      "record label"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "is released by",
+      "Polydor Records"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "is produced by",
+      "The Velvet Underground"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "is recorded under",
+    "is a",
+    "is released by",
+    "is produced by"
+  ]
+}

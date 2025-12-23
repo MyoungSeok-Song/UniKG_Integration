@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Alabama",
+    "Birmingham Blitz",
+    "Birmingham",
+    "1987",
+    "sports venue",
+    "basketball",
+    "Bill Harris Arena",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Birmingham Blitz",
+      "plays",
+      "basketball"
+    ],
+    [
+      "Bill Harris Arena",
+      "established in",
+      "1987"
+    ],
+    [
+      "Bill Harris Arena",
+      "located in",
+      "Birmingham"
+    ],
+    [
+      "Birmingham",
+      "located in",
+      "Alabama"
+    ],
+    [
+      "Bill Harris Arena",
+      "located in",
+      "Birmingham Blitz"
+    ],
+    [
+      "Bill Harris Arena",
+      "is a",
+      "sports venue"
+    ],
+    [
+      "Alabama",
+      "located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "established in",
+    "is a",
+    "located in",
+    "plays"
+  ]
+}

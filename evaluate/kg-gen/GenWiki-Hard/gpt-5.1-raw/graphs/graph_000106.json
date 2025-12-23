@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "The High Level Ranters",
+    "1935",
+    "skiffle player",
+    "singer/songwriter",
+    "Wallsend",
+    "English",
+    "folk music",
+    "soloist",
+    "folk musician",
+    "1957",
+    "Johnny Handle"
+  ],
+  "relations": [
+    [
+      "Johnny Handle",
+      "has nationality",
+      "English"
+    ],
+    [
+      "Johnny Handle",
+      "is a",
+      "singer/songwriter"
+    ],
+    [
+      "Johnny Handle",
+      "is a",
+      "folk musician"
+    ],
+    [
+      "Johnny Handle",
+      "started as",
+      "skiffle player"
+    ],
+    [
+      "Johnny Handle",
+      "was born in",
+      "Wallsend"
+    ],
+    [
+      "Johnny Handle",
+      "performed as",
+      "soloist"
+    ],
+    [
+      "Johnny Handle",
+      "was born in year",
+      "1935"
+    ],
+    [
+      "Johnny Handle",
+      "was a member of",
+      "The High Level Ranters"
+    ],
+    [
+      "Johnny Handle",
+      "started in year",
+      "1957"
+    ],
+    [
+      "Johnny Handle",
+      "crossed into",
+      "folk music"
+    ]
+  ],
+  "edges": [
+    "crossed into",
+    "started as",
+    "has nationality",
+    "was a member of",
+    "started in year",
+    "performed as",
+    "is a",
+    "was born in",
+    "was born in year"
+  ]
+}

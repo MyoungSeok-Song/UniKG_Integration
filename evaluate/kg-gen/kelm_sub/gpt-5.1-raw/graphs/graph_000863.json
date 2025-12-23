@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "unincorporated community",
+    "United States",
+    "Greenhead",
+    "Washington County",
+    "Florida"
+  ],
+  "relations": [
+    [
+      "Greenhead",
+      "is",
+      "unincorporated community"
+    ],
+    [
+      "Greenhead",
+      "is in",
+      "Washington County"
+    ],
+    [
+      "Washington County",
+      "is in",
+      "Florida"
+    ],
+    [
+      "Florida",
+      "is in",
+      "United States"
+    ],
+    [
+      "Greenhead",
+      "is in",
+      "United States"
+    ],
+    [
+      "Greenhead",
+      "is in",
+      "Florida"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is"
+  ]
+}

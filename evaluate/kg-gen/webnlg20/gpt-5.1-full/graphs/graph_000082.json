@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "musical artist",
+    "Train",
+    "FIMI",
+    "FIMI certification",
+    "Train followed Mermaid with Imagine",
+    "John Lennon",
+    "Espionage",
+    "song"
+  ],
+  "relations": [
+    [
+      "Imagine",
+      "is a",
+      "song"
+    ],
+    [
+      "Imagine",
+      "has",
+      "FIMI certification"
+    ],
+    [
+      "Train followed Mermaid with Imagine",
+      "has",
+      "FIMI certification"
+    ],
+    [
+      "song",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Train followed Mermaid with Imagine",
+      "is by",
+      "Espionage"
+    ],
+    [
+      "song",
+      "has",
+      "FIMI certification"
+    ],
+    [
+      "Train followed Mermaid with Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "John Lennon",
+      "is a",
+      "musical artist"
+    ],
+    [
+      "Espionage",
+      "is a",
+      "Espionage"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Train followed Mermaid with Imagine",
+      "is a",
+      "song"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has",
+    "followed Mermaid with",
+    "is by"
+  ]
+}

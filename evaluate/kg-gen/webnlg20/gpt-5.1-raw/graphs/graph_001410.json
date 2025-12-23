@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Super Capers",
+    "Lionsgate",
+    "Michael R. Burns",
+    "Ray Griggs",
+    "Jon Feltheimer",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Lionsgate",
+      "has key person",
+      "Michael R. Burns"
+    ],
+    [
+      "Lionsgate",
+      "has key person",
+      "Jon Feltheimer"
+    ],
+    [
+      "Lionsgate",
+      "is distributor for",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "is directed by",
+      "Ray Griggs"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "has key person",
+    "is distributor for",
+    "is directed by"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Zimbabwe",
+    "doorstep of an orphanage",
+    "Taps Mugadza",
+    "Harare",
+    "orphanage"
+  ],
+  "relations": [
+    [
+      "doorstep of an orphanage",
+      "is part of",
+      "orphanage"
+    ],
+    [
+      "Taps Mugadza",
+      "was born in",
+      "Harare"
+    ],
+    [
+      "Harare",
+      "is in",
+      "Zimbabwe"
+    ],
+    [
+      "Taps Mugadza",
+      "was born in",
+      "Zimbabwe"
+    ],
+    [
+      "Taps Mugadza",
+      "was found abandoned on",
+      "doorstep of an orphanage"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is part of",
+    "is in",
+    "was found abandoned on"
+  ]
+}

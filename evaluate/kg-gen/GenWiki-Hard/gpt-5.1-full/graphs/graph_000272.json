@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "south-eastern Mexico",
+    "Puebla",
+    "municipality",
+    "town",
+    "Mexico",
+    "Xochiltepec"
+  ],
+  "relations": [
+    [
+      "Puebla",
+      "is in",
+      "south-eastern Mexico"
+    ],
+    [
+      "south-eastern Mexico",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Xochiltepec",
+      "is in",
+      "Puebla"
+    ],
+    [
+      "Xochiltepec",
+      "is a",
+      "town"
+    ],
+    [
+      "Xochiltepec",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

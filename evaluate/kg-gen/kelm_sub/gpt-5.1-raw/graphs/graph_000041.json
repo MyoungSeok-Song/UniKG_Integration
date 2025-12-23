@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "population",
+    "16570",
+    "Pollenca",
+    "people",
+    "16570 people"
+  ],
+  "relations": [
+    [
+      "population",
+      "is",
+      "16570"
+    ],
+    [
+      "Pollenca",
+      "has",
+      "population"
+    ],
+    [
+      "population",
+      "is",
+      "16570 people"
+    ],
+    [
+      "Pollenca",
+      "has population",
+      "16570"
+    ],
+    [
+      "Pollenca",
+      "has population",
+      "16570 people"
+    ],
+    [
+      "16570 people",
+      "consists of",
+      "people"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "consists of",
+    "is",
+    "has"
+  ]
+}

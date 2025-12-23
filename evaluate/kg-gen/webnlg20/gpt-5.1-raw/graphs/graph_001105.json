@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Expect a Miracle album",
+    "album Afterplay",
+    "instrumental music genre"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle album",
+      "is of genre",
+      "instrumental music genre"
+    ],
+    [
+      "album Afterplay",
+      "follows",
+      "Expect a Miracle album"
+    ],
+    [
+      "Expect a Miracle album",
+      "is followed by",
+      "album Afterplay"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "follows",
+    "is of genre"
+  ]
+}

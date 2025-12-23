@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Hubei",
+    "Zaoyang",
+    "Shenzhou 10",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Shenzhou 10",
+      "refers to",
+      "Shenzhou 10"
+    ],
+    [
+      "Zaoyang",
+      "is located in",
+      "Hubei"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Zaoyang"
+    ],
+    [
+      "Nie Haisheng",
+      "participated in",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Hubei"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is located in",
+    "refers to",
+    "participated in"
+  ]
+}

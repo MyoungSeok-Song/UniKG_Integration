@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Hot Butter",
+    "record label",
+    "rock",
+    "synth-pop",
+    "Musicor Records",
+    "United States",
+    "pop",
+    "Stan Free",
+    "band"
+  ],
+  "relations": [
+    [
+      "Hot Butter",
+      "is from",
+      "United States"
+    ],
+    [
+      "Hot Butter",
+      "is a",
+      "band"
+    ],
+    [
+      "Hot Butter",
+      "has genre",
+      "synth-pop"
+    ],
+    [
+      "Hot Butter",
+      "has genre",
+      "rock"
+    ],
+    [
+      "Hot Butter",
+      "is signed to",
+      "Musicor Records"
+    ],
+    [
+      "Hot Butter",
+      "has genre",
+      "pop"
+    ],
+    [
+      "Stan Free",
+      "is member of",
+      "Hot Butter"
+    ],
+    [
+      "Musicor Records",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "is signed to",
+    "is from",
+    "is member of",
+    "is a"
+  ]
+}

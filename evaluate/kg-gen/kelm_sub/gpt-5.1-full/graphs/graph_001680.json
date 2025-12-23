@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "female",
+    "human being",
+    "Indonesian",
+    "tennis player",
+    "Mien Suhadi",
+    "Asian Games",
+    "1966 Asian Games"
+  ],
+  "relations": [
+    [
+      "Mien Suhadi",
+      "competed in",
+      "1966 Asian Games"
+    ],
+    [
+      "Mien Suhadi",
+      "is",
+      "human being"
+    ],
+    [
+      "1966 Asian Games",
+      "is",
+      "Asian Games"
+    ],
+    [
+      "Mien Suhadi",
+      "is",
+      "female"
+    ],
+    [
+      "Mien Suhadi",
+      "is",
+      "tennis player"
+    ],
+    [
+      "Mien Suhadi",
+      "is",
+      "Indonesian"
+    ],
+    [
+      "Mien Suhadi",
+      "refers to",
+      "Mien Suhadi"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "competed in",
+    "is"
+  ]
+}

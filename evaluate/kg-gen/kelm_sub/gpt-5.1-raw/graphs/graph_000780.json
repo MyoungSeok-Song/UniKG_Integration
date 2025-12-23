@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "the school",
+    "North America",
+    "United States",
+    "Illinois",
+    "Bushnell-Prairie City High School",
+    "high school"
+  ],
+  "relations": [
+    [
+      "Bushnell-Prairie City High School",
+      "is located in",
+      "North America"
+    ],
+    [
+      "the school",
+      "is a",
+      "high school"
+    ],
+    [
+      "United States",
+      "is in",
+      "North America"
+    ],
+    [
+      "Bushnell-Prairie City High School",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Bushnell-Prairie City High School",
+      "is a",
+      "high school"
+    ],
+    [
+      "the school",
+      "is located in",
+      "United States"
+    ],
+    [
+      "the school",
+      "is",
+      "Bushnell-Prairie City High School"
+    ],
+    [
+      "Bushnell-Prairie City High School",
+      "is located in",
+      "Illinois"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a",
+    "is located in"
+  ]
+}

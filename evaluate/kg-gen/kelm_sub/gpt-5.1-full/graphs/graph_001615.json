@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Stuttgart",
+    "French national basketball team",
+    "Fernando Raposo",
+    "July 7, 1989",
+    "men's team"
+  ],
+  "relations": [
+    [
+      "Fernando Raposo",
+      "is part of",
+      "French national basketball team"
+    ],
+    [
+      "Fernando Raposo",
+      "was born in",
+      "July 7, 1989"
+    ],
+    [
+      "Fernando Raposo",
+      "was born in",
+      "Stuttgart"
+    ],
+    [
+      "Fernando Raposo",
+      "played for",
+      "men's team"
+    ],
+    [
+      "men's team",
+      "is part of",
+      "French national basketball team"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "was born in",
+    "is part of"
+  ]
+}

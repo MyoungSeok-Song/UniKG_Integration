@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "California",
+    "Shade Rupe",
+    "human",
+    "American",
+    "Fullerton, California",
+    "23rd August 1968",
+    "writer",
+    "genre",
+    "Fullerton"
+  ],
+  "relations": [
+    [
+      "Shade Rupe",
+      "born in",
+      "Fullerton"
+    ],
+    [
+      "Shade Rupe",
+      "born in",
+      "California"
+    ],
+    [
+      "Shade Rupe",
+      "is",
+      "writer"
+    ],
+    [
+      "Shade Rupe",
+      "has genre",
+      "human"
+    ],
+    [
+      "Shade Rupe",
+      "born in",
+      "Fullerton, California"
+    ],
+    [
+      "Shade Rupe",
+      "is",
+      "American"
+    ],
+    [
+      "genre",
+      "is",
+      "human"
+    ],
+    [
+      "Shade Rupe",
+      "born in",
+      "23rd August 1968"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has genre",
+    "born in"
+  ]
+}

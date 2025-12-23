@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Imagine",
+    "John Lennon",
+    "Power to the People"
+  ],
+  "relations": [
+    [
+      "John Lennon",
+      "wrote",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "refers to",
+      "Imagine"
+    ],
+    [
+      "John Lennon",
+      "wrote",
+      "Power to the People"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "refers to"
+  ]
+}

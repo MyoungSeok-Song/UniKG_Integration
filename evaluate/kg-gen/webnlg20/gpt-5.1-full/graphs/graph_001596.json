@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Mermaid",
+    "California 37",
+    "Imagine",
+    "Train",
+    "John Lennon",
+    "Imagine album"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is followed by",
+      "John Lennon song Imagine"
+    ],
+    [
+      "California 37",
+      "has title",
+      "California 37"
+    ],
+    [
+      "Imagine",
+      "is from album",
+      "Imagine album"
+    ],
+    [
+      "Imagine album",
+      "has title",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "John Lennon song Imagine",
+      "is from album",
+      "Imagine album"
+    ],
+    [
+      "John Lennon song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is from album",
+      "California 37"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "is from album",
+    "has title",
+    "is followed by",
+    "is by"
+  ]
+}

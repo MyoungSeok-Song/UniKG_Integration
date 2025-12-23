@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "2010",
+    "Boca Raton",
+    "business",
+    "Orangetheory Fitness",
+    "Florida"
+  ],
+  "relations": [
+    [
+      "Boca Raton",
+      "is in",
+      "Florida"
+    ],
+    [
+      "Orangetheory Fitness",
+      "was founded in",
+      "Florida"
+    ],
+    [
+      "Orangetheory Fitness",
+      "was founded in",
+      "2010"
+    ],
+    [
+      "Orangetheory Fitness",
+      "was founded in",
+      "Boca Raton"
+    ],
+    [
+      "Orangetheory Fitness",
+      "is a",
+      "business"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded in",
+    "is in"
+  ]
+}

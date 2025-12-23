@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "head coach",
+    "human being",
+    "Jimmie Corns",
+    "United States",
+    "men's basketball team"
+  ],
+  "relations": [
+    [
+      "Jimmie Corns",
+      "is from",
+      "United States"
+    ],
+    [
+      "Jimmie Corns",
+      "is known as",
+      "head coach"
+    ],
+    [
+      "Jimmie Corns",
+      "is head coach for",
+      "men's basketball team"
+    ],
+    [
+      "head coach",
+      "for",
+      "men's basketball team"
+    ],
+    [
+      "Jimmie Corns",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is head coach for",
+    "is known as",
+    "for",
+    "is from"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "20th century",
+    "poor living conditions",
+    "Amsterdam",
+    "Amsterdam's working-class people",
+    "apartments of Het Schip",
+    "working-class people",
+    "Het Schip"
+  ],
+  "relations": [
+    [
+      "poor living conditions",
+      "occurred in",
+      "20th century"
+    ],
+    [
+      "Amsterdam's working-class people",
+      "are people of",
+      "Amsterdam"
+    ],
+    [
+      "Amsterdam's working-class people",
+      "are",
+      "working-class people"
+    ],
+    [
+      "poor living conditions",
+      "were experienced by",
+      "Amsterdam's working-class people"
+    ],
+    [
+      "apartments of Het Schip",
+      "were a radical departure from",
+      "poor living conditions"
+    ],
+    [
+      "apartments of Het Schip",
+      "are part of",
+      "Het Schip"
+    ]
+  ],
+  "edges": [
+    "were a radical departure from",
+    "are part of",
+    "are people of",
+    "are",
+    "were experienced by",
+    "occurred in"
+  ]
+}

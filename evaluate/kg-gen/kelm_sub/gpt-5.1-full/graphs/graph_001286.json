@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "expert",
+    "surname",
+    "human rights",
+    "Boise State University",
+    "man",
+    "Pat House"
+  ],
+  "relations": [
+    [
+      "Pat House",
+      "is",
+      "surname"
+    ],
+    [
+      "surname",
+      "of",
+      "man"
+    ],
+    [
+      "man",
+      "graduated from",
+      "Boise State University"
+    ],
+    [
+      "man",
+      "is",
+      "expert"
+    ],
+    [
+      "expert",
+      "on",
+      "human rights"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is",
+    "on",
+    "graduated from"
+  ]
+}

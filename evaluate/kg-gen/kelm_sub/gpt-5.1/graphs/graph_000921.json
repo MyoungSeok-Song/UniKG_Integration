@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "species",
+    "Acanthocnemes",
+    "genus",
+    "Lyonetiidae",
+    "taxon",
+    "Acanthocnemes fuscoscapulella",
+    "insects"
+  ],
+  "relations": [
+    [
+      "Acanthocnemes",
+      "is",
+      "genus"
+    ],
+    [
+      "Acanthocnemes",
+      "is",
+      "taxon"
+    ],
+    [
+      "Acanthocnemes fuscoscapulella",
+      "is",
+      "species"
+    ],
+    [
+      "Acanthocnemes",
+      "is in",
+      "Lyonetiidae"
+    ],
+    [
+      "Lyonetiidae",
+      "is",
+      "Lyonetiidae"
+    ],
+    [
+      "Acanthocnemes",
+      "contains species",
+      "Acanthocnemes fuscoscapulella"
+    ],
+    [
+      "genus",
+      "of",
+      "insects"
+    ]
+  ],
+  "edges": [
+    "is",
+    "contains species",
+    "is in",
+    "of"
+  ]
+}

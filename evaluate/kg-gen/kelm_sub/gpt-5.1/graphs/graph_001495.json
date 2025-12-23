@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Agony in the Garden",
+    "Jesus",
+    "Correggio",
+    "Apsley House",
+    "oil paint panel",
+    "Agony in the Garden (Correggio)"
+  ],
+  "relations": [
+    [
+      "Agony in the Garden (Correggio)",
+      "is a",
+      "oil paint panel"
+    ],
+    [
+      "Agony in the Garden (Correggio)",
+      "depicts",
+      "Jesus"
+    ],
+    [
+      "Agony in the Garden (Correggio)",
+      "is in",
+      "Apsley House"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "depicts",
+    "is a"
+  ]
+}

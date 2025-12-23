@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Nord",
+    "E-Vinyl",
+    "Crucial Blast",
+    "Year of No Light"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "is available on",
+      "E-Vinyl"
+    ],
+    [
+      "Year of No Light",
+      "is by",
+      "Nord"
+    ],
+    [
+      "Year of No Light",
+      "was released by",
+      "Crucial Blast"
+    ]
+  ],
+  "edges": [
+    "was released by",
+    "is available on",
+    "is by"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "ship",
+    "SS Hibernia",
+    "United Kingdom"
+  ],
+  "relations": [
+    [
+      "ship",
+      "came from",
+      "United Kingdom"
+    ],
+    [
+      "SS Hibernia",
+      "came from",
+      "United Kingdom"
+    ],
+    [
+      "SS Hibernia",
+      "is a",
+      "ship"
+    ]
+  ],
+  "edges": [
+    "came from",
+    "is a"
+  ]
+}

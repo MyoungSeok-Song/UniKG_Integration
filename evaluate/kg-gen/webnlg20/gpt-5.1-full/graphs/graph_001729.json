@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Crucial blast",
+    "Nord",
+    "E-Vinyl",
+    "Year of No Light"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "was released by record label",
+      "Crucial blast"
+    ],
+    [
+      "Nord",
+      "is album by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "was released by record label",
+      "E-Vinyl"
+    ]
+  ],
+  "edges": [
+    "is album by",
+    "was released by record label"
+  ]
+}

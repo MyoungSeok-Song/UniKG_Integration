@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Milagros de amor",
+    "telenovela",
+    "television series",
+    "Colombian",
+    "October 2002"
+  ],
+  "relations": [
+    [
+      "telenovela",
+      "is a type of",
+      "television series"
+    ],
+    [
+      "Milagros de amor",
+      "is",
+      "television series"
+    ],
+    [
+      "Milagros de amor",
+      "is",
+      "Colombian"
+    ],
+    [
+      "Milagros de amor",
+      "is",
+      "telenovela"
+    ],
+    [
+      "Milagros de amor",
+      "began airing in",
+      "October 2002"
+    ],
+    [
+      "telenovela",
+      "has origin",
+      "Colombian"
+    ]
+  ],
+  "edges": [
+    "began airing in",
+    "is a type of",
+    "is",
+    "has origin"
+  ]
+}

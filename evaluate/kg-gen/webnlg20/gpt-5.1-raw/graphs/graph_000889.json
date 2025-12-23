@@ -1,0 +1,110 @@
+{
+  "entities": [
+    "Virginia",
+    "USA",
+    "The Mason School of Business",
+    "owner",
+    "tenants",
+    "The College of William and Mary",
+    "101 Ukrop Way",
+    "30th of March, 2007",
+    "architect",
+    "Robert A M Stern",
+    "Alan B Miller Hall"
+  ],
+  "relations": [
+    [
+      "Alan B Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "The College of William and Mary",
+      "owns",
+      "Alan B Miller Hall"
+    ],
+    [
+      "The Mason School of Business",
+      "is tenant of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Robert A M Stern",
+      "is architect of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "tenants",
+      "is role of",
+      "The Mason School of Business"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has tenants",
+      "The Mason School of Business"
+    ],
+    [
+      "architect",
+      "is role for",
+      "Alan B Miller Hall"
+    ],
+    [
+      "owner",
+      "is role of",
+      "The College of William and Mary"
+    ],
+    [
+      "Alan B Miller Hall",
+      "construction started on",
+      "30th of March, 2007"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is situated in",
+      "USA"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has architect",
+      "Robert A M Stern"
+    ],
+    [
+      "architect",
+      "is role of",
+      "Robert A M Stern"
+    ],
+    [
+      "tenants",
+      "is role for",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is situated in",
+      "Virginia"
+    ],
+    [
+      "owner",
+      "is role for",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is situated at",
+      "101 Ukrop Way"
+    ]
+  ],
+  "edges": [
+    "is role for",
+    "is situated in",
+    "owns",
+    "is tenant of",
+    "is owned by",
+    "is architect of",
+    "construction started on",
+    "has tenants",
+    "is situated at",
+    "is role of",
+    "has architect"
+  ]
+}

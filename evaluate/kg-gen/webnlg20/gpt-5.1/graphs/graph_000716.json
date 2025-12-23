@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Bill Oddie",
+    "Steve Bright",
+    "BBC",
+    "Bananaman"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "was broadcast by",
+      "BBC"
+    ],
+    [
+      "Steve Bright",
+      "is creator of",
+      "Bananaman"
+    ],
+    [
+      "Bill Oddie",
+      "starred in",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "is creator of",
+    "starred in",
+    "was broadcast by"
+  ]
+}

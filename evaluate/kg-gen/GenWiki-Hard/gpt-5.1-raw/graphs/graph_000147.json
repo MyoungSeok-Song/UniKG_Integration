@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "village",
+    "Khawbung",
+    "India",
+    "Champhai district",
+    "R.D. Block",
+    "Khawbung R.D. Block",
+    "Mizoram",
+    "Champhai",
+    "Zawngtetui"
+  ],
+  "relations": [
+    [
+      "Mizoram",
+      "is in",
+      "India"
+    ],
+    [
+      "Zawngtetui",
+      "is a",
+      "village"
+    ],
+    [
+      "Zawngtetui",
+      "is in",
+      "Champhai district"
+    ],
+    [
+      "Zawngtetui",
+      "is in",
+      "India"
+    ],
+    [
+      "Zawngtetui",
+      "is located in",
+      "Khawbung R.D. Block"
+    ],
+    [
+      "Zawngtetui",
+      "is in",
+      "Mizoram"
+    ],
+    [
+      "Champhai district",
+      "is in",
+      "Mizoram"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is located in",
+    "is a"
+  ]
+}

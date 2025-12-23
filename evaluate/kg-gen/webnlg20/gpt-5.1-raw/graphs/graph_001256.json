@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "school of Applied Arts in Stuttgart",
+    "Petah Tikva",
+    "Liselotte Grschebina",
+    "German Empire",
+    "Stuttgart"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "attended",
+      "school of Applied Arts in Stuttgart"
+    ],
+    [
+      "school of Applied Arts in Stuttgart",
+      "is located in",
+      "Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Petah Tikva"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "German Empire"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "attended",
+    "died in",
+    "is located in"
+  ]
+}

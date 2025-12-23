@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Louis Levy",
+    "It's great to be young",
+    "1956",
+    "94 minutes",
+    "Max Benedict",
+    "movie",
+    "Cecil Parker",
+    "music"
+  ],
+  "relations": [
+    [
+      "It's great to be young",
+      "has music composed by",
+      "Louis Levy"
+    ],
+    [
+      "It's great to be young",
+      "is a",
+      "movie"
+    ],
+    [
+      "It's great to be young",
+      "stars",
+      "Cecil Parker"
+    ],
+    [
+      "movie",
+      "runs for",
+      "94 minutes"
+    ],
+    [
+      "Louis Levy",
+      "composed",
+      "music"
+    ],
+    [
+      "It's great to be young",
+      "was edited by",
+      "Max Benedict"
+    ],
+    [
+      "movie",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is a",
+    "was edited by",
+    "runs for",
+    "stars",
+    "has music composed by",
+    "composed"
+  ]
+}

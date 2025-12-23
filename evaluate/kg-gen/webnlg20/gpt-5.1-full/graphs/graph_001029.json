@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "IMDb ID 0004319",
+    "writer",
+    "Harry Carey (actor, born in 1878)",
+    "IMDb",
+    "actor",
+    "McVeagh of the South Seas"
+  ],
+  "relations": [
+    [
+      "Harry Carey (actor, born in 1878)",
+      "was writer of",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey (actor, born in 1878)",
+      "was actor of",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "IMDb ID 0004319",
+      "is identifier in",
+      "IMDb"
+    ],
+    [
+      "IMDb ID 0004319",
+      "has numeric ID",
+      "IMDb ID 0004319"
+    ],
+    [
+      "Harry Carey (actor, born in 1878)",
+      "is a",
+      "actor"
+    ],
+    [
+      "Harry Carey (actor, born in 1878)",
+      "is a",
+      "writer"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "has IMDb ID",
+      "IMDb ID 0004319"
+    ]
+  ],
+  "edges": [
+    "is identifier in",
+    "has numeric ID",
+    "was writer of",
+    "has IMDb ID",
+    "was actor of",
+    "is a"
+  ]
+}

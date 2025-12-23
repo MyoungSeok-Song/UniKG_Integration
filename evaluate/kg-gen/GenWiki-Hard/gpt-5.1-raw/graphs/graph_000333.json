@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "South Head Light",
+    "New Burnett Heads Light",
+    "Australia",
+    "Burnett River entrance",
+    "Queensland",
+    "lighthouse",
+    "Burnett Heads",
+    "south side of the Burnett River entrance"
+  ],
+  "relations": [
+    [
+      "south side of the Burnett River entrance",
+      "of",
+      "Burnett River entrance"
+    ],
+    [
+      "Burnett Heads",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Queensland",
+      "is in",
+      "Australia"
+    ],
+    [
+      "New Burnett Heads Light",
+      "is in",
+      "Australia"
+    ],
+    [
+      "New Burnett Heads Light",
+      "is in",
+      "Burnett Heads"
+    ],
+    [
+      "Burnett Heads",
+      "is in",
+      "Queensland"
+    ],
+    [
+      "New Burnett Heads Light",
+      "is a",
+      "lighthouse"
+    ],
+    [
+      "New Burnett Heads Light",
+      "is in",
+      "Queensland"
+    ],
+    [
+      "New Burnett Heads Light",
+      "stands on",
+      "south side of the Burnett River entrance"
+    ],
+    [
+      "New Burnett Heads Light",
+      "also known as",
+      "South Head Light"
+    ]
+  ],
+  "edges": [
+    "stands on",
+    "of",
+    "is in",
+    "also known as",
+    "is a"
+  ]
+}

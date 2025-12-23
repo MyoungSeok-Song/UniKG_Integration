@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Afterplay",
+    "Expect a Miracle",
+    "Pools of Light",
+    "Brain Kelly",
+    "compilation album"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "is a",
+      "compilation album"
+    ],
+    [
+      "Expect a Miracle",
+      "was followed by",
+      "Afterplay"
+    ],
+    [
+      "Expect a Miracle",
+      "is by",
+      "Brain Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "was preceded by",
+      "Pools of Light"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "was preceded by",
+    "is a",
+    "is by"
+  ]
+}

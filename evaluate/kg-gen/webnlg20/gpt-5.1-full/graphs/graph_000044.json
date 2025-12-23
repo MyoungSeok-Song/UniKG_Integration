@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "periapsis",
+    "epoch",
+    "JD2457600.5",
+    "260855000000.0",
+    "1147 Stavropolis",
+    "31 July 2016"
+  ],
+  "relations": [
+    [
+      "epoch",
+      "has value",
+      "31 July 2016"
+    ],
+    [
+      "epoch",
+      "has value",
+      "JD2457600.5"
+    ],
+    [
+      "periapsis",
+      "has value",
+      "260855000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "31 July 2016"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "JD2457600.5"
+    ],
+    [
+      "31 July 2016",
+      "is equivalent to",
+      "JD2457600.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "260855000000.0"
+    ]
+  ],
+  "edges": [
+    "has epoch",
+    "has periapsis",
+    "is equivalent to",
+    "has value"
+  ]
+}

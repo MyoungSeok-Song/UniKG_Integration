@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "tributary",
+    "river",
+    "Meuse",
+    "Belgium",
+    "Soile",
+    "Burdinale",
+    "Mehaigne"
+  ],
+  "relations": [
+    [
+      "Burdinale",
+      "flows into",
+      "Mehaigne"
+    ],
+    [
+      "Soile",
+      "is a",
+      "tributary"
+    ],
+    [
+      "Mehaigne",
+      "is a",
+      "river"
+    ],
+    [
+      "Burdinale",
+      "is a",
+      "tributary"
+    ],
+    [
+      "Mehaigne",
+      "is in",
+      "Belgium"
+    ],
+    [
+      "Soile",
+      "flows into",
+      "Mehaigne"
+    ],
+    [
+      "Mehaigne",
+      "flows into",
+      "Meuse"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "flows into"
+  ]
+}

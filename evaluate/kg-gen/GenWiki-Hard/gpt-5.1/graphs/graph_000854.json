@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Amman Governorate",
+    "Jordan",
+    "north-western Jordan",
+    "town",
+    "Umm al Birak"
+  ],
+  "relations": [
+    [
+      "Amman Governorate",
+      "is part of",
+      "north-western Jordan"
+    ],
+    [
+      "Umm al Birak",
+      "is a",
+      "town"
+    ],
+    [
+      "Umm al Birak",
+      "is in",
+      "Amman Governorate"
+    ],
+    [
+      "north-western Jordan",
+      "is part of",
+      "Jordan"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

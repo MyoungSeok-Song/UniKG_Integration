@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Havnegade",
+    "waterfront promenade",
+    "Denmark",
+    "central Copenhagen",
+    "mouth of the Nyhavn canal",
+    "Copenhagen",
+    "Nyhavn canal",
+    "Nyhavn",
+    "Knippelsbro"
+  ],
+  "relations": [
+    [
+      "Havnegade",
+      "runs between",
+      "mouth of the Nyhavn canal"
+    ],
+    [
+      "Havnegade",
+      "runs between",
+      "Knippelsbro"
+    ],
+    [
+      "Havnegade",
+      "is located in",
+      "Denmark"
+    ],
+    [
+      "mouth of the Nyhavn canal",
+      "is part of",
+      "Nyhavn canal"
+    ],
+    [
+      "Havnegade",
+      "is located in",
+      "central Copenhagen"
+    ],
+    [
+      "Havnegade",
+      "is",
+      "waterfront promenade"
+    ]
+  ],
+  "edges": [
+    "runs between",
+    "is located in",
+    "is",
+    "is part of"
+  ]
+}

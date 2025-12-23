@@ -1,0 +1,99 @@
+{
+  "entities": [
+    "CYZU",
+    "Alberta",
+    "6.5 km",
+    "ICAO",
+    "4.0 mi",
+    "3.5 nautical miles",
+    "west of Whitecourt",
+    "Canada",
+    "Whitecourt Airport",
+    "Whitecourt",
+    "YZU",
+    "IATA"
+  ],
+  "relations": [
+    [
+      "Whitecourt Airport",
+      "has ICAO code",
+      "CYZU"
+    ],
+    [
+      "Alberta",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Whitecourt Airport",
+      "is located",
+      "west of Whitecourt"
+    ],
+    [
+      "Whitecourt Airport",
+      "is near",
+      "Whitecourt"
+    ],
+    [
+      "CYZU",
+      "is ICAO code of",
+      "Whitecourt Airport"
+    ],
+    [
+      "YZU",
+      "is IATA code of",
+      "Whitecourt Airport"
+    ],
+    [
+      "Whitecourt Airport",
+      "is located at a distance of",
+      "6.5 km"
+    ],
+    [
+      "Whitecourt Airport",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Whitecourt Airport",
+      "is located at a distance of",
+      "4.0 mi"
+    ],
+    [
+      "Whitecourt Airport",
+      "is in",
+      "Alberta"
+    ],
+    [
+      "Whitecourt Airport",
+      "is located at a distance of",
+      "3.5 nautical miles"
+    ],
+    [
+      "Whitecourt",
+      "is in",
+      "Alberta"
+    ],
+    [
+      "west of Whitecourt",
+      "refers to area relative to",
+      "Whitecourt"
+    ],
+    [
+      "Whitecourt Airport",
+      "has IATA code",
+      "YZU"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is located",
+    "refers to area relative to",
+    "is IATA code of",
+    "is in",
+    "is ICAO code of",
+    "is located at a distance of",
+    "is near",
+    "has IATA code"
+  ]
+}

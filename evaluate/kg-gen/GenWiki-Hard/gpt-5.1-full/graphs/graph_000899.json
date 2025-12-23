@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Girkenroth",
+    "Germany",
+    "Westerwaldkreis",
+    "Rhineland-Palatinate",
+    "community"
+  ],
+  "relations": [
+    [
+      "Westerwaldkreis",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Girkenroth",
+      "is a",
+      "community"
+    ],
+    [
+      "Girkenroth",
+      "is in",
+      "Westerwaldkreis"
+    ],
+    [
+      "Girkenroth",
+      "is in",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Girkenroth",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

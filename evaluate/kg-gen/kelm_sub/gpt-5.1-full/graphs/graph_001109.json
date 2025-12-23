@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "radio station",
+    "North Dakota",
+    "1996",
+    "United States",
+    "KQZZ"
+  ],
+  "relations": [
+    [
+      "KQZZ",
+      "founded in",
+      "1996"
+    ],
+    [
+      "North Dakota",
+      "located in",
+      "United States"
+    ],
+    [
+      "KQZZ",
+      "located in",
+      "North Dakota"
+    ],
+    [
+      "KQZZ",
+      "is a",
+      "radio station"
+    ]
+  ],
+  "edges": [
+    "founded in",
+    "is a",
+    "located in"
+  ]
+}

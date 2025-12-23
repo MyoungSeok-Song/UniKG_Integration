@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Andes",
+    "mountain range",
+    "Chile",
+    "Cordon Baquedano"
+  ],
+  "relations": [
+    [
+      "Cordon Baquedano",
+      "is in",
+      "Chile"
+    ],
+    [
+      "Cordon Baquedano",
+      "is in",
+      "Andes"
+    ],
+    [
+      "Andes",
+      "is in",
+      "Chile"
+    ],
+    [
+      "Cordon Baquedano",
+      "is a",
+      "mountain range"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

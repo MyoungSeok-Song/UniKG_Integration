@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "woman",
+    "1974",
+    "human",
+    "Sandra",
+    "Sandra Monterroso",
+    "performer",
+    "name"
+  ],
+  "relations": [
+    [
+      "Sandra",
+      "is a",
+      "woman"
+    ],
+    [
+      "Sandra",
+      "is a",
+      "human"
+    ],
+    [
+      "Sandra Monterroso",
+      "is a",
+      "performer"
+    ],
+    [
+      "Sandra Monterroso",
+      "was born in",
+      "1974"
+    ],
+    [
+      "Sandra",
+      "is a",
+      "name"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is a"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "township",
+    "Bago Region",
+    "Zigon Township",
+    "Tharrawaddy District",
+    "Burma"
+  ],
+  "relations": [
+    [
+      "Tharrawaddy District",
+      "is in",
+      "Bago Region"
+    ],
+    [
+      "Zigon Township",
+      "is a",
+      "township"
+    ],
+    [
+      "Zigon Township",
+      "is in",
+      "Tharrawaddy District"
+    ],
+    [
+      "Bago Region",
+      "is in",
+      "Burma"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

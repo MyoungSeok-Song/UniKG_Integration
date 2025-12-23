@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "leader of Turkey",
+    "President",
+    "title",
+    "Turkey"
+  ],
+  "relations": [
+    [
+      "leader of Turkey",
+      "is leader of",
+      "Turkey"
+    ],
+    [
+      "President",
+      "is title of",
+      "leader of Turkey"
+    ],
+    [
+      "leader of Turkey",
+      "has title",
+      "President"
+    ],
+    [
+      "title",
+      "of",
+      "leader of Turkey"
+    ]
+  ],
+  "edges": [
+    "is title of",
+    "has title",
+    "of",
+    "is leader of"
+  ]
+}

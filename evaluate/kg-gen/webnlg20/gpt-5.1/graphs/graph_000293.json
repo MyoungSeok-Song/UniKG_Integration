@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Pacific Daylight",
+    "city",
+    "Ciudad Ayala",
+    "Mexico",
+    "population density",
+    "Pacific standard Time Zone",
+    "61.0"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Pacific Daylight"
+    ],
+    [
+      "population density",
+      "has value",
+      "61.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Pacific standard Time Zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "61.0"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has population density",
+    "is located in",
+    "has",
+    "is in",
+    "has value"
+  ]
+}

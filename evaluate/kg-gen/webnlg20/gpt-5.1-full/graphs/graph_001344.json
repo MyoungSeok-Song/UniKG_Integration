@@ -1,0 +1,100 @@
+{
+  "entities": [
+    "Mumbai",
+    "Dr. G. P. Prabhukumar",
+    "Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore - 560090",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Technical Campus status",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "560090",
+    "director of the Acharya Institute of Technology",
+    "Bangalore",
+    "Bangalore - 560090",
+    "Technical Campus",
+    "Hessarghatta Main Road",
+    "director",
+    "All India Council for Technical Education"
+  ],
+  "relations": [
+    [
+      "Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore - 560090",
+      "includes city/postcode",
+      "Bangalore - 560090"
+    ],
+    [
+      "Dr. G. P. Prabhukumar",
+      "is",
+      "director of the Acharya Institute of Technology"
+    ],
+    [
+      "Bangalore - 560090",
+      "includes city",
+      "Bangalore"
+    ],
+    [
+      "Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore - 560090",
+      "includes road",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "director of the Acharya Institute of Technology",
+      "of",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore - 560090",
+      "includes road",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "Technical Campus status",
+      "relates to",
+      "Technical Campus"
+    ],
+    [
+      "Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore - 560090",
+      "includes locality",
+      "Soldevanahalli"
+    ],
+    [
+      "Technical Campus status",
+      "was given to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave",
+      "Technical Campus status"
+    ],
+    [
+      "Bangalore - 560090",
+      "includes postal code",
+      "560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has address",
+      "Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore - 560090"
+    ]
+  ],
+  "edges": [
+    "gave",
+    "includes city/postcode",
+    "includes postal code",
+    "includes road",
+    "relates to",
+    "was given to",
+    "is",
+    "has address",
+    "is located in",
+    "includes city",
+    "of",
+    "includes locality"
+  ]
+}

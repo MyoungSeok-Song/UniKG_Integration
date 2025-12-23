@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Nicholas Brodszky",
+    "music",
+    "music of the film English Without Tears",
+    "English Without Tears",
+    "film"
+  ],
+  "relations": [
+    [
+      "music of the film English Without Tears",
+      "is music of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "music of the film English Without Tears",
+      "is composed by",
+      "Nicholas Brodszky"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is composed by",
+    "is music of"
+  ]
+}

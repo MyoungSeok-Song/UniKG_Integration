@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "album",
+    "Danny",
+    "Charm",
+    "F.O.O.D.",
+    "Dream, Interrupted",
+    "2006"
+  ],
+  "relations": [
+    [
+      "Charm",
+      "is an",
+      "album"
+    ],
+    [
+      "Charm",
+      "is follow-up to",
+      "Dream, Interrupted"
+    ],
+    [
+      "Charm",
+      "was performed by",
+      "Danny"
+    ],
+    [
+      "Charm",
+      "is follow-up to",
+      "F.O.O.D."
+    ],
+    [
+      "Charm",
+      "was released in",
+      "2006"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "was performed by",
+    "is an",
+    "is follow-up to"
+  ]
+}

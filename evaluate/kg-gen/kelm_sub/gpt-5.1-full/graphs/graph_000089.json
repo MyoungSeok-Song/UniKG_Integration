@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "Po",
+    "Stura di Lanzo",
+    "Po basin",
+    "drainage basin of Stura di Lanzo"
+  ],
+  "relations": [
+    [
+      "Stura di Lanzo",
+      "has drainage basin",
+      "drainage basin of Stura di Lanzo"
+    ],
+    [
+      "drainage basin of Stura di Lanzo",
+      "is",
+      "Po basin"
+    ]
+  ],
+  "edges": [
+    "has drainage basin",
+    "is"
+  ]
+}

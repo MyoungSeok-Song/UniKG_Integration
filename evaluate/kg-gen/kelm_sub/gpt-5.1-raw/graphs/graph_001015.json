@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "WARV",
+    "radio station",
+    "city of Rhode Island",
+    "United States",
+    "Rhode Island",
+    "1959",
+    "U.S.",
+    "station"
+  ],
+  "relations": [
+    [
+      "WARV",
+      "is a",
+      "radio station"
+    ],
+    [
+      "WARV",
+      "is in",
+      "U.S."
+    ],
+    [
+      "station",
+      "is located in",
+      "city of Rhode Island"
+    ],
+    [
+      "WARV",
+      "was founded in",
+      "1959"
+    ],
+    [
+      "city of Rhode Island",
+      "is in",
+      "Rhode Island"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was founded in",
+    "is a",
+    "is located in"
+  ]
+}

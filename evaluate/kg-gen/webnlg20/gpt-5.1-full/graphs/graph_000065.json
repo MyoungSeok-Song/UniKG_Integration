@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "The Quine Tapes",
+    "rock",
+    "Missouri",
+    "The Velvet Underground",
+    "St. Louis, Missouri, United States",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The Quine Tapes",
+      "was produced by",
+      "The Velvet Underground"
+    ],
+    [
+      "The Quine Tapes",
+      "has genre",
+      "rock"
+    ],
+    [
+      "St. Louis",
+      "is located in",
+      "Missouri"
+    ],
+    [
+      "The Quine Tapes",
+      "was produced by",
+      "St. Louis, Missouri, United States"
+    ],
+    [
+      "Missouri",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was produced by",
+    "has genre"
+  ]
+}

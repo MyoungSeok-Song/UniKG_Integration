@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "biology",
+    "Agrilinae",
+    "taxon",
+    "Agrilini",
+    "Tribe"
+  ],
+  "relations": [
+    [
+      "Agrilini",
+      "is a tribe in",
+      "biology"
+    ],
+    [
+      "Agrilini",
+      "belongs to",
+      "Agrilinae"
+    ],
+    [
+      "Agrilini",
+      "belongs to",
+      "taxon"
+    ],
+    [
+      "Agrilini",
+      "belongs to",
+      "Tribe"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is a tribe in"
+  ]
+}

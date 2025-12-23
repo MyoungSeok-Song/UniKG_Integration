@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Swedish Final repository for radioactive operational waste",
+    "nuclear power plant",
+    "radioactive operational waste",
+    "Sweden",
+    "company",
+    "Forsmark Nuclear Power Plant",
+    "Vattenfall",
+    "Forsmark"
+  ],
+  "relations": [
+    [
+      "Forsmark Nuclear Power Plant",
+      "is the site of",
+      "Swedish Final repository for radioactive operational waste"
+    ],
+    [
+      "company",
+      "mainly owned by",
+      "Vattenfall"
+    ],
+    [
+      "Forsmark Nuclear Power Plant",
+      "located in",
+      "Forsmark"
+    ],
+    [
+      "Forsmark Nuclear Power Plant",
+      "is a",
+      "nuclear power plant"
+    ],
+    [
+      "Forsmark Nuclear Power Plant",
+      "operated by",
+      "company"
+    ],
+    [
+      "Swedish Final repository for radioactive operational waste",
+      "is for",
+      "radioactive operational waste"
+    ],
+    [
+      "Forsmark Nuclear Power Plant",
+      "located in",
+      "Sweden"
+    ]
+  ],
+  "edges": [
+    "is the site of",
+    "is for",
+    "is a",
+    "operated by",
+    "mainly owned by",
+    "located in"
+  ]
+}

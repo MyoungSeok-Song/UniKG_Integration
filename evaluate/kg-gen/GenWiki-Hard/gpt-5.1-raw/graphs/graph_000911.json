@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Santa Rosa Group",
+    "fossils",
+    "Guatemala",
+    "geologic group",
+    "Permian period"
+  ],
+  "relations": [
+    [
+      "Santa Rosa Group",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Permian period"
+    ],
+    [
+      "Santa Rosa Group",
+      "is a",
+      "geologic group"
+    ],
+    [
+      "Santa Rosa Group",
+      "is located in",
+      "Guatemala"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "preserves",
+    "is a",
+    "date back to"
+  ]
+}

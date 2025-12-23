@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "writer",
+    "composer",
+    "poet",
+    "Vigo",
+    "Martin Codax",
+    "1300"
+  ],
+  "relations": [
+    [
+      "Martin Codax",
+      "was born in",
+      "Vigo"
+    ],
+    [
+      "Martin Codax",
+      "was born in year",
+      "1300"
+    ],
+    [
+      "Martin Codax",
+      "was a",
+      "poet"
+    ],
+    [
+      "Martin Codax",
+      "was a",
+      "composer"
+    ],
+    [
+      "Martin Codax",
+      "was a",
+      "writer"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was born in year",
+    "was a"
+  ]
+}

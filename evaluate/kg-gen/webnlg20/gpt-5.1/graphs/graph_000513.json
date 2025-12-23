@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Expect A Miracle",
+    "instrumental album",
+    "Brian Kelly"
+  ],
+  "relations": [
+    [
+      "Brian Kelly",
+      "produced",
+      "instrumental album"
+    ],
+    [
+      "Expect A Miracle",
+      "is",
+      "instrumental album"
+    ],
+    [
+      "Brian Kelly",
+      "produced",
+      "Expect A Miracle"
+    ]
+  ],
+  "edges": [
+    "is",
+    "produced"
+  ]
+}

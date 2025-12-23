@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "2015 Campeonato Brasileiro Série C",
+    "Arapiraca",
+    "ground",
+    "Agremiação Sportiva Arapiraquense",
+    "17000 members",
+    "Estadio Municipal Coaracy da Mata Fonseca"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has stadium",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "is based in",
+      "Arapiraca"
+    ],
+    [
+      "ground",
+      "has stadium",
+      "Agremiação Sportiva Arapiraquense"
+    ],
+    [
+      "2015 Campeonato Brasileiro Série C",
+      "is edition of",
+      "2015 Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "competed in",
+      "2015 Campeonato Brasileiro Série C"
+    ],
+    [
+      "Arapiraca",
+      "has stadium",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "has stadium",
+      "Agremiação Sportiva Arapiraquense"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ]
+  ],
+  "edges": [
+    "is edition of",
+    "competed in",
+    "has stadium",
+    "is based in",
+    "has"
+  ]
+}

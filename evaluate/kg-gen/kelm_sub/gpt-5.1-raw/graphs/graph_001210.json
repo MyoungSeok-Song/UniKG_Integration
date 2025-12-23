@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "lacrosse player",
+    "Tom Schreiber",
+    "24 February 1992"
+  ],
+  "relations": [
+    [
+      "Tom Schreiber",
+      "is a",
+      "human being"
+    ],
+    [
+      "Tom Schreiber",
+      "was born on",
+      "24 February 1992"
+    ],
+    [
+      "Tom Schreiber",
+      "is a",
+      "lacrosse player"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

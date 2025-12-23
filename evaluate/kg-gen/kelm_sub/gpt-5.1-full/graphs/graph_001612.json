@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "BRCA1",
+    "chromosome 17",
+    "protein coding gene",
+    "BRCA1 interacting protein C-terminal helicase 1"
+  ],
+  "relations": [
+    [
+      "BRCA1 interacting protein C-terminal helicase 1",
+      "is found on",
+      "chromosome 17"
+    ],
+    [
+      "BRCA1 interacting protein C-terminal helicase 1",
+      "is a",
+      "protein coding gene"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is found on"
+  ]
+}

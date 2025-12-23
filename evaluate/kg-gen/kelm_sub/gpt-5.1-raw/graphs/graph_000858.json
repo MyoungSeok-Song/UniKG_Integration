@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "PAM 100B",
+    "June 1994",
+    "PAM 100B Individual Lifting Vehicle",
+    "US",
+    "Individual Lifting Vehicle",
+    "aircraft"
+  ],
+  "relations": [
+    [
+      "PAM 100B Individual Lifting Vehicle",
+      "is a",
+      "aircraft"
+    ],
+    [
+      "PAM 100B Individual Lifting Vehicle",
+      "was first flown in",
+      "June 1994"
+    ],
+    [
+      "PAM 100B Individual Lifting Vehicle",
+      "is from",
+      "US"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was first flown in",
+    "is a"
+  ]
+}

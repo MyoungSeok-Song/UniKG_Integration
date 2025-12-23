@@ -1,0 +1,137 @@
+{
+  "entities": [
+    "speech syntax",
+    "English newspaper texts",
+    "discriminative model",
+    "labeled data",
+    "dependents",
+    "Czech newspaper texts",
+    "traditional n-gram models",
+    "complex tree structures",
+    "unlabeled corpus",
+    "French broadcast news transcriptions",
+    "sparse selectional preferences",
+    "basic syntactic knowledge",
+    "new research direction",
+    "head word",
+    "target unlabeled corpus",
+    "hand-crafted rules",
+    "annotated training corpus",
+    "the model",
+    "posterior",
+    "weakly supervised dependency parser",
+    "rules",
+    "lack of structures",
+    "Bayesian inference"
+  ],
+  "relations": [
+    [
+      "new research direction",
+      "addresses",
+      "lack of structures"
+    ],
+    [
+      "the model",
+      "is evaluated on",
+      "English newspaper texts"
+    ],
+    [
+      "posterior",
+      "encodes",
+      "sparse selectional preferences"
+    ],
+    [
+      "complex tree structures",
+      "maximize",
+      "posterior"
+    ],
+    [
+      "the model",
+      "is evaluated on",
+      "Czech newspaper texts"
+    ],
+    [
+      "target unlabeled corpus",
+      "is a",
+      "unlabeled corpus"
+    ],
+    [
+      "hand-crafted rules",
+      "encode",
+      "basic syntactic knowledge"
+    ],
+    [
+      "weakly supervised dependency parser",
+      "does not rely on",
+      "annotated training corpus"
+    ],
+    [
+      "lack of structures",
+      "is in",
+      "traditional n-gram models"
+    ],
+    [
+      "Bayesian inference",
+      "samples",
+      "rules"
+    ],
+    [
+      "posterior",
+      "belongs to",
+      "discriminative model"
+    ],
+    [
+      "the model",
+      "is validated on",
+      "French broadcast news transcriptions"
+    ],
+    [
+      "posterior",
+      "is defined on",
+      "target unlabeled corpus"
+    ],
+    [
+      "Bayesian inference",
+      "creates",
+      "complex tree structures"
+    ],
+    [
+      "hand-crafted rules",
+      "replace",
+      "labeled data"
+    ],
+    [
+      "sparse selectional preferences",
+      "relate",
+      "head word"
+    ],
+    [
+      "sparse selectional preferences",
+      "relate",
+      "dependents"
+    ],
+    [
+      "weakly supervised dependency parser",
+      "can model",
+      "speech syntax"
+    ]
+  ],
+  "edges": [
+    "encode",
+    "creates",
+    "samples",
+    "maximize",
+    "replace",
+    "is in",
+    "does not rely on",
+    "belongs to",
+    "is a",
+    "is evaluated on",
+    "can model",
+    "relate",
+    "is validated on",
+    "encodes",
+    "addresses",
+    "is defined on"
+  ]
+}

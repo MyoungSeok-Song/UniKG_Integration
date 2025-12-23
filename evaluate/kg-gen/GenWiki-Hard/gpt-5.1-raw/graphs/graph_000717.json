@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "municipality",
+    "autonomous community of Catalonia",
+    "province of Tarragona",
+    "Creixell",
+    "Tarragona",
+    "Catalonia",
+    "Spain"
+  ],
+  "relations": [
+    [
+      "autonomous community of Catalonia",
+      "is",
+      "Catalonia"
+    ],
+    [
+      "province of Tarragona",
+      "is in",
+      "Catalonia"
+    ],
+    [
+      "Creixell",
+      "is in",
+      "autonomous community of Catalonia"
+    ],
+    [
+      "Creixell",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Creixell",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Creixell",
+      "is in",
+      "province of Tarragona"
+    ],
+    [
+      "province of Tarragona",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Creixell",
+      "is in",
+      "Catalonia"
+    ],
+    [
+      "autonomous community of Catalonia",
+      "is in",
+      "Spain"
+    ],
+    [
+      "province of Tarragona",
+      "is in",
+      "autonomous community of Catalonia"
+    ],
+    [
+      "Catalonia",
+      "is in",
+      "Spain"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a"
+  ]
+}

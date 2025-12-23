@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Mermaid",
+    "rhythm and blues",
+    "Train",
+    "reggae",
+    "song"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "reggae",
+      "has stylistic origin in",
+      "rhythm and blues"
+    ],
+    [
+      "Mermaid",
+      "is written in genre",
+      "reggae"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is written in genre",
+    "has stylistic origin in",
+    "is by"
+  ]
+}

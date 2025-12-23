@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Bangladesh",
+    "Rangamati District",
+    "major national park",
+    "Kaptai National Park"
+  ],
+  "relations": [
+    [
+      "Kaptai National Park",
+      "is a national park of",
+      "Bangladesh"
+    ],
+    [
+      "Kaptai National Park",
+      "is a",
+      "major national park"
+    ],
+    [
+      "Kaptai National Park",
+      "is situated in",
+      "Rangamati District"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a national park of",
+    "is situated in"
+  ]
+}

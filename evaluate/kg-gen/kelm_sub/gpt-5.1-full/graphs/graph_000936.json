@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Serial communication",
+    "data transmission technique",
+    "parallel communication",
+    "transmission"
+  ],
+  "relations": [
+    [
+      "Serial communication",
+      "is opposite of",
+      "parallel communication"
+    ],
+    [
+      "Serial communication",
+      "is a type of",
+      "transmission"
+    ],
+    [
+      "Serial communication",
+      "is a",
+      "data transmission technique"
+    ]
+  ],
+  "edges": [
+    "is opposite of",
+    "is a type of",
+    "is a"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "China",
+    "Yingkou",
+    "Liaoning",
+    "Tiexi Gymnasium",
+    "indoor sporting arena"
+  ],
+  "relations": [
+    [
+      "Liaoning",
+      "is in",
+      "China"
+    ],
+    [
+      "Yingkou",
+      "is in",
+      "Liaoning"
+    ],
+    [
+      "Tiexi Gymnasium",
+      "is a",
+      "indoor sporting arena"
+    ],
+    [
+      "Tiexi Gymnasium",
+      "is located in",
+      "China"
+    ],
+    [
+      "Tiexi Gymnasium",
+      "is located in",
+      "Yingkou"
+    ],
+    [
+      "Tiexi Gymnasium",
+      "is located in",
+      "Liaoning"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "is in"
+  ]
+}

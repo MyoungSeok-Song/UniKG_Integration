@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Nurhan Atasoy",
+    "Turkish national",
+    "Turkey",
+    "Istanbul",
+    "1934-01-01",
+    "Turkish"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "resides in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has nationality",
+      "Turkish national"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "1934-01-01"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "resides in",
+    "has nationality"
+  ]
+}

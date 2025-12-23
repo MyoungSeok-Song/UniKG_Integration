@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Sofia",
+    "association football",
+    "Chetin Sadula",
+    "man",
+    "16 June 1987",
+    "Bulgaria"
+  ],
+  "relations": [
+    [
+      "Chetin Sadula",
+      "was born on",
+      "16 June 1987"
+    ],
+    [
+      "Chetin Sadula",
+      "is a",
+      "man"
+    ],
+    [
+      "Chetin Sadula",
+      "was born in",
+      "Sofia"
+    ],
+    [
+      "Chetin Sadula",
+      "plays association football for",
+      "Bulgaria"
+    ],
+    [
+      "Chetin Sadula",
+      "plays",
+      "association football"
+    ]
+  ],
+  "edges": [
+    "plays",
+    "plays association football for",
+    "was born in",
+    "is a",
+    "was born on"
+  ]
+}

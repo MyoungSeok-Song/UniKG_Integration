@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "electric guitarist",
+    "Electric guitarist Aaron Turner",
+    "Aaron Turner",
+    "Black Metal"
+  ],
+  "relations": [
+    [
+      "Electric guitarist Aaron Turner",
+      "plays",
+      "Black Metal"
+    ],
+    [
+      "Electric guitarist Aaron Turner",
+      "is",
+      "electric guitarist"
+    ],
+    [
+      "Aaron Turner",
+      "is",
+      "electric guitarist"
+    ],
+    [
+      "Aaron Turner",
+      "plays",
+      "Black Metal"
+    ]
+  ],
+  "edges": [
+    "is",
+    "plays"
+  ]
+}

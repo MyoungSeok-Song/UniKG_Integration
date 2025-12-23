@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "April 8, 1981",
+    "director",
+    "Brazilian",
+    "film editor",
+    "Brazil",
+    "Watson Macedo",
+    "July 21, 1919",
+    "producer",
+    "screenwriter"
+  ],
+  "relations": [
+    [
+      "Watson Macedo",
+      "occupation",
+      "producer"
+    ],
+    [
+      "Watson Macedo",
+      "occupation",
+      "director"
+    ],
+    [
+      "Watson Macedo",
+      "died on",
+      "April 8, 1981"
+    ],
+    [
+      "Watson Macedo",
+      "occupation",
+      "screenwriter"
+    ],
+    [
+      "Watson Macedo",
+      "has nationality",
+      "Brazilian"
+    ],
+    [
+      "Watson Macedo",
+      "was born on",
+      "July 21, 1919"
+    ],
+    [
+      "Watson Macedo",
+      "occupation",
+      "film editor"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "died on",
+    "was born on",
+    "occupation"
+  ]
+}

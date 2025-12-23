@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "aerodrome",
+    "area code",
+    "Thurleigh",
+    "08/26",
+    "location",
+    "runway",
+    "concrete",
+    "01234",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has location",
+      "Thurleigh"
+    ],
+    [
+      "aerodrome",
+      "has runway named",
+      "08/26"
+    ],
+    [
+      "Thurleigh",
+      "has area code",
+      "01234"
+    ],
+    [
+      "runway",
+      "named",
+      "08/26"
+    ],
+    [
+      "aerodrome",
+      "is made of",
+      "concrete"
+    ],
+    [
+      "location",
+      "is",
+      "Thurleigh"
+    ],
+    [
+      "location",
+      "of",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "has location",
+    "is",
+    "is made of",
+    "of",
+    "named",
+    "has runway named",
+    "has area code"
+  ]
+}

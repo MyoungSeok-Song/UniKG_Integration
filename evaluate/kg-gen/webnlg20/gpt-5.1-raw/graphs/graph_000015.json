@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "company",
+    "mobile applications",
+    "GMA New Media",
+    "manufacturers",
+    "01-01-2000"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "is a",
+      "company"
+    ],
+    [
+      "company",
+      "founded on",
+      "01-01-2000"
+    ],
+    [
+      "manufacturers",
+      "of",
+      "mobile applications"
+    ],
+    [
+      "GMA New Media",
+      "founded on",
+      "01-01-2000"
+    ],
+    [
+      "GMA New Media",
+      "are manufacturers of",
+      "mobile applications"
+    ],
+    [
+      "GMA New Media",
+      "are",
+      "manufacturers"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "founded on",
+    "are manufacturers of",
+    "of",
+    "are"
+  ]
+}

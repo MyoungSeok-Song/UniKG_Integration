@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "head injuries",
+    "neurological problems",
+    "car accident",
+    "Adnan Latif"
+  ],
+  "relations": [
+    [
+      "Adnan Latif",
+      "was in",
+      "car accident"
+    ],
+    [
+      "Adnan Latif",
+      "suffered",
+      "head injuries"
+    ],
+    [
+      "Adnan Latif",
+      "left with",
+      "neurological problems"
+    ]
+  ],
+  "edges": [
+    "left with",
+    "was in",
+    "suffered"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "album",
+    "The Velvet Underground",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is an",
+      "album"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was produced by",
+      "The Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "United States"
+    ],
+    [
+      "The Velvet Underground",
+      "created",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "created",
+    "was recorded in",
+    "was produced by"
+  ]
+}

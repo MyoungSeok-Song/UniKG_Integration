@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Bedford Autodrome",
+    "EGBF",
+    "ICAO identifier",
+    "1095",
+    "Thurleigh",
+    "runway length",
+    "International Civil Aviation Organization",
+    "MotorSport Vision",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "ICAO identifier",
+      "has code",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "serves",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO identifier",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has",
+      "runway length"
+    ],
+    [
+      "runway length",
+      "has value",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is operated by",
+      "MotorSport Vision"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "EGBF",
+      "is ICAO identifier of",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO identifier",
+      "is assigned by",
+      "International Civil Aviation Organization"
+    ]
+  ],
+  "edges": [
+    "serves",
+    "is operated by",
+    "has value",
+    "is assigned by",
+    "is located in",
+    "is ICAO identifier of",
+    "has",
+    "has ICAO identifier",
+    "has code"
+  ]
+}

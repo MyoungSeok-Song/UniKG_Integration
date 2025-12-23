@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "label",
+    "album",
+    "debut album",
+    "Aicelle Santos",
+    "Make Me Believe",
+    "2005",
+    "GMA Music"
+  ],
+  "relations": [
+    [
+      "debut album",
+      "belongs to",
+      "Aicelle Santos"
+    ],
+    [
+      "Make Me Believe",
+      "is debut album of",
+      "Aicelle Santos"
+    ],
+    [
+      "GMA Music",
+      "is",
+      "label"
+    ],
+    [
+      "GMA Music",
+      "refers to",
+      "GMA Music"
+    ],
+    [
+      "Make Me Believe",
+      "was released under",
+      "GMA Music"
+    ],
+    [
+      "Make Me Believe",
+      "was released in",
+      "2005"
+    ],
+    [
+      "Make Me Believe",
+      "is",
+      "album"
+    ],
+    [
+      "Make Me Believe",
+      "is",
+      "debut album"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "was released under",
+    "is",
+    "was released in",
+    "is debut album of",
+    "belongs to"
+  ]
+}

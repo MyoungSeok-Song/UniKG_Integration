@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Richmond",
+    "Victorian Football League",
+    "Australian rules footballer",
+    "Tony Pastore",
+    "16 April 1966",
+    "VFL"
+  ],
+  "relations": [
+    [
+      "VFL",
+      "stands for",
+      "Victorian Football League"
+    ],
+    [
+      "Victorian Football League",
+      "is abbreviated as",
+      "VFL"
+    ],
+    [
+      "Tony Pastore",
+      "is a",
+      "Australian rules footballer"
+    ],
+    [
+      "Tony Pastore",
+      "was born on",
+      "16 April 1966"
+    ],
+    [
+      "Tony Pastore",
+      "played with",
+      "Richmond"
+    ],
+    [
+      "Richmond",
+      "competed in",
+      "Victorian Football League"
+    ]
+  ],
+  "edges": [
+    "played with",
+    "is abbreviated as",
+    "stands for",
+    "competed in",
+    "is a",
+    "was born on"
+  ]
+}

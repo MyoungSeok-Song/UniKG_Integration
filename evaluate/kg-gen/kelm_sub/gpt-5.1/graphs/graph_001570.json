@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Hamline University School of Law",
+    "Human Resources",
+    "Bachelor of Arts degree",
+    "St. Catherine University",
+    "February 9, 1967",
+    "judge",
+    "Anne McKeig"
+  ],
+  "relations": [
+    [
+      "Anne McKeig",
+      "graduated from",
+      "St. Catherine University"
+    ],
+    [
+      "Anne McKeig",
+      "earned",
+      "Bachelor of Arts degree"
+    ],
+    [
+      "Anne McKeig",
+      "graduated from",
+      "Hamline University School of Law"
+    ],
+    [
+      "Anne McKeig",
+      "was born on",
+      "February 9, 1967"
+    ],
+    [
+      "Bachelor of Arts degree",
+      "is in the field of",
+      "Human Resources"
+    ],
+    [
+      "Anne McKeig",
+      "is a",
+      "judge"
+    ],
+    [
+      "Anne McKeig",
+      "studied",
+      "Human Resources"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is in the field of",
+    "is a",
+    "earned",
+    "studied",
+    "graduated from"
+  ]
+}

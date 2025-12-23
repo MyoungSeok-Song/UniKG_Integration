@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "U.K.",
+    "horse trainer",
+    "human being",
+    "Equestrianism",
+    "December 10th, 1950",
+    "man",
+    "Nicky Henderson"
+  ],
+  "relations": [
+    [
+      "Nicky Henderson",
+      "was born on",
+      "U.K."
+    ],
+    [
+      "horse trainer",
+      "is associated with",
+      "Equestrianism"
+    ],
+    [
+      "Nicky Henderson",
+      "was born on",
+      "December 10th, 1950"
+    ],
+    [
+      "Nicky Henderson",
+      "has field",
+      "Equestrianism"
+    ],
+    [
+      "Nicky Henderson",
+      "has profession",
+      "horse trainer"
+    ],
+    [
+      "Nicky Henderson",
+      "is a",
+      "human being"
+    ],
+    [
+      "Nicky Henderson",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a",
+    "has profession",
+    "is associated with",
+    "has field"
+  ]
+}

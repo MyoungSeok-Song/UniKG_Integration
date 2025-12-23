@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "NFL",
+    "Tennessee Titans",
+    "1989",
+    "Akeem Ayers"
+  ],
+  "relations": [
+    [
+      "Akeem Ayers",
+      "was born in",
+      "1989"
+    ],
+    [
+      "Akeem Ayers",
+      "began his career in",
+      "NFL"
+    ],
+    [
+      "Akeem Ayers",
+      "began his NFL career with",
+      "Tennessee Titans"
+    ]
+  ],
+  "edges": [
+    "began his NFL career with",
+    "began his career in",
+    "was born in"
+  ]
+}

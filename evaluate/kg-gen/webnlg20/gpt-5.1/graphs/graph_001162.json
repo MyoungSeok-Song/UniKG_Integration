@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "Mason School of Business",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "The College of William and Mary",
+      "is current owner of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Mason School of Business",
+      "is current tenant of",
+      "Alan B. Miller Hall"
+    ]
+  ],
+  "edges": [
+    "is current tenant of",
+    "is current owner of"
+  ]
+}

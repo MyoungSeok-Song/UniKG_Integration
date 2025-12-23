@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "Michigan",
+    "parent company",
+    "Detroit",
+    "General Motors",
+    "Pontiac",
+    "car"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "is a",
+      "car"
+    ],
+    [
+      "Pontiac Rageous",
+      "was assembled in",
+      "Detroit"
+    ],
+    [
+      "Pontiac Rageous",
+      "was manufactured by",
+      "Pontiac"
+    ],
+    [
+      "Pontiac Rageous",
+      "was assembled in",
+      "Michigan"
+    ],
+    [
+      "Pontiac",
+      "has parent company",
+      "General Motors"
+    ],
+    [
+      "Pontiac",
+      "has",
+      "parent company"
+    ],
+    [
+      "parent company",
+      "is a",
+      "General Motors"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was manufactured by",
+    "was assembled in",
+    "has parent company",
+    "has"
+  ]
+}

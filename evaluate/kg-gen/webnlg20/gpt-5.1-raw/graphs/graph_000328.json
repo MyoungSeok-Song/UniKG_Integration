@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Thurleigh",
+    "EGBF",
+    "International Civil Aviation Organization",
+    "Peter Ogden",
+    "MotorSport Vision",
+    "MK44",
+    "ICAO",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has ICAO identifier",
+      "EGBF"
+    ],
+    [
+      "International Civil Aviation Organization",
+      "has abbreviation",
+      "ICAO"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "Thurleigh",
+      "has postal code",
+      "MK44"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is operated by",
+      "MotorSport Vision"
+    ],
+    [
+      "MotorSport Vision",
+      "was founded by",
+      "Peter Ogden"
+    ]
+  ],
+  "edges": [
+    "has postal code",
+    "has ICAO identifier",
+    "is operated by",
+    "was founded by",
+    "is located in",
+    "has abbreviation"
+  ]
+}

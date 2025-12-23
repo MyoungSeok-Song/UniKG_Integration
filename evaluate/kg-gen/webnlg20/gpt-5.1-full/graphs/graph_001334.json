@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "composer",
+    "Expect a Miracle",
+    "Pools of Light",
+    "54.56 minutes",
+    "run time",
+    "Brian Kelly",
+    "pianist",
+    "album"
+  ],
+  "relations": [
+    [
+      "54.56 minutes",
+      "is a",
+      "run time"
+    ],
+    [
+      "Expect a Miracle",
+      "has run time",
+      "54.56 minutes"
+    ],
+    [
+      "Brian Kelly",
+      "is a",
+      "composer"
+    ],
+    [
+      "Expect a Miracle",
+      "was preceded by",
+      "Pools of Light"
+    ],
+    [
+      "Pools of Light",
+      "is a",
+      "album"
+    ],
+    [
+      "Brian Kelly",
+      "is a",
+      "pianist"
+    ],
+    [
+      "Expect a Miracle",
+      "was created and produced by",
+      "Brian Kelly"
+    ]
+  ],
+  "edges": [
+    "has run time",
+    "was preceded by",
+    "is a",
+    "was created and produced by"
+  ]
+}

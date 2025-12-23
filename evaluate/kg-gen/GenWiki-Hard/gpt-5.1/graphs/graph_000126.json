@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "La Rochette-du-Buis",
+    "southeastern France",
+    "Drôme department",
+    "commune",
+    "Drôme",
+    "France"
+  ],
+  "relations": [
+    [
+      "Drôme department",
+      "is in",
+      "southeastern France"
+    ],
+    [
+      "La Rochette-du-Buis",
+      "is in",
+      "Drôme department"
+    ],
+    [
+      "Drôme",
+      "is in",
+      "southeastern France"
+    ],
+    [
+      "La Rochette-du-Buis",
+      "is a",
+      "commune"
+    ],
+    [
+      "southeastern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "La Rochette-du-Buis",
+      "is in",
+      "southeastern France"
+    ],
+    [
+      "Drôme department",
+      "is department of",
+      "Drôme"
+    ]
+  ],
+  "edges": [
+    "is department of",
+    "is a",
+    "is part of",
+    "is in"
+  ]
+}

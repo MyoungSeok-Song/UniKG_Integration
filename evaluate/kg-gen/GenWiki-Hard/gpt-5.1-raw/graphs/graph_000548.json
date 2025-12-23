@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "cartoonist",
+    "writer",
+    "Jerry Scott",
+    "May 2 , 1955",
+    "American"
+  ],
+  "relations": [
+    [
+      "Jerry Scott",
+      "is a",
+      "cartoonist"
+    ],
+    [
+      "Jerry Scott",
+      "is a",
+      "writer"
+    ],
+    [
+      "Jerry Scott",
+      "was born on",
+      "May 2 , 1955"
+    ],
+    [
+      "cartoonist",
+      "and",
+      "writer"
+    ],
+    [
+      "Jerry Scott",
+      "is an",
+      "American"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was born on",
+    "and",
+    "is a"
+  ]
+}

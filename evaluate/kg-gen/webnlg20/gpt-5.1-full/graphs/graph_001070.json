@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Super Capers",
+    "Tom Sizemore",
+    "Michael Rooker",
+    "movie",
+    "English"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Super Capers",
+      "is in language",
+      "English"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "is in language",
+    "is a"
+  ]
+}

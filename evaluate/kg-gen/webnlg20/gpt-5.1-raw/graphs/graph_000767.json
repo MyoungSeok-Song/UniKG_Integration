@@ -1,0 +1,92 @@
+{
+  "entities": [
+    "institute",
+    "Hessarghatta Main Road",
+    "Acharya Institute of Technology",
+    "Karnataka",
+    "state of Karnataka",
+    "Mumbai",
+    "Soldevanahalli",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "All India Council for Technical Education",
+    "campus",
+    "Bangalore",
+    "Visvesvaraya Technological University",
+    "Technical Campus status",
+    "Dr. G.P. Prabhukumar",
+    "Bangalore - 560090",
+    "director"
+  ],
+  "relations": [
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "campus",
+      "is located on",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "campus",
+      "is located on",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "institute",
+      "has status",
+      "Technical Campus status"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave status to",
+      "institute"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "state of Karnataka"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated to",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "All India Council for Technical Education",
+      "gave",
+      "Technical Campus status"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has director",
+      "Dr. G.P. Prabhukumar"
+    ],
+    [
+      "campus",
+      "is located in",
+      "Bangalore - 560090"
+    ],
+    [
+      "director",
+      "is",
+      "Dr. G.P. Prabhukumar"
+    ]
+  ],
+  "edges": [
+    "is located on",
+    "has director",
+    "is located in",
+    "gave",
+    "has status",
+    "is affiliated to",
+    "is",
+    "gave status to"
+  ]
+}

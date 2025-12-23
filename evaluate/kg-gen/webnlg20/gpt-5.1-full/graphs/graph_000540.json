@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Turkey",
+    "Nurhan Atasoy",
+    "nationality"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "has nationality in",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has",
+      "nationality"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "has",
+    "has nationality in"
+  ]
+}

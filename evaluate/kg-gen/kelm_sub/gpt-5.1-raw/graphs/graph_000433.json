@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "television station",
+    "1995",
+    "WPGA-TV"
+  ],
+  "relations": [
+    [
+      "WPGA-TV",
+      "is a",
+      "television station"
+    ],
+    [
+      "WPGA-TV",
+      "was founded in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is a"
+  ]
+}

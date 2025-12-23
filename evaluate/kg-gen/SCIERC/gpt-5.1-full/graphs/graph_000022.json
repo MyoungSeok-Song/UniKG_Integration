@@ -1,0 +1,147 @@
+{
+  "entities": [
+    "conversational nature of email communication",
+    "sentence extraction",
+    "documents",
+    "genres",
+    "email summarization",
+    "summary",
+    "documents of certain genres",
+    "necessary segments of dialogue",
+    "question-answer pairs",
+    "email communication",
+    "features",
+    "email-threads",
+    "approach to summarization",
+    "lexical similarity of discourse segments",
+    "paper",
+    "utterances"
+  ],
+  "relations": [
+    [
+      "documents of certain genres",
+      "have",
+      "genres"
+    ],
+    [
+      "lexical similarity of discourse segments",
+      "is used for",
+      "question-answer pairs"
+    ],
+    [
+      "conversational nature of email communication",
+      "is a property of",
+      "email communication"
+    ],
+    [
+      "sentence extraction",
+      "is a",
+      "approach to summarization"
+    ],
+    [
+      "features",
+      "are based on",
+      "structure of email-threads"
+    ],
+    [
+      "documents of certain genres",
+      "are",
+      "documents"
+    ],
+    [
+      "lexical similarity of discourse segments",
+      "is a property of",
+      "utterances"
+    ],
+    [
+      "question-answer pairs",
+      "targets",
+      "question-answer pairs"
+    ],
+    [
+      "approach to summarization",
+      "is used for",
+      "summary"
+    ],
+    [
+      "features",
+      "are",
+      "features"
+    ],
+    [
+      "question-answer pairs",
+      "occur in",
+      "email communication"
+    ],
+    [
+      "sentence extraction",
+      "may not capture",
+      "necessary segments of dialogue"
+    ],
+    [
+      "necessary segments of dialogue",
+      "would make coherent",
+      "summary"
+    ],
+    [
+      "utterances",
+      "are made in",
+      "email communication"
+    ],
+    [
+      "features",
+      "is used for",
+      "lexical similarity of discourse segments"
+    ],
+    [
+      "email summarization",
+      "is a",
+      "email summarization"
+    ],
+    [
+      "question-answer pairs",
+      "is used for",
+      "email communication"
+    ],
+    [
+      "sentence extraction",
+      "is used for",
+      "documents of certain genres"
+    ],
+    [
+      "structure of email-threads",
+      "is structure of",
+      "email-threads"
+    ],
+    [
+      "paper",
+      "presents",
+      "question-answer pairs"
+    ],
+    [
+      "necessary segments of dialogue",
+      "are",
+      "utterances"
+    ],
+    [
+      "question-answer pairs",
+      "targets",
+      "email summarization"
+    ]
+  ],
+  "edges": [
+    "would make coherent",
+    "is a",
+    "is structure of",
+    "is used for",
+    "presents",
+    "are made in",
+    "targets",
+    "\"is a\"",
+    "occur in",
+    "have",
+    "is a property of",
+    "are based on",
+    "may not capture"
+  ]
+}

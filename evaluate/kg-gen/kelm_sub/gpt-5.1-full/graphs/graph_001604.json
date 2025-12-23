@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "football player",
+    "13 June 1982",
+    "Saudi Arabia",
+    "Saudi Arabia men's national football team",
+    "Saudi Arabian",
+    "Bader Al-Kharashi"
+  ],
+  "relations": [
+    [
+      "Bader Al-Kharashi",
+      "is a",
+      "football player"
+    ],
+    [
+      "Bader Al-Kharashi",
+      "has nationality",
+      "Saudi Arabian"
+    ],
+    [
+      "Bader Al-Kharashi",
+      "plays for",
+      "Saudi Arabia men's national football team"
+    ],
+    [
+      "Bader Al-Kharashi",
+      "was born on",
+      "13 June 1982"
+    ],
+    [
+      "Saudi Arabia men's national football team",
+      "represents",
+      "Saudi Arabia"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "plays for",
+    "represents",
+    "has nationality"
+  ]
+}

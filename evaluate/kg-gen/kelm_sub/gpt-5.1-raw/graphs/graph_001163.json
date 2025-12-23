@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Tropical Queensland",
+    "state of Queensland",
+    "Queensland",
+    "The Museum of Tropical Queensland",
+    "Museum of Tropical Queensland",
+    "maritime museum",
+    "Australia",
+    "1987"
+  ],
+  "relations": [
+    [
+      "The Museum of Tropical Queensland",
+      "is a",
+      "maritime museum"
+    ],
+    [
+      "The Museum of Tropical Queensland",
+      "is located in",
+      "state of Queensland"
+    ],
+    [
+      "The Museum of Tropical Queensland",
+      "was established in",
+      "1987"
+    ],
+    [
+      "state of Queensland",
+      "is in",
+      "Australia"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is in",
+    "is a",
+    "is located in"
+  ]
+}

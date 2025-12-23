@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Fontane-Preis",
+    "poet",
+    "writer",
+    "lawyer",
+    "Alexander Kluge",
+    "man"
+  ],
+  "relations": [
+    [
+      "Alexander Kluge",
+      "is a",
+      "poet"
+    ],
+    [
+      "Alexander Kluge",
+      "is a",
+      "lawyer"
+    ],
+    [
+      "Alexander Kluge",
+      "is a",
+      "man"
+    ],
+    [
+      "Alexander Kluge",
+      "is a",
+      "writer"
+    ],
+    [
+      "Alexander Kluge",
+      "won",
+      "Fontane-Preis"
+    ]
+  ],
+  "edges": [
+    "won",
+    "is a"
+  ]
+}

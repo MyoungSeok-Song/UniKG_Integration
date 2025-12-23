@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Bangalore",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Karnataka",
+    "Visvesvaraya Technological University",
+    "560090",
+    "Hessarghatta Main Road"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "Bangalore",
+      "has postal code",
+      "560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located on",
+      "Karnataka"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located on",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has postal code",
+      "560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located on",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located on",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located on",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ]
+  ],
+  "edges": [
+    "is affiliated with",
+    "is located on",
+    "has postal code"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "mountain",
+    "India",
+    "Kabru",
+    "Mechi Zone",
+    "Khangchendzonga National Park",
+    "Himalayas"
+  ],
+  "relations": [
+    [
+      "Mechi Zone",
+      "located in",
+      "India"
+    ],
+    [
+      "Kabru",
+      "located in",
+      "India"
+    ],
+    [
+      "Kabru",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Kabru",
+      "located in",
+      "Khangchendzonga National Park"
+    ],
+    [
+      "Kabru",
+      "located in",
+      "Himalayas"
+    ],
+    [
+      "Khangchendzonga National Park",
+      "located in",
+      "India"
+    ],
+    [
+      "Kabru",
+      "located in",
+      "Mechi Zone"
+    ],
+    [
+      "Khangchendzonga National Park",
+      "located in",
+      "Mechi Zone"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

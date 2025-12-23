@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Surat district",
+    "state of Gujarat",
+    "municipality",
+    "Surat",
+    "city",
+    "India",
+    "Gujarat",
+    "Chhaprabhatha"
+  ],
+  "relations": [
+    [
+      "Gujarat",
+      "is in",
+      "India"
+    ],
+    [
+      "Surat district",
+      "is in",
+      "state of Gujarat"
+    ],
+    [
+      "state of Gujarat",
+      "is in",
+      "India"
+    ],
+    [
+      "Chhaprabhatha",
+      "is in",
+      "Surat district"
+    ],
+    [
+      "Chhaprabhatha",
+      "is in",
+      "state of Gujarat"
+    ],
+    [
+      "Chhaprabhatha",
+      "is a",
+      "city"
+    ],
+    [
+      "Chhaprabhatha",
+      "is in",
+      "India"
+    ],
+    [
+      "Chhaprabhatha",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

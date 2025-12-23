@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "published luminosity class",
+    "luminosity class",
+    "A5",
+    "spectral type",
+    "21 Camelopardalis"
+  ],
+  "relations": [
+    [
+      "spectral type",
+      "is given as",
+      "A5"
+    ],
+    [
+      "21 Camelopardalis",
+      "has no",
+      "published luminosity class"
+    ],
+    [
+      "spectral type",
+      "for",
+      "21 Camelopardalis"
+    ],
+    [
+      "published luminosity class",
+      "is a",
+      "luminosity class"
+    ],
+    [
+      "21 Camelopardalis",
+      "has spectral type",
+      "A5"
+    ]
+  ],
+  "edges": [
+    "has no",
+    "for",
+    "has spectral type",
+    "is given as",
+    "is a"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "entities": [
+    "Bangalore - 560090",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "All India Council for Technical Education",
+    "Technical Campus",
+    "Bangalore",
+    "Soldevanahalli",
+    "Acharya Institute of Technology",
+    "Dr. G. P. Prabhukumar",
+    "Visvesvaraya Technological University",
+    "Institute's director",
+    "700 post graduate students",
+    "Hessarghatta Main Road",
+    "Mumbai",
+    "campus address"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "has about",
+      "700 post graduate students"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "Bangalore - 560090",
+      "is in city",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "campus address"
+    ],
+    [
+      "campus address",
+      "includes road",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "campus address",
+      "includes locality",
+      "Soldevanahalli"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "campus address",
+      "includes road",
+      "Hessarghatta Main Road"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located in",
+      "Mumbai"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has status of",
+      "Technical Campus"
+    ],
+    [
+      "Technical Campus",
+      "status given by",
+      "All India Council for Technical Education"
+    ],
+    [
+      "campus address",
+      "includes city and PIN",
+      "Bangalore - 560090"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "has",
+      "Institute's director"
+    ],
+    [
+      "Institute's director",
+      "is",
+      "Dr. G. P. Prabhukumar"
+    ]
+  ],
+  "edges": [
+    "has about",
+    "is",
+    "includes city and PIN",
+    "is in city",
+    "includes locality",
+    "includes road",
+    "has status of",
+    "is located in",
+    "is affiliated with",
+    "has",
+    "status given by"
+  ]
+}

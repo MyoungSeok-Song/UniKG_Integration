@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "female artist",
+    "Susan Einzig",
+    "Central School of Art and Design"
+  ],
+  "relations": [
+    [
+      "Susan Einzig",
+      "graduated from",
+      "Central School of Art and Design"
+    ],
+    [
+      "Susan Einzig",
+      "is a",
+      "female artist"
+    ],
+    [
+      "Susan Einzig",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "graduated from"
+  ]
+}

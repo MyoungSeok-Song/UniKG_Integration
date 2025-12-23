@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Imagine",
+    "John Lennon",
+    "musical artist",
+    "song"
+  ],
+  "relations": [
+    [
+      "Imagine",
+      "is a",
+      "song"
+    ],
+    [
+      "Imagine",
+      "is a song by",
+      "John Lennon"
+    ],
+    [
+      "John Lennon",
+      "is a",
+      "musical artist"
+    ]
+  ],
+  "edges": [
+    "is a song by",
+    "is a"
+  ]
+}

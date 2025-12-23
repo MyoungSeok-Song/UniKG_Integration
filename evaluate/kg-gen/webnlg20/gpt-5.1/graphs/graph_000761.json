@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Turn Me On",
+    "Honeymoon Killers",
+    "American band",
+    "associated musical group",
+    "musicians",
+    "Pussy Galore",
+    "album Turn Me On"
+  ],
+  "relations": [
+    [
+      "Honeymoon Killers",
+      "is",
+      "American band"
+    ],
+    [
+      "Honeymoon Killers",
+      "self-produced",
+      "Turn Me On"
+    ],
+    [
+      "Honeymoon Killers",
+      "self-produced",
+      "album Turn Me On"
+    ],
+    [
+      "album Turn Me On",
+      "is",
+      "Turn Me On"
+    ],
+    [
+      "musicians",
+      "are from",
+      "associated musical group"
+    ],
+    [
+      "Pussy Galore",
+      "is",
+      "associated musical group"
+    ],
+    [
+      "musicians",
+      "are from",
+      "Pussy Galore"
+    ],
+    [
+      "associated musical group",
+      "is called",
+      "Pussy Galore"
+    ]
+  ],
+  "edges": [
+    "is",
+    "are from",
+    "is called",
+    "self-produced"
+  ]
+}

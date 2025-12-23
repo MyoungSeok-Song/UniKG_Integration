@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Turkey",
+    "Turkish nationality",
+    "area of 783,356 square kilometers",
+    "Resadiye",
+    "Nurhan Atasoy"
+  ],
+  "relations": [
+    [
+      "area of 783,356 square kilometers",
+      "equals",
+      "area of 783,356 square kilometers"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Turkey"
+    ],
+    [
+      "Resadiye",
+      "is located in",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Resadiye"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has nationality",
+      "Turkish nationality"
+    ],
+    [
+      "Turkey",
+      "has area",
+      "area of 783,356 square kilometers"
+    ]
+  ],
+  "edges": [
+    "has area",
+    "was born in",
+    "equals",
+    "has nationality",
+    "is located in"
+  ]
+}

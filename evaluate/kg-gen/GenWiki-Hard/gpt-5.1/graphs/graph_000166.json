@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Bleibeskopf",
+    "Bad Homburg",
+    "Hesse",
+    "hill",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Bleibeskopf",
+      "is a",
+      "hill"
+    ],
+    [
+      "Bleibeskopf",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Bleibeskopf",
+      "is in",
+      "Hesse"
+    ],
+    [
+      "Hesse",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Bleibeskopf",
+      "is northwest of",
+      "Bad Homburg"
+    ]
+  ],
+  "edges": [
+    "is northwest of",
+    "is a",
+    "is in"
+  ]
+}

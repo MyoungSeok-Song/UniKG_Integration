@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Executive Committee Range",
+    "Mintz Peak",
+    "Antarctica",
+    "mountain"
+  ],
+  "relations": [
+    [
+      "Executive Committee Range",
+      "is in",
+      "Antarctica"
+    ],
+    [
+      "Mintz Peak",
+      "is in",
+      "Executive Committee Range"
+    ],
+    [
+      "Mintz Peak",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Mintz Peak",
+      "is in",
+      "Antarctica"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

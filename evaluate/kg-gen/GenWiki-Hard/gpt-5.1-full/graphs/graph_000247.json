@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Médéa Province",
+    "commune",
+    "3366",
+    "town",
+    "1998 census",
+    "El Ouinet",
+    "Algeria",
+    "population"
+  ],
+  "relations": [
+    [
+      "El Ouinet",
+      "is a",
+      "commune"
+    ],
+    [
+      "El Ouinet",
+      "has",
+      "population"
+    ],
+    [
+      "1998 census",
+      "reports",
+      "population"
+    ],
+    [
+      "El Ouinet",
+      "is a",
+      "town"
+    ],
+    [
+      "1998 census",
+      "has value",
+      "3366"
+    ],
+    [
+      "Médéa Province",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "El Ouinet",
+      "is in",
+      "Médéa Province"
+    ],
+    [
+      "population",
+      "has value",
+      "3366"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has value",
+    "reports",
+    "is in",
+    "has"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "teacup",
+    "modernism",
+    "Tea cup ballet"
+  ],
+  "relations": [
+    [
+      "Tea cup ballet",
+      "depicts",
+      "teacup"
+    ],
+    [
+      "Tea cup ballet",
+      "is a form of",
+      "modernism"
+    ]
+  ],
+  "edges": [
+    "depicts",
+    "is a form of"
+  ]
+}

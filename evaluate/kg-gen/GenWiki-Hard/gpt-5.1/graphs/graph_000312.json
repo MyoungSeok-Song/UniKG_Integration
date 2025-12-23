@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "daughter",
+    "philologist",
+    "writer",
+    "Romanian",
+    "poet",
+    "Bucharest",
+    "Iulia Hasdeu",
+    "14 November 1869",
+    "Bogdan Petriceicu Hasdeu",
+    "29 September 1888"
+  ],
+  "relations": [
+    [
+      "Iulia Hasdeu",
+      "was born in",
+      "14 November 1869"
+    ],
+    [
+      "Iulia Hasdeu",
+      "was born in",
+      "Bucharest"
+    ],
+    [
+      "Iulia Hasdeu",
+      "died on",
+      "29 September 1888"
+    ],
+    [
+      "Iulia Hasdeu",
+      "died on",
+      "Bucharest"
+    ],
+    [
+      "Iulia Hasdeu",
+      "was a",
+      "poet"
+    ],
+    [
+      "Bogdan Petriceicu Hasdeu",
+      "is a",
+      "philologist"
+    ],
+    [
+      "Bogdan Petriceicu Hasdeu",
+      "is a",
+      "writer"
+    ],
+    [
+      "Iulia Hasdeu",
+      "is a",
+      "daughter"
+    ],
+    [
+      "Iulia Hasdeu",
+      "is daughter of",
+      "Bogdan Petriceicu Hasdeu"
+    ],
+    [
+      "Iulia Hasdeu",
+      "has nationality",
+      "Romanian"
+    ]
+  ],
+  "edges": [
+    "is daughter of",
+    "died on",
+    "was born in",
+    "has nationality",
+    "was a",
+    "is a"
+  ]
+}

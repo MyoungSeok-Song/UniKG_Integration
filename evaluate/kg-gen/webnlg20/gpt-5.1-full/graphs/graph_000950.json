@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Zaoyang",
+    "Nie Haisheng",
+    "Hubei",
+    "Shenzhou 10",
+    "October 13, 1964"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13, 1964"
+    ],
+    [
+      "Shenzhou 10",
+      "is",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 10"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "Zaoyang"
+    ],
+    [
+      "Nie Haisheng",
+      "was born on",
+      "Hubei"
+    ]
+  ],
+  "edges": [
+    "is",
+    "took part in",
+    "was part of",
+    "was born on"
+  ]
+}

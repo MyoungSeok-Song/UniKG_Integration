@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Aglen",
+    "Lukovit Municipality",
+    "Lovech Province",
+    "Bulgaria",
+    "village"
+  ],
+  "relations": [
+    [
+      "Lukovit Municipality",
+      "is in",
+      "Lovech Province"
+    ],
+    [
+      "Aglen",
+      "is in",
+      "Bulgaria"
+    ],
+    [
+      "Lovech Province",
+      "is in",
+      "Bulgaria"
+    ],
+    [
+      "Aglen",
+      "is in",
+      "Lukovit Municipality"
+    ],
+    [
+      "Aglen",
+      "is in",
+      "Lovech Province"
+    ],
+    [
+      "Aglen",
+      "is a",
+      "village"
+    ],
+    [
+      "village",
+      "is in",
+      "Bulgaria"
+    ],
+    [
+      "village",
+      "is in",
+      "Lovech Province"
+    ],
+    [
+      "village",
+      "is in",
+      "Lukovit Municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

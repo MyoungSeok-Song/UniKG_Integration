@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Greater Poland Voivodeship",
+    "village",
+    "Poland",
+    "Gmina Zduny",
+    "Siejew"
+  ],
+  "relations": [
+    [
+      "Siejew",
+      "is located in",
+      "Poland"
+    ],
+    [
+      "Siejew",
+      "is located in",
+      "Greater Poland Voivodeship"
+    ],
+    [
+      "Siejew",
+      "is a",
+      "village"
+    ],
+    [
+      "Siejew",
+      "is in the administrative territory of",
+      "Gmina Zduny"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in the administrative territory of",
+    "is a"
+  ]
+}

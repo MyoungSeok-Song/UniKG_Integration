@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Dijon",
+    "campus of the University of Burgundy",
+    "France",
+    "city of Dijon",
+    "University of Burgundy"
+  ],
+  "relations": [
+    [
+      "campus of the University of Burgundy",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "campus of the University of Burgundy",
+      "is located in",
+      "city of Dijon"
+    ],
+    [
+      "city of Dijon",
+      "is",
+      "Dijon"
+    ],
+    [
+      "city of Dijon",
+      "is located in",
+      "France"
+    ],
+    [
+      "campus of the University of Burgundy",
+      "is located in",
+      "France"
+    ],
+    [
+      "campus of the University of Burgundy",
+      "is campus of",
+      "University of Burgundy"
+    ],
+    [
+      "Dijon",
+      "is located in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is located in",
+    "is campus of"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Andilamena District",
+    "commune",
+    "Maroadabo",
+    "Madagascar"
+  ],
+  "relations": [
+    [
+      "Maroadabo",
+      "is a",
+      "commune"
+    ],
+    [
+      "Maroadabo",
+      "is in",
+      "Madagascar"
+    ],
+    [
+      "Maroadabo",
+      "is in",
+      "Andilamena District"
+    ],
+    [
+      "Andilamena District",
+      "is in",
+      "Madagascar"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

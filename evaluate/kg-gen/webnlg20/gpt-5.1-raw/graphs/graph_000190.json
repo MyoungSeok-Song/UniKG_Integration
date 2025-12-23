@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "professional photographer",
+    "June 14, 1994",
+    "May 2, 1908",
+    "Liselotte Grschebina",
+    "Israeli national",
+    "Karlsruhe",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "May 2, 1908"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli national"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Israel"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "Karlsruhe"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has occupation",
+      "professional photographer"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died on",
+      "June 14, 1994"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "died on",
+    "died in",
+    "was born on",
+    "was born in",
+    "has occupation"
+  ]
+}

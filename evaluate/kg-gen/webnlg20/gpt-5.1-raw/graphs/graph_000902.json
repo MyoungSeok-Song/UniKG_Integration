@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "$30,955",
+    "Super Capers",
+    "Ray Griggs",
+    "Tom Lister Jr.",
+    "film"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was directed and written by",
+      "Ray Griggs"
+    ],
+    [
+      "Ray Griggs",
+      "earned",
+      "$30,955"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Lister Jr."
+    ],
+    [
+      "Super Capers",
+      "is",
+      "film"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "is",
+    "was directed and written by",
+    "earned"
+  ]
+}

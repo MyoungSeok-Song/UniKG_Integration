@@ -1,0 +1,102 @@
+{
+  "entities": [
+    "Magic Kingdom",
+    "Mike Fink Keel Boats",
+    "Walt Disney World Resort",
+    "Rivers of America",
+    "Disneyland Paris",
+    "River Rogue Keel Boats",
+    "Disneyland Park",
+    "Disneyland",
+    "small boats"
+  ],
+  "relations": [
+    [
+      "River Rogue Keel Boats",
+      "were",
+      "small boats"
+    ],
+    [
+      "Mike Fink Keel Boats",
+      "navigated",
+      "Rivers of America"
+    ],
+    [
+      "Mike Fink Keel Boats",
+      "operated at",
+      "Disneyland Park"
+    ],
+    [
+      "Mike Fink Keel Boats",
+      "operated at",
+      "Magic Kingdom"
+    ],
+    [
+      "Disneyland Park",
+      "located at",
+      "Disneyland Paris"
+    ],
+    [
+      "Magic Kingdom",
+      "located at",
+      "Walt Disney World Resort"
+    ],
+    [
+      "Mike Fink Keel Boats",
+      "were",
+      "small boats"
+    ],
+    [
+      "River Rogue Keel Boats",
+      "navigated",
+      "Rivers of America"
+    ],
+    [
+      "River Rogue Keel Boats",
+      "operated at",
+      "Disneyland Park"
+    ],
+    [
+      "River Rogue Keel Boats",
+      "operated at",
+      "Magic Kingdom"
+    ],
+    [
+      "Rivers of America",
+      "located at",
+      "Disneyland Park"
+    ],
+    [
+      "Mike Fink Keel Boats",
+      "operated at",
+      "Disneyland"
+    ],
+    [
+      "Rivers of America",
+      "located at",
+      "Magic Kingdom"
+    ],
+    [
+      "Mike Fink Keel Boats",
+      "also known as",
+      "River Rogue Keel Boats"
+    ],
+    [
+      "River Rogue Keel Boats",
+      "operated at",
+      "Disneyland"
+    ],
+    [
+      "Rivers of America",
+      "located at",
+      "Disneyland"
+    ]
+  ],
+  "edges": [
+    "were",
+    "operated at",
+    "located at",
+    "navigated",
+    "also known as"
+  ]
+}

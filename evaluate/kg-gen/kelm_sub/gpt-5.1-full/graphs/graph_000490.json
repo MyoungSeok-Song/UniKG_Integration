@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "list of episodes",
+    "television series",
+    "Strawberry Panic"
+  ],
+  "relations": [
+    [
+      "list of episodes",
+      "is for",
+      "Strawberry Panic"
+    ],
+    [
+      "list of episodes",
+      "is for",
+      "television series"
+    ],
+    [
+      "Strawberry Panic",
+      "is a",
+      "television series"
+    ]
+  ],
+  "edges": [
+    "is for",
+    "is a"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Indian Institute of Technology Madras",
+    "Stanford University",
+    "Anand Rajaraman",
+    "human being",
+    "businessperson"
+  ],
+  "relations": [
+    [
+      "Anand Rajaraman",
+      "is a",
+      "businessperson"
+    ],
+    [
+      "Anand Rajaraman",
+      "was educated at",
+      "Stanford University"
+    ],
+    [
+      "Anand Rajaraman",
+      "is known as a",
+      "human being"
+    ],
+    [
+      "Anand Rajaraman",
+      "is a",
+      "human being"
+    ],
+    [
+      "Anand Rajaraman",
+      "was educated at",
+      "Indian Institute of Technology Madras"
+    ]
+  ],
+  "edges": [
+    "is known as a",
+    "is a",
+    "was educated at"
+  ]
+}

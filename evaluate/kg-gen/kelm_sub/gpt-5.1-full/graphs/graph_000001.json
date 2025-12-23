@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Poland",
+    "patron saint of Poland",
+    "Andrew Bobola"
+  ],
+  "relations": [
+    [
+      "patron saint of Poland",
+      "of",
+      "Poland"
+    ],
+    [
+      "patron saint of Poland",
+      "is",
+      "Andrew Bobola"
+    ],
+    [
+      "Andrew Bobola",
+      "is patron saint of",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is",
+    "is patron saint of"
+  ]
+}

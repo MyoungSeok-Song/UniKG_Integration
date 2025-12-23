@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "actor",
+    "TV series Men",
+    "Men",
+    "human beings",
+    "Julián Robles",
+    "TV series"
+  ],
+  "relations": [
+    [
+      "Julián Robles",
+      "acts in",
+      "TV series Men"
+    ],
+    [
+      "Julián Robles",
+      "is",
+      "actor"
+    ],
+    [
+      "Men",
+      "is",
+      "TV series"
+    ],
+    [
+      "TV series Men",
+      "is",
+      "TV series"
+    ],
+    [
+      "Julián Robles",
+      "plays",
+      "human beings"
+    ]
+  ],
+  "edges": [
+    "acts in",
+    "is",
+    "plays"
+  ]
+}

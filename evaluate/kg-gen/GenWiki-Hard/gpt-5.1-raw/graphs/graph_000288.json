@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "municipality",
+    "town",
+    "Santander de Quilichao",
+    "Colombia",
+    "Cauca Department"
+  ],
+  "relations": [
+    [
+      "Santander de Quilichao",
+      "is a",
+      "town"
+    ],
+    [
+      "Santander de Quilichao",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Santander de Quilichao",
+      "is in",
+      "Cauca Department"
+    ],
+    [
+      "Cauca Department",
+      "is in",
+      "Colombia"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

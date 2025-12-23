@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "the song Imagine",
+    "Power to the People",
+    "Imagine",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "John Lennon",
+      "wrote",
+      "Imagine"
+    ],
+    [
+      "John Lennon",
+      "wrote",
+      "Power to the People"
+    ],
+    [
+      "the song Imagine",
+      "refers to",
+      "Imagine"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "refers to"
+  ]
+}

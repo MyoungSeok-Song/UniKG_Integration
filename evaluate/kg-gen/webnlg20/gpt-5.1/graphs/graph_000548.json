@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Gdynia",
+    "70.308 kilograms",
+    "Poland",
+    "Piotr Hallmann"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Gdynia"
+    ],
+    [
+      "Gdynia",
+      "is located in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "weighs",
+      "70.308 kilograms"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "weighs",
+    "was born in"
+  ]
+}

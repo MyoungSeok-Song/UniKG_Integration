@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "Tom Simon",
+    "The movie",
+    "Sarah Teale",
+    "Geof Bartz",
+    "Death on a Factory Farm",
+    "HBO"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "was produced by",
+      "Sarah Teale"
+    ],
+    [
+      "Sarah Teale",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was produced by",
+      "Tom Simon"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "was directed by",
+      "Tom Simon"
+    ],
+    [
+      "The movie",
+      "was released by",
+      "HBO"
+    ],
+    [
+      "The movie",
+      "was edited by",
+      "Geof Bartz"
+    ],
+    [
+      "Geof Bartz",
+      "edited",
+      "The movie"
+    ],
+    [
+      "HBO",
+      "released",
+      "The movie"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "was released by",
+    "was directed by",
+    "was edited by",
+    "directed",
+    "released",
+    "edited",
+    "was produced by"
+  ]
+}

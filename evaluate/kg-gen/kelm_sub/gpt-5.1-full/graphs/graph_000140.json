@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "population",
+    "10 people",
+    "Cyprus",
+    "people",
+    "Sarama"
+  ],
+  "relations": [
+    [
+      "Sarama",
+      "is in",
+      "Cyprus"
+    ],
+    [
+      "population",
+      "is",
+      "10 people"
+    ],
+    [
+      "Cyprus",
+      "has population",
+      "10 people"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "has population"
+  ]
+}

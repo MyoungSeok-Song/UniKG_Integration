@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "mirrorless interchangeable-lens camera",
+    "digital camera model",
+    "Fujifilm X-E2",
+    "Fujifilm X-E1",
+    "Fujifilm"
+  ],
+  "relations": [
+    [
+      "Fujifilm X-E1",
+      "is a",
+      "digital camera model"
+    ],
+    [
+      "Fujifilm X-E2",
+      "follows",
+      "Fujifilm X-E1"
+    ],
+    [
+      "Fujifilm X-E1",
+      "is made by",
+      "Fujifilm"
+    ],
+    [
+      "Fujifilm X-E1",
+      "is a",
+      "mirrorless interchangeable-lens camera"
+    ]
+  ],
+  "edges": [
+    "is made by",
+    "is a",
+    "follows"
+  ]
+}

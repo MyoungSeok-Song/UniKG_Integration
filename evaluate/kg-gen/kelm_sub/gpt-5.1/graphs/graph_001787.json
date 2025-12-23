@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Carolina Mallol",
+    "woman",
+    "archaeologist",
+    "1973",
+    "researcher",
+    "Spain",
+    "Harvard University"
+  ],
+  "relations": [
+    [
+      "Carolina Mallol",
+      "is a",
+      "woman"
+    ],
+    [
+      "Carolina Mallol",
+      "graduated from",
+      "Harvard University"
+    ],
+    [
+      "Carolina Mallol",
+      "is a",
+      "researcher"
+    ],
+    [
+      "Carolina Mallol",
+      "was born in year",
+      "1973"
+    ],
+    [
+      "Carolina Mallol",
+      "was born in",
+      "Spain"
+    ],
+    [
+      "Carolina Mallol",
+      "is an",
+      "archaeologist"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was born in year",
+    "was born in",
+    "is a",
+    "graduated from"
+  ]
+}

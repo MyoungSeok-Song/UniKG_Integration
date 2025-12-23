@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Boston Red Sox",
+    "American League",
+    "National League",
+    "N.L.",
+    "A.L.",
+    "4–1",
+    "1916 World Series",
+    "Brooklyn Robins"
+  ],
+  "relations": [
+    [
+      "A.L.",
+      "stands for",
+      "American League"
+    ],
+    [
+      "1916 World Series",
+      "lost by",
+      "Brooklyn Robins"
+    ],
+    [
+      "Boston Red Sox",
+      "over",
+      "Brooklyn Robins"
+    ],
+    [
+      "N.L.",
+      "stands for",
+      "National League"
+    ],
+    [
+      "Brooklyn Robins",
+      "league",
+      "N.L."
+    ],
+    [
+      "Boston Red Sox",
+      "league",
+      "A.L."
+    ],
+    [
+      "1916 World Series",
+      "series score",
+      "4–1"
+    ],
+    [
+      "1916 World Series",
+      "won by",
+      "Boston Red Sox"
+    ]
+  ],
+  "edges": [
+    "stands for",
+    "won by",
+    "league",
+    "over",
+    "series score",
+    "lost by"
+  ]
+}

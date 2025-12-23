@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "producer",
+    "230.05 minutes",
+    "album",
+    "The Quine Tapes",
+    "The Velvet Underground"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was produced by",
+      "The Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has duration",
+      "230.05 minutes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is an",
+      "album"
+    ],
+    [
+      "The Velvet Underground",
+      "created",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ]
+  ],
+  "edges": [
+    "created",
+    "is an",
+    "has duration",
+    "was produced by"
+  ]
+}

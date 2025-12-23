@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Attorney General",
+    "Blackburne's statement",
+    "appointment",
+    "statement",
+    "influence",
+    "Blackburne",
+    "refusal to ratify the appointment"
+  ],
+  "relations": [
+    [
+      "refusal to ratify the appointment",
+      "concerns",
+      "appointment"
+    ],
+    [
+      "influence",
+      "could be wielded by",
+      "Attorney General"
+    ],
+    [
+      "Blackburne's statement",
+      "is",
+      "statement"
+    ],
+    [
+      "Attorney General",
+      "is",
+      "Attorney General"
+    ],
+    [
+      "Blackburne's statement",
+      "is indication of",
+      "influence"
+    ],
+    [
+      "Blackburne's statement",
+      "is statement of",
+      "Blackburne"
+    ],
+    [
+      "statement",
+      "concerns",
+      "refusal to ratify the appointment"
+    ]
+  ],
+  "edges": [
+    "could be wielded by",
+    "concerns",
+    "is statement of",
+    "is indication of",
+    "is"
+  ]
+}

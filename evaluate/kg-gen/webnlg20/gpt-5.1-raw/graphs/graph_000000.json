@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Estádio Municipal Coaracy da Mata Fonseca",
+    "ground",
+    "Alvinegro",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C",
+    "Brazil",
+    "Arapiraca"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is name of",
+      "ground"
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is ground of",
+      "Agremiação Sportiva Arapiraquense"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has nickname",
+      "Alvinegro"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is from",
+      "Brazil"
+    ],
+    [
+      "Estádio Municipal Coaracy da Mata Fonseca",
+      "is in",
+      "Arapiraca"
+    ],
+    [
+      "ground",
+      "is of",
+      "Agremiação Sportiva Arapiraquense"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is in",
+    "is from",
+    "is name of",
+    "has nickname",
+    "plays in league",
+    "is ground of"
+  ]
+}

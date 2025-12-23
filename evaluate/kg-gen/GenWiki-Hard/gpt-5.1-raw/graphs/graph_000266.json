@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Minas Department",
+    "Argentina",
+    "Las Ovejas",
+    "Neuquén Province"
+  ],
+  "relations": [
+    [
+      "Las Ovejas",
+      "is located in",
+      "Minas Department"
+    ],
+    [
+      "Las Ovejas",
+      "is located in",
+      "Argentina"
+    ],
+    [
+      "Neuquén Province",
+      "is located in",
+      "Argentina"
+    ],
+    [
+      "Minas Department",
+      "is located in",
+      "Neuquén Province"
+    ],
+    [
+      "Las Ovejas",
+      "is located in",
+      "Neuquén Province"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "FC Terek Grozny",
+    "185 cm",
+    "Aleksandr Prudnikov",
+    "FC Spartak Moscow",
+    "FC Spartak Moscow's youth team"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "has height",
+      "185 cm"
+    ],
+    [
+      "FC Spartak Moscow's youth team",
+      "is youth team of",
+      "FC Spartak Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "has played for",
+      "FC Spartak Moscow's youth team"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Terek Grozny"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "has played for",
+    "is youth team of",
+    "has height"
+  ]
+}

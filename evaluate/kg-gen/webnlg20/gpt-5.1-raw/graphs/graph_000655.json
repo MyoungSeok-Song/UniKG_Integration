@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Love American Style",
+    "Let It Breed",
+    "Turn Me On",
+    "35.1 minutes"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "was preceded by",
+      "Let It Breed"
+    ],
+    [
+      "Let It Breed",
+      "was preceded by",
+      "Love American Style"
+    ],
+    [
+      "Turn Me On",
+      "has run time",
+      "35.1 minutes"
+    ]
+  ],
+  "edges": [
+    "was preceded by",
+    "has run time"
+  ]
+}

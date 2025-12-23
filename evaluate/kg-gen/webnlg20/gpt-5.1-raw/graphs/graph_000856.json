@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Shenzhou 10",
+    "Shenzhou 6",
+    "Hubei",
+    "Hubei, Zaoyang",
+    "Zaoyang",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "has birthplace",
+      "Hubei, Zaoyang"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in mission",
+      "Shenzhou 6"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of mission",
+      "Shenzhou 10"
+    ]
+  ],
+  "edges": [
+    "was part of mission",
+    "took part in mission",
+    "has birthplace"
+  ]
+}

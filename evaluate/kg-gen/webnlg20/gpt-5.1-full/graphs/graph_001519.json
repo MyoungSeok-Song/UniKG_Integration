@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "January 1st, 1942",
+    "General Relativity",
+    "Brandon Carter",
+    "Dennis William Sciama"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "is the same person as",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1st, 1942"
+    ],
+    [
+      "Brandon Carter",
+      "works in the field of",
+      "General Relativity"
+    ],
+    [
+      "General Relativity",
+      "is a field of",
+      "General Relativity"
+    ]
+  ],
+  "edges": [
+    "is a field of",
+    "was born on",
+    "works in the field of",
+    "had doctoral advisor",
+    "is the same person as"
+  ]
+}

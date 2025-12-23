@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Filipino",
+    "comedian",
+    "July 20, 1971",
+    "Pasay City",
+    "actor",
+    "Diego Llorico",
+    "Diego",
+    "Philippines"
+  ],
+  "relations": [
+    [
+      "Diego",
+      "is a",
+      "Filipino"
+    ],
+    [
+      "Diego",
+      "is an",
+      "actor"
+    ],
+    [
+      "Diego",
+      "is a",
+      "comedian"
+    ],
+    [
+      "Diego Llorico",
+      "was born in",
+      "July 20, 1971"
+    ],
+    [
+      "Diego Llorico",
+      "was born in",
+      "Pasay City"
+    ],
+    [
+      "Diego Llorico",
+      "is also known as",
+      "Diego"
+    ],
+    [
+      "Pasay City",
+      "is located in",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was born in",
+    "is located in",
+    "is a",
+    "is also known as"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "US men's national football team",
+    "head coach",
+    "American football player",
+    "January 6, 1969",
+    "US",
+    "American",
+    "Chris Meidt",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Chris Meidt",
+      "was born on",
+      "January 6, 1969"
+    ],
+    [
+      "Chris Meidt",
+      "was born on",
+      "United States"
+    ],
+    [
+      "Chris Meidt",
+      "has nationality",
+      "American"
+    ],
+    [
+      "US men's national football team",
+      "represents",
+      "US"
+    ],
+    [
+      "Chris Meidt",
+      "is a",
+      "American football player"
+    ],
+    [
+      "head coach",
+      "of",
+      "US men's national football team"
+    ],
+    [
+      "Chris Meidt",
+      "is a",
+      "head coach"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "represents",
+    "of",
+    "has nationality",
+    "is a"
+  ]
+}

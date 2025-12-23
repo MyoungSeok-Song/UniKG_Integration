@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "student of Torah",
+    "precepts",
+    "Jewish precepts",
+    "man",
+    "God",
+    "thought of the Pardes system",
+    "Torah",
+    "interpretations",
+    "man's observance",
+    "Pardes system"
+  ],
+  "relations": [
+    [
+      "Jewish precepts",
+      "are",
+      "precepts"
+    ],
+    [
+      "man's observance",
+      "is observance of",
+      "Jewish precepts"
+    ],
+    [
+      "student of Torah",
+      "ascends through",
+      "thought of the Pardes system"
+    ],
+    [
+      "man",
+      "performs",
+      "man's observance"
+    ],
+    [
+      "thought of the Pardes system",
+      "is thought of",
+      "Pardes system"
+    ],
+    [
+      "man's observance",
+      "belongs to",
+      "man"
+    ],
+    [
+      "student of Torah",
+      "is student of",
+      "Torah"
+    ],
+    [
+      "interpretations",
+      "are understood by",
+      "student of Torah"
+    ],
+    [
+      "God",
+      "desires",
+      "man's observance"
+    ]
+  ],
+  "edges": [
+    "desires",
+    "ascends through",
+    "belongs to",
+    "are",
+    "is thought of",
+    "is observance of",
+    "are understood by",
+    "performs",
+    "is student of"
+  ]
+}

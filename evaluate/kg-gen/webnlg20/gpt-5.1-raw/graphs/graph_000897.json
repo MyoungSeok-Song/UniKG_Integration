@@ -1,0 +1,108 @@
+{
+  "entities": [
+    "building",
+    "Virginia",
+    "The Mason School of Business",
+    "owner",
+    "Robert A.M. Stern",
+    "tenants",
+    "hall",
+    "The College of William and Mary",
+    "101 Ukrop Way",
+    "1st of June 2009",
+    "30th of March 2007",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "building",
+      "started on",
+      "30th of March 2007"
+    ],
+    [
+      "tenants",
+      "role of",
+      "The Mason School of Business"
+    ],
+    [
+      "The College of William and Mary",
+      "is owner of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has tenants",
+      "The Mason School of Business"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction started on",
+      "30th of March 2007"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction completed on",
+      "1st of June 2009"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ],
+    [
+      "hall",
+      "refers to",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "The Mason School of Business",
+      "are tenants of",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "owner",
+      "role of",
+      "The College of William and Mary"
+    ],
+    [
+      "building",
+      "was completed on",
+      "1st of June 2009"
+    ],
+    [
+      "building",
+      "refers to",
+      "Alan B. Miller Hall"
+    ]
+  ],
+  "edges": [
+    "was completed on",
+    "role of",
+    "started on",
+    "is owned by",
+    "is located in",
+    "construction completed on",
+    "is located at",
+    "refers to",
+    "construction started on",
+    "are tenants of",
+    "has tenants",
+    "was designed by",
+    "is owner of"
+  ]
+}

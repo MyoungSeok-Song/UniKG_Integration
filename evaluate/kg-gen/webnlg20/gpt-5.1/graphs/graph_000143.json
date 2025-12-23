@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "orbital period",
+    "June 11, 1929",
+    "418476000000.0",
+    "apoapsis",
+    "1249.6 days",
+    "1147 Stavropolis"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has apoapsis of",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered on",
+      "June 11, 1929"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period of",
+      "1249.6 days"
+    ]
+  ],
+  "edges": [
+    "has apoapsis of",
+    "was discovered on",
+    "has orbital period of"
+  ]
+}

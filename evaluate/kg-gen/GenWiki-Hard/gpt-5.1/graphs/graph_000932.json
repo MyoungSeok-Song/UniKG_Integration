@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Horstsee",
+    "Lower Saxony",
+    "Stade",
+    "lake",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Horstsee",
+      "is in",
+      "Stade"
+    ],
+    [
+      "Horstsee",
+      "is a",
+      "lake"
+    ],
+    [
+      "Horstsee",
+      "is in",
+      "Lower Saxony"
+    ],
+    [
+      "Horstsee",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Stade",
+      "is in",
+      "Lower Saxony"
+    ],
+    [
+      "Lower Saxony",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

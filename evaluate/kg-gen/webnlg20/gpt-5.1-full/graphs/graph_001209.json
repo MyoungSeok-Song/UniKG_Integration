@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "175.26 cm",
+    "Gdynia",
+    "Piotr Hallmann",
+    "Poland",
+    "Central European summer time"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Gdynia"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born in",
+      "Poland"
+    ],
+    [
+      "Piotr Hallmann",
+      "has height",
+      "175.26 cm"
+    ],
+    [
+      "Gdynia",
+      "is in time zone",
+      "Central European summer time"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is in time zone",
+    "has height"
+  ]
+}

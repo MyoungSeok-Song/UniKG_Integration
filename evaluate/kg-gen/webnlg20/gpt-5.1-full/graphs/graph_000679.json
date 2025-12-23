@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Bananaman",
+    "April 15th 1986",
+    "BBC"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "aired on",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "last aired on",
+      "April 15th 1986"
+    ]
+  ],
+  "edges": [
+    "aired on",
+    "last aired on"
+  ]
+}

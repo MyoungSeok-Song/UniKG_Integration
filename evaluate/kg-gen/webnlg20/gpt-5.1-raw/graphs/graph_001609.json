@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "region of Jalisco",
+    "food",
+    "dessert course",
+    "Mexicans",
+    "Bionico",
+    "currency",
+    "Jalisco",
+    "Mexican peso",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Jalisco",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served at",
+      "dessert course"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "region of Jalisco"
+    ],
+    [
+      "currency",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "Mexican peso"
+    ],
+    [
+      "region of Jalisco",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "currency",
+      "is",
+      "Mexican peso"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is found in",
+    "is inhabited by",
+    "is served at",
+    "is",
+    "has currency"
+  ]
+}

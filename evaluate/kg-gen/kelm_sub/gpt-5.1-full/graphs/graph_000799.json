@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Indiana",
+    "United States",
+    "Barton Township",
+    "Gibson County"
+  ],
+  "relations": [
+    [
+      "Gibson County",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Barton Township",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Barton Township",
+      "is located in",
+      "Gibson County"
+    ],
+    [
+      "Gibson County",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Barton Township",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Indiana",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

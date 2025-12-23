@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "CEO",
+    "May 8, 1973",
+    "Tudou.com",
+    "Wang Wei",
+    "Chinese",
+    "August 2012",
+    "Chinese entrepreneur",
+    "Gary Wang",
+    "founder"
+  ],
+  "relations": [
+    [
+      "Wang Wei",
+      "date of birth",
+      "May 8, 1973"
+    ],
+    [
+      "Gary Wang",
+      "has nationality",
+      "Chinese"
+    ],
+    [
+      "CEO",
+      "end date",
+      "August 2012"
+    ],
+    [
+      "Gary Wang",
+      "is a",
+      "Chinese entrepreneur"
+    ],
+    [
+      "Wang Wei",
+      "has nationality",
+      "Chinese"
+    ],
+    [
+      "Gary Wang",
+      "held position",
+      "CEO"
+    ],
+    [
+      "Gary Wang",
+      "is founder of",
+      "Tudou.com"
+    ],
+    [
+      "Wang Wei",
+      "is a",
+      "Chinese entrepreneur"
+    ],
+    [
+      "Wang Wei",
+      "also known as",
+      "Gary Wang"
+    ],
+    [
+      "Tudou.com",
+      "is a",
+      "Tudou.com"
+    ],
+    [
+      "Gary Wang",
+      "also known as",
+      "Wang Wei"
+    ],
+    [
+      "Gary Wang",
+      "date of birth",
+      "May 8, 1973"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "date of birth",
+    "has nationality",
+    "end date",
+    "also known as",
+    "is founder of",
+    "held position"
+  ]
+}

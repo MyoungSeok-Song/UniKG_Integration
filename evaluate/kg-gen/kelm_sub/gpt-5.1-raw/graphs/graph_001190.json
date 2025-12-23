@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "alpine skiing",
+    "freestyle skiing",
+    "human being",
+    "Hiroomi Takizawa",
+    "2010 Winter Olympics"
+  ],
+  "relations": [
+    [
+      "Hiroomi Takizawa",
+      "is a",
+      "human being"
+    ],
+    [
+      "Hiroomi Takizawa",
+      "competed in",
+      "freestyle skiing"
+    ],
+    [
+      "Hiroomi Takizawa",
+      "competed in",
+      "2010 Winter Olympics"
+    ],
+    [
+      "2010 Winter Olympics",
+      "includes sport",
+      "freestyle skiing"
+    ],
+    [
+      "Hiroomi Takizawa",
+      "competed in",
+      "alpine skiing"
+    ],
+    [
+      "2010 Winter Olympics",
+      "includes sport",
+      "alpine skiing"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "includes sport",
+    "is a"
+  ]
+}

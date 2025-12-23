@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Belgium",
+    "2016 Summer Olympics",
+    "Jelle Geens",
+    "26 March 1993",
+    "men's triathlon",
+    "Heusden-Zolder"
+  ],
+  "relations": [
+    [
+      "men's triathlon",
+      "was held at",
+      "2016 Summer Olympics"
+    ],
+    [
+      "Jelle Geens",
+      "was born in",
+      "Heusden-Zolder"
+    ],
+    [
+      "Jelle Geens",
+      "competed in",
+      "men's triathlon"
+    ],
+    [
+      "Jelle Geens",
+      "was born in",
+      "Belgium"
+    ],
+    [
+      "Jelle Geens",
+      "was born on",
+      "26 March 1993"
+    ],
+    [
+      "Jelle Geens",
+      "competed at",
+      "2016 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "was held at",
+    "was born in",
+    "competed at",
+    "was born on"
+  ]
+}

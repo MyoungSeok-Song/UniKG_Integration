@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Nie Haisheng",
+    "fighter pilot",
+    "Shenzhou 6 mission",
+    "Hubei"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "served as",
+      "fighter pilot"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was born in",
+      "Hubei"
+    ],
+    [
+      "fighter pilot",
+      "role in",
+      "Shenzhou 6 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 6 mission"
+    ]
+  ],
+  "edges": [
+    "role in",
+    "served as",
+    "was born in",
+    "was part of",
+    "took part in"
+  ]
+}

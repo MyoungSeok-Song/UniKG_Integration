@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "vertical bicolor flag",
+    "1 April 1999",
+    "country subdivision flag",
+    "Inuksuk",
+    "Nunavut",
+    "five-pointed star",
+    "black",
+    "Flag of Nunavut"
+  ],
+  "relations": [
+    [
+      "Inuksuk",
+      "is colored",
+      "black"
+    ],
+    [
+      "five-pointed star",
+      "is colored",
+      "black"
+    ],
+    [
+      "Flag of Nunavut",
+      "is a",
+      "vertical bicolor flag"
+    ],
+    [
+      "Flag of Nunavut",
+      "was created on",
+      "1 April 1999"
+    ],
+    [
+      "Flag of Nunavut",
+      "features",
+      "five-pointed star"
+    ],
+    [
+      "Flag of Nunavut",
+      "features",
+      "Inuksuk"
+    ],
+    [
+      "Flag of Nunavut",
+      "is a",
+      "country subdivision flag"
+    ]
+  ],
+  "edges": [
+    "features",
+    "was created on",
+    "is colored",
+    "is a"
+  ]
+}

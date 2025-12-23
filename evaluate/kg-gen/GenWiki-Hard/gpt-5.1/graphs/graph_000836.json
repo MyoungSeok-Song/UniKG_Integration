@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "Internet",
+    "Hotline",
+    "Cyprus Safer Internet Hotline",
+    "Cyprus Neuroscience and Technology Institute",
+    "Cyprus",
+    "CNTI",
+    "service",
+    "Cyprus Safer Internet Center project"
+  ],
+  "relations": [
+    [
+      "Cyprus Safer Internet Hotline",
+      "is a",
+      "service"
+    ],
+    [
+      "Hotline",
+      "promotes safe use of",
+      "Internet"
+    ],
+    [
+      "Cyprus Neuroscience and Technology Institute",
+      "is abbreviated as",
+      "CNTI"
+    ],
+    [
+      "Cyprus Safer Internet Hotline",
+      "is referred to as",
+      "Hotline"
+    ],
+    [
+      "Cyprus Safer Internet Hotline",
+      "operates in",
+      "Cyprus"
+    ],
+    [
+      "Cyprus Safer Internet Center project",
+      "is coordinated by",
+      "Cyprus Neuroscience and Technology Institute"
+    ],
+    [
+      "Cyprus Safer Internet Hotline",
+      "is provided by",
+      "Cyprus Safer Internet Center project"
+    ],
+    [
+      "Cyprus Safer Internet Center project",
+      "is coordinated by",
+      "CNTI"
+    ],
+    [
+      "CNTI",
+      "is abbreviation of",
+      "Cyprus Neuroscience and Technology Institute"
+    ],
+    [
+      "Hotline",
+      "promotes safe use of Internet in",
+      "Cyprus"
+    ]
+  ],
+  "edges": [
+    "promotes safe use of Internet in",
+    "is coordinated by",
+    "is abbreviated as",
+    "promotes safe use of",
+    "is a",
+    "operates in",
+    "is abbreviation of",
+    "is provided by",
+    "is referred to as"
+  ]
+}

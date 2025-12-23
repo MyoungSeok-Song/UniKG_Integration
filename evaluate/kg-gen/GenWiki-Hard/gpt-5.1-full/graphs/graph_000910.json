@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Khawzawl",
+    "Champhai district",
+    "Ngaizawl",
+    "Khawzawl R.D. Block",
+    "Mizoram",
+    "village",
+    "India",
+    "Champhai"
+  ],
+  "relations": [
+    [
+      "Ngaizawl",
+      "is a",
+      "village"
+    ],
+    [
+      "Ngaizawl",
+      "is located in",
+      "Khawzawl R.D. Block"
+    ],
+    [
+      "Mizoram",
+      "is located in",
+      "India"
+    ],
+    [
+      "Ngaizawl",
+      "is located in",
+      "Champhai district"
+    ],
+    [
+      "Champhai district",
+      "is located in",
+      "Mizoram"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "species",
+    "Missone's spider gecko",
+    "least concern species",
+    "Rhinogekko family",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Missone's spider gecko",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Missone's spider gecko",
+      "belongs to",
+      "Rhinogekko family"
+    ],
+    [
+      "Missone's spider gecko",
+      "is a",
+      "least concern species"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is a"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "fish",
+    "Pyralidae",
+    "Dipha",
+    "genus"
+  ],
+  "relations": [
+    [
+      "Dipha",
+      "is in",
+      "Pyralidae"
+    ],
+    [
+      "Pyralidae",
+      "includes",
+      "Dipha"
+    ],
+    [
+      "Dipha",
+      "is a",
+      "genus"
+    ],
+    [
+      "Dipha",
+      "is a genus of",
+      "fish"
+    ]
+  ],
+  "edges": [
+    "is a genus of",
+    "is a",
+    "includes",
+    "is in"
+  ]
+}

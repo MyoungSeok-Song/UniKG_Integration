@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "8514837.14 square kilometers",
+    "Hypermarcas",
+    "Sao Paulo",
+    "pharmaceutical company",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Sao Paulo",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Brazil",
+      "has area",
+      "8514837.14 square kilometers"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "pharmaceutical company"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "is located in",
+      "Sao Paulo"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has area",
+    "is located in"
+  ]
+}

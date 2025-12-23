@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "doctoral advisor",
+    "Brandon Carter",
+    "Dennis William Sciama",
+    "general relativity",
+    "January 1st, 1942",
+    "England"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "worked under",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "England"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1st, 1942"
+    ],
+    [
+      "Dennis William Sciama",
+      "has role",
+      "doctoral advisor"
+    ],
+    [
+      "Dennis William Sciama",
+      "had doctoral advisor",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "contributed to field of",
+      "general relativity"
+    ]
+  ],
+  "edges": [
+    "contributed to field of",
+    "worked under",
+    "was born on",
+    "has role",
+    "had doctoral advisor"
+  ]
+}

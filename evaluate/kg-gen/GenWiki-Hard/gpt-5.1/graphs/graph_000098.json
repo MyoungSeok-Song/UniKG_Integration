@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Jura department",
+    "commune",
+    "eastern France",
+    "Écrille",
+    "Jura",
+    "Franche-Comté",
+    "France"
+  ],
+  "relations": [
+    [
+      "Écrille",
+      "is in",
+      "France"
+    ],
+    [
+      "Franche-Comté",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Écrille",
+      "is in",
+      "Jura department"
+    ],
+    [
+      "eastern France",
+      "is in",
+      "France"
+    ],
+    [
+      "Écrille",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Jura department",
+      "is in",
+      "Franche-Comté"
+    ],
+    [
+      "Écrille",
+      "is a",
+      "commune"
+    ],
+    [
+      "Écrille",
+      "is in",
+      "Franche-Comté"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

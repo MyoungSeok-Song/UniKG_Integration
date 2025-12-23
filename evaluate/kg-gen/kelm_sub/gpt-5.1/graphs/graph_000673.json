@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Variimorda flavimana",
+    "Variimorda",
+    "species",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "Variimorda flavimana",
+      "is species of",
+      "Variimorda"
+    ],
+    [
+      "Variimorda flavimana",
+      "is",
+      "species"
+    ],
+    [
+      "Variimorda flavimana",
+      "has parent taxon",
+      "Variimorda"
+    ],
+    [
+      "Variimorda",
+      "is",
+      "parent taxon"
+    ],
+    [
+      "parent taxon",
+      "is",
+      "Variimorda"
+    ],
+    [
+      "Variimorda",
+      "is parent taxon of",
+      "Variimorda flavimana"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is species of",
+    "has parent taxon",
+    "is parent taxon of"
+  ]
+}

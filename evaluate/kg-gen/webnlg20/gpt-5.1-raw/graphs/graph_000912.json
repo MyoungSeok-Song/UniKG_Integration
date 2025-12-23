@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "music",
+    "Death on a Factory Farm",
+    "83 minutes",
+    "HBO",
+    "Jamie Lawrence",
+    "Tom Simon",
+    "film",
+    "Geof Bartz"
+  ],
+  "relations": [
+    [
+      "Jamie Lawrence",
+      "composed",
+      "music"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has duration",
+      "83 minutes"
+    ],
+    [
+      "Geof Bartz",
+      "edited",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed music for",
+      "Death on a Factory Farm"
+    ],
+    [
+      "HBO",
+      "broadcast",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "edited",
+    "directed",
+    "composed music for",
+    "broadcast",
+    "is a",
+    "produced",
+    "has duration",
+    "composed"
+  ]
+}

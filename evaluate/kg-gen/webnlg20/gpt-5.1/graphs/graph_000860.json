@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Bananaman",
+    "1st Baron Reith",
+    "BBC",
+    "John Reith"
+  ],
+  "relations": [
+    [
+      "John Reith",
+      "is",
+      "1st Baron Reith"
+    ],
+    [
+      "John Reith",
+      "founded",
+      "BBC"
+    ],
+    [
+      "BBC",
+      "broadcasted",
+      "Bananaman"
+    ],
+    [
+      "1st Baron Reith",
+      "founded",
+      "BBC"
+    ],
+    [
+      "1st Baron Reith",
+      "is",
+      "John Reith"
+    ]
+  ],
+  "edges": [
+    "is",
+    "founded",
+    "broadcasted"
+  ]
+}

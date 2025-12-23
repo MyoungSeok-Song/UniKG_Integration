@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Haberdashers' Aske's School for Girls",
+    "Mabel Lethbridge",
+    "Catholic Church",
+    "human being",
+    "member"
+  ],
+  "relations": [
+    [
+      "Mabel Lethbridge",
+      "is a member of",
+      "Catholic Church"
+    ],
+    [
+      "Mabel Lethbridge",
+      "was educated at",
+      "Haberdashers' Aske's School for Girls"
+    ],
+    [
+      "Mabel Lethbridge",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a member of",
+    "was educated at"
+  ]
+}

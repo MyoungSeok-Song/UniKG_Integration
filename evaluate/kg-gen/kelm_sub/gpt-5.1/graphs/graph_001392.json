@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "second edition",
+    "1996 CECAFA Cup",
+    "association football competition",
+    "1999 CECAFA Cup",
+    "CECAFA Cup"
+  ],
+  "relations": [
+    [
+      "1999 CECAFA Cup",
+      "was followed by",
+      "1999 CECAFA Cup"
+    ],
+    [
+      "1999 CECAFA Cup",
+      "is edition of",
+      "CECAFA Cup"
+    ],
+    [
+      "1999 CECAFA Cup",
+      "was won by",
+      "1996 CECAFA Cup"
+    ],
+    [
+      "1999 CECAFA Cup",
+      "is",
+      "second edition"
+    ],
+    [
+      "1999 CECAFA Cup",
+      "is",
+      "association football competition"
+    ]
+  ],
+  "edges": [
+    "was won by",
+    "was followed by",
+    "is",
+    "is edition of"
+  ]
+}

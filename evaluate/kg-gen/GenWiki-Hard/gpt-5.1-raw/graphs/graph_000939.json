@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "1987",
+    "1980",
+    "Coburg Giants",
+    "league",
+    "North Melbourne Giants",
+    "second season"
+  ],
+  "relations": [
+    [
+      "Coburg Giants",
+      "changed their name to",
+      "North Melbourne Giants"
+    ],
+    [
+      "Coburg Giants",
+      "changed their name in",
+      "1987"
+    ],
+    [
+      "second season",
+      "is",
+      "1980"
+    ],
+    [
+      "Coburg Giants",
+      "entered the league in",
+      "second season"
+    ],
+    [
+      "North Melbourne Giants",
+      "name change year",
+      "1987"
+    ],
+    [
+      "Coburg Giants",
+      "entered",
+      "league"
+    ]
+  ],
+  "edges": [
+    "is",
+    "changed their name in",
+    "entered the league in",
+    "name change year",
+    "entered",
+    "changed their name to"
+  ]
+}

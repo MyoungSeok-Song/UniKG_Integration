@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Ordovician period",
+    "Colorado",
+    "geologic formation",
+    "fossils",
+    "Fremont Formation"
+  ],
+  "relations": [
+    [
+      "Fremont Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Fremont Formation",
+      "is in",
+      "Colorado"
+    ],
+    [
+      "Fremont Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Ordovician period"
+    ]
+  ],
+  "edges": [
+    "date back to",
+    "is a",
+    "preserves",
+    "is in"
+  ]
+}

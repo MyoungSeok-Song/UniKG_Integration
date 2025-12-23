@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "George Monson",
+    "February 18, 1776",
+    "Lady Anne Monson",
+    "India"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "was a resident of",
+      "India"
+    ],
+    [
+      "India",
+      "had resident",
+      "Lady Anne Monson"
+    ],
+    [
+      "February 18, 1776",
+      "is the death date of",
+      "Lady Anne Monson"
+    ],
+    [
+      "George Monson",
+      "was married to",
+      "Lady Anne Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "February 18, 1776"
+    ],
+    [
+      "Lady Anne Monson",
+      "was married to",
+      "George Monson"
+    ]
+  ],
+  "edges": [
+    "was married to",
+    "died on",
+    "had resident",
+    "is the death date of",
+    "was a resident of"
+  ]
+}

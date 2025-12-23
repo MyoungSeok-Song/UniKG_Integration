@@ -1,0 +1,99 @@
+{
+  "entities": [
+    "record label",
+    "Polydor Records",
+    "Velvet Underground",
+    "music group",
+    "rock music album",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "USA",
+    "Missouri",
+    "230:05",
+    "St. Louis, Missouri, USA"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has",
+      "230:05"
+    ],
+    [
+      "Velvet Underground",
+      "is a",
+      "music group"
+    ],
+    [
+      "Velvet Underground",
+      "produced",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Velvet Underground"
+    ],
+    [
+      "Velvet Underground",
+      "released",
+      "Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released under",
+      "Polydor Records"
+    ],
+    [
+      "230:05",
+      "equals",
+      "230:05"
+    ],
+    [
+      "Polydor Records",
+      "is a",
+      "record label"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "has run time",
+      "230:05"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St. Louis, Missouri, USA"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was produced by",
+      "Velvet Underground"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "is a",
+      "rock music album"
+    ],
+    [
+      "Missouri",
+      "is in",
+      "USA"
+    ],
+    [
+      "St. Louis",
+      "is in",
+      "Missouri"
+    ]
+  ],
+  "edges": [
+    "was recorded in",
+    "released",
+    "was released under",
+    "was released by",
+    "has run time",
+    "was produced by",
+    "has",
+    "equals",
+    "produced",
+    "is in",
+    "is a"
+  ]
+}

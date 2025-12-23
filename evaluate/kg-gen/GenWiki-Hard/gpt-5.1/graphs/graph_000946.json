@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "18 films",
+    "Milan",
+    "Italy",
+    "27 November 1923",
+    "13 November 1995",
+    "Adriana Serra",
+    "Italian film actress",
+    "1943",
+    "1952"
+  ],
+  "relations": [
+    [
+      "Adriana Serra",
+      "was born in",
+      "Italy"
+    ],
+    [
+      "Adriana Serra",
+      "was born in",
+      "27 November 1923"
+    ],
+    [
+      "Adriana Serra",
+      "was a",
+      "Italian film actress"
+    ],
+    [
+      "18 films",
+      "between start year",
+      "1943"
+    ],
+    [
+      "Adriana Serra",
+      "appeared in",
+      "18 films"
+    ],
+    [
+      "Milan",
+      "is in",
+      "Italy"
+    ],
+    [
+      "18 films",
+      "between end year",
+      "1952"
+    ],
+    [
+      "Adriana Serra",
+      "was born in",
+      "Milan"
+    ],
+    [
+      "Adriana Serra",
+      "died on",
+      "13 November 1995"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "was born in",
+    "between start year",
+    "was a",
+    "appeared in",
+    "between end year",
+    "is in"
+  ]
+}

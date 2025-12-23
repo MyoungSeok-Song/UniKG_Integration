@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "Cumbria",
+    "15 February 2004",
+    "runaway wagon",
+    "England",
+    "Tebay",
+    "West Coast Main Line",
+    "four railway workers",
+    "Tebay rail accident"
+  ],
+  "relations": [
+    [
+      "Tebay rail accident",
+      "occurred on",
+      "15 February 2004"
+    ],
+    [
+      "Tebay rail accident",
+      "involved",
+      "four railway workers"
+    ],
+    [
+      "four railway workers",
+      "were working on",
+      "West Coast Main Line"
+    ],
+    [
+      "Tebay rail accident",
+      "occurred near",
+      "Tebay"
+    ],
+    [
+      "Cumbria",
+      "is in",
+      "England"
+    ],
+    [
+      "Tebay rail accident",
+      "occurred in",
+      "England"
+    ],
+    [
+      "four railway workers",
+      "were killed by",
+      "runaway wagon"
+    ],
+    [
+      "Tebay rail accident",
+      "occurred in",
+      "Cumbria"
+    ],
+    [
+      "Tebay",
+      "is in",
+      "England"
+    ],
+    [
+      "Tebay",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Tebay rail accident",
+      "involved",
+      "runaway wagon"
+    ]
+  ],
+  "edges": [
+    "involved",
+    "occurred near",
+    "is in",
+    "occurred on",
+    "were killed by",
+    "occurred in",
+    "were working on"
+  ]
+}

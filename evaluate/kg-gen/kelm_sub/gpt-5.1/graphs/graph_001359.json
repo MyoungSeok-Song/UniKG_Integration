@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Swedish",
+    "human being",
+    "member",
+    "Sweden Democrats",
+    "Erik Almqvist",
+    "He"
+  ],
+  "relations": [
+    [
+      "Erik Almqvist",
+      "is a",
+      "member"
+    ],
+    [
+      "He",
+      "speaks",
+      "Swedish"
+    ],
+    [
+      "Erik Almqvist",
+      "is member of",
+      "Sweden Democrats"
+    ],
+    [
+      "Erik Almqvist",
+      "is a",
+      "human being"
+    ],
+    [
+      "member",
+      "of",
+      "Sweden Democrats"
+    ],
+    [
+      "He",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is member of",
+    "of",
+    "speaks"
+  ]
+}

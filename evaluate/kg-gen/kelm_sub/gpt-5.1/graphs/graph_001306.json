@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Big Moon Ritual",
+    "Blues rock album",
+    "The Magic Door",
+    "second Blues rock album",
+    "Chris Robinson Brotherhood",
+    "2012"
+  ],
+  "relations": [
+    [
+      "second Blues rock album",
+      "is",
+      "Blues rock album"
+    ],
+    [
+      "second Blues rock album",
+      "is from",
+      "Chris Robinson Brotherhood"
+    ],
+    [
+      "Big Moon Ritual",
+      "is by",
+      "Chris Robinson Brotherhood"
+    ],
+    [
+      "Big Moon Ritual",
+      "was released in",
+      "2012"
+    ],
+    [
+      "Big Moon Ritual",
+      "is",
+      "second Blues rock album"
+    ],
+    [
+      "Big Moon Ritual",
+      "was followed by",
+      "The Magic Door"
+    ],
+    [
+      "The Magic Door",
+      "follows",
+      "Big Moon Ritual"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is",
+    "follows",
+    "is by",
+    "is from",
+    "was released in"
+  ]
+}

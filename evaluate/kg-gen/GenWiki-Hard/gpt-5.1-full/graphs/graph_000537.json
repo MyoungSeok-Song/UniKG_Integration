@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Object Desktop",
+    "Object Desktop for OS/2",
+    "OS/2",
+    "ISV",
+    "February 2001",
+    "Stardock"
+  ],
+  "relations": [
+    [
+      "Stardock",
+      "stopped selling",
+      "Object Desktop for OS/2"
+    ],
+    [
+      "Stardock",
+      "stopped selling",
+      "February 2001"
+    ],
+    [
+      "Stardock",
+      "was",
+      "ISV"
+    ],
+    [
+      "Stardock",
+      "was ISV for",
+      "OS/2"
+    ],
+    [
+      "Object Desktop for OS/2",
+      "is version of",
+      "Object Desktop"
+    ]
+  ],
+  "edges": [
+    "is version of",
+    "was",
+    "stopped selling",
+    "was ISV for"
+  ]
+}

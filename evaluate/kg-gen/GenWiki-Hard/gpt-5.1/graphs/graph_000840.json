@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Canadian alternative rock band",
+    "Dilly Dally",
+    "Toronto",
+    "Ontario",
+    "Canada"
+  ],
+  "relations": [
+    [
+      "Dilly Dally",
+      "is from",
+      "Ontario"
+    ],
+    [
+      "Dilly Dally",
+      "is from",
+      "Canada"
+    ],
+    [
+      "Dilly Dally",
+      "is from",
+      "Toronto"
+    ],
+    [
+      "Toronto",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Toronto",
+      "is in",
+      "Ontario"
+    ],
+    [
+      "Dilly Dally",
+      "is a",
+      "Canadian alternative rock band"
+    ],
+    [
+      "Ontario",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is from",
+    "is in"
+  ]
+}

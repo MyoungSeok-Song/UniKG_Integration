@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "region",
+    "language",
+    "predominant language",
+    "Valencian",
+    "Canet d'en Berenguer"
+  ],
+  "relations": [
+    [
+      "Canet d'en Berenguer",
+      "is from",
+      "region"
+    ],
+    [
+      "region",
+      "has predominant language",
+      "Valencian"
+    ],
+    [
+      "predominant language",
+      "is",
+      "Valencian"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has predominant language",
+    "is from"
+  ]
+}

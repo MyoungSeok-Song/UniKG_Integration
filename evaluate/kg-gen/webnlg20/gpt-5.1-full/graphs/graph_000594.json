@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "doctoral advisor",
+    "January 1, 1942",
+    "Brandon Carter",
+    "Carter Constant",
+    "no-hair theorem",
+    "General Relativity",
+    "Dennis William Sciama"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "worked professionally in the field of",
+      "General Relativity"
+    ],
+    [
+      "Brandon Carter",
+      "had doctoral advisor",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "was known for",
+      "Carter Constant"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1, 1942"
+    ],
+    [
+      "Dennis William Sciama",
+      "had doctoral advisor",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "contributed to",
+      "no-hair theorem"
+    ],
+    [
+      "Dennis William Sciama",
+      "had role",
+      "doctoral advisor"
+    ],
+    [
+      "Brandon Carter",
+      "had a",
+      "doctoral advisor"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was known for",
+    "contributed to",
+    "had doctoral advisor",
+    "had role",
+    "had a",
+    "worked professionally in the field of"
+  ]
+}

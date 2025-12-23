@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "April 15th 1986",
+    "London",
+    "John Geering",
+    "BBC",
+    "Bananaman",
+    "Bill Oddie",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "BBC",
+      "located in",
+      "Broadcasting House"
+    ],
+    [
+      "BBC",
+      "located in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "last aired on",
+      "April 15th 1986"
+    ],
+    [
+      "Bill Oddie",
+      "stars in",
+      "Bananaman"
+    ],
+    [
+      "Bananaman",
+      "was broadcast by",
+      "BBC"
+    ],
+    [
+      "Broadcasting House",
+      "located in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "was created by",
+      "John Geering"
+    ]
+  ],
+  "edges": [
+    "was created by",
+    "stars in",
+    "was broadcast by",
+    "located in",
+    "last aired on"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "resource depletion",
+    "substitutes",
+    "resource dependence",
+    "threat"
+  ],
+  "relations": [
+    [
+      "resource depletion",
+      "must be difficult to find",
+      "substitutes"
+    ],
+    [
+      "resource dependence",
+      "is a factor",
+      "resource depletion"
+    ],
+    [
+      "resource depletion",
+      "must be perceived",
+      "threat"
+    ]
+  ],
+  "edges": [
+    "must be perceived",
+    "must be difficult to find",
+    "is a factor"
+  ]
+}

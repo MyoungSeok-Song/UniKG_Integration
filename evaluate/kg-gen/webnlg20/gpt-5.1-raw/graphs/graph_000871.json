@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "The University of Burgundy campus",
+    "1299 students",
+    "doctoral degree",
+    "doctorate degree",
+    "27400 students",
+    "Dijon",
+    "University of Burgundy",
+    "doctoral studies"
+  ],
+  "relations": [
+    [
+      "1299 students",
+      "are a subset of",
+      "27400 students"
+    ],
+    [
+      "1299 students",
+      "are pursuing",
+      "doctorate degree"
+    ],
+    [
+      "The University of Burgundy campus",
+      "is located in",
+      "Dijon"
+    ],
+    [
+      "The University of Burgundy campus",
+      "is home to",
+      "27400 students"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "are pursuing",
+    "are a subset of",
+    "is home to"
+  ]
+}

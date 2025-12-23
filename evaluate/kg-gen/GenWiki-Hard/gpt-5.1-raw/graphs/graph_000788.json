@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Wyoming Highway 130",
+    "Albany",
+    "Wyoming Highway 11",
+    "Centennial",
+    "east of Centennial",
+    "6 miles (9.7 km)",
+    "Wyoming",
+    "northern end"
+  ],
+  "relations": [
+    [
+      "northern end",
+      "is at",
+      "Wyoming Highway 130"
+    ],
+    [
+      "6 miles (9.7 km)",
+      "from",
+      "Centennial"
+    ],
+    [
+      "Wyoming Highway 11",
+      "begins at",
+      "Wyoming Highway 130"
+    ],
+    [
+      "Wyoming Highway 11",
+      "has",
+      "northern end"
+    ],
+    [
+      "Wyoming Highway 130",
+      "is located",
+      "east of Centennial"
+    ],
+    [
+      "Wyoming Highway 11",
+      "travels to",
+      "Albany"
+    ],
+    [
+      "6 miles (9.7 km)",
+      "is distance",
+      "east of Centennial"
+    ]
+  ],
+  "edges": [
+    "is located",
+    "has",
+    "is at",
+    "from",
+    "is distance",
+    "begins at",
+    "travels to"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "currency",
+    "type of dessert",
+    "Cookie",
+    "peso",
+    "Mexico",
+    "Mexicans",
+    "food",
+    "dessert",
+    "granola",
+    "dessert course",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served at",
+      "dessert course"
+    ],
+    [
+      "Cookie",
+      "is a",
+      "type of dessert"
+    ],
+    [
+      "currency",
+      "is a",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "is made with",
+      "granola"
+    ],
+    [
+      "peso",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "food",
+      "is made with",
+      "granola"
+    ],
+    [
+      "food",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "currency",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "type of dessert",
+      "is a",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is found in",
+    "is served at",
+    "is inhabited by",
+    "is made with",
+    "is in"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "London",
+    "October 3, 1983",
+    "BBC",
+    "Broadcasting house",
+    "Bananaman",
+    "April 15, 1986",
+    "Bill Oddie"
+  ],
+  "relations": [
+    [
+      "Broadcasting house",
+      "is located in",
+      "London"
+    ],
+    [
+      "Bananaman",
+      "last aired on",
+      "April 15, 1986"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "Broadcasting house"
+    ],
+    [
+      "Bananaman",
+      "first aired on",
+      "October 3, 1983"
+    ],
+    [
+      "Bananaman",
+      "was broadcast by",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "stars",
+      "Bill Oddie"
+    ]
+  ],
+  "edges": [
+    "first aired on",
+    "is located in",
+    "last aired on",
+    "stars",
+    "was broadcast by"
+  ]
+}

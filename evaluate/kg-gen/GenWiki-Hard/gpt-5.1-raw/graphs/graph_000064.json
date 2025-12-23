@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "canton",
+    "Sigchos",
+    "Sigchos Canton",
+    "Cotopaxi Province",
+    "capital",
+    "town of Sigchos",
+    "Ecuador"
+  ],
+  "relations": [
+    [
+      "Sigchos",
+      "is capital of",
+      "Sigchos Canton"
+    ],
+    [
+      "Sigchos Canton",
+      "is a",
+      "canton"
+    ],
+    [
+      "Sigchos Canton",
+      "is a canton of",
+      "Ecuador"
+    ],
+    [
+      "town of Sigchos",
+      "is",
+      "Sigchos"
+    ],
+    [
+      "Sigchos Canton",
+      "has capital",
+      "Sigchos"
+    ],
+    [
+      "Sigchos Canton",
+      "is located in",
+      "Cotopaxi Province"
+    ],
+    [
+      "Sigchos Canton",
+      "has capital",
+      "town of Sigchos"
+    ]
+  ],
+  "edges": [
+    "is capital of",
+    "is a canton of",
+    "is",
+    "has capital",
+    "is a",
+    "is located in"
+  ]
+}

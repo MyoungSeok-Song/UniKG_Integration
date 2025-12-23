@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "13 parks",
+    "1920",
+    "Young State Park",
+    "Michigan State Parks Commission"
+  ],
+  "relations": [
+    [
+      "Young State Park",
+      "was among",
+      "13 parks"
+    ],
+    [
+      "Michigan State Parks Commission",
+      "was created before",
+      "1920"
+    ],
+    [
+      "13 parks",
+      "were established in",
+      "1920"
+    ]
+  ],
+  "edges": [
+    "was created before",
+    "were established in",
+    "was among"
+  ]
+}

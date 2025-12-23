@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "J.R.R. Tolkien",
+    "The Hobbit",
+    "George Allen & Unwin",
+    "July 29, 1954"
+  ],
+  "relations": [
+    [
+      "The Hobbit",
+      "\"preceded\"",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "\"preceded\"",
+      "The Hobbit"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "\"published\"",
+      "George Allen & Unwin"
+    ],
+    [
+      "George Allen & Unwin",
+      "\"published\"",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released on",
+      "July 29, 1954"
+    ]
+  ],
+  "edges": [
+    "\"published\"",
+    "was released on",
+    "was written by",
+    "\"preceded\""
+  ]
+}

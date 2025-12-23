@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "designer",
+    "Italy",
+    "Turin",
+    "Paola Navone",
+    "woman",
+    "1950"
+  ],
+  "relations": [
+    [
+      "Paola Navone",
+      "was born in",
+      "Italy"
+    ],
+    [
+      "Paola Navone",
+      "was born in",
+      "1950"
+    ],
+    [
+      "Paola Navone",
+      "is a",
+      "designer"
+    ],
+    [
+      "designer",
+      "is a",
+      "woman"
+    ],
+    [
+      "Paola Navone",
+      "was born in",
+      "Turin"
+    ],
+    [
+      "Paola Navone",
+      "is a",
+      "woman"
+    ],
+    [
+      "Paola Navone",
+      "refers to",
+      "Paola Navone"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is a",
+    "was born in"
+  ]
+}

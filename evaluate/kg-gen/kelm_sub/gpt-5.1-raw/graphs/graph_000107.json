@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "milliarcseconds per year",
+    "proper motion",
+    "WASP-34",
+    "-43.900 milliarcseconds per year"
+  ],
+  "relations": [
+    [
+      "WASP-34",
+      "has property",
+      "proper motion"
+    ],
+    [
+      "WASP-34",
+      "has proper motion",
+      "-43.900 milliarcseconds per year"
+    ],
+    [
+      "-43.900 milliarcseconds per year",
+      "has unit",
+      "milliarcseconds per year"
+    ]
+  ],
+  "edges": [
+    "has proper motion",
+    "has property",
+    "has unit"
+  ]
+}

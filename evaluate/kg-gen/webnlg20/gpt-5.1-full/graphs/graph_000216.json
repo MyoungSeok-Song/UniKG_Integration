@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "250,493",
+    "Pontiac Rageous",
+    "1997",
+    "Michigan",
+    "state",
+    "total area",
+    "Pontiac"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "is manufactured by",
+      "Pontiac"
+    ],
+    [
+      "total area",
+      "of",
+      "state"
+    ],
+    [
+      "Pontiac Rageous",
+      "was first produced in",
+      "1997"
+    ],
+    [
+      "250,493",
+      "is",
+      "total area"
+    ],
+    [
+      "Pontiac Rageous",
+      "is assembled in",
+      "Michigan"
+    ],
+    [
+      "Michigan",
+      "is",
+      "state"
+    ],
+    [
+      "Michigan",
+      "has total area",
+      "250,493"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was first produced in",
+    "is manufactured by",
+    "of",
+    "is assembled in",
+    "has total area"
+  ]
+}

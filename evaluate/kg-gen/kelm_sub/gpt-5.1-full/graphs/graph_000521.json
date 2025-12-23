@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "surname",
+    "dish Thapar",
+    "Thapar",
+    "Thapar (disambiguation)",
+    "dish"
+  ],
+  "relations": [
+    [
+      "Thapar",
+      "is a",
+      "dish"
+    ],
+    [
+      "dish Thapar",
+      "is served in",
+      "dish"
+    ],
+    [
+      "dish Thapar",
+      "is a",
+      "dish"
+    ],
+    [
+      "Thapar",
+      "may refer to",
+      "Thapar (disambiguation)"
+    ],
+    [
+      "Thapar",
+      "is a",
+      "surname"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "may refer to",
+    "is served in"
+  ]
+}

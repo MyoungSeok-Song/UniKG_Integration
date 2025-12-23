@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Sweden",
+    "socken",
+    "Alskog",
+    "Alskogs parish",
+    "Gotland Municipality"
+  ],
+  "relations": [
+    [
+      "Gotland Municipality",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Alskog",
+      "is a",
+      "socken"
+    ],
+    [
+      "Alskog",
+      "is in",
+      "Gotland Municipality"
+    ],
+    [
+      "Alskog",
+      "was replaced by",
+      "Alskogs parish"
+    ]
+  ],
+  "edges": [
+    "was replaced by",
+    "is in",
+    "is a"
+  ]
+}

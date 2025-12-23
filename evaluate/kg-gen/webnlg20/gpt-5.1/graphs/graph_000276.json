@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "movie",
+    "282,838 pounds",
+    "Cyril Frankel",
+    "Gilbert Taylor",
+    "94 minutes",
+    "director",
+    "It's Great to Be Young",
+    "cinematographer",
+    "1956"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "accumulated",
+      "282,838 pounds"
+    ],
+    [
+      "94 minutes",
+      "is duration of",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "Gilbert Taylor",
+      "was cinematographer of",
+      "It's Great to Be Young"
+    ],
+    [
+      "282,838 pounds",
+      "is box office of",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "1956",
+      "is release year of",
+      "It's Great to Be Young"
+    ],
+    [
+      "Gilbert Taylor",
+      "was",
+      "cinematographer"
+    ],
+    [
+      "Cyril Frankel",
+      "was",
+      "director"
+    ],
+    [
+      "Cyril Frankel",
+      "was director of",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was cinematographer of",
+    "is release year of",
+    "is box office of",
+    "was released in",
+    "was",
+    "accumulated",
+    "is duration of",
+    "was director of",
+    "has duration"
+  ]
+}

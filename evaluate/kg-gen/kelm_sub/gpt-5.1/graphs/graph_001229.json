@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "U.S.",
+    "album",
+    "A&M Octone Records",
+    "Maroon 5",
+    "record label",
+    "Wipe Your Eyes",
+    "Overexposed album",
+    "song",
+    "Overexposed"
+  ],
+  "relations": [
+    [
+      "Overexposed",
+      "is",
+      "Overexposed album"
+    ],
+    [
+      "Wipe Your Eyes",
+      "is signed to",
+      "A&M Octone Records"
+    ],
+    [
+      "A&M Octone Records",
+      "is",
+      "record label"
+    ],
+    [
+      "Wipe Your Eyes",
+      "is part of",
+      "Overexposed album"
+    ],
+    [
+      "Wipe Your Eyes",
+      "is",
+      "song"
+    ],
+    [
+      "Overexposed",
+      "is an",
+      "album"
+    ],
+    [
+      "Maroon 5",
+      "is from",
+      "U.S."
+    ],
+    [
+      "Overexposed album",
+      "is an",
+      "album"
+    ],
+    [
+      "Maroon 5",
+      "performs",
+      "Wipe Your Eyes"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is an",
+    "is from",
+    "is signed to",
+    "is part of",
+    "performs"
+  ]
+}

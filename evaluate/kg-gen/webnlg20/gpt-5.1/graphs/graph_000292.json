@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Humboldt University",
+    "Darinka Dentcheva",
+    "United States citizen",
+    "January 1, 1958",
+    "Andrzej Piotr Ruszczyński",
+    "1958",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "studied at",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "has birthdate",
+      "January 1, 1958"
+    ],
+    [
+      "Darinka Dentcheva",
+      "has citizenship status",
+      "United States citizen"
+    ],
+    [
+      "Darinka Dentcheva",
+      "theory influenced by",
+      "Andrzej Piotr Ruszczyński"
+    ]
+  ],
+  "edges": [
+    "has birthdate",
+    "theory influenced by",
+    "studied at",
+    "has citizenship status"
+  ]
+}

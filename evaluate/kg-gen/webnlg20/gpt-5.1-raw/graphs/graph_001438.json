@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "The city",
+    "Saint Petersburg",
+    "Soviet Leningrad",
+    "April 27, 1937",
+    "Olga Bondareva",
+    "May 27, 1703"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Soviet Leningrad"
+    ],
+    [
+      "Olga Bondareva",
+      "was born on",
+      "April 27, 1937"
+    ],
+    [
+      "The city",
+      "was founded on",
+      "May 27, 1703"
+    ],
+    [
+      "Olga Bondareva",
+      "died in",
+      "Saint Petersburg"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was founded on",
+    "was born on",
+    "died in"
+  ]
+}

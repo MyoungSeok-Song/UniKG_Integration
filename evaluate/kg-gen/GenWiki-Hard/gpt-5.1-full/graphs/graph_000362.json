@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "state university system",
+    "main autonomous unit",
+    "Philippines",
+    "Bacnotan",
+    "La Union",
+    "Don Mariano Marcos Memorial State University"
+  ],
+  "relations": [
+    [
+      "Don Mariano Marcos Memorial State University",
+      "is referred to as",
+      "Don Mariano Marcos Memorial State University"
+    ],
+    [
+      "Don Mariano Marcos Memorial State University",
+      "has main autonomous unit",
+      "main autonomous unit"
+    ],
+    [
+      "La Union",
+      "is located in",
+      "Philippines"
+    ],
+    [
+      "main autonomous unit",
+      "is located in",
+      "Bacnotan"
+    ],
+    [
+      "state university system",
+      "serves",
+      "La Union"
+    ],
+    [
+      "Bacnotan",
+      "is located in",
+      "La Union"
+    ],
+    [
+      "Don Mariano Marcos Memorial State University",
+      "is pronounced as",
+      "Don Mariano Marcos Memorial State University"
+    ],
+    [
+      "Don Mariano Marcos Memorial State University",
+      "is a",
+      "state university system"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is pronounced as",
+    "serves",
+    "has main autonomous unit",
+    "is referred to as",
+    "is located in"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "flyer",
+    "85-newspaper distribution chain",
+    "11 million copies",
+    "public"
+  ],
+  "relations": [
+    [
+      "11 million copies",
+      "via",
+      "an 85-newspaper distribution chain"
+    ],
+    [
+      "the flyer",
+      "were distributed to",
+      "the public"
+    ],
+    [
+      "11 million copies",
+      "were distributed to",
+      "the public"
+    ],
+    [
+      "the flyer",
+      "via",
+      "an 85-newspaper distribution chain"
+    ]
+  ],
+  "edges": [
+    "were distributed to",
+    "via"
+  ]
+}

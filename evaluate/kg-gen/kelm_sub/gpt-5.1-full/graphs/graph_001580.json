@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "1953",
+    "Humanities",
+    "Pam Long",
+    "woman",
+    "screenwriter",
+    "degree in Humanities",
+    "University of North Alabama"
+  ],
+  "relations": [
+    [
+      "Pam Long",
+      "has degree",
+      "degree in Humanities"
+    ],
+    [
+      "degree in Humanities",
+      "in field",
+      "Humanities"
+    ],
+    [
+      "degree in Humanities",
+      "awarded by",
+      "University of North Alabama"
+    ],
+    [
+      "Pam Long",
+      "is a",
+      "screenwriter"
+    ],
+    [
+      "Pam Long",
+      "graduated from",
+      "University of North Alabama"
+    ],
+    [
+      "Pam Long",
+      "is a",
+      "woman"
+    ],
+    [
+      "Pam Long",
+      "was born in",
+      "1953"
+    ],
+    [
+      "Pam Long",
+      "is same as",
+      "Pam Long"
+    ]
+  ],
+  "edges": [
+    "awarded by",
+    "is a",
+    "was born in",
+    "has degree",
+    "is same as",
+    "graduated from",
+    "in field"
+  ]
+}

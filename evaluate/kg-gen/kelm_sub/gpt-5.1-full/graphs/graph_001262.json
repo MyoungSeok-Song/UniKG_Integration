@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Curragh Camp GAA",
+    "Gaelic football team",
+    "Gaelic football",
+    "sports club",
+    "Republic of Ireland",
+    "club",
+    "County Kildare"
+  ],
+  "relations": [
+    [
+      "Curragh Camp GAA",
+      "is a",
+      "Gaelic football team"
+    ],
+    [
+      "Curragh Camp GAA",
+      "located in",
+      "County Kildare"
+    ],
+    [
+      "Curragh Camp GAA",
+      "located in",
+      "Republic of Ireland"
+    ],
+    [
+      "club",
+      "is a",
+      "Gaelic football team"
+    ],
+    [
+      "Curragh Camp GAA",
+      "is a",
+      "sports club"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

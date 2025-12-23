@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Indonesia",
+    "modern language",
+    "Dabe",
+    "Papua",
+    "Orya-Tor languages"
+  ],
+  "relations": [
+    [
+      "Dabe",
+      "belongs to",
+      "Orya-Tor languages"
+    ],
+    [
+      "Dabe",
+      "belongs to",
+      "Indonesia"
+    ],
+    [
+      "Dabe",
+      "is",
+      "modern language"
+    ],
+    [
+      "Papua",
+      "belongs to",
+      "Indonesia"
+    ],
+    [
+      "Dabe",
+      "belongs to",
+      "Papua"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is"
+  ]
+}

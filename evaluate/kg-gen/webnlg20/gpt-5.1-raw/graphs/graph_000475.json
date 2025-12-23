@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "record label Columbia Records",
+    "hit song Mermaid",
+    "Train",
+    "Sony",
+    "Sony Corporation",
+    "Sony Music Entertainment",
+    "Mermaid",
+    "Columbia Records",
+    "band Train"
+  ],
+  "relations": [
+    [
+      "Sony Corporation",
+      "is also known as",
+      "Sony"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Sony Music Entertainment",
+      "is owned by",
+      "Sony Corporation"
+    ],
+    [
+      "hit song Mermaid",
+      "is by",
+      "band Train"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "band Train"
+    ],
+    [
+      "Mermaid",
+      "is also known as",
+      "hit song Mermaid"
+    ],
+    [
+      "Train",
+      "is also known as",
+      "band Train"
+    ],
+    [
+      "Columbia Records",
+      "is also known as",
+      "record label Columbia Records"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "Columbia Records"
+    ],
+    [
+      "Mermaid",
+      "was released under",
+      "record label Columbia Records"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is owned by",
+    "was released under",
+    "is by"
+  ]
+}

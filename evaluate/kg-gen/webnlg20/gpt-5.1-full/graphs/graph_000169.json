@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "Universal Music Group",
+    "record label",
+    "The Bootleg Series Volume 1",
+    "The Bootleg Series Volume 1: The Quine Tapes"
+  ],
+  "relations": [
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded under",
+      "Universal Music Group"
+    ],
+    [
+      "Universal Music Group",
+      "is a",
+      "record label"
+    ]
+  ],
+  "edges": [
+    "was recorded under",
+    "is a"
+  ]
+}

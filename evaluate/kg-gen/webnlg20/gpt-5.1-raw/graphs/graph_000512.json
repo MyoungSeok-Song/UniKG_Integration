@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Istanbul",
+    "Turkish citizen",
+    "Nurhan Atasoy",
+    "Turkish",
+    "Eastern European Summer Time time zone",
+    "January 1, 1934"
+  ],
+  "relations": [
+    [
+      "Istanbul",
+      "falls in",
+      "Eastern European Summer Time time zone"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turkish citizen"
+    ],
+    [
+      "Turkish citizen",
+      "is",
+      "Turkish"
+    ],
+    [
+      "Nurhan Atasoy",
+      "resides in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "January 1, 1934"
+    ]
+  ],
+  "edges": [
+    "falls in",
+    "is a",
+    "was born on",
+    "was born in",
+    "is",
+    "resides in"
+  ]
+}

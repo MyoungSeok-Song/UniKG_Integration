@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "easy listening album",
+    "Expect a Miracle",
+    "54.56 minutes",
+    "instrumental music",
+    "easy listening",
+    "album"
+  ],
+  "relations": [
+    [
+      "easy listening album",
+      "is a",
+      "album"
+    ],
+    [
+      "Expect a Miracle",
+      "is in genre",
+      "instrumental music"
+    ],
+    [
+      "easy listening album",
+      "is in genre",
+      "easy listening"
+    ],
+    [
+      "Expect a Miracle",
+      "is a",
+      "easy listening album"
+    ],
+    [
+      "album",
+      "has duration",
+      "54.56 minutes"
+    ],
+    [
+      "easy listening album",
+      "has duration",
+      "54.56 minutes"
+    ]
+  ],
+  "edges": [
+    "is in genre",
+    "has duration",
+    "is a"
+  ]
+}

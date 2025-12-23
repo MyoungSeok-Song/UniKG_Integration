@@ -1,0 +1,163 @@
+{
+  "entities": [
+    "two different layers",
+    "object recognition",
+    "detecting reflections",
+    "reflections",
+    "automated technique",
+    "regions containing two different layers",
+    "novel priors",
+    "high detection rate",
+    "image processing techniques",
+    "set of weak detectors",
+    "dense detection maps",
+    "feature points",
+    "motion trajectories",
+    "several layers superimposed over each other",
+    "image sequences",
+    "weak detectors",
+    "occlusion",
+    "layers",
+    "reflection as regions containing two different layers moving over each other",
+    "pathological motion",
+    "sparse detection maps",
+    "strong detector",
+    "motion estimation"
+  ],
+  "relations": [
+    [
+      "reflection as regions containing two different layers moving over each other",
+      "is modeled as",
+      "regions containing two different layers"
+    ],
+    [
+      "strong detector",
+      "is based on",
+      "set of weak detectors"
+    ],
+    [
+      "high detection rate",
+      "with rejection to",
+      "pathological motion"
+    ],
+    [
+      "image processing techniques",
+      "include",
+      "motion estimation"
+    ],
+    [
+      "reflections",
+      "cause failure of",
+      "image processing techniques"
+    ],
+    [
+      "strong detector",
+      "combines",
+      "weak detectors"
+    ],
+    [
+      "automated technique",
+      "analyzes",
+      "motion trajectories"
+    ],
+    [
+      "object recognition",
+      "is an example of",
+      "image processing techniques"
+    ],
+    [
+      "automated technique",
+      "generates",
+      "dense detection maps"
+    ],
+    [
+      "automated technique",
+      "achieves",
+      "high detection rate"
+    ],
+    [
+      "reflections",
+      "consists of",
+      "several layers superimposed over each other"
+    ],
+    [
+      "automated technique",
+      "uses",
+      "novel priors"
+    ],
+    [
+      "automated technique",
+      "is for",
+      "detecting reflections"
+    ],
+    [
+      "detecting reflections",
+      "is applied to",
+      "image sequences"
+    ],
+    [
+      "motion estimation",
+      "is an example of",
+      "image processing techniques"
+    ],
+    [
+      "set of weak detectors",
+      "consists of",
+      "weak detectors"
+    ],
+    [
+      "image processing techniques",
+      "include",
+      "object recognition"
+    ],
+    [
+      "high detection rate",
+      "with rejection to",
+      "occlusion"
+    ],
+    [
+      "regions containing two different layers",
+      "contain",
+      "two different layers"
+    ],
+    [
+      "automated technique",
+      "generates",
+      "sparse detection maps"
+    ],
+    [
+      "several layers superimposed over each other",
+      "are of",
+      "layers"
+    ],
+    [
+      "reflections",
+      "occur in",
+      "image sequences"
+    ],
+    [
+      "motion trajectories",
+      "are of",
+      "feature points"
+    ]
+  ],
+  "edges": [
+    "is applied to",
+    "generates",
+    "are of",
+    "cause failure of",
+    "is modeled as",
+    "uses",
+    "combines",
+    "contain",
+    "occur in",
+    "is for",
+    "analyzes",
+    "achieves",
+    "with rejection to",
+    "is an example of",
+    "is based on",
+    "include",
+    "consists of"
+  ]
+}

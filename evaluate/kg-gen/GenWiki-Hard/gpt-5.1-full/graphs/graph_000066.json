@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Paskenta Formation",
+    "geologic formation",
+    "California",
+    "Cretaceous period",
+    "fossils"
+  ],
+  "relations": [
+    [
+      "Paskenta Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Paskenta Formation",
+      "is in",
+      "California"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Cretaceous period"
+    ],
+    [
+      "Paskenta Formation",
+      "preserves",
+      "fossils"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "preserves",
+    "date back to",
+    "is in"
+  ]
+}

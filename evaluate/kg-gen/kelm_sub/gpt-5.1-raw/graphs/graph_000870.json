@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "geological formation",
+    "Baja California",
+    "Ysidro Formation",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Baja California",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Ysidro Formation",
+      "is located in",
+      "Baja California"
+    ],
+    [
+      "Ysidro Formation",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Ysidro Formation",
+      "is a",
+      "geological formation"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

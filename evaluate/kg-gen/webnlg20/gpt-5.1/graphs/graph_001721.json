@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "wife",
+    "American citizen",
+    "USA",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "United States",
+    "United States Secretary of Health, Education, and Welfare"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "American citizen"
+    ],
+    [
+      "Ruth Ribicoff",
+      "was wife of",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "USA"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "held position",
+      "United States Secretary of Health, Education, and Welfare"
+    ],
+    [
+      "Ruth Ribicoff",
+      "is a",
+      "wife"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was husband of",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "worked in",
+      "USA"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was husband of",
+    "was",
+    "held position",
+    "worked in",
+    "was born in",
+    "was wife of"
+  ]
+}

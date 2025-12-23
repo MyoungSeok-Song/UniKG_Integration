@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Camden Airstrip",
+    "Trinidad",
+    "small airstrip",
+    "Couva"
+  ],
+  "relations": [
+    [
+      "Couva",
+      "is in",
+      "Trinidad"
+    ],
+    [
+      "Camden Airstrip",
+      "is a",
+      "small airstrip"
+    ],
+    [
+      "Camden Airstrip",
+      "is in",
+      "Couva"
+    ],
+    [
+      "Camden Airstrip",
+      "is in",
+      "Trinidad"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

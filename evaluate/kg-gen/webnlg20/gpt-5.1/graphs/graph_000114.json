@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "The BBC",
+    "Steve Bright",
+    "Bananaman"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "was created by",
+      "Steve Bright"
+    ],
+    [
+      "The BBC",
+      "broadcasted",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "was created by",
+    "broadcasted"
+  ]
+}

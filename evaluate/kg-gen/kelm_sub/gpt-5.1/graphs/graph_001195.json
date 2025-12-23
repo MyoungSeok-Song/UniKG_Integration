@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Lukoil",
+    "Russia",
+    "Komi Republic",
+    "Yaregskoye oil field"
+  ],
+  "relations": [
+    [
+      "Yaregskoye oil field",
+      "is operated by",
+      "Lukoil"
+    ],
+    [
+      "Yaregskoye oil field",
+      "is located in",
+      "Russia"
+    ],
+    [
+      "Lukoil",
+      "is based in",
+      "Russia"
+    ],
+    [
+      "Yaregskoye oil field",
+      "is located in",
+      "Komi Republic"
+    ]
+  ],
+  "edges": [
+    "is operated by",
+    "is located in",
+    "is based in"
+  ]
+}

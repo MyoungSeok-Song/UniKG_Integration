@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Adam West",
+    "movie",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "Adam West",
+      "had a main role in",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "had a main role in"
+  ]
+}

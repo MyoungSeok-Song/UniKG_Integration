@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "founder",
+    "Beijing",
+    "Chan Laiwa",
+    "commercial property developers",
+    "Chen Lihua",
+    "Fuwah International Group",
+    "chairman"
+  ],
+  "relations": [
+    [
+      "Fuwah International Group",
+      "is",
+      "commercial property developers"
+    ],
+    [
+      "Chen Lihua",
+      "is also known as",
+      "Chan Laiwa"
+    ],
+    [
+      "Chen Lihua",
+      "is founder of",
+      "Fuwah International Group"
+    ],
+    [
+      "chairman",
+      "role at",
+      "Fuwah International Group"
+    ],
+    [
+      "founder",
+      "role at",
+      "Fuwah International Group"
+    ],
+    [
+      "Fuwah International Group",
+      "is located in",
+      "Beijing"
+    ],
+    [
+      "Chen Lihua",
+      "is",
+      "founder"
+    ],
+    [
+      "Chen Lihua",
+      "is",
+      "chairman"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is also known as",
+    "is founder of",
+    "is located in",
+    "role at"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Extremadura",
+    "Spain",
+    "La Albuera",
+    "village",
+    "Badajoz"
+  ],
+  "relations": [
+    [
+      "La Albuera",
+      "is southeast of",
+      "Badajoz"
+    ],
+    [
+      "La Albuera",
+      "is in",
+      "Spain"
+    ],
+    [
+      "Extremadura",
+      "is in",
+      "Spain"
+    ],
+    [
+      "La Albuera",
+      "is a",
+      "village"
+    ],
+    [
+      "La Albuera",
+      "is in",
+      "Extremadura"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is southeast of",
+    "is in"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "village",
+    "Karnataka",
+    "India",
+    "southern state of Karnataka",
+    "Adepalli"
+  ],
+  "relations": [
+    [
+      "southern state of Karnataka",
+      "is",
+      "Karnataka"
+    ],
+    [
+      "Adepalli",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "southern state of Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Adepalli",
+      "is in",
+      "southern state of Karnataka"
+    ],
+    [
+      "Adepalli",
+      "is in",
+      "India"
+    ],
+    [
+      "Adepalli",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is a"
+  ]
+}

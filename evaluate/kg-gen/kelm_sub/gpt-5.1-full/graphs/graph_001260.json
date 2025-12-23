@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Port Moody",
+    "border",
+    "Canada",
+    "main category",
+    "Coquitlam",
+    "town",
+    "Metro Vancouver Regional District"
+  ],
+  "relations": [
+    [
+      "main category",
+      "for",
+      "Port Moody"
+    ],
+    [
+      "Port Moody",
+      "is on",
+      "border"
+    ],
+    [
+      "Port Moody",
+      "is a",
+      "town"
+    ],
+    [
+      "Port Moody",
+      "is part of",
+      "Metro Vancouver Regional District"
+    ],
+    [
+      "Port Moody",
+      "is on border with",
+      "Coquitlam"
+    ],
+    [
+      "Port Moody",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is on",
+    "is in",
+    "is on border with",
+    "is part of",
+    "for"
+  ]
+}

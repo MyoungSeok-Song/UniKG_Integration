@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "non-performing staff",
+    "music compositions",
+    "July 28, 1994",
+    "Nicholas Brodszky",
+    "movie",
+    "Anatole de Grunwald",
+    "English Without Tears"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "was released on",
+      "July 28, 1994"
+    ],
+    [
+      "movie",
+      "was released on",
+      "July 28, 1994"
+    ],
+    [
+      "non-performing staff",
+      "included",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Nicholas Brodszky",
+      "composed",
+      "music compositions"
+    ],
+    [
+      "movie",
+      "featured",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "featured",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "movie"
+    ],
+    [
+      "movie",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Nicholas Brodszky",
+      "was part of",
+      "non-performing staff"
+    ],
+    [
+      "music compositions",
+      "were composed by",
+      "Nicholas Brodszky"
+    ]
+  ],
+  "edges": [
+    "featured",
+    "was produced by",
+    "is a",
+    "was released on",
+    "were composed by",
+    "was part of",
+    "composed",
+    "included"
+  ]
+}

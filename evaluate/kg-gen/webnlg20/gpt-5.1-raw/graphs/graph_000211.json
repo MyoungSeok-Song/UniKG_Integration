@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Missouri",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "the primary language of the country",
+    "English",
+    "United States",
+    "St Louis"
+  ],
+  "relations": [
+    [
+      "St Louis",
+      "is in",
+      "Missouri"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "United States"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St Louis"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "English"
+    ],
+    [
+      "Missouri",
+      "is in",
+      "United States"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "Missouri"
+    ],
+    [
+      "English",
+      "is",
+      "the primary language of the country"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was recorded in",
+    "is in"
+  ]
+}

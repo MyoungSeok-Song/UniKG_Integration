@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Theater of Eternal Music",
+    "The Velvet Underground band",
+    "musical artists",
+    "associated group"
+  ],
+  "relations": [
+    [
+      "musical artists",
+      "were from",
+      "associated group"
+    ],
+    [
+      "Theater of Eternal Music",
+      "was",
+      "associated group"
+    ],
+    [
+      "The Velvet Underground band",
+      "drew occasional",
+      "musical artists"
+    ],
+    [
+      "associated group",
+      "called",
+      "Theater of Eternal Music"
+    ]
+  ],
+  "edges": [
+    "was",
+    "were from",
+    "drew occasional",
+    "called"
+  ]
+}

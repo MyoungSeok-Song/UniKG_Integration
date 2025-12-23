@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "6 July 1930",
+    "British racing driver",
+    "Ian Burgess",
+    "London",
+    "19 May 2012"
+  ],
+  "relations": [
+    [
+      "Ian Burgess",
+      "died on",
+      "19 May 2012"
+    ],
+    [
+      "Ian Burgess",
+      "was born on",
+      "6 July 1930"
+    ],
+    [
+      "Ian Burgess",
+      "was born in",
+      "London"
+    ],
+    [
+      "Ian Burgess",
+      "was a",
+      "British racing driver"
+    ],
+    [
+      "London",
+      "is birthplace of",
+      "Ian Burgess"
+    ]
+  ],
+  "edges": [
+    "is birthplace of",
+    "was born on",
+    "was a",
+    "died on",
+    "was born in"
+  ]
+}

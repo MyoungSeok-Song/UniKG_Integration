@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "dessert",
+    "raisins",
+    "Bionico",
+    "currency",
+    "Mexico",
+    "dish",
+    "Mexican peso"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ],
+    [
+      "currency",
+      "is a",
+      "Mexican peso"
+    ],
+    [
+      "currency",
+      "in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is served as",
+      "dessert"
+    ],
+    [
+      "Mexico",
+      "has currency",
+      "Mexican peso"
+    ],
+    [
+      "Bionico",
+      "in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "raisins"
+    ]
+  ],
+  "edges": [
+    "has currency",
+    "in",
+    "contains",
+    "is served as",
+    "is a"
+  ]
+}

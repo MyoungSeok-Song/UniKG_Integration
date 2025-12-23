@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "89 minutes",
+    "Nicholas Brodszky",
+    "Harold French",
+    "songs",
+    "English Without Tears",
+    "Anatole de Grunwald",
+    "film",
+    "28th July 1944"
+  ],
+  "relations": [
+    [
+      "songs",
+      "are in",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "was released on",
+      "28th July 1944"
+    ],
+    [
+      "songs",
+      "were composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "was directed by",
+      "Harold French"
+    ],
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "has runtime",
+      "89 minutes"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "are in",
+    "were composed by",
+    "was directed by",
+    "has runtime",
+    "was released on",
+    "was produced by"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Abohm",
+    "physical quantity",
+    "conductance",
+    "Georg Ohm",
+    "electromagnetic unit system",
+    "electrical resistance"
+  ],
+  "relations": [
+    [
+      "Abohm",
+      "is measured in",
+      "electrical resistance"
+    ],
+    [
+      "Abohm",
+      "is a",
+      "physical quantity"
+    ],
+    [
+      "physical quantity",
+      "is measured in",
+      "electrical resistance"
+    ],
+    [
+      "physical quantity",
+      "is measured in",
+      "conductance"
+    ],
+    [
+      "Abohm",
+      "is part of",
+      "electromagnetic unit system"
+    ],
+    [
+      "Abohm",
+      "is named after",
+      "Georg Ohm"
+    ],
+    [
+      "Abohm",
+      "is measured in",
+      "conductance"
+    ]
+  ],
+  "edges": [
+    "is measured in",
+    "is a",
+    "is part of",
+    "is named after"
+  ]
+}

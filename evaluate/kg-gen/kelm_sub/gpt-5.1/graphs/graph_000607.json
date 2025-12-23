@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Deepsix",
+    "Ace Books",
+    "The Engines of God",
+    "English"
+  ],
+  "relations": [
+    [
+      "The Engines of God",
+      "was written in",
+      "English"
+    ],
+    [
+      "The Engines of God",
+      "was followed by",
+      "Deepsix"
+    ],
+    [
+      "The Engines of God",
+      "was published by",
+      "Ace Books"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "was written in",
+    "was published by"
+  ]
+}

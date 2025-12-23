@@ -1,0 +1,144 @@
+{
+  "entities": [
+    "TAG",
+    "HPSG",
+    "elementary structures",
+    "graphs",
+    "dags",
+    "dependency grammars",
+    "rewriting systems",
+    "polarization of the objects of the elementary structures",
+    "strings",
+    "final structure",
+    "combination",
+    "trees",
+    "products of them",
+    "generic mathematical formalism",
+    "various structures",
+    "grammar formalisms",
+    "saturation of the final structure",
+    "objects",
+    "LFG"
+  ],
+  "relations": [
+    [
+      "grammar formalisms",
+      "include",
+      "TAG"
+    ],
+    [
+      "saturation of the final structure",
+      "concerns",
+      "final structure"
+    ],
+    [
+      "grammar formalisms",
+      "simulates",
+      "HPSG"
+    ],
+    [
+      "grammar formalisms",
+      "simulates",
+      "LFG"
+    ],
+    [
+      "generic mathematical formalism",
+      "is a",
+      "grammar formalisms"
+    ],
+    [
+      "grammar formalisms",
+      "simulates",
+      "dependency grammars"
+    ],
+    [
+      "various structures",
+      "include",
+      "dags"
+    ],
+    [
+      "grammar formalisms",
+      "simulates",
+      "rewriting systems"
+    ],
+    [
+      "various structures",
+      "include",
+      "graphs"
+    ],
+    [
+      "various structures",
+      "include",
+      "trees"
+    ],
+    [
+      "various structures",
+      "include",
+      "strings"
+    ],
+    [
+      "grammar formalisms",
+      "simulates",
+      "TAG"
+    ],
+    [
+      "various structures",
+      "include",
+      "products of them"
+    ],
+    [
+      "generic mathematical formalism",
+      "applies to",
+      "combination"
+    ],
+    [
+      "combination",
+      "applies to",
+      "various structures"
+    ],
+    [
+      "grammar formalisms",
+      "include",
+      "HPSG"
+    ],
+    [
+      "grammar formalisms",
+      "include",
+      "dependency grammars"
+    ],
+    [
+      "grammar formalisms",
+      "include",
+      "LFG"
+    ],
+    [
+      "grammar formalisms",
+      "include",
+      "rewriting systems"
+    ],
+    [
+      "polarization of the objects of the elementary structures",
+      "controls",
+      "saturation of the final structure"
+    ],
+    [
+      "grammar formalisms",
+      "simulates",
+      "grammar formalisms"
+    ],
+    [
+      "objects",
+      "belong to",
+      "elementary structures"
+    ]
+  ],
+  "edges": [
+    "controls",
+    "simulates",
+    "is a",
+    "concerns",
+    "include",
+    "applies to",
+    "belong to"
+  ]
+}

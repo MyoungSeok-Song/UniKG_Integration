@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "American video game developer",
+    "March 2001",
+    "California",
+    "financial trouble",
+    "12 years",
+    "BlueSky Software",
+    "Titus Interactive",
+    "1988",
+    "parent company"
+  ],
+  "relations": [
+    [
+      "BlueSky Software",
+      "was situated in",
+      "California"
+    ],
+    [
+      "BlueSky Software",
+      "was in",
+      "American video game developer"
+    ],
+    [
+      "BlueSky Software",
+      "closed in",
+      "March 2001"
+    ],
+    [
+      "BlueSky Software",
+      "had a successful run for",
+      "12 years"
+    ],
+    [
+      "parent company",
+      "was in",
+      "Titus Interactive"
+    ],
+    [
+      "Titus Interactive",
+      "was parent company of",
+      "BlueSky Software"
+    ],
+    [
+      "BlueSky Software",
+      "was formed in",
+      "1988"
+    ],
+    [
+      "Titus Interactive",
+      "was in",
+      "parent company"
+    ],
+    [
+      "parent company",
+      "was in",
+      "financial trouble"
+    ],
+    [
+      "Titus Interactive",
+      "was in",
+      "financial trouble"
+    ]
+  ],
+  "edges": [
+    "closed in",
+    "was in",
+    "was formed in",
+    "had a successful run for",
+    "was parent company of",
+    "was situated in"
+  ]
+}

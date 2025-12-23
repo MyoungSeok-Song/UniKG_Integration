@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Mermaid",
+    "California 37",
+    "Train",
+    "band",
+    "song",
+    "album"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is off",
+      "California 37"
+    ],
+    [
+      "Train",
+      "is a",
+      "band"
+    ],
+    [
+      "Mermaid",
+      "is a",
+      "song"
+    ],
+    [
+      "California 37",
+      "is a",
+      "album"
+    ],
+    [
+      "California 37",
+      "is by",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is off",
+    "is a",
+    "is by"
+  ]
+}

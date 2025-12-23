@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "New Jersey resident",
+    "January 1st, 1958",
+    "Andrzej Piotr Ruszczynski",
+    "stochastic programming",
+    "American citizen",
+    "Humboldt University",
+    "New Jersey",
+    "alma mater",
+    "Darinka Dentcheva",
+    "Mathematical Optimization"
+  ],
+  "relations": [
+    [
+      "New Jersey resident",
+      "resides in",
+      "New Jersey"
+    ],
+    [
+      "Darinka Dentcheva",
+      "works with",
+      "stochastic programming"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is",
+      "American citizen"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is",
+      "New Jersey resident"
+    ],
+    [
+      "alma mater",
+      "is",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "studied at",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is influenced by",
+      "Andrzej Piotr Ruszczynski"
+    ],
+    [
+      "Darinka Dentcheva",
+      "has",
+      "alma mater"
+    ],
+    [
+      "Mathematical Optimization",
+      "is",
+      "Mathematical Optimization"
+    ],
+    [
+      "Darinka Dentcheva",
+      "works with",
+      "Mathematical Optimization"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was born on",
+      "January 1st, 1958"
+    ]
+  ],
+  "edges": [
+    "resides in",
+    "works with",
+    "was born on",
+    "is",
+    "has",
+    "is influenced by",
+    "studied at"
+  ]
+}

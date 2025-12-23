@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Carsten Broe",
+    "association football",
+    "human being",
+    "male",
+    "real name",
+    "name",
+    "sport"
+  ],
+  "relations": [
+    [
+      "Carsten Broe",
+      "has sport",
+      "association football"
+    ],
+    [
+      "Carsten Broe",
+      "has real name",
+      "Carsten Broe"
+    ],
+    [
+      "Carsten Broe",
+      "is a",
+      "human being"
+    ],
+    [
+      "association football",
+      "is a",
+      "sport"
+    ],
+    [
+      "Carsten Broe",
+      "is male version of",
+      "name"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has sport",
+    "is male version of",
+    "has real name"
+  ]
+}

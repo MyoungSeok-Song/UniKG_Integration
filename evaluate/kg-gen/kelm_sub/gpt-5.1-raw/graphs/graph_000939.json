@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "plant taxon",
+    "Clusiaceae family",
+    "plant genus",
+    "Symphonia (moth)",
+    "Symphonia"
+  ],
+  "relations": [
+    [
+      "Symphonia",
+      "belongs to",
+      "Clusiaceae family"
+    ],
+    [
+      "Symphonia (moth)",
+      "is a",
+      "plant genus"
+    ],
+    [
+      "Symphonia",
+      "is different from",
+      "Symphonia (moth)"
+    ],
+    [
+      "Symphonia",
+      "is a",
+      "plant taxon"
+    ],
+    [
+      "Symphonia (moth)",
+      "is different from",
+      "Symphonia"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is different from",
+    "is a"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "region of Jalisco, Mexico",
+    "Bionico",
+    "food dish",
+    "Jalisco",
+    "dessert",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Jalisco",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food dish"
+    ],
+    [
+      "Bionico",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is served in",
+      "region of Jalisco, Mexico"
+    ]
+  ],
+  "edges": [
+    "is served for",
+    "is a",
+    "is served in",
+    "is in"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "American band",
+    "album",
+    "the Honeymoon Killers",
+    "Take It Off!"
+  ],
+  "relations": [
+    [
+      "Take It Off!",
+      "is produced by",
+      "the Honeymoon Killers"
+    ],
+    [
+      "the Honeymoon Killers",
+      "is",
+      "American band"
+    ],
+    [
+      "Take It Off!",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is produced by"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "English",
+    "drama TV series",
+    "United Kingdom",
+    "Intimate Contact"
+  ],
+  "relations": [
+    [
+      "Intimate Contact",
+      "is shown in",
+      "English"
+    ],
+    [
+      "drama TV series",
+      "is from",
+      "United Kingdom"
+    ],
+    [
+      "Intimate Contact",
+      "is a",
+      "drama TV series"
+    ],
+    [
+      "Intimate Contact",
+      "is from",
+      "United Kingdom"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is shown in",
+    "is from"
+  ]
+}

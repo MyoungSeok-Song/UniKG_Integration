@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Blundells Cottage",
+    "National Capital Authority",
+    "Australian Capital Territory",
+    "Australia",
+    "museum"
+  ],
+  "relations": [
+    [
+      "National Capital Authority",
+      "operates",
+      "Blundells Cottage"
+    ],
+    [
+      "Blundells Cottage",
+      "is located in",
+      "Australian Capital Territory"
+    ],
+    [
+      "Blundells Cottage",
+      "is a",
+      "museum"
+    ],
+    [
+      "Blundells Cottage",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Blundells Cottage",
+      "is operated by",
+      "National Capital Authority"
+    ]
+  ],
+  "edges": [
+    "is operated by",
+    "is a",
+    "is located in",
+    "operates"
+  ]
+}

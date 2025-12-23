@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "population density",
+    "1604.0",
+    "Ciudad Ayala city",
+    "Juan Nolasco"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala city",
+      "is led by",
+      "Juan Nolasco"
+    ],
+    [
+      "Ciudad Ayala city",
+      "has population density",
+      "1604.0"
+    ],
+    [
+      "population density",
+      "has value",
+      "1604.0"
+    ],
+    [
+      "population density",
+      "of",
+      "Ciudad Ayala city"
+    ]
+  ],
+  "edges": [
+    "has population density",
+    "has value",
+    "is led by",
+    "of"
+  ]
+}

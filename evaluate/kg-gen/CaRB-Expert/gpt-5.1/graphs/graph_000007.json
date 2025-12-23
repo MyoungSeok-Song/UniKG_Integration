@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "A large gravestone",
+    "over 100 years",
+    "his death",
+    "gravestone",
+    "over 100 years after his death",
+    "1866"
+  ],
+  "relations": [
+    [
+      "1866",
+      "is",
+      "over 100 years after his death"
+    ],
+    [
+      "A large gravestone",
+      "was erected in",
+      "1866"
+    ],
+    [
+      "over 100 years",
+      "is duration since",
+      "his death"
+    ],
+    [
+      "over 100 years after his death",
+      "includes duration",
+      "over 100 years"
+    ],
+    [
+      "over 100 years after his death",
+      "is after",
+      "his death"
+    ]
+  ],
+  "edges": [
+    "includes duration",
+    "was erected in",
+    "is duration since",
+    "is after",
+    "is"
+  ]
+}

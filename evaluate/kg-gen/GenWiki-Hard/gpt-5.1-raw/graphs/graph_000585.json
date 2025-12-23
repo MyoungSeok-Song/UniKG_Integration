@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Germany",
+    "Homburg Cup",
+    "Bad Homburg vor der Höhe",
+    "1894",
+    "Homburg Cup tournament",
+    "Bad Homburg Tennis Club",
+    "August"
+  ],
+  "relations": [
+    [
+      "Homburg Cup tournament",
+      "is usually held in",
+      "August"
+    ],
+    [
+      "Homburg Cup tournament",
+      "was played at",
+      "Bad Homburg Tennis Club"
+    ],
+    [
+      "Bad Homburg Tennis Club",
+      "is located in",
+      "Bad Homburg vor der Höhe"
+    ],
+    [
+      "Bad Homburg vor der Höhe",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Homburg Cup tournament",
+      "was first held in year",
+      "1894"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is usually held in",
+    "was first held in year",
+    "was played at"
+  ]
+}

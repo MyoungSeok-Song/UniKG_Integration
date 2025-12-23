@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "101 Ukrop Way",
+    "Mason School of Business",
+    "Alan B Miller Hall",
+    "Virginia",
+    "United States"
+  ],
+  "relations": [
+    [
+      "101 Ukrop Way",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "Mason School of Business",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Mason School of Business",
+      "is tenant of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has address",
+      "101 Ukrop Way"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is tenant of",
+    "has address"
+  ]
+}

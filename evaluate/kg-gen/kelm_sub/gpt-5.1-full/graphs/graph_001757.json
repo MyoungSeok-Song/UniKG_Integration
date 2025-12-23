@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Hale Horatio Shephard",
+    "judge",
+    "man of letters",
+    "lawyer",
+    "1842",
+    "Eton College",
+    "1842-1921"
+  ],
+  "relations": [
+    [
+      "Hale Horatio Shephard",
+      "is a",
+      "man of letters"
+    ],
+    [
+      "Hale Horatio Shephard",
+      "has lifespan",
+      "1842-1921"
+    ],
+    [
+      "Hale Horatio Shephard",
+      "was born in",
+      "1842"
+    ],
+    [
+      "Hale Horatio Shephard",
+      "is a",
+      "judge"
+    ],
+    [
+      "Hale Horatio Shephard",
+      "is a",
+      "lawyer"
+    ],
+    [
+      "Hale Horatio Shephard",
+      "studied at",
+      "Eton College"
+    ]
+  ],
+  "edges": [
+    "studied at",
+    "is a",
+    "has lifespan",
+    "was born in"
+  ]
+}

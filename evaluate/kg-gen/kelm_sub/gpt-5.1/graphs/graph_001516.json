@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "California",
+    "male",
+    "Calabasas",
+    "poker player",
+    "Sam Stein",
+    "Calabasas, California",
+    "January 11, 1988",
+    "male poker player"
+  ],
+  "relations": [
+    [
+      "Sam Stein",
+      "born on",
+      "January 11, 1988"
+    ],
+    [
+      "Sam Stein",
+      "is a",
+      "poker player"
+    ],
+    [
+      "Sam Stein",
+      "born on",
+      "Calabasas, California"
+    ],
+    [
+      "Sam Stein",
+      "born on",
+      "California"
+    ],
+    [
+      "Sam Stein",
+      "is a",
+      "male poker player"
+    ],
+    [
+      "Sam Stein",
+      "is a",
+      "male"
+    ],
+    [
+      "Sam Stein",
+      "born on",
+      "Calabasas"
+    ]
+  ],
+  "edges": [
+    "born on",
+    "is a"
+  ]
+}

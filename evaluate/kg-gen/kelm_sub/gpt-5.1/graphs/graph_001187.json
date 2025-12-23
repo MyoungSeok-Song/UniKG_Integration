@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Antarctic Treaty area",
+    "Antarctic Peninsula",
+    "headland",
+    "Cape Margerie"
+  ],
+  "relations": [
+    [
+      "Antarctic Peninsula",
+      "is in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Cape Margerie",
+      "is a",
+      "headland"
+    ],
+    [
+      "Cape Margerie",
+      "is on",
+      "Antarctic Peninsula"
+    ],
+    [
+      "Cape Margerie",
+      "is in",
+      "Antarctic Treaty area"
+    ]
+  ],
+  "edges": [
+    "is on",
+    "is in",
+    "is a"
+  ]
+}

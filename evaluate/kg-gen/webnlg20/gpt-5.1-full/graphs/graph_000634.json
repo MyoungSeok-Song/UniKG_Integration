@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Polydor Records",
+    "Andy Warhol's Velvet Underground Featuring Nico",
+    "The Bootleg Series Volume 1: The Quine Tapes",
+    "The Velvet Underground",
+    "Squeeze",
+    "London",
+    "compilation album"
+  ],
+  "relations": [
+    [
+      "Squeeze",
+      "is an album by",
+      "The Velvet Underground"
+    ],
+    [
+      "Andy Warhol's Velvet Underground Featuring Nico",
+      "was followed by",
+      "Squeeze"
+    ],
+    [
+      "Andy Warhol's Velvet Underground Featuring Nico",
+      "is a",
+      "compilation album"
+    ],
+    [
+      "Squeeze",
+      "was followed by",
+      "The Bootleg Series Volume 1: The Quine Tapes"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "Polydor Records"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "London"
+    ]
+  ],
+  "edges": [
+    "was recorded in",
+    "was followed by",
+    "is an album by",
+    "is a"
+  ]
+}

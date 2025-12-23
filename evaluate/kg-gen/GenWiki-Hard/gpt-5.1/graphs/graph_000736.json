@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Corsano",
+    "province of Lecce",
+    "Italy",
+    "Apulia region",
+    "south-east Italy",
+    "Apulia",
+    "Lecce",
+    "town"
+  ],
+  "relations": [
+    [
+      "Corsano",
+      "is a",
+      "town"
+    ],
+    [
+      "Corsano",
+      "is in",
+      "province of Lecce"
+    ],
+    [
+      "province of Lecce",
+      "is in",
+      "Apulia region"
+    ],
+    [
+      "Apulia region",
+      "is in",
+      "south-east Italy"
+    ],
+    [
+      "south-east Italy",
+      "is part of",
+      "Italy"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

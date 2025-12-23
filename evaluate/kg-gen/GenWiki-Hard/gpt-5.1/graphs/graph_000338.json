@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Norway",
+    "southern Norway",
+    "Styggehøi",
+    "Oppland",
+    "mountain"
+  ],
+  "relations": [
+    [
+      "Oppland",
+      "is in",
+      "southern Norway"
+    ],
+    [
+      "Styggehøi",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Styggehøi",
+      "is of",
+      "Oppland"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is a",
+    "is in"
+  ]
+}

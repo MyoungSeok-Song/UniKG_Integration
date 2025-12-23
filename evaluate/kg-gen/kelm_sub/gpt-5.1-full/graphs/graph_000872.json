@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Paul Armin Due",
+    "Myra Station",
+    "Stabekk Station",
+    "1884"
+  ],
+  "relations": [
+    [
+      "Stabekk Station",
+      "opened in",
+      "1884"
+    ],
+    [
+      "Stabekk Station",
+      "is adjacent to",
+      "Myra Station"
+    ],
+    [
+      "Myra Station",
+      "is adjacent to",
+      "Stabekk Station"
+    ],
+    [
+      "Stabekk Station",
+      "has architect",
+      "Paul Armin Due"
+    ]
+  ],
+  "edges": [
+    "is adjacent to",
+    "opened in",
+    "has architect"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Mesocyclops",
+    "taxon",
+    "cyclopidae",
+    "genus"
+  ],
+  "relations": [
+    [
+      "Mesocyclops",
+      "is a",
+      "genus"
+    ],
+    [
+      "cyclopidae",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Mesocyclops",
+      "is a genus of",
+      "cyclopidae"
+    ]
+  ],
+  "edges": [
+    "is a genus of",
+    "is a"
+  ]
+}

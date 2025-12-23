@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Alex Price",
+    "UK",
+    "May 8, 1985",
+    "Manchester",
+    "film actor"
+  ],
+  "relations": [
+    [
+      "Alex Price",
+      "was born on",
+      "May 8, 1985"
+    ],
+    [
+      "Alex Price",
+      "was born on",
+      "UK"
+    ],
+    [
+      "Alex Price",
+      "was born on",
+      "Manchester"
+    ],
+    [
+      "Alex Price",
+      "is a",
+      "film actor"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

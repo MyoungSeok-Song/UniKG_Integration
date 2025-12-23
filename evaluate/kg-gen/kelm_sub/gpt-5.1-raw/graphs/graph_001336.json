@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Ordem do Mérito Cultural award",
+    "Prêmio Jabuti award",
+    "human being",
+    "Italian",
+    "Pietro Maria Bardi"
+  ],
+  "relations": [
+    [
+      "Pietro Maria Bardi",
+      "is a",
+      "human being"
+    ],
+    [
+      "Pietro Maria Bardi",
+      "was awarded",
+      "Ordem do Mérito Cultural award"
+    ],
+    [
+      "Pietro Maria Bardi",
+      "has language",
+      "Italian"
+    ],
+    [
+      "Pietro Maria Bardi",
+      "was awarded",
+      "Prêmio Jabuti award"
+    ]
+  ],
+  "edges": [
+    "has language",
+    "was awarded",
+    "is a"
+  ]
+}

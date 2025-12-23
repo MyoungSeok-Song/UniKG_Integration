@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Super Capers",
+    "Lionsgate",
+    "Justin Whalin",
+    "2003",
+    "Roadside Attractions",
+    "Attractions",
+    "film"
+  ],
+  "relations": [
+    [
+      "Attractions",
+      "was founded in",
+      "2003"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Justin Whalin"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "stars",
+    "was founded in",
+    "was distributed by"
+  ]
+}

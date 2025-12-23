@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Belshazzar's Feast",
+    "composer",
+    "suite",
+    "Jean Sibelius"
+  ],
+  "relations": [
+    [
+      "Belshazzar's Feast",
+      "is a",
+      "suite"
+    ],
+    [
+      "Jean Sibelius",
+      "is a",
+      "composer"
+    ],
+    [
+      "Jean Sibelius",
+      "is composer of",
+      "Belshazzar's Feast"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is composer of"
+  ]
+}

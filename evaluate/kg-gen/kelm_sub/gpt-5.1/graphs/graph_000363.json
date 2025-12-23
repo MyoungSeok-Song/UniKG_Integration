@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "markup language",
+    "HTML",
+    "Accelerated Mobile Pages"
+  ],
+  "relations": [
+    [
+      "Accelerated Mobile Pages",
+      "is a",
+      "markup language"
+    ],
+    [
+      "Accelerated Mobile Pages",
+      "is based on",
+      "HTML"
+    ],
+    [
+      "markup language",
+      "is based on",
+      "HTML"
+    ]
+  ],
+  "edges": [
+    "is based on",
+    "is a"
+  ]
+}

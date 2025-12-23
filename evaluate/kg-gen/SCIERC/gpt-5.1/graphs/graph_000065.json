@@ -1,0 +1,143 @@
+{
+  "entities": [
+    "automatic scheme",
+    "experiment",
+    "anaphora references",
+    "sentences",
+    "large corpus",
+    "pronoun \"it\"",
+    "linguistic tools",
+    "results of the experiment",
+    "disambiguation tool",
+    "statistics",
+    "manual acquisition",
+    "references of the pronoun \"it\"",
+    "broad domains",
+    "cooccurrence patterns",
+    "cooccurrence statistics",
+    "semantic constraints",
+    "output of other linguistic tools",
+    "corpus",
+    "syntactic ambiguities"
+  ],
+  "relations": [
+    [
+      "references of the pronoun \"it\"",
+      "are of",
+      "pronoun \"it\""
+    ],
+    [
+      "automatic scheme",
+      "was implemented by gathering",
+      "statistics"
+    ],
+    [
+      "cooccurrence statistics",
+      "provide a basis for",
+      "disambiguation tool"
+    ],
+    [
+      "statistics",
+      "are used to disambiguate",
+      "syntactic ambiguities"
+    ],
+    [
+      "semantic constraints",
+      "are used to disambiguate",
+      "anaphora references"
+    ],
+    [
+      "cooccurrence statistics",
+      "are of",
+      "statistics"
+    ],
+    [
+      "experiment",
+      "was performed to resolve",
+      "references of the pronoun \"it\""
+    ],
+    [
+      "statistics",
+      "are on",
+      "cooccurrence patterns"
+    ],
+    [
+      "cooccurrence statistics",
+      "reflect",
+      "semantic constraints"
+    ],
+    [
+      "references of the pronoun \"it\"",
+      "are",
+      "sentences"
+    ],
+    [
+      "statistics",
+      "are on",
+      "output of other linguistic tools"
+    ],
+    [
+      "automatic scheme",
+      "collects",
+      "statistics"
+    ],
+    [
+      "statistics",
+      "are used to disambiguate",
+      "anaphora references"
+    ],
+    [
+      "results of the experiment",
+      "show",
+      "cooccurrence statistics"
+    ],
+    [
+      "output of other linguistic tools",
+      "is of",
+      "linguistic tools"
+    ],
+    [
+      "semantic constraints",
+      "are used to disambiguate",
+      "syntactic ambiguities"
+    ],
+    [
+      "statistics",
+      "reflect",
+      "semantic constraints"
+    ],
+    [
+      "semantic constraints",
+      "are",
+      "broad domains"
+    ],
+    [
+      "sentences",
+      "are from",
+      "corpus"
+    ],
+    [
+      "manual acquisition",
+      "is of",
+      "semantic constraints"
+    ],
+    [
+      "cooccurrence patterns",
+      "are",
+      "large corpus"
+    ]
+  ],
+  "edges": [
+    "provide a basis for",
+    "are used to disambiguate",
+    "collects",
+    "are of",
+    "is of",
+    "was implemented by gathering",
+    "are from",
+    "are on",
+    "was performed to resolve",
+    "reflect",
+    "show"
+  ]
+}

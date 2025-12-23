@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "North America",
+    "high school",
+    "Upper Bicutan National High School",
+    "Capital region of the Philippines",
+    "Capital region",
+    "Philippines"
+  ],
+  "relations": [
+    [
+      "Capital region of the Philippines",
+      "is part of",
+      "Philippines"
+    ],
+    [
+      "Upper Bicutan National High School",
+      "is located in",
+      "Capital region of the Philippines"
+    ],
+    [
+      "Upper Bicutan National High School",
+      "is a",
+      "high school"
+    ],
+    [
+      "Upper Bicutan National High School",
+      "is located in",
+      "North America"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "is part of"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "“Imagine”",
+    "3:16",
+    "Amund Bjorklund",
+    "Train",
+    "John Lennon",
+    "reggae song",
+    "Stargate",
+    "The Mermaid song"
+  ],
+  "relations": [
+    [
+      "The Mermaid song",
+      "was produced by",
+      "Stargate"
+    ],
+    [
+      "The Mermaid song",
+      "is by",
+      "Amund Bjorklund"
+    ],
+    [
+      "The Mermaid song",
+      "is by",
+      "Train"
+    ],
+    [
+      "The Mermaid song",
+      "has length",
+      "3:16"
+    ],
+    [
+      "“Imagine”",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "The Mermaid song",
+      "is followed by",
+      "“Imagine”"
+    ],
+    [
+      "The Mermaid song",
+      "is",
+      "reggae song"
+    ]
+  ],
+  "edges": [
+    "has length",
+    "was produced by",
+    "is",
+    "is followed by",
+    "is by"
+  ]
+}

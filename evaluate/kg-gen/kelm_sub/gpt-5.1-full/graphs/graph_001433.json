@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "New York City",
+    "1899",
+    "Ashbel P. Fitch",
+    "The Trust Company of America"
+  ],
+  "relations": [
+    [
+      "The Trust Company of America",
+      "is headquartered in",
+      "New York City"
+    ],
+    [
+      "The Trust Company of America",
+      "was founded by",
+      "1899"
+    ],
+    [
+      "The Trust Company of America",
+      "was founded by",
+      "Ashbel P. Fitch"
+    ]
+  ],
+  "edges": [
+    "is headquartered in",
+    "was founded by"
+  ]
+}

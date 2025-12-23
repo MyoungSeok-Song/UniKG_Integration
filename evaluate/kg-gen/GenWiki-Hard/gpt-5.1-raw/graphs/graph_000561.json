@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Malaysia",
+    "ICAO",
+    "Sematan",
+    "WBGN",
+    "Sematan Airport",
+    "IATA",
+    "BSE"
+  ],
+  "relations": [
+    [
+      "BSE",
+      "is IATA code of",
+      "Sematan Airport"
+    ],
+    [
+      "Sematan Airport",
+      "is located in",
+      "Malaysia"
+    ],
+    [
+      "WBGN",
+      "is associated with",
+      "ICAO"
+    ],
+    [
+      "Sematan Airport",
+      "has IATA code",
+      "BSE"
+    ],
+    [
+      "Sematan Airport",
+      "has ICAO code",
+      "WBGN"
+    ],
+    [
+      "WBGN",
+      "is ICAO code of",
+      "Sematan Airport"
+    ],
+    [
+      "Sematan Airport",
+      "is located in",
+      "Sematan"
+    ],
+    [
+      "BSE",
+      "is associated with",
+      "IATA"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is IATA code of",
+    "is ICAO code of",
+    "is associated with",
+    "is located in",
+    "has IATA code"
+  ]
+}

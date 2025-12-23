@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "California 37 album",
+    "Imagine",
+    "Train",
+    "Espen Lind",
+    "digital format",
+    "Train song Mermaid",
+    "Espionage production team",
+    "California 37",
+    "Amund Bjørklund",
+    "song Imagine",
+    "Mermaid",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "song Imagine",
+      "is a song by",
+      "John Lennon"
+    ],
+    [
+      "song Imagine",
+      "was produced in",
+      "digital format"
+    ],
+    [
+      "song Imagine",
+      "was produced in",
+      "Espionage production team"
+    ],
+    [
+      "Train song Mermaid",
+      "is on",
+      "California 37"
+    ],
+    [
+      "Train song Mermaid",
+      "is a song by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is",
+      "Train song Mermaid"
+    ],
+    [
+      "Train song Mermaid",
+      "was written by",
+      "Espen Lind"
+    ],
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is",
+      "song Imagine"
+    ],
+    [
+      "Train song Mermaid",
+      "was written by",
+      "Amund Bjørklund"
+    ],
+    [
+      "Train song Mermaid",
+      "is on album",
+      "California 37 album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is on album",
+    "was produced in",
+    "followed Mermaid with",
+    "is a song by",
+    "is on",
+    "was written by"
+  ]
+}

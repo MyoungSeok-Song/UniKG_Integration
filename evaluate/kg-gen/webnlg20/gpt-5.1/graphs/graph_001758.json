@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "Cecil Parker",
+    "writer",
+    "Cyril Frankel",
+    "music composer",
+    "main role",
+    "94 minutes",
+    "film",
+    "It's Great to Be Young",
+    "Ted Willis",
+    "1956 film",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "has runtime",
+      "94 minutes"
+    ],
+    [
+      "Louis Levy",
+      "is a",
+      "music composer"
+    ],
+    [
+      "Louis Levy",
+      "is music composer for",
+      "film"
+    ],
+    [
+      "Cecil Parker",
+      "had",
+      "main role"
+    ],
+    [
+      "Ted Willis",
+      "is a",
+      "writer"
+    ],
+    [
+      "Ted Willis",
+      "is writer of",
+      "film"
+    ],
+    [
+      "It's Great to Be Young",
+      "is directed by",
+      "Cyril Frankel"
+    ],
+    [
+      "Cecil Parker",
+      "had main role in",
+      "film"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "1956 film"
+    ]
+  ],
+  "edges": [
+    "had main role in",
+    "is a",
+    "has runtime",
+    "is music composer for",
+    "had",
+    "is directed by",
+    "is writer of"
+  ]
+}

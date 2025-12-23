@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "January 1st, 1942",
+    "Brandon Carter",
+    "University of Cambridge"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1st, 1942"
+    ],
+    [
+      "University of Cambridge",
+      "is a graduate of",
+      "Brandon Carter"
+    ],
+    [
+      "January 1st, 1942",
+      "was born on",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "is a graduate of",
+      "University of Cambridge"
+    ]
+  ],
+  "edges": [
+    "is a graduate of",
+    "was born on"
+  ]
+}

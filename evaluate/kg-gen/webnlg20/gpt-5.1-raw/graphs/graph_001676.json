@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Sandesh",
+    "Mexico",
+    "Mexicans",
+    "Bionico",
+    "Guadalajara",
+    "currency",
+    "dessert",
+    "confectionery",
+    "peso"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is found in",
+      "Guadalajara"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Sandesh",
+      "is served as",
+      "dessert"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "peso",
+      "is currency of",
+      "Mexico"
+    ],
+    [
+      "Sandesh",
+      "is a",
+      "confectionery"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is found in",
+    "is served as",
+    "is inhabited by",
+    "is currency of"
+  ]
+}

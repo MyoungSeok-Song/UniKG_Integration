@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "family",
+    "Dryotribus",
+    "taxon rank",
+    "Curculionidae",
+    "genus"
+  ],
+  "relations": [
+    [
+      "Dryotribus",
+      "refers to",
+      "Dryotribus"
+    ],
+    [
+      "Dryotribus",
+      "is a",
+      "genus"
+    ],
+    [
+      "Curculionidae",
+      "is a",
+      "family"
+    ],
+    [
+      "Curculionidae",
+      "refers to",
+      "Curculionidae"
+    ],
+    [
+      "Dryotribus",
+      "is part of",
+      "Curculionidae"
+    ],
+    [
+      "Dryotribus",
+      "has",
+      "taxon rank"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is a",
+    "has",
+    "is part of"
+  ]
+}

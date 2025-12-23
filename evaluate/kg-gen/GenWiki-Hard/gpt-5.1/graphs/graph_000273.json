@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "footballer",
+    "Herbert Linimair",
+    "midfielder",
+    "23 November 1973",
+    "Austrian",
+    "Union Regau"
+  ],
+  "relations": [
+    [
+      "Herbert Linimair",
+      "plays for",
+      "midfielder"
+    ],
+    [
+      "Herbert Linimair",
+      "has nationality",
+      "Austrian"
+    ],
+    [
+      "Herbert Linimair",
+      "plays for",
+      "Union Regau"
+    ],
+    [
+      "Herbert Linimair",
+      "is a",
+      "footballer"
+    ],
+    [
+      "Herbert Linimair",
+      "was born on",
+      "23 November 1973"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "was born on",
+    "plays for",
+    "is a"
+  ]
+}

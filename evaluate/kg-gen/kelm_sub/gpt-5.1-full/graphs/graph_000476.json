@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Portugal",
+    "Têso",
+    "locality"
+  ],
+  "relations": [
+    [
+      "Têso",
+      "is a",
+      "locality"
+    ],
+    [
+      "Têso",
+      "is in",
+      "Portugal"
+    ],
+    [
+      "locality",
+      "is in",
+      "Portugal"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

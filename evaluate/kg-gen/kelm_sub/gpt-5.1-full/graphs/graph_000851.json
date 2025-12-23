@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "species",
+    "parent taxon",
+    "Asteraceae",
+    "Epipsestis cortigera",
+    "flowering plant"
+  ],
+  "relations": [
+    [
+      "Epipsestis cortigera",
+      "is",
+      "flowering plant"
+    ],
+    [
+      "Epipsestis cortigera",
+      "is",
+      "parent taxon"
+    ],
+    [
+      "Epipsestis cortigera",
+      "is",
+      "species"
+    ],
+    [
+      "Epipsestis cortigera",
+      "is in family",
+      "Asteraceae"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "Epipsestis cortigera"
+    ],
+    [
+      "Epipsestis cortigera",
+      "is in",
+      "Asteraceae"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is in",
+    "is in family",
+    "is"
+  ]
+}

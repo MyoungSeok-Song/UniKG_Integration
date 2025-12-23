@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "entertainment industry",
+    "GMA New Media, Inc",
+    "Felipe Gozon",
+    "media company",
+    "GMA New Media",
+    "mass media"
+  ],
+  "relations": [
+    [
+      "GMA New Media, Inc",
+      "has industry",
+      "entertainment industry"
+    ],
+    [
+      "GMA New Media, Inc",
+      "is a",
+      "media company"
+    ],
+    [
+      "Felipe Gozon",
+      "is key person of",
+      "GMA New Media"
+    ],
+    [
+      "GMA New Media",
+      "has industry",
+      "mass media"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is key person of",
+    "has industry"
+  ]
+}

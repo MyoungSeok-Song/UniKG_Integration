@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Asteraceae",
+    "Babirusa",
+    "taxon Babyrousa bolabatuensis",
+    "family Asteraceae",
+    "Babirusa species",
+    "Babyrousa bolabatuensis",
+    "species of flowering plant",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "taxon Babyrousa bolabatuensis",
+      "is parent taxon of",
+      "Babirusa species"
+    ],
+    [
+      "species of flowering plant",
+      "is in family",
+      "family Asteraceae"
+    ],
+    [
+      "taxon Babyrousa bolabatuensis",
+      "is",
+      "species of flowering plant"
+    ],
+    [
+      "taxon Babyrousa bolabatuensis",
+      "is",
+      "parent taxon"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "Babirusa species"
+    ],
+    [
+      "family Asteraceae",
+      "is also known as",
+      "Asteraceae"
+    ],
+    [
+      "Babyrousa bolabatuensis",
+      "is",
+      "taxon Babyrousa bolabatuensis"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "is",
+    "of",
+    "is also known as",
+    "is parent taxon of"
+  ]
+}

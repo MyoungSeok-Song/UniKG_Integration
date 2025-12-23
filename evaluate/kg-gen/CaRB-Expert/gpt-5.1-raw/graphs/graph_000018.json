@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "30,000 men",
+    "Madrid",
+    "capture of Madrid",
+    "army of 30,000 men",
+    "British",
+    "army",
+    "Hill"
+  ],
+  "relations": [
+    [
+      "capture of Madrid",
+      "occurred in",
+      "Madrid"
+    ],
+    [
+      "British",
+      "conducted",
+      "capture of Madrid"
+    ],
+    [
+      "army",
+      "consists of",
+      "30,000 men"
+    ],
+    [
+      "army of 30,000 men",
+      "is a",
+      "army"
+    ],
+    [
+      "army of 30,000 men",
+      "has size",
+      "30,000 men"
+    ],
+    [
+      "Hill",
+      "had responsibility for",
+      "army of 30,000 men"
+    ]
+  ],
+  "edges": [
+    "consists of",
+    "had responsibility for",
+    "occurred in",
+    "has size",
+    "conducted",
+    "is a"
+  ]
+}

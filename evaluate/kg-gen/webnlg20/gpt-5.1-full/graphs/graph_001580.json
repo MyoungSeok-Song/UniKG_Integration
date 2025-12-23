@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "operating organisation",
+    "ENAIRE",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "runway length",
+    "Madrid",
+    "3500",
+    "airport"
+  ],
+  "relations": [
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is",
+      "airport"
+    ],
+    [
+      "runway length",
+      "has value",
+      "3500"
+    ],
+    [
+      "ENAIRE",
+      "is",
+      "operating organisation"
+    ],
+    [
+      "operating organisation",
+      "for",
+      "Adolfo Suarez Madrid-Barajas airport"
+    ],
+    [
+      "ENAIRE",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "has",
+      "runway length"
+    ]
+  ],
+  "edges": [
+    "for",
+    "is",
+    "has",
+    "has value",
+    "is located in"
+  ]
+}

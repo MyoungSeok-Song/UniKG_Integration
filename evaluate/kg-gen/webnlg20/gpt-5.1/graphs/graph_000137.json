@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Al Asad Airbase",
+    "Iraq",
+    "Al Anbar Province",
+    "United States Air Force"
+  ],
+  "relations": [
+    [
+      "Al Asad Airbase",
+      "is operated by",
+      "United States Air Force"
+    ],
+    [
+      "Al Asad Airbase",
+      "is located in",
+      "Al Anbar Province"
+    ],
+    [
+      "Al Anbar Province",
+      "is located in",
+      "Iraq"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is operated by"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "The Art Center College of Design",
+    "California",
+    "three",
+    "1979",
+    "Pasadena",
+    "independent careers",
+    "photography students",
+    "Newton",
+    "Newton's longtime assistants"
+  ],
+  "relations": [
+    [
+      "Pasadena",
+      "in",
+      "California"
+    ],
+    [
+      "three",
+      "in",
+      "1979"
+    ],
+    [
+      "photography students",
+      "at",
+      "The Art Center College of Design"
+    ],
+    [
+      "The Art Center College of Design",
+      "in",
+      "Pasadena"
+    ],
+    [
+      "three",
+      "had been",
+      "photography students"
+    ],
+    [
+      "three",
+      "became",
+      "Newton's longtime assistants"
+    ],
+    [
+      "Newton",
+      "has",
+      "Newton's longtime assistants"
+    ],
+    [
+      "three",
+      "became",
+      "independent careers"
+    ]
+  ],
+  "edges": [
+    "in",
+    "has",
+    "had been",
+    "became",
+    "at"
+  ]
+}

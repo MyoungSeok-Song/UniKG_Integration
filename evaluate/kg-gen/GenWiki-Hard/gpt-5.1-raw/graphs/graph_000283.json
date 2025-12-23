@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Gütersloh",
+    "1871",
+    "Mestemacher",
+    "German food company"
+  ],
+  "relations": [
+    [
+      "Mestemacher",
+      "is based in",
+      "Gütersloh"
+    ],
+    [
+      "Mestemacher",
+      "is a",
+      "German food company"
+    ],
+    [
+      "Mestemacher",
+      "was founded in",
+      "1871"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "was founded in",
+    "is a"
+  ]
+}

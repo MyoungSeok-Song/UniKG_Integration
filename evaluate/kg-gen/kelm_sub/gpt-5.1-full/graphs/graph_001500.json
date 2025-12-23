@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "actor",
+    "San Mateo County",
+    "Jonah Blechman",
+    "California",
+    "February 8, 1975",
+    "United States",
+    "TV series",
+    "The Man from U.N.A."
+  ],
+  "relations": [
+    [
+      "Jonah Blechman",
+      "has a role in",
+      "The Man from U.N.A."
+    ],
+    [
+      "Jonah Blechman",
+      "was born in",
+      "San Mateo County"
+    ],
+    [
+      "The Man from U.N.A.",
+      "is a",
+      "TV series"
+    ],
+    [
+      "Jonah Blechman",
+      "was born in",
+      "February 8, 1975"
+    ],
+    [
+      "Jonah Blechman",
+      "is a",
+      "actor"
+    ],
+    [
+      "Jonah Blechman",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Jonah Blechman",
+      "was born in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has a role in",
+    "was born in"
+  ]
+}

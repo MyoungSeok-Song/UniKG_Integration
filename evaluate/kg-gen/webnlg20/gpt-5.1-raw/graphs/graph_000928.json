@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "musical band Train",
+    "Mermaid",
+    "Imagine",
+    "Espionage production team",
+    "This'll be my year",
+    "Train",
+    "Espionage",
+    "3 minutes and 16 seconds",
+    "reggae genre"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is example of",
+      "reggae genre"
+    ],
+    [
+      "Mermaid",
+      "belongs to",
+      "musical band Train"
+    ],
+    [
+      "Mermaid",
+      "has length",
+      "3 minutes and 16 seconds"
+    ],
+    [
+      "This'll be my year",
+      "by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "by",
+      "Train"
+    ],
+    [
+      "This'll be my year",
+      "was followed by",
+      "Mermaid"
+    ],
+    [
+      "Mermaid",
+      "produced by",
+      "Espionage production team"
+    ],
+    [
+      "This'll be my year",
+      "was followed by",
+      "Imagine"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "was followed by",
+    "has length",
+    "produced by",
+    "is example of",
+    "by"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Indonesia",
+    "Teladan Stadium",
+    "multi-purpose stadium",
+    "Medan"
+  ],
+  "relations": [
+    [
+      "Teladan Stadium",
+      "is a",
+      "multi-purpose stadium"
+    ],
+    [
+      "Teladan Stadium",
+      "is in",
+      "Indonesia"
+    ],
+    [
+      "Medan",
+      "is in",
+      "Indonesia"
+    ],
+    [
+      "Teladan Stadium",
+      "is in",
+      "Medan"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "band",
+    "Year of No Light",
+    "album Nord",
+    "Altar of Plagues"
+  ],
+  "relations": [
+    [
+      "Altar of Plagues",
+      "is a",
+      "band"
+    ],
+    [
+      "Altar of Plagues",
+      "is associated with",
+      "Year of No Light"
+    ],
+    [
+      "Year of No Light",
+      "produced",
+      "album Nord"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is associated with",
+    "produced"
+  ]
+}

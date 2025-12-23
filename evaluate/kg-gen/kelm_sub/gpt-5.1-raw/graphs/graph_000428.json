@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "main category",
+    "Moscow State University of Medicine and Dentistry",
+    "The Moscow State University of Medicine and Dentistry",
+    "Aleksandr Evdokimov"
+  ],
+  "relations": [
+    [
+      "The Moscow State University of Medicine and Dentistry",
+      "is named after",
+      "Aleksandr Evdokimov"
+    ],
+    [
+      "The Moscow State University of Medicine and Dentistry",
+      "is in",
+      "main category"
+    ],
+    [
+      "The Moscow State University of Medicine and Dentistry",
+      "is in main category",
+      "Moscow State University of Medicine and Dentistry"
+    ],
+    [
+      "main category",
+      "is titled",
+      "Moscow State University of Medicine and Dentistry"
+    ]
+  ],
+  "edges": [
+    "is titled",
+    "is named after",
+    "is in main category",
+    "is in"
+  ]
+}

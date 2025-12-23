@@ -1,0 +1,92 @@
+{
+  "entities": [
+    "31 July 2016",
+    "260855000000",
+    "1249.6 days",
+    "Grigory Neujmin",
+    "1147 Stavropolis",
+    "periapsis",
+    "Julian Day 2457600.5",
+    "asteroid",
+    "epoch",
+    "orbital period"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "is",
+      "asteroid"
+    ],
+    [
+      "periapsis",
+      "pertains to",
+      "asteroid"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch (Julian Day)",
+      "Julian Day 2457600.5"
+    ],
+    [
+      "asteroid",
+      "has periapsis",
+      "260855000000"
+    ],
+    [
+      "epoch",
+      "is",
+      "31 July 2016"
+    ],
+    [
+      "orbital period",
+      "is",
+      "1249.6 days"
+    ],
+    [
+      "asteroid",
+      "has orbital period",
+      "1249.6 days"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "epoch"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "Grigory Neujmin"
+    ],
+    [
+      "epoch",
+      "corresponds to",
+      "Julian Day 2457600.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch date",
+      "31 July 2016"
+    ],
+    [
+      "orbital period",
+      "pertains to",
+      "asteroid"
+    ],
+    [
+      "periapsis",
+      "is",
+      "260855000000"
+    ]
+  ],
+  "edges": [
+    "has epoch",
+    "pertains to",
+    "has periapsis",
+    "has epoch date",
+    "corresponds to",
+    "has orbital period",
+    "was discovered by",
+    "is",
+    "has epoch (Julian Day)"
+  ]
+}

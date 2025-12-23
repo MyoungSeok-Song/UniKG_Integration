@@ -1,0 +1,176 @@
+{
+  "entities": [
+    "non-matches",
+    "sentence",
+    "PER",
+    "WER",
+    "paraphrase classification accuracy",
+    "models",
+    "part of speech information",
+    "sentence-level semantic equivalence classification",
+    "experiments",
+    "classifiers",
+    "classification method based on PER",
+    "NIST",
+    "features",
+    "BLEU",
+    "word matches",
+    "words",
+    "entailment",
+    "machine translation evaluation"
+  ],
+  "relations": [
+    [
+      "paraphrase classification accuracy",
+      "is improved over",
+      "models"
+    ],
+    [
+      "machine translation evaluation",
+      "include",
+      "NIST"
+    ],
+    [
+      "features",
+      "are used in",
+      "entailment"
+    ],
+    [
+      "classifiers",
+      "predict",
+      "entailment"
+    ],
+    [
+      "words",
+      "contribute to",
+      "non-matches"
+    ],
+    [
+      "non-matches",
+      "occur in",
+      "sentence"
+    ],
+    [
+      "machine translation evaluation",
+      "include",
+      "WER"
+    ],
+    [
+      "machine translation evaluation",
+      "include",
+      "PER"
+    ],
+    [
+      "classification method based on PER",
+      "is based on",
+      "PER"
+    ],
+    [
+      "classification method based on PER",
+      "improves",
+      "paraphrase classification accuracy"
+    ],
+    [
+      "machine translation evaluation",
+      "is related to",
+      "sentence-level semantic equivalence classification"
+    ],
+    [
+      "machine translation evaluation",
+      "produce",
+      "features"
+    ],
+    [
+      "machine translation evaluation",
+      "are a type of",
+      "machine translation evaluation"
+    ],
+    [
+      "classification method based on PER",
+      "improves",
+      "models"
+    ],
+    [
+      "models",
+      "are used in",
+      "experiments"
+    ],
+    [
+      "classifiers",
+      "are built using",
+      "machine translation evaluation"
+    ],
+    [
+      "word matches",
+      "occur in",
+      "sentence"
+    ],
+    [
+      "machine translation evaluation",
+      "are used in",
+      "machine translation evaluation"
+    ],
+    [
+      "words",
+      "contribute to",
+      "word matches"
+    ],
+    [
+      "classification method based on PER",
+      "leverages",
+      "part of speech information"
+    ],
+    [
+      "machine translation evaluation",
+      "is abbreviated as",
+      "MT evaluation"
+    ],
+    [
+      "features",
+      "are used in",
+      "sentence-level semantic equivalence classification"
+    ],
+    [
+      "machine translation evaluation",
+      "are used in",
+      "classifiers"
+    ],
+    [
+      "MT evaluation",
+      "is related to",
+      "sentence-level semantic equivalence classification"
+    ],
+    [
+      "classifiers",
+      "predict",
+      "sentence-level semantic equivalence classification"
+    ],
+    [
+      "machine translation evaluation",
+      "include",
+      "BLEU"
+    ],
+    [
+      "part of speech information",
+      "is information of",
+      "words"
+    ]
+  ],
+  "edges": [
+    "is information of",
+    "predict",
+    "produce",
+    "are built using",
+    "leverages",
+    "are a type of",
+    "contribute to",
+    "is improved over",
+    "is abbreviated as",
+    "are used in",
+    "is based on",
+    "is related to",
+    "occur in",
+    "improves",
+    "include"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "name",
+    "song",
+    "erroneous lyric",
+    "Rupert Bear",
+    "Rupert",
+    "lyric",
+    "definite article"
+  ],
+  "relations": [
+    [
+      "song",
+      "included",
+      "erroneous lyric"
+    ],
+    [
+      "Rupert Bear",
+      "refers to",
+      "Rupert"
+    ],
+    [
+      "name",
+      "does not contain",
+      "definite article"
+    ],
+    [
+      "Rupert",
+      "has",
+      "name"
+    ],
+    [
+      "erroneous lyric",
+      "is a",
+      "lyric"
+    ],
+    [
+      "erroneous lyric",
+      "has text",
+      "Rupert Bear"
+    ],
+    [
+      "lyric",
+      "has text",
+      "Rupert Bear"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "has",
+    "has text",
+    "is a",
+    "does not contain",
+    "included"
+  ]
+}

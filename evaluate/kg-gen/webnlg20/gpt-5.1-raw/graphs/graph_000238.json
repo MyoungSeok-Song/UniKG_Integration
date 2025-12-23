@@ -1,0 +1,89 @@
+{
+  "entities": [
+    "260855000000.0",
+    "1249.6 days",
+    "Grigory Neujmin",
+    "rotational period",
+    "1147 Stavropolis",
+    "418476000000.0",
+    "periapsis",
+    "apoapsis",
+    "asteroid",
+    "20378.5",
+    "orbital period",
+    "1147 Stavropolis epoch",
+    "July 31, 2016"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "is",
+      "asteroid"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch",
+      "1147 Stavropolis epoch"
+    ],
+    [
+      "periapsis",
+      "has value",
+      "260855000000.0"
+    ],
+    [
+      "1147 Stavropolis epoch",
+      "is",
+      "July 31, 2016"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "Grigory Neujmin"
+    ],
+    [
+      "1147 Stavropolis",
+      "has rotational period",
+      "20378.5"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "260855000000.0"
+    ],
+    [
+      "rotational period",
+      "has value",
+      "20378.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6 days"
+    ],
+    [
+      "orbital period",
+      "has value",
+      "1249.6 days"
+    ]
+  ],
+  "edges": [
+    "has epoch",
+    "has periapsis",
+    "has orbital period",
+    "was discovered by",
+    "has value",
+    "is",
+    "has rotational period",
+    "has apoapsis"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Imagine",
+    "John Lennon",
+    "Phil Spector"
+  ],
+  "relations": [
+    [
+      "Phil Spector",
+      "produced",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "has title",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "has title",
+    "is by"
+  ]
+}

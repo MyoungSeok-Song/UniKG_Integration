@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Winson Green railway station",
+    "London and North Western Railway",
+    "Stour Valley Line",
+    "railway station",
+    "England",
+    "Birmingham",
+    "1876"
+  ],
+  "relations": [
+    [
+      "Winson Green railway station",
+      "on line",
+      "Stour Valley Line"
+    ],
+    [
+      "Winson Green railway station",
+      "located in",
+      "England"
+    ],
+    [
+      "Birmingham",
+      "located in",
+      "England"
+    ],
+    [
+      "London and North Western Railway",
+      "built",
+      "Winson Green railway station"
+    ],
+    [
+      "Winson Green railway station",
+      "located in",
+      "Birmingham"
+    ],
+    [
+      "Winson Green railway station",
+      "is a",
+      "railway station"
+    ],
+    [
+      "Winson Green railway station",
+      "built in",
+      "1876"
+    ]
+  ],
+  "edges": [
+    "on line",
+    "located in",
+    "is a",
+    "built in",
+    "built"
+  ]
+}

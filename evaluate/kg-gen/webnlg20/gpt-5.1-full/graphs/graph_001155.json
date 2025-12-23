@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "New York City",
+    "Abraham A. Ribicoff",
+    "Casey Ribicoff",
+    "USA"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was married to",
+      "Casey Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "USA"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "died in",
+      "New York City"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was married to",
+    "died in"
+  ]
+}

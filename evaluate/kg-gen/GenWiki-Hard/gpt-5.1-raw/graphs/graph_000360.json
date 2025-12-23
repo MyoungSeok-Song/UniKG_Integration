@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Podocopida",
+    "order Podocopida",
+    "ostracods",
+    "subclass Podocopa",
+    "suborder",
+    "Cypridocopina",
+    "Cypridoidea",
+    "Pontocypridoidea",
+    "superfamilies",
+    "Podocopa",
+    "Macrocypridoidea"
+  ],
+  "relations": [
+    [
+      "Cypridocopina",
+      "has superfamily",
+      "Cypridoidea"
+    ],
+    [
+      "Cypridocopina",
+      "is",
+      "suborder"
+    ],
+    [
+      "Cypridocopina",
+      "has superfamily",
+      "Pontocypridoidea"
+    ],
+    [
+      "ostracods",
+      "are in",
+      "order Podocopida"
+    ],
+    [
+      "Cypridocopina",
+      "is suborder of",
+      "ostracods"
+    ],
+    [
+      "Cypridocopina",
+      "has superfamily",
+      "Macrocypridoidea"
+    ],
+    [
+      "ostracods",
+      "are in",
+      "subclass Podocopa"
+    ],
+    [
+      "Cypridocopina",
+      "is divided into",
+      "superfamilies"
+    ]
+  ],
+  "edges": [
+    "is",
+    "are in",
+    "has superfamily",
+    "is suborder of",
+    "is divided into"
+  ]
+}

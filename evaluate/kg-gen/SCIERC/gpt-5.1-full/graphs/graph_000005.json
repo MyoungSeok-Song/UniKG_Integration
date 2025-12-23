@@ -1,0 +1,147 @@
+{
+  "entities": [
+    "repeatability",
+    "distinct distribution",
+    "histogram-based interest point detectors",
+    "histogram-based representations",
+    "rotation",
+    "neighborhood",
+    "detecting interest points",
+    "distinctive textured patterns",
+    "existing interest point detectors",
+    "image intensity",
+    "experimental results",
+    "image regions",
+    "action classification",
+    "space-time interest point detection",
+    "histogram information",
+    "matching textured scenes",
+    "blur",
+    "new method",
+    "distinctiveness",
+    "large-scale structures",
+    "illumination changes",
+    "pixel-wise differences"
+  ],
+  "relations": [
+    [
+      "pixel-wise differences",
+      "is in",
+      "image intensity"
+    ],
+    [
+      "matching textured scenes",
+      "occur under",
+      "illumination changes"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "are evaluated in terms of",
+      "distinctiveness"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "are evaluated in terms of",
+      "repeatability"
+    ],
+    [
+      "space-time interest point detection",
+      "is for",
+      "action classification"
+    ],
+    [
+      "experimental results",
+      "measure",
+      "histogram-based interest point detectors"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "are invariant to",
+      "rotation"
+    ],
+    [
+      "matching textured scenes",
+      "occur under",
+      "blur"
+    ],
+    [
+      "new method",
+      "uses",
+      "histogram information"
+    ],
+    [
+      "new method",
+      "is for",
+      "detecting interest points"
+    ],
+    [
+      "existing interest point detectors",
+      "measure",
+      "pixel-wise differences"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "are invariant to",
+      "illumination changes"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "perform well for",
+      "matching textured scenes"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "are invariant to",
+      "blur"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "measure",
+      "large-scale structures"
+    ],
+    [
+      "new method",
+      "is extended to",
+      "space-time interest point detection"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "incorporate",
+      "histogram-based representations"
+    ],
+    [
+      "histogram-based representations",
+      "are used to find",
+      "image regions"
+    ],
+    [
+      "image regions",
+      "present",
+      "distinct distribution"
+    ],
+    [
+      "histogram-based interest point detectors",
+      "measure",
+      "distinctive textured patterns"
+    ],
+    [
+      "distinct distribution",
+      "is in",
+      "neighborhood"
+    ]
+  ],
+  "edges": [
+    "incorporate",
+    "occur under",
+    "is for",
+    "perform well for",
+    "measure",
+    "uses",
+    "are used to find",
+    "are evaluated in terms of",
+    "is in",
+    "present",
+    "is extended to",
+    "are invariant to"
+  ]
+}

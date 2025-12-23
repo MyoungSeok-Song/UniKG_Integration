@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Kolkata",
+    "Kolkata Municipal Corporation",
+    "West Bengal",
+    "Bansdroni",
+    "South Kolkata",
+    "Kolkata Police",
+    "India"
+  ],
+  "relations": [
+    [
+      "Bansdroni",
+      "is in municipal corporation area of",
+      "Kolkata Municipal Corporation"
+    ],
+    [
+      "Bansdroni",
+      "is in",
+      "India"
+    ],
+    [
+      "Bansdroni",
+      "is a locality of",
+      "South Kolkata"
+    ],
+    [
+      "Bansdroni",
+      "is under jurisdiction of",
+      "Kolkata Police"
+    ],
+    [
+      "West Bengal",
+      "is in",
+      "India"
+    ],
+    [
+      "South Kolkata",
+      "is in",
+      "West Bengal"
+    ],
+    [
+      "Bansdroni",
+      "is in",
+      "West Bengal"
+    ]
+  ],
+  "edges": [
+    "is a locality of",
+    "is in municipal corporation area of",
+    "is under jurisdiction of",
+    "is in"
+  ]
+}

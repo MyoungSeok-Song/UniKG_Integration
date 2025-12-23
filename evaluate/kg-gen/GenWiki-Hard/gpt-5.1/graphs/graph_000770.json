@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "25 October 1930",
+    "Esashi Line",
+    "Izumisawa Station"
+  ],
+  "relations": [
+    [
+      "Izumisawa Station",
+      "is on line",
+      "Esashi Line"
+    ],
+    [
+      "Esashi Line",
+      "has station",
+      "Izumisawa Station"
+    ],
+    [
+      "Izumisawa Station",
+      "opened on",
+      "25 October 1930"
+    ]
+  ],
+  "edges": [
+    "has station",
+    "opened on",
+    "is on line"
+  ]
+}

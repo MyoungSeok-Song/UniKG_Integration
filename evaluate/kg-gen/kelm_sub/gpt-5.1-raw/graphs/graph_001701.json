@@ -1,0 +1,75 @@
+{
+  "entities": [
+    "1955",
+    "University of Georgia",
+    "musical genre",
+    "Mr. Mallonee",
+    "Human Resource Management",
+    "musician",
+    "M.A.",
+    "United States",
+    "performer",
+    "Bill Mallonee"
+  ],
+  "relations": [
+    [
+      "M.A.",
+      "is a",
+      "musical genre"
+    ],
+    [
+      "Bill Mallonee",
+      "has degree in",
+      "Human Resource Management"
+    ],
+    [
+      "Mr. Mallonee",
+      "is a",
+      "performer"
+    ],
+    [
+      "Bill Mallonee",
+      "graduated from",
+      "University of Georgia"
+    ],
+    [
+      "Mr. Mallonee",
+      "is same person as",
+      "Bill Mallonee"
+    ],
+    [
+      "Bill Mallonee",
+      "was born in",
+      "1955"
+    ],
+    [
+      "Mr. Mallonee",
+      "is a",
+      "musician"
+    ],
+    [
+      "Mr. Mallonee",
+      "is performer of",
+      "M.A."
+    ],
+    [
+      "musical genre",
+      "named",
+      "M.A."
+    ],
+    [
+      "Bill Mallonee",
+      "was born in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "has degree in",
+    "named",
+    "graduated from",
+    "was born in",
+    "is a",
+    "is performer of",
+    "is same person as"
+  ]
+}

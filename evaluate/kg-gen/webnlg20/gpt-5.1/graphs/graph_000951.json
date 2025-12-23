@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "101 Ukrop Way",
+    "College of William and Mary",
+    "March 30th, 2007",
+    "Alan B. Miller Hall",
+    "Robert A. M. Stern",
+    "Mason School of Business"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "College of William and Mary"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "construction began on",
+      "March 30th, 2007"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has current tenant",
+      "Mason School of Business"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was designed by",
+      "Robert A. M. Stern"
+    ]
+  ],
+  "edges": [
+    "has current tenant",
+    "is located at",
+    "construction began on",
+    "was designed by",
+    "is owned by"
+  ]
+}

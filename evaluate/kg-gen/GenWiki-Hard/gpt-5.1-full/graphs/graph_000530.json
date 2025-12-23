@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "north-west Tajikistan",
+    "Tajikistan",
+    "Gezani Bolo",
+    "Sughd province"
+  ],
+  "relations": [
+    [
+      "Gezani Bolo",
+      "is located in",
+      "Tajikistan"
+    ],
+    [
+      "Gezani Bolo",
+      "is a town in",
+      "north-west Tajikistan"
+    ],
+    [
+      "north-west Tajikistan",
+      "is part of",
+      "Tajikistan"
+    ],
+    [
+      "Gezani Bolo",
+      "is located in",
+      "Sughd province"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a town in",
+    "is located in"
+  ]
+}

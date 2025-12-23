@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "speech processing",
+    "French",
+    "computer science researcher",
+    "Joseph-Jean Mariani",
+    "Joseph Mariani",
+    "February 1, 1950"
+  ],
+  "relations": [
+    [
+      "Joseph Mariani",
+      "birth name",
+      "Joseph-Jean Mariani"
+    ],
+    [
+      "Joseph-Jean Mariani",
+      "alias of",
+      "Joseph Mariani"
+    ],
+    [
+      "Joseph Mariani",
+      "pioneer in field of",
+      "speech processing"
+    ],
+    [
+      "Joseph Mariani",
+      "occupation",
+      "computer science researcher"
+    ],
+    [
+      "Joseph Mariani",
+      "date of birth",
+      "February 1, 1950"
+    ],
+    [
+      "Joseph Mariani",
+      "nationality",
+      "French"
+    ]
+  ],
+  "edges": [
+    "date of birth",
+    "pioneer in field of",
+    "birth name",
+    "alias of",
+    "nationality",
+    "occupation"
+  ]
+}

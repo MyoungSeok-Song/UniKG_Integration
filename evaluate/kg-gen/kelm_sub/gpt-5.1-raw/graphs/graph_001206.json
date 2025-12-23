@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "oasis",
+    "Amgala",
+    "Morocco",
+    "Sahrawi Arab Democratic Republic",
+    "Western Sahara",
+    "Free Zone",
+    "Amgala oasis"
+  ],
+  "relations": [
+    [
+      "Sahrawi Arab Democratic Republic",
+      "is in",
+      "Western Sahara"
+    ],
+    [
+      "Amgala",
+      "is in",
+      "Western Sahara"
+    ],
+    [
+      "Amgala",
+      "is a",
+      "oasis"
+    ],
+    [
+      "Amgala",
+      "is also called",
+      "Amgala oasis"
+    ],
+    [
+      "Amgala",
+      "is part of",
+      "Free Zone"
+    ],
+    [
+      "Morocco",
+      "is claimant to",
+      "Amgala oasis"
+    ],
+    [
+      "Amgala",
+      "is in",
+      "Sahrawi Arab Democratic Republic"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is also called",
+    "is claimant to",
+    "is a",
+    "is in"
+  ]
+}

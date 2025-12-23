@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Philippines",
+    "Dinagat Islands",
+    "barangay",
+    "Edera"
+  ],
+  "relations": [
+    [
+      "Edera",
+      "is a",
+      "barangay"
+    ],
+    [
+      "Edera",
+      "is in",
+      "Philippines"
+    ],
+    [
+      "Dinagat Islands",
+      "is in",
+      "Philippines"
+    ],
+    [
+      "Edera",
+      "is in",
+      "Dinagat Islands"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

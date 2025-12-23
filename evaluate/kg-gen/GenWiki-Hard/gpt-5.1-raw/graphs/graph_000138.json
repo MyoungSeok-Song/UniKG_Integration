@@ -1,0 +1,86 @@
+{
+  "entities": [
+    "village",
+    "2014 census",
+    "municipality",
+    "Villar del Pedroso",
+    "population of 198 inhabitants",
+    "Extremadura",
+    "Navatrasierra",
+    "province of Cáceres",
+    "Cáceres",
+    "Spain"
+  ],
+  "relations": [
+    [
+      "2014 census",
+      "reports population of",
+      "population of 198 inhabitants"
+    ],
+    [
+      "Navatrasierra",
+      "is part of",
+      "Villar del Pedroso"
+    ],
+    [
+      "Navatrasierra",
+      "is a",
+      "village"
+    ],
+    [
+      "population of 198 inhabitants",
+      "is as of",
+      "2014 census"
+    ],
+    [
+      "Extremadura",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "province of Cáceres",
+      "is located in",
+      "Extremadura"
+    ],
+    [
+      "Navatrasierra",
+      "has population",
+      "population of 198 inhabitants"
+    ],
+    [
+      "Villar del Pedroso",
+      "is located in",
+      "province of Cáceres"
+    ],
+    [
+      "Navatrasierra",
+      "is referenced in",
+      "2014 census"
+    ],
+    [
+      "2014 census",
+      "describes",
+      "Navatrasierra"
+    ],
+    [
+      "Navatrasierra",
+      "is located in",
+      "province of Cáceres"
+    ],
+    [
+      "Villar del Pedroso",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "describes",
+    "reports population of",
+    "has population",
+    "is a",
+    "is as of",
+    "is located in",
+    "is referenced in"
+  ]
+}

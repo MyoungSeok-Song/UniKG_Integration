@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Madagascar",
+    "Besalampy District",
+    "Besalampy",
+    "Melaky"
+  ],
+  "relations": [
+    [
+      "Besalampy District",
+      "is located in",
+      "Melaky"
+    ],
+    [
+      "Melaky",
+      "is located in",
+      "Madagascar"
+    ],
+    [
+      "Besalampy District",
+      "is located in",
+      "Madagascar"
+    ],
+    [
+      "Besalampy District",
+      "has capital",
+      "Besalampy"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has capital"
+  ]
+}

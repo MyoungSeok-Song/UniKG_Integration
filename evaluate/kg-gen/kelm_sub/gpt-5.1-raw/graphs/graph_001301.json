@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "embankment dam",
+    "San Luis Creek",
+    "reservoir",
+    "Merced County",
+    "United States",
+    "tourist destination",
+    "O'Neill Dam",
+    "O'Neill Forebay",
+    "California"
+  ],
+  "relations": [
+    [
+      "tourist destination",
+      "is in",
+      "California"
+    ],
+    [
+      "O'Neill Dam",
+      "is a",
+      "embankment dam"
+    ],
+    [
+      "San Luis Creek",
+      "is a",
+      "tourist destination"
+    ],
+    [
+      "O'Neill Dam",
+      "is located in",
+      "Merced County"
+    ],
+    [
+      "O'Neill Dam",
+      "is located in",
+      "United States"
+    ],
+    [
+      "O'Neill Dam",
+      "is located in",
+      "California"
+    ],
+    [
+      "California",
+      "is located in",
+      "United States"
+    ],
+    [
+      "O'Neill Dam",
+      "creates",
+      "O'Neill Forebay"
+    ],
+    [
+      "San Luis Creek",
+      "is located in",
+      "California"
+    ],
+    [
+      "O'Neill Dam",
+      "creates",
+      "reservoir"
+    ],
+    [
+      "Merced County",
+      "is located in",
+      "California"
+    ],
+    [
+      "O'Neill Forebay",
+      "is a",
+      "reservoir"
+    ]
+  ],
+  "edges": [
+    "creates",
+    "is in",
+    "is a",
+    "is located in"
+  ]
+}

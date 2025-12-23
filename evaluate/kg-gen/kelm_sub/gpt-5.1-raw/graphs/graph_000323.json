@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "La Concepción",
+    "Nicaragua",
+    "municipalities"
+  ],
+  "relations": [
+    [
+      "municipalities",
+      "are of",
+      "Nicaragua"
+    ],
+    [
+      "La Concepción",
+      "is a municipality of",
+      "Nicaragua"
+    ],
+    [
+      "La Concepción",
+      "is one of",
+      "municipalities"
+    ]
+  ],
+  "edges": [
+    "is one of",
+    "are of",
+    "is a municipality of"
+  ]
+}

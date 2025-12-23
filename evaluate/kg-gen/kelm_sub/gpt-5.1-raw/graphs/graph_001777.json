@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "TV actress",
+    "Mexico City",
+    "Jacqueline Andere",
+    "August 20, 1938",
+    "stage actress",
+    "film actress"
+  ],
+  "relations": [
+    [
+      "Jacqueline Andere",
+      "was born in",
+      "Mexico City"
+    ],
+    [
+      "Jacqueline Andere",
+      "is a",
+      "stage actress"
+    ],
+    [
+      "Jacqueline Andere",
+      "is a",
+      "TV actress"
+    ],
+    [
+      "Jacqueline Andere",
+      "was born on",
+      "August 20, 1938"
+    ],
+    [
+      "Jacqueline Andere",
+      "is a",
+      "film actress"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

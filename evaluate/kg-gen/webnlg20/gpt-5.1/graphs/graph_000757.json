@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "EGBF",
+    "83.2 meters above sea level",
+    "83.2 meters",
+    "sea level",
+    "ICAO location identifier",
+    "concrete",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has",
+      "ICAO location identifier"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is made of",
+      "concrete"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located at an elevation of",
+      "83.2 meters above sea level"
+    ],
+    [
+      "83.2 meters above sea level",
+      "is measured relative to",
+      "sea level"
+    ],
+    [
+      "ICAO location identifier",
+      "is",
+      "EGBF"
+    ],
+    [
+      "83.2 meters above sea level",
+      "has height value",
+      "83.2 meters"
+    ]
+  ],
+  "edges": [
+    "is located at an elevation of",
+    "is",
+    "is measured relative to",
+    "has height value",
+    "has",
+    "is made of"
+  ]
+}

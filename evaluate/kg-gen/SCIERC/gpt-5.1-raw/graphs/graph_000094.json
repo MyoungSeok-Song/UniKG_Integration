@@ -1,0 +1,172 @@
+{
+  "entities": [
+    "paper",
+    "text input",
+    "raw F0 contours",
+    "present model",
+    "F0 contour of speech",
+    "context-dependent model",
+    "powerful statistical methods",
+    "discrete-time version of the Fujisaki model",
+    "Fujisaki-model parameters",
+    "decision tree-based context clustering",
+    "text-to-speech synthesis",
+    "parameter training algorithm",
+    "generating process of speech F0 contours",
+    "fundamental frequency",
+    "statistical learning",
+    "statistical model",
+    "Fujisaki model",
+    "sequence of the Fujisaki-model parameters",
+    "algorithm"
+  ],
+  "relations": [
+    [
+      "present model",
+      "is",
+      "context-dependent model"
+    ],
+    [
+      "paper",
+      "proposes",
+      "present model"
+    ],
+    [
+      "paper",
+      "is for",
+      "text-to-speech synthesis"
+    ],
+    [
+      "statistical model",
+      "allows deriving",
+      "algorithm"
+    ],
+    [
+      "sequence of the Fujisaki-model parameters",
+      "is based on",
+      "statistical learning"
+    ],
+    [
+      "paper",
+      "deals with",
+      "fundamental frequency"
+    ],
+    [
+      "algorithm",
+      "is based on",
+      "powerful statistical methods"
+    ],
+    [
+      "F0 contour of speech",
+      "is generated from",
+      "text input"
+    ],
+    [
+      "Fujisaki-model parameters",
+      "are estimated from",
+      "raw F0 contours"
+    ],
+    [
+      "parameter training algorithm",
+      "is based on",
+      "decision tree-based context clustering"
+    ],
+    [
+      "text input",
+      "is for",
+      "text-to-speech synthesis"
+    ],
+    [
+      "paper",
+      "introduces",
+      "statistical model"
+    ],
+    [
+      "paper",
+      "proposes",
+      "parameter training algorithm"
+    ],
+    [
+      "fundamental frequency",
+      "is",
+      "F0 contour of speech"
+    ],
+    [
+      "F0 contour of speech",
+      "is for",
+      "text-to-speech synthesis"
+    ],
+    [
+      "discrete-time version of the Fujisaki model",
+      "is version of",
+      "Fujisaki model"
+    ],
+    [
+      "statistical model",
+      "is extended to",
+      "context-dependent model"
+    ],
+    [
+      "sequence of the Fujisaki-model parameters",
+      "is associated with",
+      "text input"
+    ],
+    [
+      "parameter training algorithm",
+      "is for",
+      "present model"
+    ],
+    [
+      "present model",
+      "is based on",
+      "decision tree-based context clustering"
+    ],
+    [
+      "paper",
+      "deals with",
+      "F0 contour of speech"
+    ],
+    [
+      "paper",
+      "proposes",
+      "context-dependent model"
+    ],
+    [
+      "statistical model",
+      "is based on",
+      "discrete-time version of the Fujisaki model"
+    ],
+    [
+      "statistical model",
+      "describes",
+      "generating process of speech F0 contours"
+    ],
+    [
+      "algorithm",
+      "estimates",
+      "Fujisaki-model parameters"
+    ],
+    [
+      "present model",
+      "uses",
+      "parameter training algorithm"
+    ]
+  ],
+  "edges": [
+    "allows deriving",
+    "is generated from",
+    "is associated with",
+    "estimates",
+    "is",
+    "is based on",
+    "is for",
+    "describes",
+    "are estimated from",
+    "is extended to",
+    "deals with",
+    "proposes",
+    "is version of",
+    "introduces",
+    "uses"
+  ]
+}

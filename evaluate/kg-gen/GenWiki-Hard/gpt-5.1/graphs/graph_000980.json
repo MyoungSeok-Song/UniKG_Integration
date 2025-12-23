@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "England",
+    "Cheshire",
+    "Chester",
+    "1 Northgate Street",
+    "Chester City Club"
+  ],
+  "relations": [
+    [
+      "Chester City Club",
+      "is in",
+      "England"
+    ],
+    [
+      "Chester City Club",
+      "is at",
+      "1 Northgate Street"
+    ],
+    [
+      "1 Northgate Street",
+      "is in",
+      "Cheshire"
+    ],
+    [
+      "Chester City Club",
+      "is in",
+      "Chester"
+    ],
+    [
+      "Chester",
+      "is in",
+      "Cheshire"
+    ],
+    [
+      "Cheshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Chester City Club",
+      "is in",
+      "Cheshire"
+    ],
+    [
+      "1 Northgate Street",
+      "is in",
+      "England"
+    ],
+    [
+      "1 Northgate Street",
+      "is in",
+      "Chester"
+    ]
+  ],
+  "edges": [
+    "is at",
+    "is in"
+  ]
+}

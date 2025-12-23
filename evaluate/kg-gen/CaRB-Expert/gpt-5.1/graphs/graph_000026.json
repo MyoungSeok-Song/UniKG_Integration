@@ -1,0 +1,91 @@
+{
+  "entities": [
+    "policing",
+    "commissioners",
+    "generals",
+    "provisioning the army",
+    "merchants",
+    "war councils",
+    "accountants",
+    "finances",
+    "tribunals",
+    "military crimes",
+    "providers",
+    "army"
+  ],
+  "relations": [
+    [
+      "commissioners",
+      "were sent to",
+      "army"
+    ],
+    [
+      "commissioners",
+      "were in charge of",
+      "policing"
+    ],
+    [
+      "commissioners",
+      "were in charge of",
+      "finances"
+    ],
+    [
+      "commissioners",
+      "attended",
+      "tribunals"
+    ],
+    [
+      "commissioners",
+      "supervised",
+      "accountants"
+    ],
+    [
+      "commissioners",
+      "supervised",
+      "merchants"
+    ],
+    [
+      "tribunals",
+      "were for",
+      "military crimes"
+    ],
+    [
+      "commissioners",
+      "supervised",
+      "generals"
+    ],
+    [
+      "war councils",
+      "were for",
+      "military crimes"
+    ],
+    [
+      "provisioning the army",
+      "was of",
+      "army"
+    ],
+    [
+      "commissioners",
+      "were in charge of",
+      "provisioning the army"
+    ],
+    [
+      "commissioners",
+      "attended",
+      "war councils"
+    ],
+    [
+      "commissioners",
+      "supervised",
+      "providers"
+    ]
+  ],
+  "edges": [
+    "were sent to",
+    "attended",
+    "was of",
+    "were for",
+    "were in charge of",
+    "supervised"
+  ]
+}

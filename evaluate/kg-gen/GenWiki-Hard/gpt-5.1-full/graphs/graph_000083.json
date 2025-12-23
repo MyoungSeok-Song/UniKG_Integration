@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Essex",
+    "M25 motorway",
+    "motorway service station",
+    "Thurrock"
+  ],
+  "relations": [
+    [
+      "Thurrock",
+      "is in",
+      "Essex"
+    ],
+    [
+      "Thurrock",
+      "is in",
+      "Thurrock"
+    ],
+    [
+      "Thurrock",
+      "is a",
+      "motorway service station"
+    ],
+    [
+      "Thurrock",
+      "is next to",
+      "M25 motorway"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is next to",
+    "is in"
+  ]
+}

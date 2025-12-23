@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Hebrew",
+    "official language",
+    "modern Hebrew",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "modern Hebrew",
+      "is official language of",
+      "Israel"
+    ],
+    [
+      "official language",
+      "of",
+      "Israel"
+    ],
+    [
+      "official language",
+      "is",
+      "modern Hebrew"
+    ],
+    [
+      "Israel",
+      "has official language",
+      "modern Hebrew"
+    ]
+  ],
+  "edges": [
+    "has official language",
+    "is",
+    "of",
+    "is official language of"
+  ]
+}

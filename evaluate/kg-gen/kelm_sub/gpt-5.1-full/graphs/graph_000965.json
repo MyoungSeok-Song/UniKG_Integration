@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Downing Street",
+    "museum district",
+    "Cambridge",
+    "UK"
+  ],
+  "relations": [
+    [
+      "Downing Street",
+      "is in",
+      "Cambridge"
+    ],
+    [
+      "Downing Street",
+      "is in",
+      "UK"
+    ],
+    [
+      "Downing Street",
+      "is a",
+      "museum district"
+    ],
+    [
+      "Cambridge",
+      "is in",
+      "UK"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

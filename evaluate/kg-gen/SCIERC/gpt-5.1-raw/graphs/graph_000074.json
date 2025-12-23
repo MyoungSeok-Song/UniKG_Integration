@@ -1,0 +1,231 @@
+{
+  "entities": [
+    "Weighted Approximate Rank Component Analysis",
+    "stochastic gradient descent",
+    "data dimension",
+    "person re-identification",
+    "Market-1501",
+    "computer vision",
+    "Kernel space embedding",
+    "regularizer",
+    "non-linear extension of WARCA",
+    "kernel trick",
+    "precision at different ranks",
+    "orthonormality of the learned matrix",
+    "metric learning formulation",
+    "large scale Market-1501 dataset",
+    "non-isolated minima",
+    "CUHK03",
+    "arbitrary distance measures",
+    "features",
+    "person re-identification datasets",
+    "Mahalanobis distance",
+    "low-rank matrix optimization",
+    "weighted sum of the precision at different ranks",
+    "scalable stochastic gradient descent algorithm",
+    "training costs",
+    "state-of-the-art methods",
+    "matrix rank degeneration",
+    "weighted rank loss",
+    "prediction costs",
+    "WARCA",
+    "CUHK03 dataset",
+    "loss"
+  ],
+  "relations": [
+    [
+      "matrix rank degeneration",
+      "occurs in",
+      "low-rank matrix optimization"
+    ],
+    [
+      "Kernel space embedding",
+      "decouples",
+      "prediction costs"
+    ],
+    [
+      "non-linear extension of WARCA",
+      "is an extension of",
+      "WARCA"
+    ],
+    [
+      "Mahalanobis distance",
+      "is learned by minimizing",
+      "loss"
+    ],
+    [
+      "weighted sum of the precision at different ranks",
+      "is composed of",
+      "precision at different ranks"
+    ],
+    [
+      "non-linear extension of WARCA",
+      "uses",
+      "kernel trick"
+    ],
+    [
+      "weighted rank loss",
+      "is a natural criterion for",
+      "person re-identification"
+    ],
+    [
+      "regularizer",
+      "approximately enforces",
+      "orthonormality of the learned matrix"
+    ],
+    [
+      "Kernel space embedding",
+      "decouples",
+      "training costs"
+    ],
+    [
+      "CUHK03",
+      "is a member of",
+      "person re-identification datasets"
+    ],
+    [
+      "regularizer",
+      "addresses",
+      "matrix rank degeneration"
+    ],
+    [
+      "Market-1501",
+      "is a member of",
+      "person re-identification datasets"
+    ],
+    [
+      "person re-identification datasets",
+      "include",
+      "large scale Market-1501 dataset"
+    ],
+    [
+      "kernel trick",
+      "is used to obtain",
+      "Kernel space embedding"
+    ],
+    [
+      "CUHK03 dataset",
+      "corresponds to",
+      "CUHK03"
+    ],
+    [
+      "Kernel space embedding",
+      "decouples from",
+      "data dimension"
+    ],
+    [
+      "scalable stochastic gradient descent algorithm",
+      "is based on",
+      "stochastic gradient descent"
+    ],
+    [
+      "metric learning formulation",
+      "is called",
+      "Weighted Approximate Rank Component Analysis"
+    ],
+    [
+      "large scale Market-1501 dataset",
+      "corresponds to",
+      "Market-1501"
+    ],
+    [
+      "scalable stochastic gradient descent algorithm",
+      "is derived for",
+      "WARCA"
+    ],
+    [
+      "WARCA",
+      "improves upon",
+      "state-of-the-art methods"
+    ],
+    [
+      "loss",
+      "is defined on",
+      "weighted sum of the precision at different ranks"
+    ],
+    [
+      "weighted rank loss",
+      "is a natural criterion for",
+      "computer vision"
+    ],
+    [
+      "person re-identification datasets",
+      "include",
+      "CUHK03 dataset"
+    ],
+    [
+      "WARCA",
+      "is a",
+      "metric learning formulation"
+    ],
+    [
+      "arbitrary distance measures",
+      "are more natural for",
+      "features"
+    ],
+    [
+      "person re-identification datasets",
+      "are used for",
+      "person re-identification"
+    ],
+    [
+      "non-isolated minima",
+      "occur in",
+      "low-rank matrix optimization"
+    ],
+    [
+      "Weighted Approximate Rank Component Analysis",
+      "is abbreviated as",
+      "WARCA"
+    ],
+    [
+      "regularizer",
+      "addresses",
+      "non-isolated minima"
+    ],
+    [
+      "person re-identification",
+      "is a problem in",
+      "computer vision"
+    ],
+    [
+      "Kernel space embedding",
+      "enables use of",
+      "arbitrary distance measures"
+    ],
+    [
+      "weighted rank loss",
+      "is a type of",
+      "loss"
+    ]
+  ],
+  "edges": [
+    "is based on",
+    "is abbreviated as",
+    "addresses",
+    "is a problem in",
+    "is used to obtain",
+    "corresponds to",
+    "is an extension of",
+    "occur in",
+    "is learned by minimizing",
+    "is a type of",
+    "is composed of",
+    "is a",
+    "is a natural criterion for",
+    "decouples",
+    "decouples from",
+    "approximately enforces",
+    "is derived for",
+    "is called",
+    "is defined on",
+    "uses",
+    "is a member of",
+    "enables use of",
+    "include",
+    "improves upon",
+    "are more natural for",
+    "occurs in",
+    "are used for"
+  ]
+}

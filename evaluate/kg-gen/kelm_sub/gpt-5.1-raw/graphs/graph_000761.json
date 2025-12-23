@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Salagena",
+    "taxon",
+    "species",
+    "Salagena irrorata"
+  ],
+  "relations": [
+    [
+      "Salagena irrorata",
+      "is taxon of",
+      "Salagena"
+    ],
+    [
+      "Salagena irrorata",
+      "is a",
+      "species"
+    ],
+    [
+      "Salagena irrorata",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is taxon of",
+    "is a"
+  ]
+}

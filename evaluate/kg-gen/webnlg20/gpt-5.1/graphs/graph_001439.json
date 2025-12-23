@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "Morelos",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Morelos"
+    ],
+    [
+      "Morelos",
+      "is in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is in"
+  ]
+}

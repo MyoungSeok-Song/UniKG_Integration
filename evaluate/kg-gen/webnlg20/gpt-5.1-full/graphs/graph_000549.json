@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "director of the movie",
+    "1947",
+    "Cyril Frankel",
+    "It's Great to Be Young",
+    "film industry",
+    "film",
+    "Max Benedict"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "has alternative title",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "director of the movie",
+      "is a",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young",
+      "was edited by",
+      "Max Benedict"
+    ],
+    [
+      "Max Benedict",
+      "has been active in",
+      "film industry"
+    ],
+    [
+      "It's Great to Be Young",
+      "has director",
+      "Cyril Frankel"
+    ],
+    [
+      "Max Benedict",
+      "has been active since",
+      "1947"
+    ]
+  ],
+  "edges": [
+    "has alternative title",
+    "has been active since",
+    "has been active in",
+    "was edited by",
+    "has director",
+    "is a"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "alternative rock",
+    "alternative rock musician",
+    "Moodswing",
+    "Kacy Crowley",
+    "Tramps Like Us",
+    "2004",
+    "album"
+  ],
+  "relations": [
+    [
+      "Kacy Crowley",
+      "is",
+      "alternative rock musician"
+    ],
+    [
+      "alternative rock musician",
+      "is related to",
+      "alternative rock"
+    ],
+    [
+      "Kacy Crowley",
+      "is performer of",
+      "Tramps Like Us"
+    ],
+    [
+      "Tramps Like Us",
+      "is a",
+      "album"
+    ],
+    [
+      "Tramps Like Us",
+      "was released in",
+      "2004"
+    ],
+    [
+      "Tramps Like Us",
+      "is sequel to",
+      "Moodswing"
+    ],
+    [
+      "Moodswing",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is sequel to",
+    "is related to",
+    "is a",
+    "is performer of",
+    "is"
+  ]
+}

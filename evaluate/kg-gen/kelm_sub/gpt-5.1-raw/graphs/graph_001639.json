@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Modern Husbands",
+    "Raimundo Pastore",
+    "Luis Bayon Herrera",
+    "Gloria Ugarte",
+    "1948",
+    "19 September 1948"
+  ],
+  "relations": [
+    [
+      "Modern Husbands",
+      "stars",
+      "Raimundo Pastore"
+    ],
+    [
+      "Luis Bayon Herrera",
+      "was director of",
+      "Modern Husbands"
+    ],
+    [
+      "Modern Husbands",
+      "was released in",
+      "1948"
+    ],
+    [
+      "Modern Husbands",
+      "stars",
+      "Gloria Ugarte"
+    ],
+    [
+      "Modern Husbands",
+      "was released on",
+      "19 September 1948"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "was released on",
+    "was director of",
+    "stars"
+  ]
+}

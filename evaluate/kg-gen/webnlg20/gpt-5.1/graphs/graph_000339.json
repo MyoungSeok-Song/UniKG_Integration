@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "May 27, 1703",
+    "alma matter",
+    "Leningrad",
+    "Saint Petersburg",
+    "Olga Bondareva",
+    "city of Saint Petersburg",
+    "Leningrad State University"
+  ],
+  "relations": [
+    [
+      "city of Saint Petersburg",
+      "is the same as",
+      "Saint Petersburg"
+    ],
+    [
+      "Olga Bondareva",
+      "died in",
+      "city of Saint Petersburg"
+    ],
+    [
+      "Saint Petersburg",
+      "was founded on",
+      "May 27, 1703"
+    ],
+    [
+      "Olga Bondareva",
+      "has alma mater",
+      "Leningrad State University"
+    ]
+  ],
+  "edges": [
+    "has alma mater",
+    "died in",
+    "is the same as",
+    "was founded on"
+  ]
+}

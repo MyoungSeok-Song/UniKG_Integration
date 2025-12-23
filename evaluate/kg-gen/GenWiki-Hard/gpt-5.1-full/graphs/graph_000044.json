@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "1970",
+    "National Football League",
+    "Shannon Eastin"
+  ],
+  "relations": [
+    [
+      "National Football League",
+      "abbreviation",
+      "National Football League"
+    ],
+    [
+      "Shannon Eastin",
+      "is the",
+      "first female official"
+    ],
+    [
+      "Shannon Eastin",
+      "is the first female official of",
+      "National Football League"
+    ],
+    [
+      "first female official",
+      "of",
+      "National Football League"
+    ],
+    [
+      "Shannon Eastin",
+      "was born in",
+      "1970"
+    ],
+    [
+      "National Football League",
+      "stands for",
+      "National Football League"
+    ]
+  ],
+  "edges": [
+    "is the",
+    "was born in",
+    "stands for",
+    "abbreviation",
+    "of",
+    "is the first female official of"
+  ]
+}

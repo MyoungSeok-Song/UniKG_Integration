@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Germany",
+    "Vorpommern-Greifswald",
+    "municipality",
+    "Rollwitz",
+    "Mecklenburg-Vorpommern"
+  ],
+  "relations": [
+    [
+      "Rollwitz",
+      "located in",
+      "Mecklenburg-Vorpommern"
+    ],
+    [
+      "Vorpommern-Greifswald",
+      "located in",
+      "Mecklenburg-Vorpommern"
+    ],
+    [
+      "Rollwitz",
+      "located in",
+      "Germany"
+    ],
+    [
+      "Rollwitz",
+      "located in",
+      "Vorpommern-Greifswald"
+    ],
+    [
+      "Vorpommern-Greifswald",
+      "located in",
+      "Germany"
+    ],
+    [
+      "Mecklenburg-Vorpommern",
+      "located in",
+      "Germany"
+    ],
+    [
+      "Rollwitz",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

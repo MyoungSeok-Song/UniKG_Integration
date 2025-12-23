@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "MotorSport Vision",
+    "Fawkham"
+  ],
+  "relations": [
+    [
+      "Fawkham",
+      "has name",
+      "Fawkham"
+    ],
+    [
+      "MotorSport Vision",
+      "is located in",
+      "Fawkham"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has name"
+  ]
+}

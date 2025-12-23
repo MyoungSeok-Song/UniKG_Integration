@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "central Hungary",
+    "village",
+    "Fejér county",
+    "Hungary",
+    "460",
+    "population",
+    "Nadap"
+  ],
+  "relations": [
+    [
+      "Nadap",
+      "is in",
+      "Fejér county"
+    ],
+    [
+      "Fejér county",
+      "is in",
+      "central Hungary"
+    ],
+    [
+      "Nadap",
+      "is",
+      "village"
+    ],
+    [
+      "central Hungary",
+      "is in",
+      "Hungary"
+    ],
+    [
+      "Nadap",
+      "has",
+      "population"
+    ],
+    [
+      "population",
+      "is",
+      "460"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in",
+    "has"
+  ]
+}

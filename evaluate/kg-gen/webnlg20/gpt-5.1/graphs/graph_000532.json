@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "FC Spartak Moscow",
+    "Aleksandr Prudnikov",
+    "FC Amkar Perm",
+    "1989-02-24"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "was born on",
+      "1989-02-24"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "was a member of the youth side of",
+      "FC Spartak Moscow"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was a member of the youth side of",
+    "plays for"
+  ]
+}

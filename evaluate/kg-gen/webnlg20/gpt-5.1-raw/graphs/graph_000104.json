@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "post metal band",
+    "US",
+    "Aaron Turner",
+    "electric guitar",
+    "Twilight"
+  ],
+  "relations": [
+    [
+      "Twilight",
+      "is a",
+      "post metal band"
+    ],
+    [
+      "Aaron Turner",
+      "plays",
+      "electric guitar"
+    ],
+    [
+      "Aaron Turner",
+      "plays for",
+      "Twilight"
+    ],
+    [
+      "Aaron Turner",
+      "born in",
+      "US"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "is a",
+    "plays",
+    "born in"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "runway length of 1095",
+    "EGBF",
+    "MotorSport Vision",
+    "ICAO location identifier",
+    "Bedford Autodrome",
+    "operating organization",
+    "aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Autodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "operating organization",
+      "is called",
+      "MotorSport Vision"
+    ],
+    [
+      "Bedford Autodrome",
+      "has served",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Autodrome",
+      "has",
+      "runway length of 1095"
+    ],
+    [
+      "Bedford Autodrome",
+      "is",
+      "aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "is",
+      "EGBF"
+    ],
+    [
+      "aerodrome",
+      "has",
+      "operating organization"
+    ]
+  ],
+  "edges": [
+    "has ICAO location identifier",
+    "has served",
+    "is",
+    "has",
+    "is called"
+  ]
+}

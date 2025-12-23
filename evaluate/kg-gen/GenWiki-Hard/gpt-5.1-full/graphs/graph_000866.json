@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Puy-de-Dôme department",
+    "Auvergne-Rhône-Alpes",
+    "La Chapelle-Marcousse",
+    "commune",
+    "France",
+    "central France"
+  ],
+  "relations": [
+    [
+      "Auvergne-Rhône-Alpes",
+      "is in",
+      "central France"
+    ],
+    [
+      "central France",
+      "is in",
+      "France"
+    ],
+    [
+      "La Chapelle-Marcousse",
+      "is in",
+      "Puy-de-Dôme department"
+    ],
+    [
+      "La Chapelle-Marcousse",
+      "is a",
+      "commune"
+    ],
+    [
+      "Puy-de-Dôme department",
+      "is in",
+      "Auvergne-Rhône-Alpes"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

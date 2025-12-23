@@ -1,0 +1,97 @@
+{
+  "entities": [
+    "scientist",
+    "studies",
+    "USSR",
+    "family of a forester",
+    "Sergey Kalugin",
+    "musical college",
+    "classical guitarist",
+    "forester",
+    "Moscow",
+    "mother",
+    "1986"
+  ],
+  "relations": [
+    [
+      "Sergey Kalugin",
+      "was born into",
+      "Moscow"
+    ],
+    [
+      "Sergey Kalugin",
+      "was born into",
+      "family of a forester"
+    ],
+    [
+      "Sergey Kalugin",
+      "completed studies at",
+      "1986"
+    ],
+    [
+      "family of a forester",
+      "includes",
+      "forester"
+    ],
+    [
+      "mother",
+      "is mother of",
+      "Sergey Kalugin"
+    ],
+    [
+      "studies",
+      "were in field of",
+      "classical guitarist"
+    ],
+    [
+      "studies",
+      "completed studies at",
+      "1986"
+    ],
+    [
+      "mother",
+      "is",
+      "scientist"
+    ],
+    [
+      "studies",
+      "completed studies at",
+      "musical college"
+    ],
+    [
+      "Sergey Kalugin",
+      "completed",
+      "studies"
+    ],
+    [
+      "Sergey Kalugin",
+      "is",
+      "classical guitarist"
+    ],
+    [
+      "Moscow",
+      "is in",
+      "USSR"
+    ],
+    [
+      "Sergey Kalugin",
+      "completed studies at",
+      "musical college"
+    ],
+    [
+      "Sergey Kalugin",
+      "was born into",
+      "USSR"
+    ]
+  ],
+  "edges": [
+    "completed",
+    "completed studies at",
+    "was born into",
+    "were in field of",
+    "is mother of",
+    "is",
+    "is in",
+    "includes"
+  ]
+}

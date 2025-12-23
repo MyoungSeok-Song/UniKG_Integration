@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "participant",
+    "Aart Kemink",
+    "COBRA avant-garde movement",
+    "COBRA"
+  ],
+  "relations": [
+    [
+      "COBRA",
+      "was",
+      "COBRA avant-garde movement"
+    ],
+    [
+      "Aart Kemink",
+      "was a participant in",
+      "COBRA avant-garde movement"
+    ],
+    [
+      "Aart Kemink",
+      "was",
+      "participant"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was a participant in"
+  ]
+}

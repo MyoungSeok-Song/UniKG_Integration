@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Lionsgate",
+    "Roadside Attractions",
+    "Frank Giustra",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "Lionsgate",
+      "was founded by",
+      "Frank Giustra"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ]
+  ],
+  "edges": [
+    "was founded by",
+    "was distributed by"
+  ]
+}

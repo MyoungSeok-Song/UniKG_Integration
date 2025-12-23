@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "1777539",
+    "metropolitan area",
+    "City Manager",
+    "city",
+    "government type",
+    "city of Ciudad Ayala",
+    "council-manager",
+    "population",
+    "leader title"
+  ],
+  "relations": [
+    [
+      "population",
+      "has value",
+      "1777539"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population in metropolitan area",
+      "1777539"
+    ],
+    [
+      "population",
+      "is in",
+      "metropolitan area"
+    ],
+    [
+      "city of Ciudad Ayala",
+      "refers to",
+      "Ciudad Ayala"
+    ],
+    [
+      "government type",
+      "is",
+      "council-manager"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "city of Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager"
+    ],
+    [
+      "leader title",
+      "is",
+      "City Manager"
+    ]
+  ],
+  "edges": [
+    "has population in metropolitan area",
+    "is in",
+    "is a",
+    "is",
+    "has value",
+    "refers to",
+    "has government type"
+  ]
+}

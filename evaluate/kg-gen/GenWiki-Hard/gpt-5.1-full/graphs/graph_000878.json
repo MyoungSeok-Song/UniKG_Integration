@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "NY 100",
+    "state highway",
+    "NY 121",
+    "New York",
+    "Westchester County",
+    "New York State Route 138",
+    "Somers",
+    "Waccabuc"
+  ],
+  "relations": [
+    [
+      "New York State Route 138",
+      "begins in",
+      "NY 100"
+    ],
+    [
+      "New York State Route 138",
+      "is a",
+      "state highway"
+    ],
+    [
+      "NY 121",
+      "is west of",
+      "Waccabuc"
+    ],
+    [
+      "Somers",
+      "is also known as",
+      "Somers"
+    ],
+    [
+      "New York State Route 138",
+      "ends at",
+      "NY 121"
+    ],
+    [
+      "New York State Route 138",
+      "begins in",
+      "Somers"
+    ],
+    [
+      "New York State Route 138",
+      "is in",
+      "Westchester County"
+    ],
+    [
+      "Waccabuc",
+      "is also known as",
+      "Waccabuc"
+    ],
+    [
+      "New York State Route 138",
+      "is also known as",
+      "New York State Route 138"
+    ],
+    [
+      "Westchester County",
+      "is in",
+      "New York"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "begins in",
+    "is west of",
+    "ends at",
+    "is in",
+    "is also known as"
+  ]
+}

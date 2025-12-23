@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "1976",
+    "Chevrolet Chevelle Laguna",
+    "1973",
+    "1973 through 1976 model years",
+    "mid-sized automobile",
+    "Chevrolet"
+  ],
+  "relations": [
+    [
+      "1973 through 1976 model years",
+      "ends in",
+      "1976"
+    ],
+    [
+      "1973 through 1976 model years",
+      "starts in",
+      "1973"
+    ],
+    [
+      "Chevrolet Chevelle Laguna",
+      "produced by",
+      "Chevrolet"
+    ],
+    [
+      "Chevrolet Chevelle Laguna",
+      "produced during",
+      "1973 through 1976 model years"
+    ],
+    [
+      "Chevrolet Chevelle Laguna",
+      "is a",
+      "mid-sized automobile"
+    ]
+  ],
+  "edges": [
+    "starts in",
+    "ends in",
+    "produced during",
+    "is a",
+    "produced by"
+  ]
+}

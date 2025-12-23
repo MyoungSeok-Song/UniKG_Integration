@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "album",
+    "End of the Century",
+    "Ramones",
+    "Rock 'n' Roll High School",
+    "It's Alive"
+  ],
+  "relations": [
+    [
+      "It's Alive",
+      "was followed by",
+      "Rock 'n' Roll High School"
+    ],
+    [
+      "Ramones",
+      "was followed by",
+      "End of the Century"
+    ],
+    [
+      "Rock 'n' Roll High School",
+      "was follow-up to",
+      "It's Alive"
+    ],
+    [
+      "End of the Century",
+      "is an",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was followed by",
+    "was follow-up to"
+  ]
+}

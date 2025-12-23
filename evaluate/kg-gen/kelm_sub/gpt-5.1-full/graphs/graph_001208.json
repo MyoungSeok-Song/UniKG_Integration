@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "cartoonist",
+    "human being",
+    "man",
+    "Rod McKie"
+  ],
+  "relations": [
+    [
+      "Rod McKie",
+      "is a",
+      "man"
+    ],
+    [
+      "Rod McKie",
+      "is a",
+      "cartoonist"
+    ],
+    [
+      "Rod McKie",
+      "is a",
+      "human being"
+    ],
+    [
+      "Rod McKie",
+      "uses name",
+      "Rod McKie"
+    ]
+  ],
+  "edges": [
+    "uses name",
+    "is a"
+  ]
+}

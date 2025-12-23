@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Texas",
+    "September 24, 1926",
+    "March 25, 2004",
+    "University of Texas at Austin",
+    "Austin",
+    "Louis H. Mackey",
+    "University of Texas",
+    "Professor of Philosophy"
+  ],
+  "relations": [
+    [
+      "Professor of Philosophy",
+      "position at",
+      "University of Texas at Austin"
+    ],
+    [
+      "Louis H. Mackey",
+      "died on",
+      "March 25, 2004"
+    ],
+    [
+      "Louis H. Mackey",
+      "held position",
+      "Professor of Philosophy"
+    ],
+    [
+      "Louis H. Mackey",
+      "was born on",
+      "September 24, 1926"
+    ],
+    [
+      "Louis H. Mackey",
+      "was Professor at",
+      "University of Texas at Austin"
+    ]
+  ],
+  "edges": [
+    "held position",
+    "died on",
+    "position at",
+    "was Professor at",
+    "was born on"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Gray's Anatomy",
+    "Collateral ligaments of interphalangeal joints",
+    "20th edition",
+    "Gray's Anatomy, 20th edition",
+    "Collateral ligaments",
+    "interphalangeal joints"
+  ],
+  "relations": [
+    [
+      "Collateral ligaments of interphalangeal joints",
+      "are a type of",
+      "Collateral ligaments"
+    ],
+    [
+      "Gray's Anatomy, 20th edition",
+      "has edition number",
+      "20th edition"
+    ],
+    [
+      "Gray's Anatomy",
+      "has edition",
+      "Gray's Anatomy, 20th edition"
+    ],
+    [
+      "Gray's Anatomy, 20th edition",
+      "describes",
+      "Collateral ligaments of interphalangeal joints"
+    ],
+    [
+      "Collateral ligaments of interphalangeal joints",
+      "are ligaments of",
+      "interphalangeal joints"
+    ],
+    [
+      "Gray's Anatomy, 20th edition",
+      "is edition of",
+      "Gray's Anatomy"
+    ]
+  ],
+  "edges": [
+    "describes",
+    "is edition of",
+    "has edition number",
+    "has edition",
+    "are a type of",
+    "are ligaments of"
+  ]
+}

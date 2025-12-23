@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Rakitovo Municipality",
+    "Pazardzhik Province",
+    "Rakitovo",
+    "Bulgaria"
+  ],
+  "relations": [
+    [
+      "Pazardzhik Province",
+      "is in",
+      "Bulgaria"
+    ],
+    [
+      "Rakitovo Municipality",
+      "is in",
+      "Pazardzhik Province"
+    ],
+    [
+      "Rakitovo Municipality",
+      "has capital",
+      "Rakitovo"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has capital"
+  ]
+}

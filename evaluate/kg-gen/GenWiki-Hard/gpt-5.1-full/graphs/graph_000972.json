@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Bhopal district",
+    "Berasia tehsil",
+    "Bhopal",
+    "village",
+    "India",
+    "Madhya Pradesh",
+    "Khejra Babbar"
+  ],
+  "relations": [
+    [
+      "Khejra Babbar",
+      "is a",
+      "village"
+    ],
+    [
+      "Khejra Babbar",
+      "is located in",
+      "Berasia tehsil"
+    ],
+    [
+      "Bhopal district",
+      "is located in",
+      "Madhya Pradesh"
+    ],
+    [
+      "Madhya Pradesh",
+      "is located in",
+      "India"
+    ],
+    [
+      "Khejra Babbar",
+      "is located in",
+      "Bhopal district"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

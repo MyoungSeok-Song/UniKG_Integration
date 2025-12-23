@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "eight Polish language daily newspapers",
+    "subjugated nations",
+    "Nowy Kurier Warszawski",
+    "German authorities",
+    "daily circulation of over 200,000 copies",
+    "propaganda machine",
+    "Warsaw"
+  ],
+  "relations": [
+    [
+      "German authorities",
+      "established",
+      "eight Polish language daily newspapers"
+    ],
+    [
+      "eight Polish language daily newspapers",
+      "were part of",
+      "propaganda machine"
+    ],
+    [
+      "Nowy Kurier Warszawski",
+      "were part of",
+      "eight Polish language daily newspapers"
+    ],
+    [
+      "Nowy Kurier Warszawski",
+      "is based in",
+      "Warsaw"
+    ],
+    [
+      "Nowy Kurier Warszawski",
+      "is",
+      "Nowy Kurier Warszawski"
+    ],
+    [
+      "Nowy Kurier Warszawski",
+      "has",
+      "daily circulation of over 200,000 copies"
+    ],
+    [
+      "propaganda machine",
+      "was aimed at",
+      "subjugated nations"
+    ],
+    [
+      "German authorities",
+      "has",
+      "propaganda machine"
+    ]
+  ],
+  "edges": [
+    "was aimed at",
+    "were part of",
+    "is",
+    "has",
+    "is based in",
+    "established"
+  ]
+}

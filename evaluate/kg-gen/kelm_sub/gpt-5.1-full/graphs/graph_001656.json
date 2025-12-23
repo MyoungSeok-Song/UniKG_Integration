@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "podcaster",
+    "Los Angeles",
+    "height",
+    "0.79 m",
+    "March 1, 1955",
+    "sports commentator",
+    "Mike Tenay",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Los Angeles",
+      "is in",
+      "United States"
+    ],
+    [
+      "Mike Tenay",
+      "was born in",
+      "March 1, 1955"
+    ],
+    [
+      "Mike Tenay",
+      "was born in",
+      "Los Angeles"
+    ],
+    [
+      "height",
+      "has value",
+      "0.79 m"
+    ],
+    [
+      "Mike Tenay",
+      "was born in",
+      "United States"
+    ],
+    [
+      "Mike Tenay",
+      "is a",
+      "podcaster"
+    ],
+    [
+      "Mike Tenay",
+      "also known as",
+      "Mike Tenay"
+    ],
+    [
+      "Mike Tenay",
+      "has height",
+      "0.79 m"
+    ],
+    [
+      "Mike Tenay",
+      "is a",
+      "sports commentator"
+    ]
+  ],
+  "edges": [
+    "also known as",
+    "is a",
+    "was born in",
+    "has value",
+    "has height",
+    "is in"
+  ]
+}

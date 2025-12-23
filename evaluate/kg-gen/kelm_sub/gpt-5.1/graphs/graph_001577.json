@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Japan",
+    "professional wrestler",
+    "Suginami",
+    "July 14th 1977",
+    "Human vs. Wrestling",
+    "Mototsugu Shimizu",
+    "Suginami, Japan"
+  ],
+  "relations": [
+    [
+      "Mototsugu Shimizu",
+      "was born on",
+      "July 14th 1977"
+    ],
+    [
+      "Mototsugu Shimizu",
+      "is a",
+      "professional wrestler"
+    ],
+    [
+      "Mototsugu Shimizu",
+      "was born on",
+      "Suginami, Japan"
+    ],
+    [
+      "Mototsugu Shimizu",
+      "competes in",
+      "Human vs. Wrestling"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "competes in",
+    "is a"
+  ]
+}

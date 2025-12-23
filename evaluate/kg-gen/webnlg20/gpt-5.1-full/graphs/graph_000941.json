@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "post metal genre",
+    "artist",
+    "Year of No Light",
+    "06-09-2006",
+    "Nord",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "is in genre",
+      "post metal genre"
+    ],
+    [
+      "Nord",
+      "was released by",
+      "06-09-2006"
+    ],
+    [
+      "Nord",
+      "was released by",
+      "Year of No Light"
+    ],
+    [
+      "Year of No Light",
+      "is",
+      "artist"
+    ],
+    [
+      "Nord",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is in genre",
+    "was released by"
+  ]
+}

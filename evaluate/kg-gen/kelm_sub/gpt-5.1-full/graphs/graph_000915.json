@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "tributary",
+    "Briou",
+    "river",
+    "Antenne",
+    "France",
+    "Charente"
+  ],
+  "relations": [
+    [
+      "Briou",
+      "flows into",
+      "Antenne"
+    ],
+    [
+      "Antenne",
+      "is a",
+      "river"
+    ],
+    [
+      "Briou",
+      "is a",
+      "tributary"
+    ],
+    [
+      "Antenne",
+      "flows into",
+      "Charente"
+    ],
+    [
+      "Antenne",
+      "is in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "flows into"
+  ]
+}

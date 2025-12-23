@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "village",
+    "Karnataka",
+    "India",
+    "Giriyal-Kariyat",
+    "southern state of Karnataka",
+    "Belgaum district"
+  ],
+  "relations": [
+    [
+      "Belgaum district",
+      "is in",
+      "southern state of Karnataka"
+    ],
+    [
+      "Giriyal-Kariyat",
+      "is a",
+      "village"
+    ],
+    [
+      "southern state of Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Giriyal-Kariyat",
+      "is in",
+      "Belgaum district"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

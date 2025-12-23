@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Plush Ranch Formation",
+    "Neogene period",
+    "California",
+    "geologic formation",
+    "fossils"
+  ],
+  "relations": [
+    [
+      "fossils",
+      "date back to",
+      "Neogene period"
+    ],
+    [
+      "Plush Ranch Formation",
+      "is located in",
+      "California"
+    ],
+    [
+      "Plush Ranch Formation",
+      "preserves fossils dating back to",
+      "Neogene period"
+    ],
+    [
+      "Plush Ranch Formation",
+      "preserves",
+      "fossils"
+    ],
+    [
+      "Plush Ranch Formation",
+      "is a",
+      "geologic formation"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "preserves fossils dating back to",
+    "preserves",
+    "date back to",
+    "is located in"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Karen Mok",
+    "Without You",
+    "Cantopop album",
+    "Sony BMG",
+    "2006",
+    "album",
+    "Cantopop"
+  ],
+  "relations": [
+    [
+      "Without You",
+      "is",
+      "album"
+    ],
+    [
+      "Cantopop album",
+      "by",
+      "Karen Mok"
+    ],
+    [
+      "Without You",
+      "recorded by",
+      "Sony BMG"
+    ],
+    [
+      "Without You",
+      "released in",
+      "2006"
+    ],
+    [
+      "Without You",
+      "is",
+      "Cantopop album"
+    ],
+    [
+      "Cantopop album",
+      "has genre",
+      "Cantopop"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "by",
+    "released in",
+    "recorded by",
+    "is"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "singer",
+    "Giannis Tatasopoulos",
+    "7 January 1928",
+    "man",
+    "Greece"
+  ],
+  "relations": [
+    [
+      "Giannis Tatasopoulos",
+      "was born in",
+      "Greece"
+    ],
+    [
+      "man",
+      "of",
+      "man"
+    ],
+    [
+      "Giannis Tatasopoulos",
+      "is a",
+      "man"
+    ],
+    [
+      "Giannis Tatasopoulos",
+      "was born in",
+      "7 January 1928"
+    ],
+    [
+      "Giannis Tatasopoulos",
+      "is a",
+      "singer"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a",
+    "was born in"
+  ]
+}

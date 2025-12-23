@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Zirə",
+    "Zira Stadium",
+    "Azerbaijan",
+    "football stadium",
+    "Zira Olympic Sport Complex Stadium"
+  ],
+  "relations": [
+    [
+      "Zira Stadium",
+      "is a",
+      "football stadium"
+    ],
+    [
+      "Zira Olympic Sport Complex Stadium",
+      "also known as",
+      "Zira Stadium"
+    ],
+    [
+      "Zirə",
+      "is in",
+      "Azerbaijan"
+    ],
+    [
+      "Zira Olympic Sport Complex Stadium",
+      "is a",
+      "football stadium"
+    ],
+    [
+      "Zira Olympic Sport Complex Stadium",
+      "is in",
+      "Zirə"
+    ],
+    [
+      "Zira Stadium",
+      "also known as",
+      "Zira Olympic Sport Complex Stadium"
+    ],
+    [
+      "Zira Stadium",
+      "is in",
+      "Zirə"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "also known as"
+  ]
+}

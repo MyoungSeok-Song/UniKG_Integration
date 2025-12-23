@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "United States",
+    "Indiana",
+    "Thornhurst Addition",
+    "National Register of Historic Places"
+  ],
+  "relations": [
+    [
+      "Thornhurst Addition",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Indiana",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Thornhurst Addition",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Thornhurst Addition",
+      "was listed on",
+      "National Register of Historic Places"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was listed on"
+  ]
+}

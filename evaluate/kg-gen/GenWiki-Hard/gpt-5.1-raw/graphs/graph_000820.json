@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "India",
+    "Tamil Nadu",
+    "Thoothukudi district",
+    "Thoothukudi",
+    "Ottapidaram",
+    "Panchalankurichi",
+    "small but historic village"
+  ],
+  "relations": [
+    [
+      "Tamil Nadu",
+      "is in",
+      "India"
+    ],
+    [
+      "Panchalankurichi",
+      "is 3 km from",
+      "Ottapidaram"
+    ],
+    [
+      "Thoothukudi district",
+      "is in",
+      "Tamil Nadu"
+    ],
+    [
+      "Panchalankurichi",
+      "is",
+      "small but historic village"
+    ],
+    [
+      "Panchalankurichi",
+      "is 21 km from",
+      "Thoothukudi"
+    ],
+    [
+      "Panchalankurichi",
+      "is in",
+      "India"
+    ],
+    [
+      "Panchalankurichi",
+      "is in",
+      "Thoothukudi district"
+    ],
+    [
+      "Panchalankurichi",
+      "is in",
+      "Tamil Nadu"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "is 3 km from",
+    "is 21 km from"
+  ]
+}

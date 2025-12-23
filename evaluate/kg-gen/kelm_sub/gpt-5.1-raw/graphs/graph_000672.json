@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "species of flowering plant",
+    "flowering plant",
+    "family Caryophyllaceae",
+    "Vanda luzonica",
+    "Caryophyllaceae",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "Vanda luzonica",
+      "is a",
+      "species of flowering plant"
+    ],
+    [
+      "Vanda luzonica",
+      "is in",
+      "family Caryophyllaceae"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "Vanda luzonica"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "of"
+  ]
+}

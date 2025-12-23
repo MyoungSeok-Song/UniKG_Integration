@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "The Senator representing California",
+    "New Hampshire",
+    "Dianne Feinstein",
+    "California"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Dianne Feinstein",
+      "represented",
+      "California"
+    ],
+    [
+      "The Senator representing California",
+      "represented",
+      "California"
+    ],
+    [
+      "The Senator representing California",
+      "was",
+      "Dianne Feinstein"
+    ]
+  ],
+  "edges": [
+    "was",
+    "represented",
+    "died in",
+    "was born in"
+  ]
+}

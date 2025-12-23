@@ -1,0 +1,103 @@
+{
+  "entities": [
+    "sea level",
+    "runway",
+    "610 metres",
+    "community of Madrid",
+    "Spain",
+    "610 metres above sea level",
+    "ENAIRE",
+    "Madrid",
+    "Adolfo Suárez Madrid Barajas Airport",
+    "Alcobendas",
+    "4349 metres"
+  ],
+  "relations": [
+    [
+      "Alcobendas",
+      "is part of",
+      "community of Madrid"
+    ],
+    [
+      "Madrid",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "is located in",
+      "community of Madrid"
+    ],
+    [
+      "community of Madrid",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "runway",
+      "has length description",
+      "4349 metres"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "is located in",
+      "Alcobendas"
+    ],
+    [
+      "4349 metres",
+      "has value",
+      "4349 metres"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "is located in",
+      "Madrid"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "has",
+      "runway"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "is at elevation",
+      "610 metres above sea level"
+    ],
+    [
+      "610 metres above sea level",
+      "has value",
+      "610 metres"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "is operated by",
+      "ENAIRE"
+    ],
+    [
+      "runway",
+      "has length",
+      "4349 metres"
+    ],
+    [
+      "610 metres above sea level",
+      "is relative to",
+      "sea level"
+    ],
+    [
+      "Adolfo Suárez Madrid Barajas Airport",
+      "is located in",
+      "Spain"
+    ]
+  ],
+  "edges": [
+    "is at elevation",
+    "has length",
+    "is part of",
+    "is operated by",
+    "has",
+    "has value",
+    "has length description",
+    "is relative to",
+    "is located in"
+  ]
+}

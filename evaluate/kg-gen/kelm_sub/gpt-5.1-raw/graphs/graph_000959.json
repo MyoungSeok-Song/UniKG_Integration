@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "name",
+    "man",
+    "Alberto Giolitti",
+    "Italy",
+    "human being"
+  ],
+  "relations": [
+    [
+      "name",
+      "given to",
+      "man"
+    ],
+    [
+      "Alberto Giolitti",
+      "is a",
+      "name"
+    ],
+    [
+      "Alberto Giolitti",
+      "is a",
+      "human being"
+    ],
+    [
+      "Alberto Giolitti",
+      "was born in",
+      "Italy"
+    ],
+    [
+      "Alberto Giolitti",
+      "is the name given to",
+      "man"
+    ]
+  ],
+  "edges": [
+    "given to",
+    "is the name given to",
+    "was born in",
+    "is a"
+  ]
+}

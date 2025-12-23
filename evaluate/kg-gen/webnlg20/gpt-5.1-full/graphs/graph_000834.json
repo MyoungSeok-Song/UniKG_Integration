@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Aleksandr Prudnikov",
+    "FC Spartak Moscow",
+    "Rashid Rakhimov",
+    "FC Terek Grozny",
+    "youth FC Spartak Moscow"
+  ],
+  "relations": [
+    [
+      "FC Terek Grozny",
+      "is managed by",
+      "Rashid Rakhimov"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "youth FC Spartak Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "played for",
+      "FC Terek Grozny"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is managed by"
+  ]
+}

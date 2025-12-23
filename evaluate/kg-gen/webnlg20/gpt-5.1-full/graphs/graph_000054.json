@@ -1,0 +1,89 @@
+{
+  "entities": [
+    "song by John Lennon",
+    "Mermaid",
+    "Imagine",
+    "Train",
+    "Amund Bjørklund",
+    "John Lennon",
+    "Sony Music Entertainment",
+    "Espionage",
+    "Stargate"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "was written with",
+      "Stargate"
+    ],
+    [
+      "Espionage production team",
+      "refers to",
+      "Espionage"
+    ],
+    [
+      "song by John Lennon",
+      "was produced by",
+      "John Lennon"
+    ],
+    [
+      "Imagine",
+      "is",
+      "song by John Lennon"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Espionage production team"
+    ],
+    [
+      "Stargate",
+      "refers to",
+      "Stargate"
+    ],
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "Sony Music Entertainment",
+      "is",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Train",
+      "has hit",
+      "Mermaid"
+    ],
+    [
+      "Imagine",
+      "was produced by",
+      "John Lennon"
+    ],
+    [
+      "Mermaid",
+      "was produced by",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Mermaid",
+      "was a hit of",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "was written with",
+      "Amund Bjørklund"
+    ]
+  ],
+  "edges": [
+    "was a hit of",
+    "followed Mermaid with",
+    "has hit",
+    "refers to",
+    "was produced by",
+    "is",
+    "was written with"
+  ]
+}

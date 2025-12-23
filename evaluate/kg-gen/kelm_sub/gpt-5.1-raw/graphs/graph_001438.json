@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "Rouen Mountains",
+    "Antarctic Treaty area",
+    "Mount Cupola",
+    "Antarctica",
+    "Alexander Island"
+  ],
+  "relations": [
+    [
+      "Rouen Mountains",
+      "are on",
+      "Alexander Island"
+    ],
+    [
+      "Rouen Mountains",
+      "are in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Mount Cupola",
+      "is on",
+      "Alexander Island"
+    ],
+    [
+      "Mount Cupola",
+      "is in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Mount Cupola",
+      "is in",
+      "Antarctica"
+    ],
+    [
+      "Mount Cupola",
+      "is in",
+      "Rouen Mountains"
+    ],
+    [
+      "Antarctica",
+      "is in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Alexander Island",
+      "is in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Alexander Island",
+      "is in",
+      "Antarctica"
+    ],
+    [
+      "Rouen Mountains",
+      "are in",
+      "Antarctica"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "are on",
+    "is on",
+    "are in"
+  ]
+}

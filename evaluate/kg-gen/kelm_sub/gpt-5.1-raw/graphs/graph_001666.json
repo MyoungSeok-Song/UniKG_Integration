@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "19 July 2007",
+    "Colin Bateman",
+    "Hodder & Stoughton",
+    "Titanic 2020",
+    "UK",
+    "The novel Titanic 2020"
+  ],
+  "relations": [
+    [
+      "The novel Titanic 2020",
+      "was published on",
+      "19 July 2007"
+    ],
+    [
+      "The novel Titanic 2020",
+      "was written by",
+      "Colin Bateman"
+    ],
+    [
+      "Titanic 2020",
+      "is title of",
+      "The novel Titanic 2020"
+    ],
+    [
+      "The novel Titanic 2020",
+      "was published in",
+      "UK"
+    ],
+    [
+      "The novel Titanic 2020",
+      "is published by",
+      "Hodder & Stoughton"
+    ]
+  ],
+  "edges": [
+    "is published by",
+    "was published on",
+    "was written by",
+    "was published in",
+    "is title of"
+  ]
+}

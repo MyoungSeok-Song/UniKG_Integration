@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "unincorporated community",
+    "Otto",
+    "Indiana",
+    "Clark County",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Otto",
+      "is",
+      "unincorporated community"
+    ],
+    [
+      "Clark County",
+      "is located in",
+      "Indiana"
+    ],
+    [
+      "Otto",
+      "is located in",
+      "Clark County"
+    ],
+    [
+      "Otto",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Indiana",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Otto",
+      "is located in",
+      "Indiana"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is"
+  ]
+}

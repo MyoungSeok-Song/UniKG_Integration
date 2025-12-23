@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "author",
+    "Paul Cushing Child",
+    "May 12, 1994",
+    "diplomat",
+    "husband",
+    "American",
+    "January 15, 1902",
+    "Julia Child",
+    "civil servant",
+    "celebrity chef"
+  ],
+  "relations": [
+    [
+      "Paul Cushing Child",
+      "died on",
+      "May 12, 1994"
+    ],
+    [
+      "Paul Cushing Child",
+      "was born on",
+      "January 15, 1902"
+    ],
+    [
+      "Julia Child",
+      "was an",
+      "author"
+    ],
+    [
+      "Paul Cushing Child",
+      "was husband of",
+      "Julia Child"
+    ],
+    [
+      "Paul Cushing Child",
+      "was",
+      "civil servant"
+    ],
+    [
+      "Paul Cushing Child",
+      "was",
+      "diplomat"
+    ],
+    [
+      "Paul Cushing Child",
+      "was",
+      "American"
+    ],
+    [
+      "Julia Child",
+      "was",
+      "celebrity chef"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was an",
+    "was husband of",
+    "died on"
+  ]
+}

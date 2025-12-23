@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "seat",
+    "south-western Mexico",
+    "city",
+    "municipality of Cuautepec",
+    "Mexico",
+    "Guerrero"
+  ],
+  "relations": [
+    [
+      "municipality of Cuautepec",
+      "is a",
+      "seat"
+    ],
+    [
+      "Guerrero",
+      "is in",
+      "south-western Mexico"
+    ],
+    [
+      "municipality of Cuautepec",
+      "is in",
+      "Guerrero"
+    ],
+    [
+      "municipality of Cuautepec",
+      "is a",
+      "city"
+    ],
+    [
+      "municipality of Cuautepec",
+      "is seat of",
+      "municipality of Cuautepec"
+    ],
+    [
+      "south-western Mexico",
+      "is part of",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is seat of",
+    "is part of",
+    "is in"
+  ]
+}

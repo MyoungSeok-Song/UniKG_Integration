@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Germany",
+    "municipality",
+    "Brandenburg",
+    "Heidesee",
+    "district of Dahme-Spreewald",
+    "Dahme-Spreewald",
+    "eastern part of Germany"
+  ],
+  "relations": [
+    [
+      "Heidesee",
+      "is a",
+      "municipality"
+    ],
+    [
+      "eastern part of Germany",
+      "is part of",
+      "Germany"
+    ],
+    [
+      "Heidesee",
+      "is in",
+      "district of Dahme-Spreewald"
+    ],
+    [
+      "Brandenburg",
+      "is located in",
+      "eastern part of Germany"
+    ],
+    [
+      "district of Dahme-Spreewald",
+      "is in",
+      "Brandenburg"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is located in",
+    "is a"
+  ]
+}

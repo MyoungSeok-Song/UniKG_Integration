@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Andy Warhol's Velvet Underground Featuring Nico",
+    "album Andy Warhol's Velvet Underground Featuring Nico",
+    "Rock music genre",
+    "Squeeze",
+    "album Squeeze",
+    "The Quine Tapes",
+    "Rock music"
+  ],
+  "relations": [
+    [
+      "Squeeze",
+      "is preceded by",
+      "album Andy Warhol's Velvet Underground Featuring Nico"
+    ],
+    [
+      "The Quine Tapes",
+      "has genre",
+      "Rock music genre"
+    ],
+    [
+      "The Quine Tapes",
+      "is preceded by",
+      "album Squeeze"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "is preceded by"
+  ]
+}

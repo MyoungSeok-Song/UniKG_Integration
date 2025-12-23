@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "city hall",
+    "Norway",
+    "Rogaland",
+    "Haugesund municipality",
+    "Haugesund",
+    "Rogaland county",
+    "Haugesund City Hall"
+  ],
+  "relations": [
+    [
+      "Rogaland county",
+      "is located in",
+      "Norway"
+    ],
+    [
+      "Haugesund City Hall",
+      "is the city hall of",
+      "Haugesund municipality"
+    ],
+    [
+      "Haugesund municipality",
+      "is located in",
+      "Rogaland county"
+    ],
+    [
+      "Haugesund City Hall",
+      "is located in",
+      "Norway"
+    ],
+    [
+      "Haugesund City Hall",
+      "is a",
+      "city hall"
+    ],
+    [
+      "Haugesund City Hall",
+      "is located in",
+      "Rogaland county"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is the city hall of",
+    "is a"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "Juan Nolasco",
+    "leader of Ciudad Ayala",
+    "Pacific Daylight Time",
+    "1604.0",
+    "council-manager type of government",
+    "population density of Ciudad Ayala",
+    "Ciudad Ayala",
+    "Pacific Standard Time Zone",
+    "months of the year",
+    "time zone of Ciudad Ayala"
+  ],
+  "relations": [
+    [
+      "population density of Ciudad Ayala",
+      "is",
+      "1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has population density",
+      "population density of Ciudad Ayala"
+    ],
+    [
+      "Pacific Standard Time Zone",
+      "varies depending on",
+      "months of the year"
+    ],
+    [
+      "Ciudad Ayala",
+      "has government type",
+      "council-manager type of government"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "Juan Nolasco"
+    ],
+    [
+      "time zone of Ciudad Ayala",
+      "includes",
+      "Pacific Standard Time Zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "has time zone",
+      "time zone of Ciudad Ayala"
+    ],
+    [
+      "council-manager type of government",
+      "is used by",
+      "Ciudad Ayala"
+    ],
+    [
+      "time zone of Ciudad Ayala",
+      "includes",
+      "Pacific Daylight Time"
+    ],
+    [
+      "Pacific Daylight Time",
+      "varies depending on",
+      "months of the year"
+    ],
+    [
+      "leader of Ciudad Ayala",
+      "is",
+      "Juan Nolasco"
+    ]
+  ],
+  "edges": [
+    "varies depending on",
+    "has leader",
+    "includes",
+    "is",
+    "has population density",
+    "is used by",
+    "has government type",
+    "has time zone"
+  ]
+}

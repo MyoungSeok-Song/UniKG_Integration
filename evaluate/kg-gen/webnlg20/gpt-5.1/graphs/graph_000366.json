@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Tom Simon",
+    "music",
+    "Geof Bartz",
+    "83 minute movie",
+    "Death on a Factory Farm",
+    "Jamie Lawrence"
+  ],
+  "relations": [
+    [
+      "music",
+      "is composed by",
+      "Jamie Lawrence"
+    ],
+    [
+      "Jamie Lawrence",
+      "is composed by",
+      "music"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is",
+      "83 minute movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is directed by",
+      "Tom Simon"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is edited by",
+      "Geof Bartz"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed music for",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is composed by",
+    "composed music for",
+    "is edited by",
+    "is directed by"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "neighbourhood",
+    "Honolulu",
+    "Hawaii",
+    "Salt Lake",
+    "island of Oahu",
+    "U.S.A.",
+    "Oahu"
+  ],
+  "relations": [
+    [
+      "Oahu",
+      "is",
+      "island of Oahu"
+    ],
+    [
+      "Salt Lake",
+      "is located on",
+      "Oahu"
+    ],
+    [
+      "Salt Lake",
+      "is a neighbourhood of",
+      "Honolulu"
+    ],
+    [
+      "Salt Lake",
+      "is in",
+      "Honolulu"
+    ],
+    [
+      "Salt Lake",
+      "is a",
+      "neighbourhood"
+    ],
+    [
+      "Honolulu",
+      "is in",
+      "Hawaii"
+    ],
+    [
+      "Salt Lake",
+      "is in",
+      "Hawaii"
+    ],
+    [
+      "Salt Lake",
+      "is in",
+      "U.S.A."
+    ],
+    [
+      "Hawaii",
+      "is in",
+      "U.S.A."
+    ]
+  ],
+  "edges": [
+    "is a neighbourhood of",
+    "is located on",
+    "is a",
+    "is in",
+    "is"
+  ]
+}

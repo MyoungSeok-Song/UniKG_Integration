@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Lemmy",
+    "Eddie",
+    "Taylor"
+  ],
+  "relations": [
+    [
+      "Eddie",
+      "left",
+      "the band"
+    ],
+    [
+      "Taylor",
+      "told",
+      "Lemmy"
+    ],
+    [
+      "Taylor",
+      "said",
+      "Eddie's left the band"
+    ]
+  ],
+  "edges": [
+    "said",
+    "left",
+    "told"
+  ]
+}

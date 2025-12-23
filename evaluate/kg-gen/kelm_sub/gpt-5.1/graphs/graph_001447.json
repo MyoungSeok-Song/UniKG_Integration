@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Istanbul Province",
+    "Istanbul",
+    "Turkey",
+    "Mosque",
+    "Emirgan Mosque",
+    "Islamic",
+    "architectural style"
+  ],
+  "relations": [
+    [
+      "Emirgan Mosque",
+      "is located in",
+      "Istanbul"
+    ],
+    [
+      "Emirgan Mosque",
+      "is located in",
+      "Istanbul Province"
+    ],
+    [
+      "architectural style",
+      "of",
+      "Emirgan Mosque"
+    ],
+    [
+      "Emirgan Mosque",
+      "is located in",
+      "Turkey"
+    ],
+    [
+      "Emirgan Mosque",
+      "is a",
+      "Mosque"
+    ],
+    [
+      "Emirgan Mosque",
+      "has architectural style",
+      "Islamic"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is located in",
+    "has architectural style",
+    "is a"
+  ]
+}

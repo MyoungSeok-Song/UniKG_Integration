@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "taxon",
+    "Cyanea nozaki",
+    "species",
+    "jellyfish"
+  ],
+  "relations": [
+    [
+      "species",
+      "of",
+      "jellyfish"
+    ],
+    [
+      "Cyanea nozaki",
+      "is a",
+      "jellyfish"
+    ],
+    [
+      "Cyanea nozaki",
+      "is a",
+      "species"
+    ],
+    [
+      "Cyanea nozaki",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "of"
+  ]
+}

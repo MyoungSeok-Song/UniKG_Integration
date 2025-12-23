@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "kayaking",
+    "canoeist",
+    "canoeing",
+    "human being",
+    "Gordon Potter"
+  ],
+  "relations": [
+    [
+      "Gordon Potter",
+      "is a",
+      "canoeist"
+    ],
+    [
+      "Gordon Potter",
+      "competed in",
+      "kayaking"
+    ],
+    [
+      "Gordon Potter",
+      "is a",
+      "human being"
+    ],
+    [
+      "Gordon Potter",
+      "competed in",
+      "canoeing"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "is a"
+  ]
+}

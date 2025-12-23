@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "Train",
+    "Pat Monahan",
+    "John Lennon",
+    "Espionage"
+  ],
+  "relations": [
+    [
+      "Espionage",
+      "is",
+      "Espionage"
+    ],
+    [
+      "Imagine",
+      "was produced by",
+      "Espionage"
+    ],
+    [
+      "Train",
+      "followed Mermaid with",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "was written by",
+      "Pat Monahan"
+    ],
+    [
+      "Imagine",
+      "was written by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "was produced by",
+    "is",
+    "was written by",
+    "followed Mermaid with"
+  ]
+}

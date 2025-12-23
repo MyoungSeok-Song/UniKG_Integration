@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "SGX",
+    "HTSO",
+    "Songea",
+    "Tanzania",
+    "town of Songea",
+    "southern Tanzania",
+    "Ruvuma Region",
+    "Songea Airport"
+  ],
+  "relations": [
+    [
+      "Songea Airport",
+      "has IATA code",
+      "SGX"
+    ],
+    [
+      "Songea Airport",
+      "is located in",
+      "Tanzania"
+    ],
+    [
+      "southern Tanzania",
+      "is part of",
+      "Tanzania"
+    ],
+    [
+      "Songea Airport",
+      "serves",
+      "Ruvuma Region"
+    ],
+    [
+      "Songea Airport",
+      "serves",
+      "Songea"
+    ],
+    [
+      "Songea Airport",
+      "is located in",
+      "southern Tanzania"
+    ],
+    [
+      "Songea Airport",
+      "has ICAO code",
+      "HTSO"
+    ],
+    [
+      "Songea Airport",
+      "serves",
+      "town of Songea"
+    ]
+  ],
+  "edges": [
+    "has ICAO code",
+    "is located in",
+    "serves",
+    "has IATA code",
+    "is part of"
+  ]
+}

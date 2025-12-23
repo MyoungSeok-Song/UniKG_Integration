@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Romania",
+    "Denei River",
+    "Bistrisoara",
+    "river",
+    "Valea Mare (Bistrisoara)",
+    "tributaries"
+  ],
+  "relations": [
+    [
+      "Denei River",
+      "is tributary of",
+      "Valea Mare (Bistrisoara)"
+    ],
+    [
+      "Valea Mare (Bistrisoara)",
+      "is in",
+      "Romania"
+    ],
+    [
+      "Valea Mare (Bistrisoara)",
+      "has tributary",
+      "Denei River"
+    ],
+    [
+      "Valea Mare (Bistrisoara)",
+      "has mouth in",
+      "Bistrisoara"
+    ],
+    [
+      "Valea Mare (Bistrisoara)",
+      "is a",
+      "river"
+    ]
+  ],
+  "edges": [
+    "has mouth in",
+    "is a",
+    "has tributary",
+    "is tributary of",
+    "is in"
+  ]
+}

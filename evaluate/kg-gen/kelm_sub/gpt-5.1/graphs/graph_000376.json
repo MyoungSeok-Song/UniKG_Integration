@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "surname",
+    "names",
+    "maiden name",
+    "married names"
+  ],
+  "relations": [
+    [
+      "maiden name",
+      "are a type of",
+      "names"
+    ],
+    [
+      "maiden name",
+      "are the same thing as",
+      "married names"
+    ],
+    [
+      "married names",
+      "are a type of",
+      "names"
+    ],
+    [
+      "maiden name",
+      "is",
+      "surname"
+    ]
+  ],
+  "edges": [
+    "are a type of",
+    "is",
+    "are the same thing as"
+  ]
+}

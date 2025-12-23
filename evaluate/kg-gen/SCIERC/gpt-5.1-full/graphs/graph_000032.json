@@ -1,0 +1,236 @@
+{
+  "entities": [
+    "NIST sentence boundary detection task in speech",
+    "model strengths",
+    "broadcast news speech",
+    "human transcriptions",
+    "classifiers",
+    "textual knowledge sources",
+    "three-way voting",
+    "this paper",
+    "maximum entropy",
+    "hidden Markov model",
+    "speech recognition output",
+    "knowledge sources",
+    "humans",
+    "conversational telephone speech",
+    "error rate",
+    "model weaknesses",
+    "conditional random field",
+    "speech",
+    "downstream modules",
+    "sentence boundary detection",
+    "two corpora",
+    "prosodic knowledge sources",
+    "prior work",
+    "this task"
+  ],
+  "relations": [
+    [
+      "hidden Markov model",
+      "is",
+      "classifiers"
+    ],
+    [
+      "conditional random field",
+      "yields lower error rate than",
+      "hidden Markov model"
+    ],
+    [
+      "conditional random field",
+      "evaluates",
+      "NIST sentence boundary detection task in speech"
+    ],
+    [
+      "two corpora",
+      "include",
+      "conversational telephone speech"
+    ],
+    [
+      "conditional random field",
+      "is",
+      "conditional random field"
+    ],
+    [
+      "conditional random field",
+      "is used for",
+      "this task"
+    ],
+    [
+      "maximum entropy",
+      "evaluates",
+      "NIST sentence boundary detection task in speech"
+    ],
+    [
+      "this paper",
+      "relates results to",
+      "prior work"
+    ],
+    [
+      "speech recognition output",
+      "is easier for",
+      "humans"
+    ],
+    [
+      "classifiers",
+      "integrate",
+      "prosodic knowledge sources"
+    ],
+    [
+      "prosodic knowledge sources",
+      "used for detecting",
+      "sentence boundary detection"
+    ],
+    [
+      "classifiers",
+      "used for detecting",
+      "sentence boundary detection"
+    ],
+    [
+      "two corpora",
+      "evaluates",
+      "speech recognition output"
+    ],
+    [
+      "conditional random field",
+      "yields",
+      "error rate"
+    ],
+    [
+      "sentence boundary detection",
+      "is important for",
+      "speech recognition output"
+    ],
+    [
+      "three-way voting",
+      "among",
+      "classifiers"
+    ],
+    [
+      "hidden Markov model",
+      "evaluates",
+      "NIST sentence boundary detection task in speech"
+    ],
+    [
+      "model weaknesses",
+      "for modeling",
+      "knowledge sources"
+    ],
+    [
+      "classifiers",
+      "participate in",
+      "three-way voting"
+    ],
+    [
+      "classifiers",
+      "integrate",
+      "textual knowledge sources"
+    ],
+    [
+      "maximum entropy",
+      "is",
+      "classifiers"
+    ],
+    [
+      "prior work",
+      "developed",
+      "maximum entropy"
+    ],
+    [
+      "hidden Markov model",
+      "is",
+      "hidden Markov model"
+    ],
+    [
+      "knowledge sources",
+      "used for detecting",
+      "sentence boundary detection"
+    ],
+    [
+      "maximum entropy",
+      "is",
+      "maximum entropy"
+    ],
+    [
+      "two corpora",
+      "evaluates",
+      "human transcriptions"
+    ],
+    [
+      "conditional random field",
+      "yields lower error rate than",
+      "maximum entropy"
+    ],
+    [
+      "model strengths",
+      "for modeling",
+      "knowledge sources"
+    ],
+    [
+      "this paper",
+      "evaluates",
+      "conditional random field"
+    ],
+    [
+      "this paper",
+      "evaluates use of",
+      "conditional random field"
+    ],
+    [
+      "two corpora",
+      "include",
+      "broadcast news speech"
+    ],
+    [
+      "sentence boundary detection",
+      "occurs in",
+      "speech"
+    ],
+    [
+      "prior work",
+      "developed",
+      "hidden Markov model"
+    ],
+    [
+      "textual knowledge sources",
+      "used for detecting",
+      "sentence boundary detection"
+    ],
+    [
+      "speech recognition output",
+      "is easier for",
+      "downstream modules"
+    ],
+    [
+      "three-way voting",
+      "achieves",
+      "error rate"
+    ],
+    [
+      "sentence boundary detection",
+      "is important for enriching",
+      "speech recognition output"
+    ]
+  ],
+  "edges": [
+    "is important for",
+    "participate in",
+    "for modeling",
+    "is",
+    "is important for enriching",
+    "yields",
+    "include",
+    "achieves",
+    "developed",
+    "used for detecting",
+    "relates results to",
+    "evaluates",
+    "among",
+    "occurs in",
+    "yields lower error rate than",
+    "integrate",
+    "evaluates use of",
+    "is used for",
+    "is easier for"
+  ]
+}

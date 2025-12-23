@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "village",
+    "Serbia",
+    "Kruševac",
+    "population",
+    "municipality of Kruševac",
+    "Pozlata",
+    "125 people",
+    "2002 census"
+  ],
+  "relations": [
+    [
+      "Pozlata",
+      "is in",
+      "municipality of Kruševac"
+    ],
+    [
+      "Pozlata",
+      "has population",
+      "125 people"
+    ],
+    [
+      "2002 census",
+      "records population of",
+      "Pozlata"
+    ],
+    [
+      "Pozlata",
+      "is a",
+      "village"
+    ],
+    [
+      "population",
+      "equals",
+      "125 people"
+    ],
+    [
+      "municipality of Kruševac",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "population",
+      "as of",
+      "2002 census"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "records population of",
+    "is in",
+    "has population",
+    "as of",
+    "is a"
+  ]
+}

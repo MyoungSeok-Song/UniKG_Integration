@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Vigraharaja I",
+    "Gopendraraja",
+    "Chandraraja",
+    "Durlabharaja I",
+    "Chahamana"
+  ],
+  "relations": [
+    [
+      "Vigraharaja I",
+      "was king of",
+      "Chahamana"
+    ],
+    [
+      "Chandraraja",
+      "is same as",
+      "Chandraraja"
+    ],
+    [
+      "Gopendraraja",
+      "succeeded",
+      "Chandraraja"
+    ],
+    [
+      "Durlabharaja I",
+      "succeeded",
+      "Gopendraraja"
+    ],
+    [
+      "Gopendraraja",
+      "was brother of",
+      "Chandraraja"
+    ],
+    [
+      "Chandraraja",
+      "was son of",
+      "Vigraharaja I"
+    ],
+    [
+      "Durlabharaja I",
+      "was son of",
+      "Chandraraja"
+    ]
+  ],
+  "edges": [
+    "was brother of",
+    "is same as",
+    "succeeded",
+    "was king of",
+    "was son of"
+  ]
+}

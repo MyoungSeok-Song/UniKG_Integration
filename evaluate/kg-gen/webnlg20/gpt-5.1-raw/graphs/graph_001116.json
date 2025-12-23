@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Shenzhou 6 mission",
+    "October 13, 1964",
+    "Shenzhou 10 mission",
+    "China",
+    "People's Republic of China",
+    "Nie Haisheng"
+  ],
+  "relations": [
+    [
+      "Nie Haisheng",
+      "was born on",
+      "October 13, 1964"
+    ],
+    [
+      "Nie Haisheng",
+      "is from",
+      "People's Republic of China"
+    ],
+    [
+      "Nie Haisheng",
+      "was part of",
+      "Shenzhou 10 mission"
+    ],
+    [
+      "Nie Haisheng",
+      "took part in",
+      "Shenzhou 6 mission"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "took part in",
+    "was part of",
+    "was born on"
+  ]
+}

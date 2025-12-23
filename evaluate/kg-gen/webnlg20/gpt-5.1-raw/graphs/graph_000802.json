@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Thurleigh",
+    "Peter Ogden",
+    "MotorSport Vision",
+    "MK44",
+    "Bedford Aerodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "Thurleigh",
+      "has postal code",
+      "MK44"
+    ],
+    [
+      "Peter Ogden",
+      "founded",
+      "MotorSport Vision"
+    ],
+    [
+      "MotorSport Vision",
+      "was founded by",
+      "Peter Ogden"
+    ],
+    [
+      "MotorSport Vision",
+      "is operating organisation for",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "has postal code",
+    "was founded by",
+    "is located in",
+    "is operating organisation for",
+    "founded"
+  ]
+}

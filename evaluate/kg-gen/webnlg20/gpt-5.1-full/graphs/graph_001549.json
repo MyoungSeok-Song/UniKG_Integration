@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "Bedford Aerodrome",
+    "Thurleigh",
+    "ICAO location identifier",
+    "MK44",
+    "postal code"
+  ],
+  "relations": [
+    [
+      "postal code",
+      "is for",
+      "Thurleigh"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "ICAO location identifier",
+      "\"has value\"",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "is for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "Thurleigh",
+      "has postal code",
+      "MK44"
+    ],
+    [
+      "postal code",
+      "\"has value\"",
+      "MK44"
+    ]
+  ],
+  "edges": [
+    "has ICAO location identifier",
+    "is for",
+    "has postal code",
+    "is located in",
+    "\"has value\""
+  ]
+}

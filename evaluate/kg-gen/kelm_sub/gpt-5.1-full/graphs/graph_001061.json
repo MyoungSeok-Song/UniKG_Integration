@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Rosario Sports Complex",
+    "Philippines",
+    "Philippine Sports Commission",
+    "Pasig"
+  ],
+  "relations": [
+    [
+      "Rosario Sports Complex",
+      "is located in",
+      "Philippines"
+    ],
+    [
+      "Rosario Sports Complex",
+      "is located in",
+      "Pasig"
+    ],
+    [
+      "Pasig",
+      "is located in",
+      "Philippines"
+    ],
+    [
+      "Rosario Sports Complex",
+      "is owned by",
+      "Philippine Sports Commission"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is located in"
+  ]
+}

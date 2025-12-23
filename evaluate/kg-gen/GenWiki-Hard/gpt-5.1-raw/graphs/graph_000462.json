@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "village",
+    "District of Jabal al Akhdar",
+    "Libya",
+    "Kuhuf Tuhudiya",
+    "north-eastern Libya",
+    "Jabal al Akhdar"
+  ],
+  "relations": [
+    [
+      "north-eastern Libya",
+      "is part of",
+      "Libya"
+    ],
+    [
+      "Kuhuf Tuhudiya",
+      "is in",
+      "District of Jabal al Akhdar"
+    ],
+    [
+      "Kuhuf Tuhudiya",
+      "is a",
+      "village"
+    ],
+    [
+      "District of Jabal al Akhdar",
+      "is in",
+      "north-eastern Libya"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

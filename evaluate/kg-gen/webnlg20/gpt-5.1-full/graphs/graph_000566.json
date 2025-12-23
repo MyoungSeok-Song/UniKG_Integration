@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Mexico",
+    "food",
+    "Honey",
+    "bionico"
+  ],
+  "relations": [
+    [
+      "bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "food",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Honey",
+      "can be added to",
+      "bionico"
+    ]
+  ],
+  "edges": [
+    "is found in",
+    "can be added to",
+    "is a"
+  ]
+}

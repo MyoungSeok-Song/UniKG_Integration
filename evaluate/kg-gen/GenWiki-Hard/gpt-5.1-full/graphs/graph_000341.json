@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "2002 census",
+    "municipality of Dimitrovgrad",
+    "population of 183 people",
+    "village",
+    "Trnski Odorovci",
+    "Serbia"
+  ],
+  "relations": [
+    [
+      "municipality of Dimitrovgrad",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "Trnski Odorovci",
+      "is a",
+      "village"
+    ],
+    [
+      "Trnski Odorovci",
+      "has",
+      "population of 183 people"
+    ],
+    [
+      "Trnski Odorovci",
+      "is in",
+      "municipality of Dimitrovgrad"
+    ],
+    [
+      "population of 183 people",
+      "equals",
+      "population of 183 people"
+    ],
+    [
+      "village",
+      "has",
+      "population of 183 people"
+    ],
+    [
+      "2002 census",
+      "reports",
+      "population of 183 people"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "equals",
+    "reports",
+    "is in",
+    "has"
+  ]
+}

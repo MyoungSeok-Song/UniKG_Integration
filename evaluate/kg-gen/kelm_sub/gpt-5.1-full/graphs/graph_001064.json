@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "ZICO",
+    "drink industry",
+    "2004",
+    "company",
+    "El Segundo",
+    "California"
+  ],
+  "relations": [
+    [
+      "ZICO",
+      "was founded in year",
+      "2004"
+    ],
+    [
+      "ZICO",
+      "is a",
+      "company"
+    ],
+    [
+      "ZICO",
+      "was founded in year",
+      "California"
+    ],
+    [
+      "ZICO",
+      "is in industry",
+      "drink industry"
+    ],
+    [
+      "El Segundo",
+      "is in",
+      "California"
+    ],
+    [
+      "ZICO",
+      "was founded in year",
+      "El Segundo"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "was founded in year",
+    "is in industry"
+  ]
+}

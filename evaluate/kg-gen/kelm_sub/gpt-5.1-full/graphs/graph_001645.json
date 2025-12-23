@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "singer",
+    "Italian",
+    "Naples",
+    "Italian singer",
+    "Corrado Rustici",
+    "1957",
+    "musician",
+    "Italian musician",
+    "man"
+  ],
+  "relations": [
+    [
+      "Corrado Rustici",
+      "is",
+      "man"
+    ],
+    [
+      "Corrado Rustici",
+      "was born in",
+      "Naples"
+    ],
+    [
+      "Corrado Rustici",
+      "is",
+      "singer"
+    ],
+    [
+      "Corrado Rustici",
+      "is",
+      "Italian singer"
+    ],
+    [
+      "Corrado Rustici",
+      "is",
+      "Italian musician"
+    ],
+    [
+      "Corrado Rustici",
+      "was born in",
+      "1957"
+    ],
+    [
+      "Corrado Rustici",
+      "is",
+      "Italian"
+    ],
+    [
+      "Corrado Rustici",
+      "is",
+      "musician"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born in"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Central European Summer Time",
+    "Gdynia",
+    "Poland"
+  ],
+  "relations": [
+    [
+      "Gdynia",
+      "is in",
+      "Poland"
+    ],
+    [
+      "Gdynia",
+      "follows timezone",
+      "Central European Summer Time"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "follows timezone"
+  ]
+}

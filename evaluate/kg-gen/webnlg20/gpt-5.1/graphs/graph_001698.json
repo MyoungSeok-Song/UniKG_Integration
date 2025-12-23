@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "employees",
+    "Hypermarcas",
+    "10252",
+    "number of employees"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "has number of employees",
+      "10252"
+    ],
+    [
+      "number of employees",
+      "of",
+      "Hypermarcas"
+    ],
+    [
+      "number of employees",
+      "equals",
+      "10252"
+    ],
+    [
+      "employees",
+      "of",
+      "Hypermarcas"
+    ],
+    [
+      "employees",
+      "count",
+      "10252"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "has number of employees",
+    "count",
+    "of"
+  ]
+}

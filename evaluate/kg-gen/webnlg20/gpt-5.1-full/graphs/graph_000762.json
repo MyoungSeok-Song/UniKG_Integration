@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "1st Baron",
+    "Steve Bright",
+    "John Reith",
+    "BBC",
+    "Bananaman",
+    "Bill Oddie",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "was created by",
+      "Steve Bright"
+    ],
+    [
+      "BBC",
+      "has its home at",
+      "Broadcasting House"
+    ],
+    [
+      "BBC",
+      "was founded by",
+      "1st Baron"
+    ],
+    [
+      "Bananaman",
+      "stars",
+      "Bill Oddie"
+    ],
+    [
+      "BBC",
+      "was founded by",
+      "John Reith"
+    ],
+    [
+      "Bananaman",
+      "was broadcasted by",
+      "BBC"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "was broadcasted by",
+    "was founded by",
+    "was created by",
+    "has its home at"
+  ]
+}

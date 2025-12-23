@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "innuendo",
+    "the articles",
+    "the slang use",
+    "veiled references",
+    "she",
+    "beaver"
+  ],
+  "relations": [
+    [
+      "she",
+      "makes",
+      "innuendo"
+    ],
+    [
+      "innuendo",
+      "relate to",
+      "the slang use"
+    ],
+    [
+      "she",
+      "makes",
+      "veiled references"
+    ],
+    [
+      "veiled references",
+      "relate to",
+      "the slang use"
+    ],
+    [
+      "she",
+      "reads",
+      "the articles"
+    ],
+    [
+      "the slang use",
+      "is of",
+      "beaver"
+    ]
+  ],
+  "edges": [
+    "reads",
+    "relate to",
+    "is of",
+    "makes"
+  ]
+}

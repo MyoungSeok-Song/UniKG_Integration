@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "actor",
+    "man",
+    "Alan Erasmus",
+    "human"
+  ],
+  "relations": [
+    [
+      "Alan Erasmus",
+      "is a",
+      "actor"
+    ],
+    [
+      "Alan Erasmus",
+      "is a",
+      "man"
+    ],
+    [
+      "Alan Erasmus",
+      "has given name",
+      "Alan Erasmus"
+    ],
+    [
+      "Alan Erasmus",
+      "is a",
+      "human"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Paul",
+    "Saint Lucia",
+    "forward",
+    "Tremain Paul",
+    "W Connection F.C.",
+    "human being",
+    "Saint Lucia national football team"
+  ],
+  "relations": [
+    [
+      "W Connection F.C.",
+      "has player",
+      "Tremain Paul"
+    ],
+    [
+      "Tremain Paul",
+      "plays for national team",
+      "Saint Lucia national football team"
+    ],
+    [
+      "forward",
+      "is position of",
+      "Tremain Paul"
+    ],
+    [
+      "Tremain Paul",
+      "plays as",
+      "forward"
+    ],
+    [
+      "Saint Lucia national football team",
+      "represents",
+      "Saint Lucia"
+    ],
+    [
+      "Tremain Paul",
+      "is a",
+      "human being"
+    ],
+    [
+      "Tremain Paul",
+      "has surname",
+      "Paul"
+    ],
+    [
+      "Tremain Paul",
+      "plays for club",
+      "W Connection F.C."
+    ],
+    [
+      "Saint Lucia national football team",
+      "has player",
+      "Tremain Paul"
+    ]
+  ],
+  "edges": [
+    "has surname",
+    "plays for club",
+    "represents",
+    "is position of",
+    "plays as",
+    "is a",
+    "plays for national team",
+    "has player"
+  ]
+}

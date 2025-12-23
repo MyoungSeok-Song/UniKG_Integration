@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "cricket team",
+    "Leicestershire Cricket Board",
+    "United Kingdom"
+  ],
+  "relations": [
+    [
+      "Leicestershire Cricket Board",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "cricket team",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Leicestershire Cricket Board",
+      "is a",
+      "cricket team"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Terence Rattigan",
+    "0711905",
+    "IMDb"
+  ],
+  "relations": [
+    [
+      "Terence Rattigan",
+      "is registered in",
+      "IMDb"
+    ],
+    [
+      "Terence Rattigan",
+      "has IMDb ID",
+      "0711905"
+    ],
+    [
+      "0711905",
+      "is IMDb ID of",
+      "Terence Rattigan"
+    ],
+    [
+      "0711905",
+      "is ID in",
+      "IMDb"
+    ]
+  ],
+  "edges": [
+    "is IMDb ID of",
+    "is registered in",
+    "has IMDb ID",
+    "is ID in"
+  ]
+}

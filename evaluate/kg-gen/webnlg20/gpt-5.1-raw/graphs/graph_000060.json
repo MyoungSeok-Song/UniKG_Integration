@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "the Governator",
+    "city",
+    "UTC offset of -6",
+    "leader",
+    "1147m above sea level",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "leader",
+      "is called",
+      "the Governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ],
+    [
+      "the Governator",
+      "is leader of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "the Governator"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "UTC offset of -6"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Mexico"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located at elevation",
+      "1147m above sea level"
+    ]
+  ],
+  "edges": [
+    "has leader",
+    "is a",
+    "is located at elevation",
+    "has",
+    "is located in",
+    "is leader of",
+    "is called"
+  ]
+}

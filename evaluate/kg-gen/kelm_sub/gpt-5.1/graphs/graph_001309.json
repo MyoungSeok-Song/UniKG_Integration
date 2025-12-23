@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Germany",
+    "Hagener Au",
+    "inflows",
+    "Passader See",
+    "Salzau",
+    "lake"
+  ],
+  "relations": [
+    [
+      "inflows",
+      "is",
+      "Hagener Au"
+    ],
+    [
+      "Passader See",
+      "has outflow",
+      "Salzau"
+    ],
+    [
+      "Passader See",
+      "is",
+      "lake"
+    ],
+    [
+      "Passader See",
+      "has outflow",
+      "Hagener Au"
+    ],
+    [
+      "inflows",
+      "are of",
+      "Passader See"
+    ],
+    [
+      "inflows",
+      "include",
+      "Salzau"
+    ],
+    [
+      "inflows",
+      "is of",
+      "Passader See"
+    ],
+    [
+      "Passader See",
+      "is in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is",
+    "include",
+    "is of",
+    "has outflow",
+    "are of",
+    "is in"
+  ]
+}

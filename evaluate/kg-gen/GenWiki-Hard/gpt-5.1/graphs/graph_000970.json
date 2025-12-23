@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "United States",
+    "Herman Davis State Park",
+    "1-acre (0.40 ha)",
+    "Manila",
+    "state park",
+    "Arkansas"
+  ],
+  "relations": [
+    [
+      "Arkansas",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Herman Davis State Park",
+      "has area",
+      "1-acre (0.40 ha)"
+    ],
+    [
+      "Herman Davis State Park",
+      "is located in",
+      "Manila"
+    ],
+    [
+      "Herman Davis State Park",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Herman Davis State Park",
+      "is located in",
+      "Arkansas"
+    ],
+    [
+      "Manila",
+      "is located in",
+      "Arkansas"
+    ],
+    [
+      "Herman Davis State Park",
+      "is a",
+      "state park"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has area",
+    "is a"
+  ]
+}

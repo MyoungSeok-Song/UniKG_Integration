@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Wayfinder",
+    "US",
+    "Malmö",
+    "Vodafone",
+    "US based business"
+  ],
+  "relations": [
+    [
+      "Wayfinder",
+      "is owned by",
+      "Vodafone"
+    ],
+    [
+      "Wayfinder",
+      "is headquartered in",
+      "Malmö"
+    ],
+    [
+      "US based business",
+      "is headquartered in",
+      "US"
+    ],
+    [
+      "Wayfinder",
+      "is",
+      "US based business"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is",
+    "is headquartered in"
+  ]
+}

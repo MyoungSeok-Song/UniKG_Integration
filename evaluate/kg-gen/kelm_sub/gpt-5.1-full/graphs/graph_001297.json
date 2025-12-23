@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "nonfiction book",
+    "Palgrave Macmillan",
+    "The Reformation in Economics",
+    "2016",
+    "UK"
+  ],
+  "relations": [
+    [
+      "The Reformation in Economics",
+      "was published in",
+      "2016"
+    ],
+    [
+      "The Reformation in Economics",
+      "is a",
+      "nonfiction book"
+    ],
+    [
+      "Palgrave Macmillan",
+      "operates in",
+      "UK"
+    ],
+    [
+      "The Reformation in Economics",
+      "was published in",
+      "Palgrave Macmillan"
+    ],
+    [
+      "The Reformation in Economics",
+      "was published in",
+      "UK"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "operates in",
+    "was published in"
+  ]
+}

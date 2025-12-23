@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "1985",
+    "Larry Rosen",
+    "Harry Rosen",
+    "career"
+  ],
+  "relations": [
+    [
+      "Larry Rosen",
+      "began",
+      "career"
+    ],
+    [
+      "Larry Rosen",
+      "began career in",
+      "1985"
+    ],
+    [
+      "Larry Rosen",
+      "is son of",
+      "Harry Rosen"
+    ]
+  ],
+  "edges": [
+    "began",
+    "is son of",
+    "began career in"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Turkey",
+    "Istanbul",
+    "Turkish citizen",
+    "1934-01-01",
+    "residence",
+    "Turkish stock",
+    "Nurhan Atasoy"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "has",
+      "residence"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has residence in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "born in",
+      "Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turkish citizen"
+    ],
+    [
+      "Nurhan Atasoy",
+      "born in",
+      "Turkish stock"
+    ],
+    [
+      "residence",
+      "located in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "born in",
+      "1934-01-01"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "has residence in",
+    "located in",
+    "has",
+    "is a"
+  ]
+}

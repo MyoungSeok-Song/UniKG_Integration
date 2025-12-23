@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "species",
+    "Mylothris yulei",
+    "taxon",
+    "mylothris"
+  ],
+  "relations": [
+    [
+      "Mylothris yulei",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Mylothris yulei",
+      "is a",
+      "species"
+    ],
+    [
+      "Mylothris yulei",
+      "is species of",
+      "mylothris"
+    ]
+  ],
+  "edges": [
+    "is species of",
+    "is a"
+  ]
+}

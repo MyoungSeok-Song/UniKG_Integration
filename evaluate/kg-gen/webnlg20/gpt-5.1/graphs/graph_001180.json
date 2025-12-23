@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "film 'It's great to be young'",
+    "duration",
+    "94 minutes",
+    "1956",
+    "It's great to be young"
+  ],
+  "relations": [
+    [
+      "It's great to be young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's great to be young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "94 minutes",
+      "is the duration of",
+      "film 'It's great to be young'"
+    ],
+    [
+      "94 minutes",
+      "is the duration of",
+      "It's great to be young"
+    ],
+    [
+      "film 'It's great to be young'",
+      "was released in",
+      "1956"
+    ],
+    [
+      "film 'It's great to be young'",
+      "has duration",
+      "94 minutes"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "has duration",
+    "is the duration of"
+  ]
+}

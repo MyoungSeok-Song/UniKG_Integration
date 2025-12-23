@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "England",
+    "\"It's great to Be Young\"",
+    "musical composer",
+    "Louis Levy"
+  ],
+  "relations": [
+    [
+      "\"It's great to Be Young\"",
+      "was written by",
+      "Louis Levy"
+    ],
+    [
+      "Louis Levy",
+      "is a native of",
+      "England"
+    ],
+    [
+      "Louis Levy",
+      "is a",
+      "musical composer"
+    ]
+  ],
+  "edges": [
+    "is a native of",
+    "is a",
+    "was written by"
+  ]
+}

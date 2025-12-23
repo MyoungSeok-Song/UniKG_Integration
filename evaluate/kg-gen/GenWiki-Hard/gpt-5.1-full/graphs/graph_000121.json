@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "German",
+    "administrator",
+    "Carlo Otte",
+    "Nazi",
+    "20 May 1908"
+  ],
+  "relations": [
+    [
+      "Carlo Otte",
+      "was born on",
+      "20 May 1908"
+    ],
+    [
+      "Carlo Otte",
+      "was",
+      "administrator"
+    ],
+    [
+      "Nazi",
+      "modifies",
+      "administrator"
+    ],
+    [
+      "German",
+      "modifies",
+      "administrator"
+    ],
+    [
+      "Carlo Otte",
+      "was",
+      "German"
+    ],
+    [
+      "Carlo Otte",
+      "was",
+      "Nazi"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was born on",
+    "modifies"
+  ]
+}

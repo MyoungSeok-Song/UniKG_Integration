@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "John F. Kennedy",
+    "Connecticut",
+    "American citizen",
+    "office",
+    "president",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "John N. Dempsey"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "preceded in office",
+      "John N. Dempsey"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "office"
+    ],
+    [
+      "John F. Kennedy",
+      "was",
+      "president"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "born in",
+      "Connecticut"
+    ],
+    [
+      "Ruth Ribicoff",
+      "spouse",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "in office while",
+      "John F. Kennedy"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "spouse",
+      "Ruth Ribicoff"
+    ],
+    [
+      "John N. Dempsey",
+      "succeeded in office",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "citizenship",
+      "American citizen"
+    ]
+  ],
+  "edges": [
+    "preceded in office",
+    "was",
+    "succeeded in office",
+    "born in",
+    "in office while",
+    "citizenship",
+    "spouse"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Al Asad airbase",
+    "runway",
+    "operating organisation",
+    "runway 09R/27L",
+    "The United States Air Force",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The United States Air Force",
+      "is operating organisation for",
+      "Al Asad airbase"
+    ],
+    [
+      "Al Asad airbase",
+      "has runway",
+      "runway 09R/27L"
+    ],
+    [
+      "runway 09R/27L",
+      "is a",
+      "runway"
+    ],
+    [
+      "runway",
+      "has name",
+      "runway 09R/27L"
+    ],
+    [
+      "The United States Air Force",
+      "is a",
+      "operating organisation"
+    ]
+  ],
+  "edges": [
+    "is operating organisation for",
+    "has runway",
+    "has name",
+    "is a"
+  ]
+}

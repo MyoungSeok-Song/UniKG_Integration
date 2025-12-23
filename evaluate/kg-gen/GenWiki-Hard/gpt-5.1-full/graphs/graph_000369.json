@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Kadipikonda",
+    "Warangal District",
+    "Kazipet Mandal",
+    "India",
+    "Telangana",
+    "corporation division"
+  ],
+  "relations": [
+    [
+      "Kazipet Mandal",
+      "is in",
+      "Warangal District"
+    ],
+    [
+      "Kadipikonda",
+      "is in",
+      "India"
+    ],
+    [
+      "Telangana",
+      "is in",
+      "India"
+    ],
+    [
+      "Kadipikonda",
+      "is in",
+      "Warangal District"
+    ],
+    [
+      "Kadipikonda",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Kadipikonda",
+      "is a",
+      "corporation division"
+    ],
+    [
+      "Warangal District",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Kadipikonda",
+      "is in",
+      "Kazipet Mandal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

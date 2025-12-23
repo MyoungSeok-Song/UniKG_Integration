@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Mexico",
+    "Instituto Allende",
+    "arts educational institution",
+    "San Miguel de Allende",
+    "1950"
+  ],
+  "relations": [
+    [
+      "San Miguel de Allende",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Instituto Allende",
+      "is",
+      "arts educational institution"
+    ],
+    [
+      "Instituto Allende",
+      "was created in",
+      "1950"
+    ],
+    [
+      "Instituto Allende",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Instituto Allende",
+      "is in",
+      "San Miguel de Allende"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is",
+    "was created in"
+  ]
+}

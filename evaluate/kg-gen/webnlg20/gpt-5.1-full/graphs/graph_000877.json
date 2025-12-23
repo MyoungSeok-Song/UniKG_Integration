@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Bananaman",
+    "Tim Brooke-Taylor",
+    "10/03/1983"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "first aired on",
+      "10/03/1983"
+    ],
+    [
+      "Bananaman",
+      "had as its star",
+      "Tim Brooke-Taylor"
+    ],
+    [
+      "Tim Brooke-Taylor",
+      "starred in",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "starred in",
+    "first aired on"
+  ]
+}

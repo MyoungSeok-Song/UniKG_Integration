@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "area",
+    "Gita Mandir Road",
+    "Ahmedabad",
+    "India"
+  ],
+  "relations": [
+    [
+      "Gita Mandir Road",
+      "is located in",
+      "Ahmedabad"
+    ],
+    [
+      "Gita Mandir Road",
+      "is located in",
+      "India"
+    ],
+    [
+      "Ahmedabad",
+      "is located in",
+      "India"
+    ],
+    [
+      "Gita Mandir Road",
+      "is a",
+      "area"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

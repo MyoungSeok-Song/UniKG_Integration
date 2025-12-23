@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "method",
+    "stereoscopic images",
+    "glasses",
+    "viewer",
+    "Autostereoscopy",
+    "special headgear",
+    "displaying stereoscopic images"
+  ],
+  "relations": [
+    [
+      "displaying stereoscopic images",
+      "is done without the use of",
+      "glasses"
+    ],
+    [
+      "displaying stereoscopic images",
+      "displays",
+      "stereoscopic images"
+    ],
+    [
+      "Autostereoscopy",
+      "is",
+      "method"
+    ],
+    [
+      "Autostereoscopy",
+      "is a method of",
+      "displaying stereoscopic images"
+    ],
+    [
+      "special headgear",
+      "is not used by",
+      "viewer"
+    ],
+    [
+      "displaying stereoscopic images",
+      "is done without the use of",
+      "special headgear"
+    ],
+    [
+      "glasses",
+      "is not used by",
+      "viewer"
+    ]
+  ],
+  "edges": [
+    "displays",
+    "is not used by",
+    "is done without the use of",
+    "is a method of",
+    "is"
+  ]
+}

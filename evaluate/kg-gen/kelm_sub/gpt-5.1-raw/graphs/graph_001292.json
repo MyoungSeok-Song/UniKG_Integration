@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "video game developer",
+    "USA",
+    "Orem",
+    "Utah",
+    "2004",
+    "NinjaBee"
+  ],
+  "relations": [
+    [
+      "Utah",
+      "is in",
+      "USA"
+    ],
+    [
+      "Orem",
+      "is in",
+      "Utah"
+    ],
+    [
+      "NinjaBee",
+      "was founded in",
+      "Orem"
+    ],
+    [
+      "NinjaBee",
+      "is a",
+      "video game developer"
+    ],
+    [
+      "NinjaBee",
+      "was founded in",
+      "2004"
+    ],
+    [
+      "NinjaBee",
+      "was founded in",
+      "Utah"
+    ],
+    [
+      "NinjaBee",
+      "was founded in",
+      "USA"
+    ],
+    [
+      "Orem",
+      "is in",
+      "USA"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is a",
+    "is in"
+  ]
+}

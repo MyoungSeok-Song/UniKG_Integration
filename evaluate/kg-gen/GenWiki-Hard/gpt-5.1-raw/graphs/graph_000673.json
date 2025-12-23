@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Kraków",
+    "AGH University of Science and Technology",
+    "Polish",
+    "Poland",
+    "technical university"
+  ],
+  "relations": [
+    [
+      "AGH University of Science and Technology",
+      "is a",
+      "technical university"
+    ],
+    [
+      "AGH University of Science and Technology",
+      "is located in",
+      "Kraków"
+    ],
+    [
+      "AGH University of Science and Technology",
+      "is in",
+      "Poland"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is located in",
+    "is a"
+  ]
+}

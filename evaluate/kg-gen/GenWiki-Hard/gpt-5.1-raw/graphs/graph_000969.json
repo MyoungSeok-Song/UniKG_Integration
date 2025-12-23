@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Pithoragarh district",
+    "India",
+    "Rishi Pahar",
+    "Himalayan mountain peak",
+    "Uttarakhand state"
+  ],
+  "relations": [
+    [
+      "Rishi Pahar",
+      "is located in",
+      "Pithoragarh district"
+    ],
+    [
+      "Pithoragarh district",
+      "is in",
+      "Uttarakhand state"
+    ],
+    [
+      "Uttarakhand state",
+      "is in",
+      "India"
+    ],
+    [
+      "Rishi Pahar",
+      "is in",
+      "Uttarakhand state"
+    ],
+    [
+      "Rishi Pahar",
+      "is in",
+      "India"
+    ],
+    [
+      "Rishi Pahar",
+      "is a",
+      "Himalayan mountain peak"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in",
+    "is a"
+  ]
+}

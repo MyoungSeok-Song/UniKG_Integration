@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "woman",
+    "1975",
+    "Oberlin Conservatory of Music",
+    "Mirna Valerio",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Mirna Valerio",
+      "attended",
+      "Oberlin Conservatory of Music"
+    ],
+    [
+      "Mirna Valerio",
+      "was born in",
+      "1975"
+    ],
+    [
+      "Mirna Valerio",
+      "is a",
+      "woman"
+    ],
+    [
+      "Mirna Valerio",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "attended",
+    "was born in",
+    "is a"
+  ]
+}

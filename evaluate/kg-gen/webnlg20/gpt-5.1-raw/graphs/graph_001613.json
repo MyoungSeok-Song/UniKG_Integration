@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Squeeze",
+    "Velvet Underground",
+    "album"
+  ],
+  "relations": [
+    [
+      "Velvet Underground",
+      "produced",
+      "Squeeze"
+    ],
+    [
+      "Squeeze",
+      "is produced by",
+      "Velvet Underground"
+    ],
+    [
+      "Squeeze",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is produced by",
+    "produced"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "black metal musician",
+    "electric guitar",
+    "Lotus Eaters",
+    "Aaron Turner"
+  ],
+  "relations": [
+    [
+      "Aaron Turner",
+      "is a",
+      "black metal musician"
+    ],
+    [
+      "Aaron Turner",
+      "is in",
+      "Lotus Eaters"
+    ],
+    [
+      "Aaron Turner",
+      "plays",
+      "electric guitar"
+    ],
+    [
+      "Lotus Eaters",
+      "has member",
+      "Aaron Turner"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "plays",
+    "has member",
+    "is in"
+  ]
+}

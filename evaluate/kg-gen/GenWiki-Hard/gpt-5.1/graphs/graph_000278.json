@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "state of Tennessee",
+    "Tennessee",
+    "Civil Air Patrol",
+    "Tennessee Wing Civil Air Patrol",
+    "CAP"
+  ],
+  "relations": [
+    [
+      "Civil Air Patrol",
+      "operates in",
+      "state of Tennessee"
+    ],
+    [
+      "Tennessee Wing Civil Air Patrol",
+      "is abbreviated as",
+      "CAP"
+    ],
+    [
+      "Tennessee Wing Civil Air Patrol",
+      "is in",
+      "state of Tennessee"
+    ],
+    [
+      "state of Tennessee",
+      "is also known as",
+      "Tennessee"
+    ],
+    [
+      "Tennessee Wing Civil Air Patrol",
+      "is the highest echelon of",
+      "Civil Air Patrol"
+    ]
+  ],
+  "edges": [
+    "is the highest echelon of",
+    "is abbreviated as",
+    "operates in",
+    "is also known as",
+    "is in"
+  ]
+}

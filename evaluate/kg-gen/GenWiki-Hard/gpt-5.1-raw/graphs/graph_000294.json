@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "tributary",
+    "Shade River",
+    "Ohio",
+    "United States",
+    "Ohio River",
+    "southeastern Ohio"
+  ],
+  "relations": [
+    [
+      "Ohio River",
+      "is in",
+      "United States"
+    ],
+    [
+      "Shade River",
+      "is a tributary of",
+      "Ohio River"
+    ],
+    [
+      "Ohio River",
+      "is in",
+      "southeastern Ohio"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a tributary of"
+  ]
+}

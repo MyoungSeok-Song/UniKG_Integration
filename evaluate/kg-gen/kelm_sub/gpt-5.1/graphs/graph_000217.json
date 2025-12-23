@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "footballer",
+    "William McMillan (footballer, born 1872)",
+    "William McMillan",
+    "1895",
+    "career",
+    "1872"
+  ],
+  "relations": [
+    [
+      "William McMillan (footballer, born 1872)",
+      "has",
+      "career"
+    ],
+    [
+      "career",
+      "ended in",
+      "1895"
+    ],
+    [
+      "William McMillan (footballer, born 1872)",
+      "was born in",
+      "1872"
+    ],
+    [
+      "William McMillan (footballer, born 1872)",
+      "finished his career in",
+      "1895"
+    ],
+    [
+      "William McMillan (footballer, born 1872)",
+      "is a",
+      "footballer"
+    ]
+  ],
+  "edges": [
+    "has",
+    "ended in",
+    "is a",
+    "was born in",
+    "finished his career in"
+  ]
+}

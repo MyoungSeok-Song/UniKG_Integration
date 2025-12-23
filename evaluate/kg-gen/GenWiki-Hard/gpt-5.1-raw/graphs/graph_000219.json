@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Vichy",
+    "economist",
+    "France",
+    "French",
+    "Charles Wyplosz",
+    "5 September 1947"
+  ],
+  "relations": [
+    [
+      "Charles Wyplosz",
+      "was born on",
+      "5 September 1947"
+    ],
+    [
+      "Charles Wyplosz",
+      "was born in",
+      "Vichy"
+    ],
+    [
+      "Charles Wyplosz",
+      "is an",
+      "economist"
+    ],
+    [
+      "Charles Wyplosz",
+      "was born in",
+      "France"
+    ],
+    [
+      "Charles Wyplosz",
+      "is",
+      "French"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born on",
+    "is an",
+    "was born in"
+  ]
+}

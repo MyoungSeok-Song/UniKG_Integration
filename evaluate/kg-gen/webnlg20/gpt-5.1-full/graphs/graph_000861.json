@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Harold French",
+    "director",
+    "music",
+    "film",
+    "English Without Tears",
+    "Nicholas Brodszky"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is",
+      "film"
+    ],
+    [
+      "Nicholas Brodszky",
+      "composed",
+      "music"
+    ],
+    [
+      "Harold French",
+      "is",
+      "director"
+    ],
+    [
+      "music",
+      "is part of",
+      "English Without Tears"
+    ],
+    [
+      "Harold French",
+      "is director of",
+      "English Without Tears"
+    ],
+    [
+      "music",
+      "is of",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is director of",
+    "is of",
+    "is part of",
+    "composed",
+    "is"
+  ]
+}

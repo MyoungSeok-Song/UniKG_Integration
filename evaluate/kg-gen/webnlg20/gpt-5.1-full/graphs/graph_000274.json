@@ -1,0 +1,88 @@
+{
+  "entities": [
+    "94 minutes",
+    "John Mills",
+    "Louis Levy",
+    "Cyril Frankel",
+    "director",
+    "It's Great to Be Young",
+    "music composer",
+    "Cecil Parker",
+    "movie",
+    "1956",
+    "main role"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "is titled",
+      "It's Great to Be Young"
+    ],
+    [
+      "John Mills",
+      "had role type",
+      "main role"
+    ],
+    [
+      "Cecil Parker",
+      "had main role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "Louis Levy",
+      "occupation",
+      "music composer"
+    ],
+    [
+      "John Mills",
+      "had main role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "Louis Levy",
+      "is music composer of",
+      "It's Great to Be Young"
+    ],
+    [
+      "Cyril Frankel",
+      "is director of",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ],
+    [
+      "Cyril Frankel",
+      "occupation",
+      "director"
+    ],
+    [
+      "Cecil Parker",
+      "had role type",
+      "main role"
+    ]
+  ],
+  "edges": [
+    "is titled",
+    "occupation",
+    "is director of",
+    "was released in",
+    "is music composer of",
+    "has duration",
+    "had main role in",
+    "had role type",
+    "is a"
+  ]
+}

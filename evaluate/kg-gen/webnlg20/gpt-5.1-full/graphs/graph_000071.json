@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Detroit",
+    "total area",
+    "370.03 square kilometers"
+  ],
+  "relations": [
+    [
+      "Detroit",
+      "has total area",
+      "370.03 square kilometers"
+    ],
+    [
+      "total area",
+      "of",
+      "Detroit"
+    ],
+    [
+      "total area",
+      "equals",
+      "370.03 square kilometers"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "of",
+    "has total area"
+  ]
+}

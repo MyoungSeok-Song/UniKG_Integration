@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "osteological affinities",
+    "hominid series",
+    "Cranial analysis",
+    "Sudan",
+    "Jebel Sahaba fossils",
+    "Wadi Halfa"
+  ],
+  "relations": [
+    [
+      "Jebel Sahaba fossils",
+      "shared",
+      "osteological affinities"
+    ],
+    [
+      "Wadi Halfa",
+      "in",
+      "Sudan"
+    ],
+    [
+      "Jebel Sahaba fossils",
+      "shared osteological affinities with",
+      "hominid series"
+    ],
+    [
+      "hominid series",
+      "from",
+      "Wadi Halfa"
+    ],
+    [
+      "hominid series",
+      "had",
+      "osteological affinities"
+    ],
+    [
+      "Cranial analysis",
+      "was performed on",
+      "Jebel Sahaba fossils"
+    ]
+  ],
+  "edges": [
+    "shared osteological affinities with",
+    "from",
+    "had",
+    "shared",
+    "was performed on",
+    "in"
+  ]
+}

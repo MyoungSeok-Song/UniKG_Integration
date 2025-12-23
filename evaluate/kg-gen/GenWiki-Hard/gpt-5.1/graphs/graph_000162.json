@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Thuringia",
+    "Kyffhäuserkreis",
+    "Germany",
+    "Bellstedt"
+  ],
+  "relations": [
+    [
+      "Bellstedt",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Bellstedt",
+      "is in",
+      "Thuringia"
+    ],
+    [
+      "Kyffhäuserkreis",
+      "is in",
+      "Thuringia"
+    ],
+    [
+      "Thuringia",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Bellstedt",
+      "is a municipality in",
+      "Kyffhäuserkreis"
+    ]
+  ],
+  "edges": [
+    "is a municipality in",
+    "is in"
+  ]
+}

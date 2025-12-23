@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "BBC TV series",
+    "broadcaster",
+    "Steve Bright",
+    "BBC",
+    "TV series",
+    "Broadcasting House",
+    "Bananaman",
+    "15/04/1983",
+    "London"
+  ],
+  "relations": [
+    [
+      "Bananaman",
+      "was created by",
+      "Steve Bright"
+    ],
+    [
+      "broadcaster",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "BBC TV series",
+      "is associated with",
+      "BBC"
+    ],
+    [
+      "Bananaman",
+      "was last aired on",
+      "15/04/1983"
+    ],
+    [
+      "Bananaman",
+      "is a",
+      "BBC TV series"
+    ],
+    [
+      "Bananaman",
+      "is a",
+      "TV series"
+    ],
+    [
+      "BBC TV series",
+      "is a",
+      "TV series"
+    ],
+    [
+      "broadcaster",
+      "broadcast",
+      "Bananaman"
+    ],
+    [
+      "Broadcasting House",
+      "is located in",
+      "London"
+    ]
+  ],
+  "edges": [
+    "was created by",
+    "broadcast",
+    "is a",
+    "is located in",
+    "was last aired on",
+    "is associated with"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Texas",
+    "geologic formation",
+    "Hueco Formation",
+    "fossils",
+    "Permian period"
+  ],
+  "relations": [
+    [
+      "Hueco Formation",
+      "is in",
+      "Texas"
+    ],
+    [
+      "fossils",
+      "date back to",
+      "Permian period"
+    ],
+    [
+      "Hueco Formation",
+      "is a",
+      "geologic formation"
+    ],
+    [
+      "Hueco Formation",
+      "preserves",
+      "fossils"
+    ]
+  ],
+  "edges": [
+    "date back to",
+    "is a",
+    "preserves",
+    "is in"
+  ]
+}

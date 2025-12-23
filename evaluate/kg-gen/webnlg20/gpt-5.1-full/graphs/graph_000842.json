@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "professional photographer",
+    "German Empire",
+    "Applied Arts",
+    "Stuttgart",
+    "school of Applied Arts"
+  ],
+  "relations": [
+    [
+      "school of Applied Arts",
+      "is located in",
+      "Stuttgart"
+    ],
+    [
+      "school of Applied Arts",
+      "focuses on",
+      "Applied Arts"
+    ],
+    [
+      "Liselotte Grschebina",
+      "studied at",
+      "school of Applied Arts"
+    ],
+    [
+      "Liselotte Grschebina",
+      "is a",
+      "professional photographer"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born in",
+      "German Empire"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "focuses on",
+    "is located in",
+    "studied at",
+    "is a"
+  ]
+}

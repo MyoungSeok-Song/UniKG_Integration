@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "list of persons by surname",
+    "P734",
+    "Onozuka",
+    "human given name"
+  ],
+  "relations": [
+    [
+      "Onozuka",
+      "is a",
+      "human given name"
+    ],
+    [
+      "list of persons by surname",
+      "has identifier",
+      "P734"
+    ],
+    [
+      "Onozuka",
+      "is part of",
+      "list of persons by surname"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is part of",
+    "has identifier"
+  ]
+}

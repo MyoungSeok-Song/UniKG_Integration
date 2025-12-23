@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "human factors",
+    "Atlanta Falcons",
+    "Texas A&M University",
+    "Tommy Robison"
+  ],
+  "relations": [
+    [
+      "Tommy Robison",
+      "attended",
+      "Texas A&M University"
+    ],
+    [
+      "Tommy Robison",
+      "is an expert on",
+      "human factors"
+    ],
+    [
+      "Tommy Robison",
+      "is a member of",
+      "Atlanta Falcons"
+    ],
+    [
+      "Tommy Robison",
+      "has given name",
+      "Tommy Robison"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a member of",
+    "attended",
+    "is an expert on"
+  ]
+}

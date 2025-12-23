@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Yuriy Kunakov",
+    "Russia",
+    "competitive diver",
+    "Voronezh",
+    "19 February 1990",
+    "male",
+    "2008 Summer Olympics"
+  ],
+  "relations": [
+    [
+      "Yuriy Kunakov",
+      "has gender",
+      "male"
+    ],
+    [
+      "Yuriy Kunakov",
+      "was born in",
+      "19 February 1990"
+    ],
+    [
+      "Yuriy Kunakov",
+      "was born in",
+      "Voronezh"
+    ],
+    [
+      "Yuriy Kunakov",
+      "was born in",
+      "Russia"
+    ],
+    [
+      "Yuriy Kunakov",
+      "is a",
+      "competitive diver"
+    ],
+    [
+      "Yuriy Kunakov",
+      "competed at",
+      "2008 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "competed at",
+    "has gender",
+    "was born in"
+  ]
+}

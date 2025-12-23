@@ -1,0 +1,21 @@
+{
+  "entities": [
+    "Moseushi Station",
+    "Fukagawa Station"
+  ],
+  "relations": [
+    [
+      "Moseushi Station",
+      "is adjacent to",
+      "Fukagawa Station"
+    ],
+    [
+      "Fukagawa Station",
+      "is adjacent to",
+      "Moseushi Station"
+    ]
+  ],
+  "edges": [
+    "is adjacent to"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "mountain",
+    "Veneto",
+    "Italy",
+    "Monte Pastello"
+  ],
+  "relations": [
+    [
+      "Monte Pastello",
+      "is in",
+      "Veneto"
+    ],
+    [
+      "Monte Pastello",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Veneto",
+      "is in",
+      "Italy"
+    ],
+    [
+      "Monte Pastello",
+      "is a",
+      "mountain"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

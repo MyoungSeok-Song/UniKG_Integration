@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "pop rock",
+    "stylistic origin of pop rock",
+    "rock music"
+  ],
+  "relations": [
+    [
+      "pop rock",
+      "has stylistic origin",
+      "rock music"
+    ],
+    [
+      "stylistic origin of pop rock",
+      "is",
+      "rock music"
+    ]
+  ],
+  "edges": [
+    "has stylistic origin",
+    "is"
+  ]
+}

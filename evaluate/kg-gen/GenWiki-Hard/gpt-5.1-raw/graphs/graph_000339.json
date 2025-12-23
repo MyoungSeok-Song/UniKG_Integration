@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Wigton",
+    "Cumbria",
+    "Brackenlands",
+    "area",
+    "England"
+  ],
+  "relations": [
+    [
+      "Brackenlands",
+      "is in",
+      "England"
+    ],
+    [
+      "Wigton",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Brackenlands",
+      "is an area of",
+      "Wigton"
+    ],
+    [
+      "Cumbria",
+      "is in",
+      "England"
+    ],
+    [
+      "area",
+      "of",
+      "Wigton"
+    ],
+    [
+      "Brackenlands",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Brackenlands",
+      "is an",
+      "area"
+    ],
+    [
+      "Brackenlands",
+      "is in",
+      "Wigton"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is an",
+    "is an area of",
+    "of"
+  ]
+}

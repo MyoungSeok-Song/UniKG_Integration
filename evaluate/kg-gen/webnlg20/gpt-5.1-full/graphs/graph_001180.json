@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "duration",
+    "It's great to be young",
+    "94 minutes",
+    "1956"
+  ],
+  "relations": [
+    [
+      "It's great to be young",
+      "was released in",
+      "1956"
+    ],
+    [
+      "It's great to be young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "94 minutes",
+      "has duration",
+      "It's great to be young"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "has duration"
+  ]
+}

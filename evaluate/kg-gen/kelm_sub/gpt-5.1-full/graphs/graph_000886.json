@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Syria",
+    "Hama Subdistrict",
+    "Hawir al-Salib",
+    "village"
+  ],
+  "relations": [
+    [
+      "Hawir al-Salib",
+      "is a",
+      "village"
+    ],
+    [
+      "Hawir al-Salib",
+      "is in",
+      "Syria"
+    ],
+    [
+      "Hama Subdistrict",
+      "is in",
+      "Syria"
+    ],
+    [
+      "Hawir al-Salib",
+      "is in",
+      "Hama Subdistrict"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

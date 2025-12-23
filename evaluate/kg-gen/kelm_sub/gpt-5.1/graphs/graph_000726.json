@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "fossil taxon",
+    "genus Bihenduloceras",
+    "genus",
+    "Bihenduloceras",
+    "Olcostephanidae family"
+  ],
+  "relations": [
+    [
+      "genus Bihenduloceras",
+      "belongs to",
+      "Olcostephanidae family"
+    ],
+    [
+      "Bihenduloceras",
+      "is a",
+      "genus"
+    ],
+    [
+      "Bihenduloceras",
+      "is a",
+      "fossil taxon"
+    ],
+    [
+      "genus Bihenduloceras",
+      "is a",
+      "genus"
+    ],
+    [
+      "genus Bihenduloceras",
+      "is a",
+      "fossil taxon"
+    ],
+    [
+      "Bihenduloceras",
+      "belongs to",
+      "Olcostephanidae family"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "is a"
+  ]
+}

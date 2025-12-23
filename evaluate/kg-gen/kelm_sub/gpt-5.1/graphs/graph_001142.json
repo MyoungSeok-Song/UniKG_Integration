@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "FK Stepojevac Vaga",
+    "Serbian League Belgrade",
+    "Serbia",
+    "association football club"
+  ],
+  "relations": [
+    [
+      "FK Stepojevac Vaga",
+      "is a",
+      "association football club"
+    ],
+    [
+      "FK Stepojevac Vaga",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "FK Stepojevac Vaga",
+      "plays in",
+      "Serbian League Belgrade"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "plays in",
+    "is a"
+  ]
+}

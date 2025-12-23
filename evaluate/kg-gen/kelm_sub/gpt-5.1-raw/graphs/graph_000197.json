@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Norwegian",
+    "she",
+    "languages",
+    "Heida Mobeck",
+    "it"
+  ],
+  "relations": [
+    [
+      "Heida Mobeck",
+      "has languages",
+      "Norwegian"
+    ],
+    [
+      "it",
+      "refers to",
+      "Norwegian"
+    ],
+    [
+      "Heida Mobeck",
+      "speaks",
+      "Norwegian"
+    ],
+    [
+      "she",
+      "refers to",
+      "Heida Mobeck"
+    ],
+    [
+      "she",
+      "speaks",
+      "it"
+    ]
+  ],
+  "edges": [
+    "speaks",
+    "has languages",
+    "refers to"
+  ]
+}

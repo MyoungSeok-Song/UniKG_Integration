@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "United Kingdom",
+    "Juke Blues",
+    "magazine",
+    "English language",
+    "1985"
+  ],
+  "relations": [
+    [
+      "Juke Blues",
+      "was started in",
+      "1985"
+    ],
+    [
+      "Juke Blues",
+      "is published in",
+      "United Kingdom"
+    ],
+    [
+      "Juke Blues",
+      "is published in",
+      "English language"
+    ],
+    [
+      "Juke Blues",
+      "is a",
+      "magazine"
+    ]
+  ],
+  "edges": [
+    "was started in",
+    "is a",
+    "is published in"
+  ]
+}

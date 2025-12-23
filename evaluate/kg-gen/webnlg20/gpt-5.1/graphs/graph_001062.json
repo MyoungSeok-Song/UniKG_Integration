@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "album",
+    "Pools of Light",
+    "Expect a Miracle",
+    "Brian Kelly"
+  ],
+  "relations": [
+    [
+      "Pools of Light",
+      "is by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "is preceded by",
+      "Pools of Light"
+    ],
+    [
+      "Pools of Light",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is preceded by",
+    "is",
+    "is by"
+  ]
+}

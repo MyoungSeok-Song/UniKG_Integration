@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "ALCO RS-3",
+    "length",
+    "V12 engine",
+    "17068.8 (millimetres)"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "is powered by",
+      "V12 engine"
+    ],
+    [
+      "length",
+      "has value",
+      "17068.8 (millimetres)"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 (millimetres)"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "is powered by",
+    "has length"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "runway",
+    "Al Asad Airbase",
+    "United States Air Force",
+    "length of 3078.48"
+  ],
+  "relations": [
+    [
+      "runway",
+      "has length",
+      "length of 3078.48"
+    ],
+    [
+      "Al Asad Airbase",
+      "has",
+      "runway"
+    ],
+    [
+      "Al Asad Airbase",
+      "is operated by",
+      "United States Air Force"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has length",
+    "is operated by"
+  ]
+}

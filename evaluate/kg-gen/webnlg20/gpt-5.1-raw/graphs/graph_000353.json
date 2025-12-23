@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "Michigan",
+    "Pontiac",
+    "Detroit city",
+    "Wayne county",
+    "Detroit",
+    "Wayne County"
+  ],
+  "relations": [
+    [
+      "Pontiac Rageous",
+      "is manufactured by",
+      "Pontiac"
+    ],
+    [
+      "Wayne county",
+      "is located in",
+      "Michigan"
+    ],
+    [
+      "Pontiac Rageous",
+      "is assembled in",
+      "Detroit city"
+    ],
+    [
+      "Detroit city",
+      "is located in",
+      "Wayne county"
+    ]
+  ],
+  "edges": [
+    "is assembled in",
+    "is manufactured by",
+    "is located in"
+  ]
+}

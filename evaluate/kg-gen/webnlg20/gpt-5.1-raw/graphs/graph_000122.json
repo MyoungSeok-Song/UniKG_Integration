@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "the film's director",
+    "30/11/1977",
+    "Harold French",
+    "Terence Rattigan",
+    "English Without Tears",
+    "The film \"English Without Tears\"",
+    "1897"
+  ],
+  "relations": [
+    [
+      "Terence Rattigan",
+      "died on",
+      "30/11/1977"
+    ],
+    [
+      "Harold French",
+      "was director of",
+      "The film \"English Without Tears\""
+    ],
+    [
+      "Harold French",
+      "was born in",
+      "1897"
+    ],
+    [
+      "The film \"English Without Tears\"",
+      "refers to",
+      "English Without Tears"
+    ],
+    [
+      "the film's director",
+      "was director of",
+      "The film \"English Without Tears\""
+    ],
+    [
+      "the film's director",
+      "refers to",
+      "Harold French"
+    ],
+    [
+      "The film \"English Without Tears\"",
+      "was written by",
+      "Terence Rattigan"
+    ],
+    [
+      "the film's director",
+      "was born in",
+      "1897"
+    ],
+    [
+      "Harold French",
+      "was director of",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Terence Rattigan"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "was written by",
+    "was born in",
+    "refers to",
+    "was director of"
+  ]
+}

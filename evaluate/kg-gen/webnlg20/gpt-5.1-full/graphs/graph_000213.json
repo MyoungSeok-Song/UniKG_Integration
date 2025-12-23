@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "1776-02-18",
+    "India",
+    "Botany",
+    "George Monson",
+    "English national",
+    "Lady Anne Monson"
+  ],
+  "relations": [
+    [
+      "Lady Anne Monson",
+      "has spouse",
+      "George Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "resided in",
+      "India"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "1776-02-18"
+    ],
+    [
+      "Lady Anne Monson",
+      "has field",
+      "Botany"
+    ],
+    [
+      "Lady Anne Monson",
+      "has nationality",
+      "English national"
+    ]
+  ],
+  "edges": [
+    "resided in",
+    "has spouse",
+    "has field",
+    "has nationality",
+    "died on"
+  ]
+}

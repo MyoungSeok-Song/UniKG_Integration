@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Darinka Dentcheva",
+    "professional field",
+    "stochastic programming",
+    "Mathematical optimization"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "has professional field",
+      "Mathematical optimization"
+    ],
+    [
+      "professional field",
+      "is",
+      "Mathematical optimization"
+    ],
+    [
+      "Mathematical optimization",
+      "particularly with",
+      "stochastic programming"
+    ],
+    [
+      "professional field",
+      "of",
+      "Darinka Dentcheva"
+    ]
+  ],
+  "edges": [
+    "is",
+    "particularly with",
+    "has professional field",
+    "of"
+  ]
+}

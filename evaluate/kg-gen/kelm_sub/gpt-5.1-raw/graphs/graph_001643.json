@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Taiwan",
+    "I-Chen Wu",
+    "December 18, 1960",
+    "engineer",
+    "man of science",
+    "computer scientist"
+  ],
+  "relations": [
+    [
+      "I-Chen Wu",
+      "is a",
+      "man of science"
+    ],
+    [
+      "I-Chen Wu",
+      "was born in",
+      "Taiwan"
+    ],
+    [
+      "I-Chen Wu",
+      "was born on",
+      "December 18, 1960"
+    ],
+    [
+      "I-Chen Wu",
+      "is a",
+      "computer scientist"
+    ],
+    [
+      "I-Chen Wu",
+      "is an",
+      "engineer"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "was born in",
+    "is an"
+  ]
+}

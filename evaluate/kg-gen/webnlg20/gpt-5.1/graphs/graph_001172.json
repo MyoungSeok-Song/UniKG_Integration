@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "Stuttgart",
+    "School of Applied Arts in Stuttgart",
+    "School of Applied Arts",
+    "June 14th, 1994",
+    "May 2nd, 1908"
+  ],
+  "relations": [
+    [
+      "School of Applied Arts in Stuttgart",
+      "is located in",
+      "Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "studied at",
+      "School of Applied Arts in Stuttgart"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died on",
+      "June 14th, 1994"
+    ],
+    [
+      "School of Applied Arts in Stuttgart",
+      "is",
+      "School of Applied Arts"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "May 2nd, 1908"
+    ]
+  ],
+  "edges": [
+    "is",
+    "studied at",
+    "was born on",
+    "is located in",
+    "died on"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Ireland",
+    "Privy Council of Ireland",
+    "he",
+    "Attorney-General for Ireland"
+  ],
+  "relations": [
+    [
+      "Attorney-General for Ireland",
+      "is for",
+      "Ireland"
+    ],
+    [
+      "Privy Council of Ireland",
+      "is of",
+      "Ireland"
+    ],
+    [
+      "he",
+      "was appointed",
+      "Attorney-General for Ireland"
+    ],
+    [
+      "he",
+      "was sworn of",
+      "Privy Council of Ireland"
+    ]
+  ],
+  "edges": [
+    "was appointed",
+    "was sworn of",
+    "is of",
+    "is for"
+  ]
+}

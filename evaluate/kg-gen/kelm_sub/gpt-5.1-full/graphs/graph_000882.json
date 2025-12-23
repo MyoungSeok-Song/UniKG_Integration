@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "cricket team",
+    "Solomon Islands national cricket team",
+    "national sports team",
+    "Solomon Islands"
+  ],
+  "relations": [
+    [
+      "national sports team",
+      "is in",
+      "Solomon Islands"
+    ],
+    [
+      "Solomon Islands national cricket team",
+      "is part of",
+      "cricket team"
+    ],
+    [
+      "Solomon Islands national cricket team",
+      "is a",
+      "national sports team"
+    ],
+    [
+      "Solomon Islands national cricket team",
+      "is in",
+      "Solomon Islands"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is part of"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Woodbine Racetrack",
+    "horses aged three and older",
+    "Grade II turf race",
+    "Toronto",
+    "Ontario",
+    "King Edward Stakes",
+    "Canadian Thoroughbred horse race",
+    "one mile (8 furlongs)"
+  ],
+  "relations": [
+    [
+      "King Edward Stakes",
+      "is open to",
+      "horses aged three and older"
+    ],
+    [
+      "Toronto",
+      "is located in",
+      "Ontario"
+    ],
+    [
+      "King Edward Stakes",
+      "is raced over a distance of",
+      "one mile (8 furlongs)"
+    ],
+    [
+      "King Edward Stakes",
+      "is run at",
+      "Woodbine Racetrack"
+    ],
+    [
+      "King Edward Stakes",
+      "is a",
+      "Grade II turf race"
+    ],
+    [
+      "Woodbine Racetrack",
+      "is located in",
+      "Toronto"
+    ],
+    [
+      "King Edward Stakes",
+      "is a",
+      "Canadian Thoroughbred horse race"
+    ]
+  ],
+  "edges": [
+    "is open to",
+    "is run at",
+    "is located in",
+    "is a",
+    "is raced over a distance of"
+  ]
+}

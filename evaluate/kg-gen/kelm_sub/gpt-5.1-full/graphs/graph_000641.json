@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Steve James Sherlock",
+    "Steve",
+    "human being",
+    "saxophone"
+  ],
+  "relations": [
+    [
+      "Steve James Sherlock",
+      "is a",
+      "human being"
+    ],
+    [
+      "saxophone",
+      "is played by",
+      "Steve James Sherlock"
+    ],
+    [
+      "Steve",
+      "is given name of",
+      "Steve James Sherlock"
+    ],
+    [
+      "Steve James Sherlock",
+      "has given name",
+      "Steve"
+    ],
+    [
+      "human being",
+      "is a description of",
+      "Steve James Sherlock"
+    ],
+    [
+      "Steve James Sherlock",
+      "plays",
+      "saxophone"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is a description of",
+    "plays",
+    "is played by",
+    "has given name",
+    "is given name of"
+  ]
+}

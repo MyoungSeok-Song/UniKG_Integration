@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "public company",
+    "Bangkok",
+    "RS Public Company Limited",
+    "business services",
+    "1976"
+  ],
+  "relations": [
+    [
+      "RS Public Company Limited",
+      "is located in",
+      "Bangkok"
+    ],
+    [
+      "RS Public Company Limited",
+      "offers",
+      "business services"
+    ],
+    [
+      "RS Public Company Limited",
+      "was founded in",
+      "1976"
+    ],
+    [
+      "RS Public Company Limited",
+      "is a",
+      "public company"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was founded in",
+    "is a",
+    "offers"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "parent taxon",
+    "Malongocephalus",
+    "genus",
+    "fossil fish",
+    "Trilobite"
+  ],
+  "relations": [
+    [
+      "Malongocephalus",
+      "is",
+      "genus"
+    ],
+    [
+      "Malongocephalus",
+      "is",
+      "fossil fish"
+    ],
+    [
+      "Malongocephalus",
+      "has parent taxon",
+      "Trilobite"
+    ]
+  ],
+  "edges": [
+    "has parent taxon",
+    "is"
+  ]
+}

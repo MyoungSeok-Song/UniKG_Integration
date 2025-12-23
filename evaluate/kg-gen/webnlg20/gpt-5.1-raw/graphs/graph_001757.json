@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Cumberland county",
+    "Pennsylvania",
+    "Mississippi",
+    "Gettysburg",
+    "Adams County",
+    "Adams County, Pennsylvania",
+    "11th Mississippi Infantry Monument",
+    "11th Mississippi Infantry",
+    "Cumberland county, Pennsylvania",
+    "Monument"
+  ],
+  "relations": [
+    [
+      "Cumberland county, Pennsylvania",
+      "is north of",
+      "Adams County, Pennsylvania"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is in",
+      "Gettysburg"
+    ],
+    [
+      "Adams County, Pennsylvania",
+      "is the location of",
+      "11th Mississippi Infantry Monument"
+    ]
+  ],
+  "edges": [
+    "is the location of",
+    "is north of",
+    "is in"
+  ]
+}

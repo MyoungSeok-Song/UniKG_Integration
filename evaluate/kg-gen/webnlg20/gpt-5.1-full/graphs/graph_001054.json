@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "94 minutes",
+    "John Mills",
+    "It's Great to Be Young",
+    "box office",
+    "282,838 pounds",
+    "film",
+    "1956",
+    "main role"
+  ],
+  "relations": [
+    [
+      "282,838 pounds",
+      "earned revenue at",
+      "box office"
+    ],
+    [
+      "It's Great to Be Young",
+      "has length",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "film"
+    ],
+    [
+      "John Mills",
+      "had main role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "accrued",
+      "282,838 pounds"
+    ],
+    [
+      "John Mills",
+      "had a",
+      "main role"
+    ],
+    [
+      "It's Great to Be Young",
+      "earned revenue at",
+      "box office"
+    ],
+    [
+      "It's Great to Be Young",
+      "was released in",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "has length",
+    "accrued",
+    "had main role in",
+    "earned revenue at",
+    "was released in",
+    "had a",
+    "is a"
+  ]
+}

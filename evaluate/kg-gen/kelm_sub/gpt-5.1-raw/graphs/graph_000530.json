@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human",
+    "family name",
+    "Martin Dillon",
+    "surname"
+  ],
+  "relations": [
+    [
+      "Martin Dillon",
+      "is a",
+      "surname"
+    ],
+    [
+      "Martin Dillon",
+      "has family name",
+      "Martin Dillon"
+    ],
+    [
+      "Martin Dillon",
+      "is a",
+      "human"
+    ]
+  ],
+  "edges": [
+    "has family name",
+    "is a"
+  ]
+}

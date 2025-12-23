@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Aqua",
+    "water",
+    "Voda"
+  ],
+  "relations": [
+    [
+      "Aqua",
+      "is also known as",
+      "Voda"
+    ],
+    [
+      "Voda",
+      "is also known as",
+      "Aqua"
+    ],
+    [
+      "Voda",
+      "is disambiguation term for",
+      "water"
+    ]
+  ],
+  "edges": [
+    "is disambiguation term for",
+    "is also known as"
+  ]
+}

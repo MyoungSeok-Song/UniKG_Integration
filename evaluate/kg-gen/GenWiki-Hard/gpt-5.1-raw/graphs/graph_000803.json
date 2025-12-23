@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Montreal",
+    "French-language",
+    "radio station",
+    "Contemporary Hits",
+    "Canada",
+    "Canadian",
+    "CKOI-FM",
+    "Quebec",
+    "radio format"
+  ],
+  "relations": [
+    [
+      "CKOI-FM",
+      "is",
+      "Canadian"
+    ],
+    [
+      "CKOI-FM",
+      "located in",
+      "Montreal"
+    ],
+    [
+      "CKOI-FM",
+      "located in",
+      "Quebec"
+    ],
+    [
+      "CKOI-FM",
+      "airs",
+      "radio format"
+    ],
+    [
+      "CKOI-FM",
+      "is a",
+      "radio station"
+    ],
+    [
+      "CKOI-FM",
+      "has language",
+      "French-language"
+    ],
+    [
+      "Montreal",
+      "located in",
+      "Quebec"
+    ],
+    [
+      "Canadian",
+      "is from",
+      "Canada"
+    ],
+    [
+      "CKOI-FM",
+      "airs",
+      "Contemporary Hits"
+    ],
+    [
+      "Contemporary Hits",
+      "is a",
+      "radio format"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has language",
+    "airs",
+    "is a",
+    "located in",
+    "is from"
+  ]
+}

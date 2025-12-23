@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "Wallendorf",
+    "Lichte",
+    "Thuringian Highlands",
+    "Wallendorf Porcelain",
+    "Lichte (Wallendorf)",
+    "porcelain manufacturing company",
+    "Wallendorfer Porzellan",
+    "1764"
+  ],
+  "relations": [
+    [
+      "Wallendorf Porcelain",
+      "is a",
+      "porcelain manufacturing company"
+    ],
+    [
+      "Wallendorf Porcelain",
+      "in operation since",
+      "1764"
+    ],
+    [
+      "Wallendorfer Porzellan",
+      "is a",
+      "porcelain manufacturing company"
+    ],
+    [
+      "Lichte (Wallendorf)",
+      "located in",
+      "Thuringian Highlands"
+    ],
+    [
+      "Wallendorfer Porzellan",
+      "in operation since",
+      "1764"
+    ],
+    [
+      "Wallendorfer Porzellan",
+      "located in",
+      "Lichte (Wallendorf)"
+    ],
+    [
+      "Wallendorfer Porzellan",
+      "also known as",
+      "Wallendorf Porcelain"
+    ],
+    [
+      "Wallendorf Porcelain",
+      "located in",
+      "Lichte (Wallendorf)"
+    ]
+  ],
+  "edges": [
+    "in operation since",
+    "is a",
+    "located in",
+    "also known as"
+  ]
+}

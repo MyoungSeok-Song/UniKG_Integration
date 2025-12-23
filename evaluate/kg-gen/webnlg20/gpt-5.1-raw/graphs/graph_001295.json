@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "21000",
+    "postal code",
+    "Dijon"
+  ],
+  "relations": [
+    [
+      "Dijon",
+      "has postal code",
+      "21000"
+    ],
+    [
+      "postal code",
+      "is",
+      "21000"
+    ],
+    [
+      "postal code",
+      "for",
+      "Dijon"
+    ]
+  ],
+  "edges": [
+    "has postal code",
+    "is",
+    "for"
+  ]
+}

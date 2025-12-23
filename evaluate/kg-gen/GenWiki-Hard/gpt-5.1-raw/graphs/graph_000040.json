@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "municipality",
+    "south-eastern Mexico",
+    "Mexico",
+    "Zautla Municipality",
+    "Puebla"
+  ],
+  "relations": [
+    [
+      "Puebla",
+      "is in",
+      "south-eastern Mexico"
+    ],
+    [
+      "Zautla Municipality",
+      "is in",
+      "Puebla"
+    ],
+    [
+      "Zautla Municipality",
+      "is a",
+      "municipality"
+    ],
+    [
+      "south-eastern Mexico",
+      "is part of",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is a"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "New Delhi",
+    "India",
+    "Botswana",
+    "1982 Commonwealth Games",
+    "Commonwealth Games"
+  ],
+  "relations": [
+    [
+      "New Delhi",
+      "is located in",
+      "India"
+    ],
+    [
+      "1982 Commonwealth Games",
+      "were held in",
+      "New Delhi"
+    ],
+    [
+      "Botswana",
+      "competed at",
+      "1982 Commonwealth Games"
+    ],
+    [
+      "1982 Commonwealth Games",
+      "were held in",
+      "India"
+    ],
+    [
+      "1982 Commonwealth Games",
+      "is a part of",
+      "Commonwealth Games"
+    ]
+  ],
+  "edges": [
+    "competed at",
+    "is located in",
+    "is a part of",
+    "were held in"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "1956 film",
+    "Louis Levy",
+    "Ted Willis",
+    "Cecil Parker",
+    "It's Great to be Young"
+  ],
+  "relations": [
+    [
+      "It's Great to be Young",
+      "was composed by",
+      "Louis Levy"
+    ],
+    [
+      "It's Great to be Young",
+      "was written by",
+      "Ted Willis"
+    ],
+    [
+      "It's Great to be Young",
+      "stars",
+      "Cecil Parker"
+    ],
+    [
+      "1956 film",
+      "was composed by",
+      "Louis Levy"
+    ],
+    [
+      "1956 film",
+      "stars",
+      "Cecil Parker"
+    ],
+    [
+      "1956 film",
+      "was written by",
+      "Ted Willis"
+    ],
+    [
+      "It's Great to be Young",
+      "is a",
+      "1956 film"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "was written by",
+    "is a"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Mario O'Hara",
+    "Philippines",
+    "TV series",
+    "Sa Ngalan ng Ina"
+  ],
+  "relations": [
+    [
+      "Sa Ngalan ng Ina",
+      "is a",
+      "TV series"
+    ],
+    [
+      "Sa Ngalan ng Ina",
+      "directed by",
+      "Mario O'Hara"
+    ],
+    [
+      "Sa Ngalan ng Ina",
+      "is from",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "directed by",
+    "is a",
+    "is from"
+  ]
+}

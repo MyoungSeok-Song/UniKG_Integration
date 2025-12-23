@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "three minutes and sixteen seconds",
+    "Columbia Records",
+    "pop rock",
+    "Train",
+    "record label",
+    "Sony Music Entertainment",
+    "total runtime",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Sony Music Entertainment",
+      "is a",
+      "record label"
+    ],
+    [
+      "Mermaid",
+      "has",
+      "total runtime"
+    ],
+    [
+      "Mermaid",
+      "is released on",
+      "Sony Music Entertainment"
+    ],
+    [
+      "Columbia Records",
+      "is a",
+      "record label"
+    ],
+    [
+      "Mermaid",
+      "is released on",
+      "Columbia Records"
+    ],
+    [
+      "Mermaid",
+      "has runtime of",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "Mermaid",
+      "is a song by",
+      "Train"
+    ],
+    [
+      "total runtime",
+      "is a",
+      "three minutes and sixteen seconds"
+    ],
+    [
+      "Mermaid",
+      "has genre",
+      "pop rock"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is released on",
+    "has genre",
+    "has",
+    "has runtime of",
+    "is a song by"
+  ]
+}

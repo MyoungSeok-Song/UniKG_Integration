@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Colombia",
+    "19 February 1950",
+    "swimmer",
+    "men's 100 metre backstroke",
+    "1968 Summer Olympics",
+    "Cali",
+    "Federico Sicard"
+  ],
+  "relations": [
+    [
+      "Federico Sicard",
+      "is a",
+      "swimmer"
+    ],
+    [
+      "Federico Sicard",
+      "was born in",
+      "Cali"
+    ],
+    [
+      "Federico Sicard",
+      "was born in",
+      "19 February 1950"
+    ],
+    [
+      "Federico Sicard",
+      "competed in",
+      "men's 100 metre backstroke"
+    ],
+    [
+      "Federico Sicard",
+      "competed in",
+      "1968 Summer Olympics"
+    ],
+    [
+      "1968 Summer Olympics",
+      "included event",
+      "men's 100 metre backstroke"
+    ],
+    [
+      "Federico Sicard",
+      "is from",
+      "Colombia"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born in",
+    "competed in",
+    "included event",
+    "is from"
+  ]
+}

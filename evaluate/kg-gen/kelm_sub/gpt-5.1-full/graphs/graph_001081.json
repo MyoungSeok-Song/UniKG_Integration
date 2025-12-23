@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "food company",
+    "Sydney",
+    "Primo Foods",
+    "Brazil",
+    "1985"
+  ],
+  "relations": [
+    [
+      "Primo Foods",
+      "is a",
+      "food company"
+    ],
+    [
+      "food company",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Primo Foods",
+      "was founded in",
+      "Sydney"
+    ],
+    [
+      "Primo Foods",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Primo Foods",
+      "was founded in",
+      "1985"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded in",
+    "is in"
+  ]
+}

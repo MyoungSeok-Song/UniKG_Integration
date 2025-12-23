@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "17068.8 millimetres",
+    "August 1956",
+    "May 1950",
+    "diesel-electric transmission",
+    "ALCO RS-3",
+    "length"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has transmission type",
+      "diesel-electric transmission"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced until",
+      "August 1956"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ],
+    [
+      "length",
+      "has value",
+      "17068.8 millimetres"
+    ],
+    [
+      "ALCO RS-3",
+      "has",
+      "length"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced from",
+      "May 1950"
+    ]
+  ],
+  "edges": [
+    "was produced until",
+    "has length",
+    "has transmission type",
+    "has",
+    "was produced from",
+    "has value"
+  ]
+}

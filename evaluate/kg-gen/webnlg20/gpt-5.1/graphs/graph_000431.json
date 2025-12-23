@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "citizen",
+    "Darinka Dentcheva",
+    "United States",
+    "John Roberts",
+    "leaders",
+    "country"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is citizen of",
+      "United States"
+    ],
+    [
+      "United States",
+      "is country where one of the leaders is",
+      "John Roberts"
+    ],
+    [
+      "United States",
+      "is country of citizenship of",
+      "Darinka Dentcheva"
+    ],
+    [
+      "John Roberts",
+      "is one of the leaders of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is country where one of the leaders is",
+    "is citizen of",
+    "is one of the leaders of",
+    "is country of citizenship of"
+  ]
+}

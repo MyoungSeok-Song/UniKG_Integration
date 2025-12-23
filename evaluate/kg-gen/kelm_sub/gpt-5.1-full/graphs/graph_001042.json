@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "radio station",
+    "Connecticut",
+    "1946",
+    "United States",
+    "WRYM"
+  ],
+  "relations": [
+    [
+      "Connecticut",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WRYM",
+      "is a",
+      "radio station"
+    ],
+    [
+      "WRYM",
+      "is located in",
+      "Connecticut"
+    ],
+    [
+      "WRYM",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WRYM",
+      "was founded in",
+      "1946"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is a",
+    "is located in"
+  ]
+}

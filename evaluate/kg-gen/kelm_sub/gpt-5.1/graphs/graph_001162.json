@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Raul",
+    "Human Resources",
+    "University of Florida",
+    "San Francisco State University",
+    "journalist",
+    "Raul Ramirez"
+  ],
+  "relations": [
+    [
+      "Raul Ramirez",
+      "has given name",
+      "Raul"
+    ],
+    [
+      "Raul Ramirez",
+      "graduated from",
+      "University of Florida"
+    ],
+    [
+      "Raul Ramirez",
+      "is a",
+      "journalist"
+    ],
+    [
+      "Raul Ramirez",
+      "is employed by",
+      "San Francisco State University"
+    ],
+    [
+      "Raul Ramirez",
+      "has profession",
+      "Human Resources"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a",
+    "has profession",
+    "graduated from",
+    "is employed by"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "Justin Whalin",
+    "The film Super Capers",
+    "Super Capers"
+  ],
+  "relations": [
+    [
+      "The film Super Capers",
+      "starred",
+      "Justin Whalin"
+    ],
+    [
+      "The film Super Capers",
+      "is same as",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "is same as",
+      "The film Super Capers"
+    ],
+    [
+      "Super Capers",
+      "starred",
+      "Justin Whalin"
+    ]
+  ],
+  "edges": [
+    "is same as",
+    "starred"
+  ]
+}

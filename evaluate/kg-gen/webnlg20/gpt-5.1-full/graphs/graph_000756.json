@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "83 minutes",
+    "duration",
+    "movie",
+    "Sarah Teale"
+  ],
+  "relations": [
+    [
+      "duration",
+      "is",
+      "83 minutes"
+    ],
+    [
+      "Sarah Teale",
+      "directed",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is",
+      "movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has duration",
+      "83 minutes"
+    ]
+  ],
+  "edges": [
+    "is",
+    "directed",
+    "has duration"
+  ]
+}

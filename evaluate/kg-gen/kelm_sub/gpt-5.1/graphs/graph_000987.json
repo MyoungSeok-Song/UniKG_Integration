@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "periodic literature publication",
+    "SAGE Publishing",
+    "English",
+    "The New Labor Forum",
+    "1997"
+  ],
+  "relations": [
+    [
+      "The New Labor Forum",
+      "is a",
+      "periodic literature publication"
+    ],
+    [
+      "The New Labor Forum",
+      "was established in",
+      "1997"
+    ],
+    [
+      "The New Labor Forum",
+      "is written in",
+      "English"
+    ],
+    [
+      "The New Labor Forum",
+      "is published by",
+      "SAGE Publishing"
+    ]
+  ],
+  "edges": [
+    "is published by",
+    "is written in",
+    "is a",
+    "was established in"
+  ]
+}

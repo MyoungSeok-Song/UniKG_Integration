@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "fishing",
+    "swimming",
+    "dam",
+    "lake",
+    "boating",
+    "creek"
+  ],
+  "relations": [
+    [
+      "dam",
+      "is on",
+      "creek"
+    ],
+    [
+      "lake",
+      "is used for",
+      "fishing"
+    ],
+    [
+      "dam",
+      "has created",
+      "lake"
+    ],
+    [
+      "lake",
+      "is used for",
+      "boating"
+    ],
+    [
+      "lake",
+      "is used for",
+      "swimming"
+    ]
+  ],
+  "edges": [
+    "is used for",
+    "is on",
+    "has created"
+  ]
+}

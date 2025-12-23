@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "May 20, 1981",
+    "Josh Heinrichs",
+    "musician",
+    "United States",
+    "Springfield, Missouri",
+    "man"
+  ],
+  "relations": [
+    [
+      "Josh Heinrichs",
+      "is a",
+      "man"
+    ],
+    [
+      "Josh Heinrichs",
+      "is from",
+      "United States"
+    ],
+    [
+      "Josh Heinrichs",
+      "is a",
+      "musician"
+    ],
+    [
+      "Josh Heinrichs",
+      "was born in",
+      "Springfield, Missouri"
+    ],
+    [
+      "Josh Heinrichs",
+      "was born on",
+      "May 20, 1981"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

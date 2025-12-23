@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "posyolok",
+    "Priozerny",
+    "Altai Krai",
+    "Russia",
+    "Rubtsovsky District"
+  ],
+  "relations": [
+    [
+      "Priozerny",
+      "is located in",
+      "Altai Krai"
+    ],
+    [
+      "Priozerny",
+      "is a",
+      "posyolok"
+    ],
+    [
+      "Priozerny",
+      "is located in",
+      "Russia"
+    ],
+    [
+      "Altai Krai",
+      "is located in",
+      "Russia"
+    ],
+    [
+      "Rubtsovsky District",
+      "is located in",
+      "Altai Krai"
+    ],
+    [
+      "Priozerny",
+      "is located in",
+      "Rubtsovsky District"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

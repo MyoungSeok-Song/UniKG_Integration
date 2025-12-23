@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Times & Citizen",
+    "Johnston Press",
+    "United Kingdom",
+    "1995",
+    "tabloid newspaper"
+  ],
+  "relations": [
+    [
+      "1995",
+      "is establishment year of",
+      "Times & Citizen"
+    ],
+    [
+      "Times & Citizen",
+      "is owned by",
+      "Johnston Press"
+    ],
+    [
+      "Times & Citizen",
+      "is a",
+      "tabloid newspaper"
+    ],
+    [
+      "Johnston Press",
+      "owns",
+      "Times & Citizen"
+    ],
+    [
+      "Times & Citizen",
+      "is published in",
+      "United Kingdom"
+    ],
+    [
+      "Times & Citizen",
+      "was established in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is owned by",
+    "is published in",
+    "owns",
+    "is a",
+    "is establishment year of"
+  ]
+}

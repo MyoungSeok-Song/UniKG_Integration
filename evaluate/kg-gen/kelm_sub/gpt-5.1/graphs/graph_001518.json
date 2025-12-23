@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "California",
+    "woman",
+    "model",
+    "December 21st 1987",
+    "Yasmine Petty",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Yasmine Petty",
+      "was born on",
+      "United States"
+    ],
+    [
+      "Yasmine Petty",
+      "is a",
+      "model"
+    ],
+    [
+      "Yasmine Petty",
+      "was born on",
+      "California"
+    ],
+    [
+      "Yasmine Petty",
+      "was born on",
+      "December 21st 1987"
+    ],
+    [
+      "Yasmine Petty",
+      "is a",
+      "woman"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a"
+  ]
+}

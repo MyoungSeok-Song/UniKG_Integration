@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "fiction editor",
+    "writer",
+    "July 20, 1977",
+    "1925",
+    "magazine",
+    "Katharine Sergeant Angell White",
+    "1960",
+    "September 17, 1892"
+  ],
+  "relations": [
+    [
+      "fiction editor",
+      "for",
+      "magazine"
+    ],
+    [
+      "Katharine Sergeant Angell White",
+      "was a",
+      "fiction editor"
+    ],
+    [
+      "Katharine Sergeant Angell White",
+      "died on",
+      "July 20, 1977"
+    ],
+    [
+      "fiction editor",
+      "from",
+      "1925"
+    ],
+    [
+      "Katharine Sergeant Angell White",
+      "was born on",
+      "September 17, 1892"
+    ],
+    [
+      "Katharine Sergeant Angell White",
+      "was a",
+      "writer"
+    ],
+    [
+      "fiction editor",
+      "until",
+      "1960"
+    ]
+  ],
+  "edges": [
+    "from",
+    "died on",
+    "for",
+    "was a",
+    "until",
+    "was born on"
+  ]
+}

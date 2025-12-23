@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "Guadalajara",
+    "Mexicans",
+    "Guadalajara region of Mexico",
+    "dessert",
+    "Sandesh",
+    "pesos",
+    "Bionico",
+    "currency",
+    "Mexico",
+    "granola",
+    "people"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "people",
+      "is a",
+      "Mexicans"
+    ],
+    [
+      "pesos",
+      "is a",
+      "currency"
+    ],
+    [
+      "Bionico",
+      "is from",
+      "Guadalajara region of Mexico"
+    ],
+    [
+      "Guadalajara region of Mexico",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "uses",
+      "pesos"
+    ],
+    [
+      "Bionico",
+      "contains",
+      "granola"
+    ],
+    [
+      "Mexicans",
+      "is a",
+      "people"
+    ],
+    [
+      "people",
+      "live in",
+      "Mexico"
+    ],
+    [
+      "Sandesh",
+      "is a",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "is in",
+    "contains",
+    "uses",
+    "is a"
+  ]
+}

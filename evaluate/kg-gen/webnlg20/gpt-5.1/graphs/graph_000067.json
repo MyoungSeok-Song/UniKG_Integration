@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Nord",
+    "members",
+    "Monarch",
+    "band",
+    "Year of No Light",
+    "album",
+    "former guitarist"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "is a",
+      "band"
+    ],
+    [
+      "album",
+      "called",
+      "Nord"
+    ],
+    [
+      "band",
+      "has",
+      "members"
+    ],
+    [
+      "members",
+      "include",
+      "former guitarist"
+    ],
+    [
+      "Year of No Light",
+      "created",
+      "album"
+    ],
+    [
+      "former guitarist",
+      "for",
+      "Monarch"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "called",
+    "created",
+    "include",
+    "has",
+    "for"
+  ]
+}

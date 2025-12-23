@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Propylene glycol",
+    "gram per cubic centimetre",
+    "density",
+    "1.0363 gram per cubic centimetre"
+  ],
+  "relations": [
+    [
+      "Propylene glycol",
+      "has density",
+      "1.0363 gram per cubic centimetre"
+    ],
+    [
+      "density",
+      "has value",
+      "1.0363 gram per cubic centimetre"
+    ],
+    [
+      "1.0363 gram per cubic centimetre",
+      "has unit",
+      "gram per cubic centimetre"
+    ],
+    [
+      "density",
+      "of",
+      "Propylene glycol"
+    ]
+  ],
+  "edges": [
+    "has density",
+    "has value",
+    "has unit",
+    "of"
+  ]
+}

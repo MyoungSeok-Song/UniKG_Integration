@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "actor",
+    "United Kingdom",
+    "The X Factor",
+    "Stacey Cadman",
+    "girl group",
+    "television presenter",
+    "Sutton Coldfield",
+    "23 May 1979"
+  ],
+  "relations": [
+    [
+      "Stacey Cadman",
+      "was born in",
+      "Sutton Coldfield"
+    ],
+    [
+      "Stacey Cadman",
+      "is a",
+      "television presenter"
+    ],
+    [
+      "Stacey Cadman",
+      "is an",
+      "actor"
+    ],
+    [
+      "Stacey Cadman",
+      "was born in",
+      "United Kingdom"
+    ],
+    [
+      "Stacey Cadman",
+      "is a former member of",
+      "girl group"
+    ],
+    [
+      "Stacey Cadman",
+      "was born on",
+      "23 May 1979"
+    ],
+    [
+      "Stacey Cadman",
+      "is a former member of",
+      "The X Factor"
+    ]
+  ],
+  "edges": [
+    "is a former member of",
+    "is an",
+    "was born in",
+    "is a",
+    "was born on"
+  ]
+}

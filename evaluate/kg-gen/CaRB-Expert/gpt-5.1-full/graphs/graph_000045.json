@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Taylor",
+    "band",
+    "Eddie",
+    "hotel",
+    "Lemmy"
+  ],
+  "relations": [
+    [
+      "Taylor",
+      "went ahead of",
+      "Lemmy"
+    ],
+    [
+      "Lemmy",
+      "was at",
+      "hotel"
+    ],
+    [
+      "Eddie",
+      "left",
+      "band"
+    ],
+    [
+      "Taylor",
+      "was at",
+      "hotel"
+    ]
+  ],
+  "edges": [
+    "went ahead of",
+    "was at",
+    "left"
+  ]
+}

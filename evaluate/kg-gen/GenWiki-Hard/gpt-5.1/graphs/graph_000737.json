@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Niafunké",
+    "Tombouctou Region",
+    "Mali",
+    "Banikane Narhawa",
+    "commune",
+    "Cercle of Niafunké",
+    "village"
+  ],
+  "relations": [
+    [
+      "commune",
+      "is part of",
+      "Cercle of Niafunké"
+    ],
+    [
+      "Cercle of Niafunké",
+      "is in",
+      "Tombouctou Region"
+    ],
+    [
+      "Banikane Narhawa",
+      "is in",
+      "Mali"
+    ],
+    [
+      "Banikane Narhawa",
+      "is a",
+      "village"
+    ],
+    [
+      "Banikane Narhawa",
+      "is in",
+      "Tombouctou Region"
+    ],
+    [
+      "Tombouctou Region",
+      "is in",
+      "Mali"
+    ],
+    [
+      "Banikane Narhawa",
+      "is a",
+      "commune"
+    ],
+    [
+      "Banikane Narhawa",
+      "is in",
+      "Cercle of Niafunké"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

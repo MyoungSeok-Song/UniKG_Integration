@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "resistance movement",
+    "The March 1st Movement",
+    "the 33 National Representatives",
+    "Japanese rule",
+    "Gojong",
+    "Korea",
+    "participants in the March 1st Movement",
+    "theory about the March 1st Movement",
+    "Gojong's poisoning"
+  ],
+  "relations": [
+    [
+      "participants in the March 1st Movement",
+      "participated in",
+      "The March 1st Movement"
+    ],
+    [
+      "theory about the March 1st Movement",
+      "is about",
+      "The March 1st Movement"
+    ],
+    [
+      "Gojong's poisoning",
+      "is a",
+      "theory about the March 1st Movement"
+    ],
+    [
+      "the 33 National Representatives",
+      "were",
+      "participants in the March 1st Movement"
+    ],
+    [
+      "The March 1st Movement",
+      "is a",
+      "resistance movement"
+    ],
+    [
+      "Korea",
+      "was under",
+      "Japanese rule"
+    ],
+    [
+      "The March 1st Movement",
+      "took place on",
+      "Korea"
+    ],
+    [
+      "The March 1st Movement",
+      "took place on",
+      "The March 1st Movement"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "were",
+    "took place on",
+    "participated in",
+    "was under",
+    "is about"
+  ]
+}

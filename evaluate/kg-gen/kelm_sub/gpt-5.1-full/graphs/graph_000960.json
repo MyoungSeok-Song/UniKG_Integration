@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Swynford",
+    "Bettina",
+    "female",
+    "Thoroughbred horse"
+  ],
+  "relations": [
+    [
+      "Bettina",
+      "was sired by",
+      "Swynford"
+    ],
+    [
+      "Bettina",
+      "is a",
+      "Thoroughbred horse"
+    ],
+    [
+      "Bettina",
+      "is a",
+      "female"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was sired by"
+  ]
+}

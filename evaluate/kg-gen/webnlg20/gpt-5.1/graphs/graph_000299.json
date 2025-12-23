@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "16,800 undergraduate students",
+    "16,800",
+    "undergraduate students",
+    "University of Burgundy"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "16,800"
+    ],
+    [
+      "16,800 undergraduate students",
+      "has value",
+      "16,800"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "16,800 undergraduate students"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "undergraduate students"
+    ],
+    [
+      "16,800 undergraduate students",
+      "is number of",
+      "undergraduate students"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has value",
+    "is number of"
+  ]
+}

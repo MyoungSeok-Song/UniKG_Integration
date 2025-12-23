@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "human being",
+    "Edwin Lemare",
+    "daughter",
+    "Iris Lemare"
+  ],
+  "relations": [
+    [
+      "Iris Lemare",
+      "was a",
+      "daughter"
+    ],
+    [
+      "Iris Lemare",
+      "was daughter of",
+      "Edwin Lemare"
+    ],
+    [
+      "Iris Lemare",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was daughter of",
+    "was a"
+  ]
+}

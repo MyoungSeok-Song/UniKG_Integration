@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "French",
+    "22 December 1905",
+    "actor",
+    "16 August 1972",
+    "Pierre Brasseur",
+    "Pierre-Albert Espinasse"
+  ],
+  "relations": [
+    [
+      "16 August 1972",
+      "died on",
+      "Pierre Brasseur"
+    ],
+    [
+      "Pierre Brasseur",
+      "has nationality",
+      "French"
+    ],
+    [
+      "Pierre Brasseur",
+      "died on",
+      "16 August 1972"
+    ],
+    [
+      "actor",
+      "has occupation",
+      "Pierre Brasseur"
+    ],
+    [
+      "Pierre Brasseur",
+      "has occupation",
+      "actor"
+    ],
+    [
+      "22 December 1905",
+      "is birth date of",
+      "Pierre Brasseur"
+    ],
+    [
+      "Pierre-Albert Espinasse",
+      "is birth name of",
+      "Pierre Brasseur"
+    ],
+    [
+      "Pierre Brasseur",
+      "was born as",
+      "22 December 1905"
+    ],
+    [
+      "French",
+      "is nationality of",
+      "Pierre Brasseur"
+    ],
+    [
+      "Pierre Brasseur",
+      "was born as",
+      "Pierre-Albert Espinasse"
+    ]
+  ],
+  "edges": [
+    "is birth date of",
+    "has nationality",
+    "is birth name of",
+    "has occupation",
+    "died on",
+    "was born as"
+  ]
+}

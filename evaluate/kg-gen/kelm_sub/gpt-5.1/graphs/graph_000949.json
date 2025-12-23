@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Todor Trayanov",
+    "OFC Pirin Blagoevgrad",
+    "human being",
+    "FC Septemvri Simitli",
+    "midfielder"
+  ],
+  "relations": [
+    [
+      "Todor Trayanov",
+      "has position",
+      "midfielder"
+    ],
+    [
+      "Todor Trayanov",
+      "plays for",
+      "OFC Pirin Blagoevgrad"
+    ],
+    [
+      "Todor Trayanov",
+      "is member of",
+      "FC Septemvri Simitli"
+    ],
+    [
+      "Todor Trayanov",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is member of",
+    "has position",
+    "is a",
+    "plays for"
+  ]
+}

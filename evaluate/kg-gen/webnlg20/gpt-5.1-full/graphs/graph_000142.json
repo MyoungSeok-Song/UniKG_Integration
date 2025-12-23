@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Chinabank",
+    "295 locations",
+    "Philippines"
+  ],
+  "relations": [
+    [
+      "Chinabank",
+      "has",
+      "295 locations"
+    ],
+    [
+      "Chinabank",
+      "is located in",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has"
+  ]
+}

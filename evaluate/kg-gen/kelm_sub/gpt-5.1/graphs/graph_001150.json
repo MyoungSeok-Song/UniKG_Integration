@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Sao Paulo",
+    "municipality of Brazil",
+    "Brazil",
+    "Riversul",
+    "Itararé"
+  ],
+  "relations": [
+    [
+      "Riversul",
+      "is located in",
+      "Brazil"
+    ],
+    [
+      "Sao Paulo",
+      "is a",
+      "Sao Paulo"
+    ],
+    [
+      "Riversul",
+      "is bordered by",
+      "Itararé"
+    ],
+    [
+      "Riversul",
+      "is a",
+      "municipality of Brazil"
+    ],
+    [
+      "Riversul",
+      "is located in",
+      "Sao Paulo"
+    ]
+  ],
+  "edges": [
+    "is bordered by",
+    "is located in",
+    "is a"
+  ]
+}

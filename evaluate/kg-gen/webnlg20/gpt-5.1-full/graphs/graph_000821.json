@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Agremiacao Sportiva Arapiraquense",
+    "Estadio Municipal Coaracy da Mata Fonseca",
+    "Campeonato Brasileiro Serie C"
+  ],
+  "relations": [
+    [
+      "Agremiacao Sportiva Arapiraquense",
+      "has home ground",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Agremiacao Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Serie C"
+    ],
+    [
+      "Campeonato Brasileiro Serie C",
+      "has team",
+      "Agremiacao Sportiva Arapiraquense"
+    ],
+    [
+      "Estadio Municipal Coaracy da Mata Fonseca",
+      "is ground of",
+      "Agremiacao Sportiva Arapiraquense"
+    ]
+  ],
+  "edges": [
+    "has home ground",
+    "is ground of",
+    "has team",
+    "plays in league"
+  ]
+}

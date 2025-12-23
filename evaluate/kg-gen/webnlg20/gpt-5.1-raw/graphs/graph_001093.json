@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "1989",
+    "Super Capers",
+    "English",
+    "spoken language",
+    "Great Britain",
+    "movie",
+    "Tom Sizemore",
+    "film",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Tom Sizemore",
+      "began career in",
+      "1989"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ],
+    [
+      "English",
+      "is a",
+      "spoken language"
+    ],
+    [
+      "Super Capers",
+      "has language",
+      "English"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "English",
+      "is spoken in",
+      "Great Britain"
+    ]
+  ],
+  "edges": [
+    "is spoken in",
+    "began career in",
+    "is a",
+    "stars",
+    "has language"
+  ]
+}

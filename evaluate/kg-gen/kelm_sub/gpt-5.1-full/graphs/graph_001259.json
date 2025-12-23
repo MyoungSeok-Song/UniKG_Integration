@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "boxer",
+    "female",
+    "Kavita Chahal",
+    "human being",
+    "8 April 1985"
+  ],
+  "relations": [
+    [
+      "Kavita Chahal",
+      "is",
+      "human being"
+    ],
+    [
+      "Kavita Chahal",
+      "was born on",
+      "8 April 1985"
+    ],
+    [
+      "Kavita Chahal",
+      "is",
+      "female"
+    ],
+    [
+      "Kavita Chahal",
+      "is",
+      "boxer"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born on"
+  ]
+}

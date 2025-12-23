@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "Brockton",
+    "Brockton Airport",
+    "Massachusetts",
+    "city of Brockton",
+    "January 2, 1981",
+    "heliport",
+    "United States"
+  ],
+  "relations": [
+    [
+      "city of Brockton",
+      "is in",
+      "United States"
+    ],
+    [
+      "Brockton Airport",
+      "was established on",
+      "January 2, 1981"
+    ],
+    [
+      "Brockton Airport",
+      "is located in",
+      "Massachusetts"
+    ],
+    [
+      "Brockton Airport",
+      "is located in",
+      "Brockton"
+    ],
+    [
+      "Brockton",
+      "is in",
+      "United States"
+    ],
+    [
+      "city of Brockton",
+      "is in",
+      "Massachusetts"
+    ],
+    [
+      "Brockton",
+      "is in",
+      "Massachusetts"
+    ],
+    [
+      "Brockton Airport",
+      "is a",
+      "heliport"
+    ],
+    [
+      "Brockton Airport",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Massachusetts",
+      "is in",
+      "United States"
+    ],
+    [
+      "Brockton Airport",
+      "is located in",
+      "city of Brockton"
+    ]
+  ],
+  "edges": [
+    "was established on",
+    "is located in",
+    "is in",
+    "is a"
+  ]
+}

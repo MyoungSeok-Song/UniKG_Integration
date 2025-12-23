@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Buzz Aldrin",
+    "1963",
+    "Glen Ridge",
+    "MIT",
+    "Doctor of Science degree",
+    "New Jersey"
+  ],
+  "relations": [
+    [
+      "Buzz Aldrin",
+      "was born in",
+      "Glen Ridge"
+    ],
+    [
+      "Buzz Aldrin",
+      "got Doctor of Science degree from",
+      "MIT"
+    ],
+    [
+      "Doctor of Science degree",
+      "was from",
+      "MIT"
+    ],
+    [
+      "Buzz Aldrin",
+      "was born in",
+      "New Jersey"
+    ],
+    [
+      "Buzz Aldrin",
+      "got",
+      "Doctor of Science degree"
+    ],
+    [
+      "Buzz Aldrin",
+      "got Doctor of Science degree in",
+      "1963"
+    ]
+  ],
+  "edges": [
+    "got Doctor of Science degree from",
+    "got Doctor of Science degree in",
+    "was born in",
+    "was from",
+    "got"
+  ]
+}

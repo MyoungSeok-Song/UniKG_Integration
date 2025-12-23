@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "George Allen & Unwin",
+    "The Fellowship of the Ring",
+    "The Two Towers"
+  ],
+  "relations": [
+    [
+      "The Two Towers",
+      "follows",
+      "The Fellowship of the Ring"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "is published by",
+      "George Allen & Unwin"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "is followed by",
+      "The Two Towers"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "follows",
+    "is published by"
+  ]
+}

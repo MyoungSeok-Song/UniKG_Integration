@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "McGill University",
+    "man of letters",
+    "German-language author",
+    "Erik Durschmied"
+  ],
+  "relations": [
+    [
+      "Erik Durschmied",
+      "is",
+      "German-language author"
+    ],
+    [
+      "Erik Durschmied",
+      "is",
+      "man of letters"
+    ],
+    [
+      "Erik Durschmied",
+      "was educated at",
+      "McGill University"
+    ]
+  ],
+  "edges": [
+    "was educated at",
+    "is"
+  ]
+}

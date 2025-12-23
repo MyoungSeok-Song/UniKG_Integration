@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Microsoft Dynamics GP",
+    "Microsoft Dynamics",
+    "enterprise resource planning suite",
+    "software product"
+  ],
+  "relations": [
+    [
+      "Microsoft Dynamics GP",
+      "is a",
+      "software product"
+    ],
+    [
+      "Microsoft Dynamics GP",
+      "is part of",
+      "Microsoft Dynamics"
+    ],
+    [
+      "Microsoft Dynamics",
+      "is an",
+      "enterprise resource planning suite"
+    ],
+    [
+      "Microsoft Dynamics GP",
+      "is part of",
+      "enterprise resource planning suite"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is an"
+  ]
+}

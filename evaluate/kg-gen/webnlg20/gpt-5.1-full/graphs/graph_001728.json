@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "S.A. corporation",
+    "Hypermarcas",
+    "cosmetics products",
+    "pharmaceutical industry"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is",
+      "S.A. corporation"
+    ],
+    [
+      "Hypermarcas",
+      "is in industry",
+      "pharmaceutical industry"
+    ],
+    [
+      "Hypermarcas",
+      "makes",
+      "cosmetics products"
+    ]
+  ],
+  "edges": [
+    "is in industry",
+    "is",
+    "makes"
+  ]
+}

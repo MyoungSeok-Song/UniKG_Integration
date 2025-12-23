@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Eskil",
+    "human settlement",
+    "Turkey",
+    "administrative territory of Eskil",
+    "Eşmekaya",
+    "Belde"
+  ],
+  "relations": [
+    [
+      "Eşmekaya",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Eşmekaya",
+      "is located in",
+      "Turkey"
+    ],
+    [
+      "Eşmekaya",
+      "is a",
+      "Belde"
+    ],
+    [
+      "administrative territory of Eskil",
+      "is of",
+      "Eskil"
+    ],
+    [
+      "Eşmekaya",
+      "is located in",
+      "administrative territory of Eskil"
+    ]
+  ],
+  "edges": [
+    "is of",
+    "is a",
+    "is located in"
+  ]
+}

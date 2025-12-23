@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Herb Peterson",
+    "US citizen",
+    "Herb",
+    "human",
+    "man",
+    "given name",
+    "personal name"
+  ],
+  "relations": [
+    [
+      "Herb Peterson",
+      "is",
+      "US citizen"
+    ],
+    [
+      "Herb",
+      "is a",
+      "personal name"
+    ],
+    [
+      "Herb",
+      "is a",
+      "given name"
+    ],
+    [
+      "man",
+      "is a",
+      "human"
+    ],
+    [
+      "Herb Peterson",
+      "is a",
+      "man"
+    ],
+    [
+      "Herb Peterson",
+      "is a",
+      "human"
+    ],
+    [
+      "Herb Peterson",
+      "has given name",
+      "Herb"
+    ],
+    [
+      "Herb Peterson",
+      "has personal name",
+      "Herb"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is",
+    "has personal name",
+    "is a"
+  ]
+}

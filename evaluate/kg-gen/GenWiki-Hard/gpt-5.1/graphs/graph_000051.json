@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "Nice",
+    "2 March 1960",
+    "Ernestine Nickel",
+    "Brussels",
+    "1 April 1870",
+    "singer",
+    "Belgian",
+    "70 years",
+    "Esther Lekain"
+  ],
+  "relations": [
+    [
+      "Esther Lekain",
+      "date of birth",
+      "1 April 1870"
+    ],
+    [
+      "Esther Lekain",
+      "place of death",
+      "Nice"
+    ],
+    [
+      "Esther Lekain",
+      "date of death",
+      "2 March 1960"
+    ],
+    [
+      "Esther Lekain",
+      "career length",
+      "70 years"
+    ],
+    [
+      "Esther Lekain",
+      "place of birth",
+      "Brussels"
+    ],
+    [
+      "Esther Lekain",
+      "birth name",
+      "Ernestine Nickel"
+    ],
+    [
+      "Esther Lekain",
+      "nationality",
+      "Belgian"
+    ],
+    [
+      "Esther Lekain",
+      "occupation",
+      "singer"
+    ]
+  ],
+  "edges": [
+    "nationality",
+    "place of death",
+    "birth name",
+    "date of birth",
+    "occupation",
+    "place of birth",
+    "career length",
+    "date of death"
+  ]
+}

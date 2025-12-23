@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Soviet Union",
+    "3 January 1973",
+    "man",
+    "Russia",
+    "Albert Borzenkov",
+    "Kursk",
+    "football player"
+  ],
+  "relations": [
+    [
+      "Russia",
+      "is in",
+      "Soviet Union"
+    ],
+    [
+      "Kursk",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Albert Borzenkov",
+      "was born in",
+      "Soviet Union"
+    ],
+    [
+      "Albert Borzenkov",
+      "is a",
+      "football player"
+    ],
+    [
+      "Albert Borzenkov",
+      "was born in",
+      "Russia"
+    ],
+    [
+      "Albert Borzenkov",
+      "is a",
+      "man"
+    ],
+    [
+      "Albert Borzenkov",
+      "was born in",
+      "Kursk"
+    ],
+    [
+      "Albert Borzenkov",
+      "was born on",
+      "3 January 1973"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

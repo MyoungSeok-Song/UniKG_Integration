@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "species",
+    "Sophronica",
+    "family Cerambycidae",
+    "Cerambycidae",
+    "parent taxon",
+    "Sophronica lineata",
+    "beetle",
+    "species of beetle",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Sophronica lineata",
+      "is parent taxon of",
+      "Sophronica"
+    ],
+    [
+      "Sophronica lineata",
+      "is in family",
+      "Cerambycidae"
+    ],
+    [
+      "Sophronica lineata",
+      "is a",
+      "species of beetle"
+    ],
+    [
+      "Sophronica lineata",
+      "is in",
+      "family Cerambycidae"
+    ],
+    [
+      "Sophronica lineata",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "is in",
+    "is parent taxon of",
+    "is a"
+  ]
+}

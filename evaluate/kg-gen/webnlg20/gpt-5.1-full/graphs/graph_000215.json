@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "editor",
+    "Death on a Factory Farm",
+    "Geof Bartz",
+    "83-minute film",
+    "Tom Simon"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "is",
+      "83-minute film"
+    ],
+    [
+      "Geof Bartz",
+      "is editor of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "produced",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Geof Bartz",
+      "has role",
+      "editor"
+    ]
+  ],
+  "edges": [
+    "produced",
+    "is",
+    "has role",
+    "is editor of"
+  ]
+}

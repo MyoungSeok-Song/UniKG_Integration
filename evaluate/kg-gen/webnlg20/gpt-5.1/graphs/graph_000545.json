@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "ethnic group",
+    "Anthony J. Celebrezze",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "United States",
+    "African Americans"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "was married to",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was succeeded by",
+      "Anthony J. Celebrezze"
+    ],
+    [
+      "African Americans",
+      "is",
+      "ethnic group"
+    ],
+    [
+      "United States",
+      "has ethnic group",
+      "African Americans"
+    ],
+    [
+      "African Americans",
+      "is an ethnic group in",
+      "United States"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is an ethnic group in",
+    "is",
+    "was married to",
+    "has ethnic group",
+    "was born in",
+    "was succeeded by"
+  ]
+}

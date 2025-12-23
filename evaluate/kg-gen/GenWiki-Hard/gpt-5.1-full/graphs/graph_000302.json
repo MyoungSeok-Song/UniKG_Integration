@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "Morocco",
+    "El Jadida Province",
+    "small town",
+    "rural commune",
+    "Oulad Hcine",
+    "Casablanca-Settat region"
+  ],
+  "relations": [
+    [
+      "Oulad Hcine",
+      "is in",
+      "El Jadida Province"
+    ],
+    [
+      "Oulad Hcine",
+      "is in",
+      "Morocco"
+    ],
+    [
+      "rural commune",
+      "is in",
+      "El Jadida Province"
+    ],
+    [
+      "Oulad Hcine",
+      "is a",
+      "small town"
+    ],
+    [
+      "small town",
+      "is in",
+      "El Jadida Province"
+    ],
+    [
+      "Oulad Hcine",
+      "is in",
+      "Casablanca-Settat region"
+    ],
+    [
+      "Casablanca-Settat region",
+      "is in",
+      "Morocco"
+    ],
+    [
+      "El Jadida Province",
+      "is in",
+      "Casablanca-Settat region"
+    ],
+    [
+      "Oulad Hcine",
+      "is a",
+      "rural commune"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Ernald Lane",
+    "Balliol College",
+    "rowing competitor",
+    "Oxford",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Ernald Lane",
+      "is a",
+      "human being"
+    ],
+    [
+      "Ernald Lane",
+      "was educated at",
+      "Balliol College"
+    ],
+    [
+      "Ernald Lane",
+      "is a",
+      "rowing competitor"
+    ],
+    [
+      "Balliol College",
+      "is located in",
+      "Oxford"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a",
+    "was educated at"
+  ]
+}

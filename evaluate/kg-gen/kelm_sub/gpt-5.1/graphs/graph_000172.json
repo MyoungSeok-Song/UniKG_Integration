@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Yugala Dighambara's sister",
+    "Charoensri Chanamayu",
+    "Yugala Dighambara"
+  ],
+  "relations": [
+    [
+      "Yugala Dighambara",
+      "has sister",
+      "Charoensri Chanamayu"
+    ],
+    [
+      "Yugala Dighambara's sister",
+      "is",
+      "Charoensri Chanamayu"
+    ],
+    [
+      "Charoensri Chanamayu",
+      "is sister of",
+      "Yugala Dighambara"
+    ]
+  ],
+  "edges": [
+    "is sister of",
+    "is",
+    "has sister"
+  ]
+}

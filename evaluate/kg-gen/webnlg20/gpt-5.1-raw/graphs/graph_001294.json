@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "elevation",
+    "115 metres",
+    "sea level",
+    "Karlsruhe"
+  ],
+  "relations": [
+    [
+      "Karlsruhe",
+      "has elevation of",
+      "115 metres"
+    ],
+    [
+      "115 metres",
+      "is above",
+      "sea level"
+    ]
+  ],
+  "edges": [
+    "is above",
+    "has elevation of"
+  ]
+}

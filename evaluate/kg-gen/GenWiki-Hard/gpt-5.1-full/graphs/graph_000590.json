@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Hoogeveen",
+    "Drenthe",
+    "Midden-Drenthe",
+    "town",
+    "Spier"
+  ],
+  "relations": [
+    [
+      "Spier",
+      "lies north of",
+      "Hoogeveen"
+    ],
+    [
+      "Spier",
+      "is",
+      "town"
+    ],
+    [
+      "Drenthe",
+      "is",
+      "Drenthe"
+    ],
+    [
+      "Midden-Drenthe",
+      "is",
+      "Midden-Drenthe"
+    ],
+    [
+      "Spier",
+      "is part of",
+      "Midden-Drenthe"
+    ],
+    [
+      "Spier",
+      "is in",
+      "Drenthe"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is part of",
+    "is in",
+    "lies north of"
+  ]
+}

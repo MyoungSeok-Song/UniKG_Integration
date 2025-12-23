@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Cameron County",
+    "El Camino Angosto",
+    "Texas",
+    "United States",
+    "census-designated place",
+    "El Camino Angosto, Texas"
+  ],
+  "relations": [
+    [
+      "Cameron County",
+      "is in",
+      "Texas"
+    ],
+    [
+      "El Camino Angosto, Texas",
+      "is in",
+      "United States"
+    ],
+    [
+      "Texas",
+      "is in",
+      "United States"
+    ],
+    [
+      "El Camino Angosto, Texas",
+      "is a",
+      "census-designated place"
+    ],
+    [
+      "El Camino Angosto, Texas",
+      "is in",
+      "Texas"
+    ],
+    [
+      "El Camino Angosto, Texas",
+      "is in",
+      "Cameron County"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

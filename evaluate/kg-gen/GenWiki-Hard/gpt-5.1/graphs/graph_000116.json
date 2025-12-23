@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Guanajuato",
+    "Estadio Miguel Alemán Valdés",
+    "multi-use stadium",
+    "Mexico",
+    "Celaya"
+  ],
+  "relations": [
+    [
+      "Estadio Miguel Alemán Valdés",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Estadio Miguel Alemán Valdés",
+      "is in",
+      "Guanajuato"
+    ],
+    [
+      "Estadio Miguel Alemán Valdés",
+      "is a",
+      "multi-use stadium"
+    ],
+    [
+      "Estadio Miguel Alemán Valdés",
+      "is in",
+      "Celaya"
+    ],
+    [
+      "Guanajuato",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Celaya",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Celaya",
+      "is in",
+      "Guanajuato"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

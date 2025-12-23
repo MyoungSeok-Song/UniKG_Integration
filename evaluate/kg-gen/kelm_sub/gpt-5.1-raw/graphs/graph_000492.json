@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Bible",
+    "Habakkuk 1",
+    "chapter",
+    "Book of Habakkuk"
+  ],
+  "relations": [
+    [
+      "Habakkuk 1",
+      "is a",
+      "chapter"
+    ],
+    [
+      "Habakkuk 1",
+      "is a chapter of",
+      "Bible"
+    ],
+    [
+      "chapter",
+      "is a part of",
+      "Bible"
+    ],
+    [
+      "Habakkuk 1",
+      "is part of",
+      "Book of Habakkuk"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is a chapter of",
+    "is a part of"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Canada",
+    "St Thomas University",
+    "Tommies",
+    "New Brunswick"
+  ],
+  "relations": [
+    [
+      "St Thomas University",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Tommies",
+      "is home of",
+      "St Thomas University"
+    ],
+    [
+      "St Thomas University",
+      "is located in",
+      "New Brunswick"
+    ],
+    [
+      "St Thomas University",
+      "is home of",
+      "Tommies"
+    ]
+  ],
+  "edges": [
+    "is home of",
+    "is located in"
+  ]
+}

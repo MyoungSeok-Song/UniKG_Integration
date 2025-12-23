@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "Itzik Braverman",
+    "Petah Tikva"
+  ],
+  "relations": [
+    [
+      "Itzik Braverman",
+      "leads",
+      "Petah Tikva"
+    ],
+    [
+      "Liselotte Grschebina",
+      "died in",
+      "Petah Tikva"
+    ],
+    [
+      "Petah Tikva",
+      "is led by",
+      "Itzik Braverman"
+    ]
+  ],
+  "edges": [
+    "leads",
+    "died in",
+    "is led by"
+  ]
+}

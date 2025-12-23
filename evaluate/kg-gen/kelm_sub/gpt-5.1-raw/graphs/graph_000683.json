@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Virginia",
+    "North America",
+    "United States",
+    "high school",
+    "Nottoway County High School"
+  ],
+  "relations": [
+    [
+      "Nottoway County High School",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Nottoway County High School",
+      "is a",
+      "high school"
+    ],
+    [
+      "Nottoway County High School",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "Nottoway County High School",
+      "is located in",
+      "North America"
+    ],
+    [
+      "Virginia",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "metropolitan city",
+    "City Manager",
+    "council-manager government",
+    "population of 1,777,539",
+    "population density of 1604.0",
+    "UTC offset -6 time zone"
+  ],
+  "relations": [
+    [
+      "Ciudad Ayala",
+      "falls into",
+      "UTC offset -6 time zone"
+    ],
+    [
+      "Ciudad Ayala",
+      "is",
+      "metropolitan city"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader role",
+      "City Manager"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population of 1,777,539"
+    ],
+    [
+      "City Manager",
+      "uses",
+      "council-manager government"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604.0"
+    ]
+  ],
+  "edges": [
+    "has leader role",
+    "has",
+    "is",
+    "uses",
+    "falls into"
+  ]
+}

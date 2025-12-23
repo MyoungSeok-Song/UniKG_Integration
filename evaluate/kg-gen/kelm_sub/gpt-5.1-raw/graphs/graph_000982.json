@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Chinese television show",
+    "Tortoise Hanba's Stories",
+    "2008",
+    "The show",
+    "China Central Television",
+    "China"
+  ],
+  "relations": [
+    [
+      "Tortoise Hanba's Stories",
+      "was broadcast on",
+      "China Central Television"
+    ],
+    [
+      "Chinese television show",
+      "is associated with",
+      "China"
+    ],
+    [
+      "Tortoise Hanba's Stories",
+      "is a",
+      "Chinese television show"
+    ],
+    [
+      "The show",
+      "ended in",
+      "2008"
+    ],
+    [
+      "The show",
+      "refers to",
+      "Tortoise Hanba's Stories"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "ended in",
+    "was broadcast on",
+    "is a",
+    "is associated with"
+  ]
+}

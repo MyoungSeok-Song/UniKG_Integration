@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Mexico",
+    "President of the Chamber of Deputies",
+    "UTC offset of -6",
+    "Ciudad Ayala",
+    "leader",
+    "population density of 1604.0"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has leader called",
+      "President of the Chamber of Deputies"
+    ],
+    [
+      "leader",
+      "is called",
+      "President of the Chamber of Deputies"
+    ],
+    [
+      "Mexico",
+      "has",
+      "leader"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "population density of 1604.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "UTC offset of -6"
+    ],
+    [
+      "Ciudad Ayala",
+      "is located in",
+      "Mexico"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has",
+    "has leader called",
+    "is called"
+  ]
+}

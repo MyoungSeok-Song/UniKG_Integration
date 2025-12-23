@@ -1,0 +1,156 @@
+{
+  "entities": [
+    "recognition",
+    "single photograph",
+    "three-dimensional affine models",
+    "multiple images",
+    "matching",
+    "normalized representation of appearance",
+    "arbitrary viewpoint",
+    "spatial relationships",
+    "groups of patches",
+    "three-dimensional objects",
+    "preliminary modeling results",
+    "preliminary recognition results",
+    "reconstruction",
+    "cluttered scenes",
+    "affine-invariant image patches",
+    "multi-view constraints",
+    "segmentation stage",
+    "three-dimensional Euclidean models"
+  ],
+  "relations": [
+    [
+      "multi-view constraints",
+      "help acquire",
+      "three-dimensional Euclidean models"
+    ],
+    [
+      "matching",
+      "contributes to acquiring",
+      "three-dimensional Euclidean models"
+    ],
+    [
+      "multi-view constraints",
+      "help acquire",
+      "three-dimensional affine models"
+    ],
+    [
+      "matching",
+      "contributes to acquiring",
+      "three-dimensional affine models"
+    ],
+    [
+      "multi-view constraints",
+      "are associated with",
+      "groups of patches"
+    ],
+    [
+      "reconstruction",
+      "produces",
+      "three-dimensional Euclidean models"
+    ],
+    [
+      "recognition",
+      "is of",
+      "three-dimensional Euclidean models"
+    ],
+    [
+      "normalized representation of appearance",
+      "guides",
+      "matching"
+    ],
+    [
+      "recognition",
+      "is performed from",
+      "arbitrary viewpoint"
+    ],
+    [
+      "three-dimensional objects",
+      "are represented in terms of",
+      "spatial relationships"
+    ],
+    [
+      "preliminary modeling results",
+      "are presented alongside",
+      "preliminary recognition results"
+    ],
+    [
+      "normalized representation of appearance",
+      "guides",
+      "reconstruction"
+    ],
+    [
+      "three-dimensional objects",
+      "are represented in terms of",
+      "affine-invariant image patches"
+    ],
+    [
+      "multi-view constraints",
+      "help guide",
+      "matching"
+    ],
+    [
+      "single photograph",
+      "is taken from",
+      "arbitrary viewpoint"
+    ],
+    [
+      "three-dimensional affine models",
+      "are acquired from",
+      "multiple images"
+    ],
+    [
+      "multi-view constraints",
+      "are combined with",
+      "normalized representation of appearance"
+    ],
+    [
+      "recognition",
+      "occurs in",
+      "single photograph"
+    ],
+    [
+      "segmentation stage",
+      "is not required for",
+      "cluttered scenes"
+    ],
+    [
+      "reconstruction",
+      "produces",
+      "three-dimensional affine models"
+    ],
+    [
+      "multi-view constraints",
+      "help guide",
+      "reconstruction"
+    ],
+    [
+      "three-dimensional Euclidean models",
+      "are acquired from",
+      "multiple images"
+    ],
+    [
+      "recognition",
+      "is of",
+      "three-dimensional affine models"
+    ]
+  ],
+  "edges": [
+    "contributes to acquiring",
+    "are combined with",
+    "is of",
+    "are represented in terms of",
+    "are associated with",
+    "occurs in",
+    "is taken from",
+    "help guide",
+    "are presented alongside",
+    "produces",
+    "are acquired from",
+    "is not required for",
+    "guides",
+    "is performed from",
+    "help acquire"
+  ]
+}

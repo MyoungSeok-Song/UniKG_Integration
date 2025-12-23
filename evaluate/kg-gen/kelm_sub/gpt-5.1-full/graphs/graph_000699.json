@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Daniel Waterman",
+    "Netherlands",
+    "human being",
+    "resident of the Netherlands"
+  ],
+  "relations": [
+    [
+      "Daniel Waterman",
+      "is a",
+      "resident of the Netherlands"
+    ],
+    [
+      "resident of the Netherlands",
+      "of",
+      "Netherlands"
+    ],
+    [
+      "Daniel Waterman",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is a"
+  ]
+}

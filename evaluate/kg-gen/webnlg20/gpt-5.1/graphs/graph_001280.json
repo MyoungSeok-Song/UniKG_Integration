@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "9400 post-graduate students",
+    "9400",
+    "University of Burgundy",
+    "post-graduate students",
+    "students",
+    "staff members",
+    "2900 staff members",
+    "2900",
+    "staff"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "9400 post-graduate students"
+    ],
+    [
+      "2900 staff members",
+      "are",
+      "staff members"
+    ],
+    [
+      "2900 staff members",
+      "have quantity",
+      "2900"
+    ],
+    [
+      "9400 post-graduate students",
+      "are",
+      "post-graduate students"
+    ],
+    [
+      "University of Burgundy",
+      "employs",
+      "2900 staff members"
+    ],
+    [
+      "staff members",
+      "are",
+      "staff"
+    ],
+    [
+      "post-graduate students",
+      "are",
+      "students"
+    ],
+    [
+      "9400 post-graduate students",
+      "have quantity",
+      "9400"
+    ]
+  ],
+  "edges": [
+    "has",
+    "have quantity",
+    "employs",
+    "are"
+  ]
+}

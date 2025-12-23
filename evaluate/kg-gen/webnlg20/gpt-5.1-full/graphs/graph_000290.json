@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "ICAO location identifier",
+    "Bedford Aerodrome",
+    "Bedford Autodrome"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has served",
+      "Bedford Autodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is ICAO location identifier for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "has value",
+      "Bedford Aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "is for",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "has served",
+    "has value",
+    "is for",
+    "is ICAO location identifier for"
+  ]
+}

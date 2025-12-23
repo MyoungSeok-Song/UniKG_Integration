@@ -1,0 +1,39 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "movie",
+    "Tom Simon"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "directed by",
+      "Tom Simon"
+    ],
+    [
+      "Tom Simon",
+      "produced by",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "produced by",
+      "Tom Simon"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "movie"
+    ],
+    [
+      "Tom Simon",
+      "directed by",
+      "Death on a Factory Farm"
+    ]
+  ],
+  "edges": [
+    "directed by",
+    "produced by",
+    "is a"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "entities": [
+    "101 Ukrop Way",
+    "The College of William and Mary",
+    "construction",
+    "Virginia",
+    "building",
+    "hall",
+    "Robert A M Stern",
+    "tenant",
+    "current tenants",
+    "architect",
+    "30th of March 2007",
+    "Alan B Miller Hall",
+    "The Mason School of Business"
+  ],
+  "relations": [
+    [
+      "The Mason School of Business",
+      "is a tenant of",
+      "hall"
+    ],
+    [
+      "The College of William and Mary",
+      "owns",
+      "hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "began on",
+      "construction"
+    ],
+    [
+      "The Mason School of Business",
+      "is a",
+      "tenant"
+    ],
+    [
+      "The Mason School of Business",
+      "are the current tenants of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "tenant",
+      "of",
+      "hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is a",
+      "hall"
+    ],
+    [
+      "Robert A M Stern",
+      "is an",
+      "architect"
+    ],
+    [
+      "The Mason School of Business",
+      "are",
+      "current tenants"
+    ],
+    [
+      "The College of William and Mary",
+      "owns",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is a",
+      "building"
+    ],
+    [
+      "construction",
+      "began on",
+      "30th of March 2007"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is situated in",
+      "Virginia"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "Robert A M Stern",
+      "is architect of",
+      "Alan B Miller Hall"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "began on",
+    "of",
+    "are the current tenants of",
+    "are",
+    "is located at",
+    "is situated in",
+    "is a tenant of",
+    "owns",
+    "is architect of",
+    "is an"
+  ]
+}

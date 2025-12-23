@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "village",
+    "Svilajnac",
+    "Serbia",
+    "population of 901 people",
+    "901 people",
+    "Troponje",
+    "2002",
+    "2002 census",
+    "municipality of Svilajnac"
+  ],
+  "relations": [
+    [
+      "Troponje",
+      "has",
+      "population of 901 people"
+    ],
+    [
+      "population of 901 people",
+      "equals",
+      "901 people"
+    ],
+    [
+      "2002",
+      "is year of",
+      "2002 census"
+    ],
+    [
+      "Troponje",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "Troponje",
+      "is a",
+      "village"
+    ],
+    [
+      "municipality of Svilajnac",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "2002 census",
+      "reports",
+      "population of 901 people"
+    ],
+    [
+      "Troponje",
+      "is in",
+      "municipality of Svilajnac"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "has",
+    "is in",
+    "is year of",
+    "is a",
+    "reports"
+  ]
+}

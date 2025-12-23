@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "singer",
+    "Australia",
+    "16 June 1990",
+    "Ipswich",
+    "human being",
+    "Hazza",
+    "Queensland"
+  ],
+  "relations": [
+    [
+      "Queensland",
+      "is located in",
+      "Australia"
+    ],
+    [
+      "Hazza",
+      "was born in",
+      "Queensland"
+    ],
+    [
+      "singer",
+      "is occupation of",
+      "Hazza"
+    ],
+    [
+      "Hazza",
+      "was born in",
+      "16 June 1990"
+    ],
+    [
+      "Ipswich",
+      "is located in",
+      "Queensland"
+    ],
+    [
+      "Hazza",
+      "is a",
+      "singer"
+    ],
+    [
+      "Hazza",
+      "was born in",
+      "Ipswich"
+    ],
+    [
+      "Hazza",
+      "was born in",
+      "Australia"
+    ],
+    [
+      "Hazza",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "is occupation of",
+    "was born in"
+  ]
+}

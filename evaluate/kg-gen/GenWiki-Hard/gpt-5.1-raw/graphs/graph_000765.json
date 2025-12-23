@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Karnataka",
+    "Mysore district",
+    "India",
+    "small village",
+    "Gurur"
+  ],
+  "relations": [
+    [
+      "Mysore district",
+      "is in",
+      "India"
+    ],
+    [
+      "small village",
+      "is in",
+      "Mysore district"
+    ],
+    [
+      "Gurur",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Gurur",
+      "is a",
+      "small village"
+    ],
+    [
+      "Gurur",
+      "is in",
+      "Mysore district"
+    ],
+    [
+      "Gurur",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Mysore district",
+      "is in",
+      "Karnataka"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

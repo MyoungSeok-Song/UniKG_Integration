@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "BBC One",
+    "The Armstrong & Miller Show",
+    "English"
+  ],
+  "relations": [
+    [
+      "The Armstrong & Miller Show",
+      "is broadcast on",
+      "BBC One"
+    ],
+    [
+      "The Armstrong & Miller Show",
+      "is broadcast in",
+      "English"
+    ]
+  ],
+  "edges": [
+    "is broadcast in",
+    "is broadcast on"
+  ]
+}

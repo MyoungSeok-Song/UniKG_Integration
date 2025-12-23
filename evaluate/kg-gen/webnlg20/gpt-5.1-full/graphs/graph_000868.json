@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Pontiac Rageous",
+    "Michigan",
+    "250493000000.0 square kilometers"
+  ],
+  "relations": [
+    [
+      "Michigan",
+      "has area",
+      "250493000000.0 square kilometers"
+    ],
+    [
+      "Pontiac Rageous",
+      "is assembled in",
+      "Michigan"
+    ]
+  ],
+  "edges": [
+    "is assembled in",
+    "has area"
+  ]
+}

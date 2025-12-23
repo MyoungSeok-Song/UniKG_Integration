@@ -1,0 +1,62 @@
+{
+  "entities": [
+    "Turn Me On",
+    "runtime",
+    "album",
+    "American band",
+    "35 minutes 10 seconds",
+    "punk blues",
+    "The Honeymoon Killers",
+    "punk blues and noise rock genre",
+    "noise rock"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "has genre",
+      "punk blues and noise rock genre"
+    ],
+    [
+      "35 minutes 10 seconds",
+      "is a",
+      "runtime"
+    ],
+    [
+      "Turn Me On",
+      "is a",
+      "album"
+    ],
+    [
+      "The Honeymoon Killers",
+      "is a",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "has runtime",
+      "35 minutes 10 seconds"
+    ],
+    [
+      "punk blues and noise rock genre",
+      "includes",
+      "punk blues"
+    ],
+    [
+      "punk blues and noise rock genre",
+      "includes",
+      "noise rock"
+    ],
+    [
+      "Turn Me On",
+      "is by",
+      "The Honeymoon Killers"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is by",
+    "includes",
+    "has runtime",
+    "has genre"
+  ]
+}

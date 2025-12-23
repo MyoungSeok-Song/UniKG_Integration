@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "village",
+    "920",
+    "Burkina Faso",
+    "Bougouriba Province",
+    "Bombara",
+    "Tiankoura Department",
+    "south-western Burkina Faso"
+  ],
+  "relations": [
+    [
+      "Bombara",
+      "is in",
+      "Bougouriba Province"
+    ],
+    [
+      "Bombara",
+      "is in",
+      "Tiankoura Department"
+    ],
+    [
+      "Bougouriba Province",
+      "is in",
+      "south-western Burkina Faso"
+    ],
+    [
+      "Bombara",
+      "is in",
+      "south-western Burkina Faso"
+    ],
+    [
+      "Bombara",
+      "has population",
+      "920"
+    ],
+    [
+      "Bombara",
+      "is in",
+      "Burkina Faso"
+    ],
+    [
+      "Tiankoura Department",
+      "is in",
+      "Bougouriba Province"
+    ],
+    [
+      "south-western Burkina Faso",
+      "is in",
+      "Burkina Faso"
+    ],
+    [
+      "Bombara",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has population",
+    "is a"
+  ]
+}

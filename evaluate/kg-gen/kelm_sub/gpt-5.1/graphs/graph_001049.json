@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Northeast Canyons and Seamounts Marine National Monument",
+    "Bear Seamount",
+    "Guyot",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Bear Seamount",
+      "is located in",
+      "Northeast Canyons and Seamounts Marine National Monument"
+    ],
+    [
+      "Bear Seamount",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Bear Seamount",
+      "is a",
+      "Guyot"
+    ],
+    [
+      "Northeast Canyons and Seamounts Marine National Monument",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

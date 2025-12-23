@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Saône-et-Loire",
+    "Bourgogne region",
+    "France",
+    "Cressy-sur-Somme",
+    "commune",
+    "eastern France",
+    "Bourgogne",
+    "Saône-et-Loire department"
+  ],
+  "relations": [
+    [
+      "eastern France",
+      "is part of",
+      "France"
+    ],
+    [
+      "Bourgogne region",
+      "is in",
+      "eastern France"
+    ],
+    [
+      "Cressy-sur-Somme",
+      "is a",
+      "commune"
+    ],
+    [
+      "Bourgogne",
+      "is a",
+      "Bourgogne region"
+    ],
+    [
+      "Cressy-sur-Somme",
+      "is in",
+      "Saône-et-Loire department"
+    ],
+    [
+      "Saône-et-Loire department",
+      "is in",
+      "Bourgogne region"
+    ],
+    [
+      "Saône-et-Loire",
+      "is a",
+      "Saône-et-Loire department"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "is a",
+    "is in"
+  ]
+}

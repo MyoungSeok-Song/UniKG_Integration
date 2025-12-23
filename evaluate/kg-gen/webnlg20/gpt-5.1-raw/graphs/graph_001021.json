@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "England",
+    "University of Cambridge",
+    "the University",
+    "David Sainsbury",
+    "doctoral advisor of Brandon Carter",
+    "January 1, 1942",
+    "chancellor of the University",
+    "Dennis William Sciama",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1, 1942"
+    ],
+    [
+      "chancellor of the University",
+      "was known as",
+      "David Sainsbury"
+    ],
+    [
+      "the University",
+      "is",
+      "University of Cambridge"
+    ],
+    [
+      "Brandon Carter",
+      "graduated from",
+      "University of Cambridge"
+    ],
+    [
+      "doctoral advisor of Brandon Carter",
+      "was",
+      "Dennis William Sciama"
+    ],
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ],
+    [
+      "David Sainsbury",
+      "was chancellor of",
+      "the University"
+    ],
+    [
+      "Dennis William Sciama",
+      "was doctoral advisor of",
+      "Brandon Carter"
+    ]
+  ],
+  "edges": [
+    "was chancellor of",
+    "was born on",
+    "was born in",
+    "was",
+    "graduated from",
+    "is",
+    "was doctoral advisor of",
+    "was known as"
+  ]
+}

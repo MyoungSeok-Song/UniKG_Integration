@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Boarmiini taxon",
+    "Monocerotesa",
+    "Boarmiini",
+    "genus",
+    "beetles"
+  ],
+  "relations": [
+    [
+      "Boarmiini",
+      "is referred to as",
+      "Boarmiini taxon"
+    ],
+    [
+      "Monocerotesa",
+      "is a genus of",
+      "beetles"
+    ],
+    [
+      "Monocerotesa",
+      "is a",
+      "genus"
+    ],
+    [
+      "Monocerotesa",
+      "is in",
+      "Boarmiini taxon"
+    ]
+  ],
+  "edges": [
+    "is referred to as",
+    "is in",
+    "is a genus of",
+    "is a"
+  ]
+}

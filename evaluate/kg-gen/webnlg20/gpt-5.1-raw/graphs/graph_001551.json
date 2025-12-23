@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "S.A.",
+    "corporation",
+    "January 1, 2001",
+    "Mantecorp",
+    "Hypermarcas",
+    "subsidiary"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is a type of",
+      "S.A."
+    ],
+    [
+      "Hypermarcas",
+      "has subsidiary",
+      "Mantecorp"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "corporation"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "January 1, 2001"
+    ],
+    [
+      "Mantecorp",
+      "is a",
+      "subsidiary"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was founded on",
+    "has subsidiary",
+    "is a type of"
+  ]
+}

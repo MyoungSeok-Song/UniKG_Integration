@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "Elisabeth Pepys",
+    "10 November 1669",
+    "Marchant de Saint Michel",
+    "wife of Samuel Pepys",
+    "Samuel Pepys",
+    "23 October 1640",
+    "1655"
+  ],
+  "relations": [
+    [
+      "Elisabeth Pepys",
+      "was",
+      "wife of Samuel Pepys"
+    ],
+    [
+      "Elisabeth Pepys",
+      "marriage year",
+      "1655"
+    ],
+    [
+      "wife of Samuel Pepys",
+      "refers to",
+      "Elisabeth Pepys"
+    ],
+    [
+      "Elisabeth Pepys",
+      "née",
+      "Marchant de Saint Michel"
+    ],
+    [
+      "Elisabeth Pepys",
+      "married",
+      "Samuel Pepys"
+    ],
+    [
+      "Samuel Pepys",
+      "was married to",
+      "Elisabeth Pepys"
+    ],
+    [
+      "Elisabeth Pepys",
+      "died on",
+      "10 November 1669"
+    ],
+    [
+      "Elisabeth Pepys",
+      "was born on",
+      "23 October 1640"
+    ]
+  ],
+  "edges": [
+    "was married to",
+    "refers to",
+    "died on",
+    "was",
+    "née",
+    "married",
+    "was born on",
+    "marriage year"
+  ]
+}

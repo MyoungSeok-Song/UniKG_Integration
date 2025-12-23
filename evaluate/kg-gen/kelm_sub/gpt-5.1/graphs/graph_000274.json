@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Champery",
+    "1336",
+    "population"
+  ],
+  "relations": [
+    [
+      "population",
+      "equals",
+      "1336"
+    ],
+    [
+      "Champery",
+      "has population",
+      "1336"
+    ],
+    [
+      "Champery",
+      "has",
+      "population"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has population",
+    "equals"
+  ]
+}

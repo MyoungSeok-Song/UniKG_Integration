@@ -1,0 +1,89 @@
+{
+  "entities": [
+    "unified account",
+    "focus model",
+    "GB 's binding theory",
+    "Grosz-Sidner-style focus model",
+    "major concepts",
+    "sentence boundaries",
+    "framework",
+    "sentence-level anaphora",
+    "dependency-based grammar model",
+    "text-level anaphora",
+    "adapted version",
+    "criteria for anaphora resolution"
+  ],
+  "relations": [
+    [
+      "Grosz-Sidner-style focus model",
+      "is a",
+      "focus model"
+    ],
+    [
+      "major concepts",
+      "are from",
+      "GB 's binding theory"
+    ],
+    [
+      "framework",
+      "is of",
+      "dependency-based grammar model"
+    ],
+    [
+      "adapted version",
+      "is of",
+      "Grosz-Sidner-style focus model"
+    ],
+    [
+      "sentence-level anaphora",
+      "occurs within",
+      "sentence boundaries"
+    ],
+    [
+      "unified account",
+      "is an account of",
+      "text-level anaphora"
+    ],
+    [
+      "unified account",
+      "is an account of",
+      "sentence-level anaphora"
+    ],
+    [
+      "criteria for anaphora resolution",
+      "are within",
+      "sentence boundaries"
+    ],
+    [
+      "unified account",
+      "are within",
+      "framework"
+    ],
+    [
+      "criteria for anaphora resolution",
+      "incorporate",
+      "adapted version"
+    ],
+    [
+      "criteria for anaphora resolution",
+      "are for",
+      "text-level anaphora"
+    ],
+    [
+      "criteria for anaphora resolution",
+      "rephrase",
+      "major concepts"
+    ]
+  ],
+  "edges": [
+    "are within",
+    "rephrase",
+    "is a",
+    "is of",
+    "incorporate",
+    "are from",
+    "are for",
+    "occurs within",
+    "is an account of"
+  ]
+}

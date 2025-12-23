@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Discovery Sound",
+    "Antarctica",
+    "Antarctic Treaty area",
+    "body of water",
+    "channel"
+  ],
+  "relations": [
+    [
+      "Discovery Sound",
+      "is a",
+      "body of water"
+    ],
+    [
+      "Discovery Sound",
+      "located in",
+      "Antarctica"
+    ],
+    [
+      "Discovery Sound",
+      "located in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Antarctic Treaty area",
+      "located in",
+      "Antarctica"
+    ],
+    [
+      "Discovery Sound",
+      "is a",
+      "channel"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "is a"
+  ]
+}

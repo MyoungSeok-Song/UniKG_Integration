@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "Campeonato Brasileiro Série C league",
+    "17000 members",
+    "league",
+    "Agremiação Sportiva Arapiraquense",
+    "Campeonato Brasileiro Série C",
+    "members"
+  ],
+  "relations": [
+    [
+      "17000 members",
+      "are",
+      "members"
+    ],
+    [
+      "17000 members",
+      "play in",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "members",
+      "play in",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Campeonato Brasileiro Série C league",
+      "is a",
+      "league"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is a",
+      "league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ],
+    [
+      "Campeonato Brasileiro Série C league",
+      "refers to",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "play in",
+      "Campeonato Brasileiro Série C league"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "members"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "play in",
+      "Campeonato Brasileiro Série C"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has",
+    "refers to",
+    "are",
+    "play in"
+  ]
+}

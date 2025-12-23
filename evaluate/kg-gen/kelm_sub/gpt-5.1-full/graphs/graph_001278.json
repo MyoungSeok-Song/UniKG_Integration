@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "song",
+    "Eurovision Song Contest",
+    "Eurovision Song Contest 2019",
+    "single",
+    "16 February 2019",
+    "2019",
+    "That Night",
+    "Carousel"
+  ],
+  "relations": [
+    [
+      "That Night",
+      "was performed in",
+      "Eurovision Song Contest 2019"
+    ],
+    [
+      "That Night",
+      "is a",
+      "single"
+    ],
+    [
+      "That Night",
+      "was released on",
+      "16 February 2019"
+    ],
+    [
+      "Carousel",
+      "were a part of",
+      "Eurovision Song Contest 2019"
+    ],
+    [
+      "That Night",
+      "is a",
+      "song"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was released on",
+    "was performed in",
+    "were a part of"
+  ]
+}

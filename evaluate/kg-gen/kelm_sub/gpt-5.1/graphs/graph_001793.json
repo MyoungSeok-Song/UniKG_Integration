@@ -1,0 +1,67 @@
+{
+  "entities": [
+    "Jan Lorenc",
+    "doctorate",
+    "Human Resources",
+    "1954",
+    "Georgia Tech",
+    "M.A.",
+    "Illinois Institute of Technology",
+    "Illinois"
+  ],
+  "relations": [
+    [
+      "Jan Lorenc",
+      "earned degree",
+      "doctorate"
+    ],
+    [
+      "Jan Lorenc",
+      "graduated from",
+      "Georgia Tech"
+    ],
+    [
+      "Jan Lorenc",
+      "has doctorate in",
+      "Human Resources"
+    ],
+    [
+      "Jan Lorenc",
+      "was born in year",
+      "1954"
+    ],
+    [
+      "M.A.",
+      "granted by",
+      "Georgia Tech"
+    ],
+    [
+      "Jan Lorenc",
+      "graduated from",
+      "Illinois Institute of Technology"
+    ],
+    [
+      "Jan Lorenc",
+      "earned degree",
+      "M.A."
+    ],
+    [
+      "Jan Lorenc",
+      "was born in",
+      "Illinois"
+    ],
+    [
+      "doctorate",
+      "granted by",
+      "Illinois Institute of Technology"
+    ]
+  ],
+  "edges": [
+    "earned degree",
+    "was born in year",
+    "has doctorate in",
+    "granted by",
+    "was born in",
+    "graduated from"
+  ]
+}

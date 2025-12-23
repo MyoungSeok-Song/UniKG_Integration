@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "Murray Vance",
+    "English",
+    "language"
+  ],
+  "relations": [
+    [
+      "language",
+      "is",
+      "English"
+    ],
+    [
+      "Murray Vance",
+      "has language",
+      "English"
+    ],
+    [
+      "Murray Vance",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "has language",
+    "is"
+  ]
+}

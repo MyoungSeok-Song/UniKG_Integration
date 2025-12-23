@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "city",
+    "Kaimur district",
+    "Kudra",
+    "India",
+    "Bihar",
+    "state of Bihar",
+    "third largest city of Kaimur district"
+  ],
+  "relations": [
+    [
+      "state of Bihar",
+      "is in",
+      "India"
+    ],
+    [
+      "Kudra",
+      "is in",
+      "state of Bihar"
+    ],
+    [
+      "Kudra",
+      "is the",
+      "third largest city of Kaimur district"
+    ],
+    [
+      "Kudra",
+      "is in",
+      "Bihar"
+    ],
+    [
+      "Kaimur district",
+      "is in",
+      "state of Bihar"
+    ],
+    [
+      "Kudra",
+      "is in",
+      "India"
+    ],
+    [
+      "Kudra",
+      "is located in",
+      "Kaimur district"
+    ],
+    [
+      "Kudra",
+      "is a",
+      "city"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in",
+    "is a",
+    "is the"
+  ]
+}

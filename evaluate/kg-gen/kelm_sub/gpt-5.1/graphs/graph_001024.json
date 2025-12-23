@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "films",
+    "Argentine films of 1951",
+    "1951",
+    "Argentine films",
+    "Argentina"
+  ],
+  "relations": [
+    [
+      "films",
+      "are produced in year",
+      "1951"
+    ],
+    [
+      "films",
+      "are produced in",
+      "Argentina"
+    ],
+    [
+      "Argentine films of 1951",
+      "is a list of",
+      "films"
+    ]
+  ],
+  "edges": [
+    "are produced in",
+    "is a list of",
+    "are produced in year"
+  ]
+}

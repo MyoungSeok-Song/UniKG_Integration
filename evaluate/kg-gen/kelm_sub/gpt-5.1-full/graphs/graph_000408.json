@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Kurama Line",
+    "Kyoto",
+    "Hachiman-mae Station (Kyoto)",
+    "Takaragaike Station",
+    "adjacent station"
+  ],
+  "relations": [
+    [
+      "Kurama Line",
+      "has adjacent station",
+      "Hachiman-mae Station (Kyoto)"
+    ],
+    [
+      "Hachiman-mae Station (Kyoto)",
+      "is",
+      "adjacent station"
+    ],
+    [
+      "Kurama Line",
+      "is connected to",
+      "Takaragaike Station"
+    ]
+  ],
+  "edges": [
+    "is connected to",
+    "is",
+    "has adjacent station"
+  ]
+}

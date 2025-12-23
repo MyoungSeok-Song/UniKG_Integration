@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "2015 Campeonato Brasileiro Série C",
+    "league player",
+    "Agremiação Sportiva Arapiraquense",
+    "17000 members",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "is a",
+      "league player"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is based in",
+      "Brazil"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "competed in",
+      "2015 Campeonato Brasileiro Série C"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "consists of",
+      "17000 members"
+    ],
+    [
+      "2015 Campeonato Brasileiro Série C",
+      "is a season of",
+      "2015 Campeonato Brasileiro Série C"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "is a season of",
+    "competed in",
+    "consists of",
+    "is based in",
+    "is a"
+  ]
+}

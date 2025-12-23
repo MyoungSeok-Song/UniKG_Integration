@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "taxon",
+    "Class in biology",
+    "parent taxon",
+    "biology",
+    "class",
+    "Ventrifilosa",
+    "Imbricatea"
+  ],
+  "relations": [
+    [
+      "Class in biology",
+      "is in field of",
+      "biology"
+    ],
+    [
+      "parent taxon",
+      "is",
+      "Ventrifilosa"
+    ],
+    [
+      "class",
+      "is",
+      "Class in biology"
+    ],
+    [
+      "Imbricatea",
+      "has parent taxon",
+      "Ventrifilosa"
+    ],
+    [
+      "Imbricatea",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Imbricatea",
+      "has class",
+      "Class in biology"
+    ]
+  ],
+  "edges": [
+    "has class",
+    "is in field of",
+    "has parent taxon",
+    "is a",
+    "is"
+  ]
+}

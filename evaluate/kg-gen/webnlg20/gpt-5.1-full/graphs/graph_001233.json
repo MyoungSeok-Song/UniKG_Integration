@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "Acharya Institute of Technology",
+    "Bangalore",
+    "India"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "India"
+    ],
+    [
+      "Bangalore",
+      "is located in",
+      "India"
+    ],
+    [
+      "Bangalore",
+      "refers to",
+      "Bangalore"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "refers to"
+  ]
+}

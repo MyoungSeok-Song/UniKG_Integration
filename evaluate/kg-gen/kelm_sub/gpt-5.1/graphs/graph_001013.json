@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Orphan",
+    "disambiguation term",
+    "Sierota",
+    "Sirota"
+  ],
+  "relations": [
+    [
+      "Orphan",
+      "can refer to",
+      "Sierota"
+    ],
+    [
+      "Orphan",
+      "can refer to",
+      "Sirota"
+    ],
+    [
+      "Orphan",
+      "can refer to",
+      "Orphan"
+    ],
+    [
+      "Orphan",
+      "is a",
+      "disambiguation term"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "can refer to"
+  ]
+}

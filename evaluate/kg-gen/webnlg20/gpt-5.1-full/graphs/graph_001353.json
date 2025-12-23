@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Vila Nova Futebol Clube",
+    "Agremiação Sportiva Arapiraquense",
+    "17000 members",
+    "Estadio Municipal Coaracy da Mata Fonseca",
+    "Campeonato Brasileiro Série C"
+  ],
+  "relations": [
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has",
+      "17000 members"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "has ground",
+      "Estadio Municipal Coaracy da Mata Fonseca"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "are champions of",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense",
+      "plays in league",
+      "Campeonato Brasileiro Série C"
+    ]
+  ],
+  "edges": [
+    "has ground",
+    "has",
+    "plays in league",
+    "are champions of"
+  ]
+}

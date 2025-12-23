@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "Roadburn Festival",
+    "Nord",
+    "Year of No Light album Live at Roadburn 2008",
+    "Karysun / Year of No Light",
+    "album Karysun / Year of No Light",
+    "album Nord",
+    "Year of No Light",
+    "Live at Roadburn 2008"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "produced",
+      "album Nord"
+    ],
+    [
+      "album Karysun / Year of No Light",
+      "was preceded by",
+      "Year of No Light album Live at Roadburn 2008"
+    ],
+    [
+      "Year of No Light album Live at Roadburn 2008",
+      "is an album by",
+      "Year of No Light"
+    ],
+    [
+      "album Nord",
+      "is also known as",
+      "Nord"
+    ],
+    [
+      "album Nord",
+      "was followed by",
+      "Year of No Light album Live at Roadburn 2008"
+    ],
+    [
+      "album Nord",
+      "was produced by",
+      "Year of No Light"
+    ],
+    [
+      "Roadburn Festival",
+      "produced",
+      "Year of No Light album Live at Roadburn 2008"
+    ],
+    [
+      "album Karysun / Year of No Light",
+      "is also known as",
+      "Karysun / Year of No Light"
+    ],
+    [
+      "Year of No Light album Live at Roadburn 2008",
+      "was produced by",
+      "Roadburn Festival"
+    ],
+    [
+      "Year of No Light album Live at Roadburn 2008",
+      "was followed by",
+      "album Karysun / Year of No Light"
+    ],
+    [
+      "Year of No Light album Live at Roadburn 2008",
+      "is also known as",
+      "Live at Roadburn 2008"
+    ],
+    [
+      "Year of No Light album Live at Roadburn 2008",
+      "was preceded by",
+      "album Nord"
+    ]
+  ],
+  "edges": [
+    "was followed by",
+    "is also known as",
+    "is an album by",
+    "produced",
+    "was preceded by",
+    "was produced by"
+  ]
+}

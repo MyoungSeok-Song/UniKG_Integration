@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "5,343 square kilometers",
+    "time zone",
+    "Istanbul metro area",
+    "Reşadiye",
+    "Istanbul",
+    "Nurhan Atasoy",
+    "Eastern European Summer Time",
+    "residence"
+  ],
+  "relations": [
+    [
+      "Istanbul metro area",
+      "has area",
+      "5,343 square kilometers"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born in",
+      "Reşadiye"
+    ],
+    [
+      "Istanbul metro area",
+      "has",
+      "time zone"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has residence in",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has",
+      "residence"
+    ],
+    [
+      "residence",
+      "is located in",
+      "Istanbul"
+    ],
+    [
+      "time zone",
+      "is",
+      "Eastern European Summer Time"
+    ]
+  ],
+  "edges": [
+    "has",
+    "was born in",
+    "has area",
+    "is located in",
+    "is",
+    "has residence in"
+  ]
+}

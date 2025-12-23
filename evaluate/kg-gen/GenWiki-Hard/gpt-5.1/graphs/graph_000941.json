@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "districts",
+    "Peru",
+    "province Paucar del Sara Sara",
+    "Marcabamba District"
+  ],
+  "relations": [
+    [
+      "province Paucar del Sara Sara",
+      "has",
+      "districts"
+    ],
+    [
+      "province Paucar del Sara Sara",
+      "is in",
+      "Peru"
+    ],
+    [
+      "Marcabamba District",
+      "is one of",
+      "districts"
+    ],
+    [
+      "Marcabamba District",
+      "is a district of",
+      "province Paucar del Sara Sara"
+    ],
+    [
+      "Marcabamba District",
+      "is in",
+      "province Paucar del Sara Sara"
+    ],
+    [
+      "districts",
+      "are of",
+      "province Paucar del Sara Sara"
+    ],
+    [
+      "Marcabamba District",
+      "is in",
+      "Peru"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is a district of",
+    "are of",
+    "is one of",
+    "is in"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Indian rower",
+    "Pratima Puhan",
+    "27 August 1991",
+    "Cuttack",
+    "Odisha"
+  ],
+  "relations": [
+    [
+      "Pratima Puhan",
+      "date of birth",
+      "27 August 1991"
+    ],
+    [
+      "Pratima Puhan",
+      "is a",
+      "Indian rower"
+    ],
+    [
+      "Pratima Puhan",
+      "born in",
+      "Cuttack"
+    ],
+    [
+      "Pratima Puhan",
+      "born in",
+      "Odisha"
+    ],
+    [
+      "Cuttack",
+      "located in",
+      "Odisha"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "born in",
+    "located in",
+    "date of birth"
+  ]
+}

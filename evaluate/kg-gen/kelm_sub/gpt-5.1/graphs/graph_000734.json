@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Vidar class",
+    "ship class",
+    "Royal Norwegian Navy",
+    "minesweepers"
+  ],
+  "relations": [
+    [
+      "Vidar class",
+      "is operated by",
+      "Royal Norwegian Navy"
+    ],
+    [
+      "ship class",
+      "of",
+      "minesweepers"
+    ],
+    [
+      "Vidar class",
+      "is a",
+      "ship class"
+    ],
+    [
+      "Vidar class",
+      "is a class of",
+      "minesweepers"
+    ]
+  ],
+  "edges": [
+    "is operated by",
+    "of",
+    "is a class of",
+    "is a"
+  ]
+}

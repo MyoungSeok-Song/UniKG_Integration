@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Alan Jaggs",
+    "Harold French",
+    "editor",
+    "movie",
+    "07-28-1944",
+    "producer",
+    "English Without Tears",
+    "Anatole de Grunwald",
+    "director"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "was edited by",
+      "Alan Jaggs"
+    ],
+    [
+      "English Without Tears",
+      "was released on",
+      "07-28-1944"
+    ],
+    [
+      "English Without Tears",
+      "was directed by",
+      "Harold French"
+    ],
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ]
+  ],
+  "edges": [
+    "was edited by",
+    "was released on",
+    "was directed by",
+    "was produced by"
+  ]
+}

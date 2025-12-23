@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Ukrainian",
+    "posthumous Hero of the Soviet Union",
+    "Hero of the Soviet Union",
+    "Russian",
+    "Lieutenant",
+    "Soviet Union",
+    "Soviet Internal Troops",
+    "7 April 1991",
+    "25 February 1967",
+    "Oleg Babak"
+  ],
+  "relations": [
+    [
+      "Oleg Babak",
+      "has date of death",
+      "7 April 1991"
+    ],
+    [
+      "Oleg Babak",
+      "is a",
+      "Ukrainian"
+    ],
+    [
+      "Hero of the Soviet Union",
+      "was awarded by",
+      "Soviet Union"
+    ],
+    [
+      "Oleg Babak",
+      "held rank of",
+      "Lieutenant"
+    ],
+    [
+      "Oleg Babak",
+      "has date of birth",
+      "25 February 1967"
+    ],
+    [
+      "posthumous Hero of the Soviet Union",
+      "is a",
+      "Hero of the Soviet Union"
+    ],
+    [
+      "Oleg Babak",
+      "was awarded by",
+      "posthumous Hero of the Soviet Union"
+    ],
+    [
+      "Oleg Babak",
+      "served in",
+      "Soviet Internal Troops"
+    ]
+  ],
+  "edges": [
+    "was awarded by",
+    "served in",
+    "has date of birth",
+    "has date of death",
+    "is a",
+    "held rank of"
+  ]
+}

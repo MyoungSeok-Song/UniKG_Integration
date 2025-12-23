@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "last show",
+    "Send More Paramedics",
+    "Leeds",
+    "27 October 2007",
+    "Joseph's Well"
+  ],
+  "relations": [
+    [
+      "Send More Paramedics",
+      "will be playing",
+      "last show"
+    ],
+    [
+      "last show",
+      "on date",
+      "27 October 2007"
+    ],
+    [
+      "last show",
+      "is in",
+      "Leeds"
+    ],
+    [
+      "last show",
+      "at venue",
+      "Joseph's Well"
+    ],
+    [
+      "Joseph's Well",
+      "is in",
+      "Leeds"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "will be playing",
+    "on date",
+    "at venue"
+  ]
+}

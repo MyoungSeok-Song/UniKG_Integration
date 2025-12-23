@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Lim Ah Siang's tomb",
+    "hill",
+    "Jalan Ah Siang",
+    "tomb",
+    "Lim Ah Siang",
+    "Singapore"
+  ],
+  "relations": [
+    [
+      "Lim Ah Siang's tomb",
+      "is a",
+      "tomb"
+    ],
+    [
+      "Lim Ah Siang's tomb",
+      "stands on",
+      "hill"
+    ],
+    [
+      "Lim Ah Siang's tomb",
+      "is tomb of",
+      "Lim Ah Siang"
+    ],
+    [
+      "hill",
+      "is near",
+      "Jalan Ah Siang"
+    ],
+    [
+      "Lim Ah Siang's tomb",
+      "faces",
+      "Singapore"
+    ]
+  ],
+  "edges": [
+    "stands on",
+    "faces",
+    "is a",
+    "is near",
+    "is tomb of"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Democratic Party",
+    "United States Democratic Party",
+    "Abraham A. Ribicoff",
+    "Ruth Ribicoff",
+    "United States",
+    "African Americans"
+  ],
+  "relations": [
+    [
+      "Abraham A. Ribicoff",
+      "has wife",
+      "Ruth Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "is member of",
+      "United States Democratic Party"
+    ],
+    [
+      "Ruth Ribicoff",
+      "has husband",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was born in",
+      "United States"
+    ],
+    [
+      "African Americans",
+      "are an ethnic group in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "are an ethnic group in",
+    "has wife",
+    "has husband",
+    "is member of",
+    "was born in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Southern Line",
+    "State Railway of Thailand",
+    "Ban Krut railway station",
+    "Thailand",
+    "train station"
+  ],
+  "relations": [
+    [
+      "Southern Line",
+      "is in",
+      "Thailand"
+    ],
+    [
+      "Ban Krut railway station",
+      "is owned by",
+      "State Railway of Thailand"
+    ],
+    [
+      "Ban Krut railway station",
+      "is a",
+      "train station"
+    ],
+    [
+      "Ban Krut railway station",
+      "is part of",
+      "Southern Line"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is in",
+    "is a",
+    "is part of"
+  ]
+}

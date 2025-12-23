@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "1954",
+    "Hamilton",
+    "Canada",
+    "Ontario",
+    "Hamilton, Ontario, Canada",
+    "CHCH-DT"
+  ],
+  "relations": [
+    [
+      "Hamilton, Ontario, Canada",
+      "includes",
+      "Ontario"
+    ],
+    [
+      "Hamilton",
+      "is located in",
+      "Ontario"
+    ],
+    [
+      "CHCH-DT",
+      "was established in",
+      "1954"
+    ],
+    [
+      "Hamilton, Ontario, Canada",
+      "includes",
+      "Hamilton"
+    ],
+    [
+      "CHCH-DT",
+      "broadcasts to",
+      "Hamilton, Ontario, Canada"
+    ],
+    [
+      "Ontario",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Hamilton, Ontario, Canada",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is located in",
+    "broadcasts to",
+    "is in",
+    "includes"
+  ]
+}

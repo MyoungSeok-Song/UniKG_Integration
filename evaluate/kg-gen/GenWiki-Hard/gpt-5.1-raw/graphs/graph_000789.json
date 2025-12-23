@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "village",
+    "Tamanrasset Province",
+    "Algeria",
+    "Tamanrasset District",
+    "In Dalag",
+    "Tamanrasset",
+    "commune of Tamanrasset",
+    "I-n-Daladj"
+  ],
+  "relations": [
+    [
+      "In Dalag",
+      "is a",
+      "village"
+    ],
+    [
+      "In Dalag",
+      "is in",
+      "Tamanrasset Province"
+    ],
+    [
+      "Tamanrasset Province",
+      "is in",
+      "Algeria"
+    ],
+    [
+      "Tamanrasset District",
+      "is in",
+      "Tamanrasset Province"
+    ],
+    [
+      "In Dalag",
+      "is in",
+      "commune of Tamanrasset"
+    ],
+    [
+      "commune of Tamanrasset",
+      "is in",
+      "Tamanrasset District"
+    ],
+    [
+      "In Dalag",
+      "is in",
+      "Tamanrasset District"
+    ],
+    [
+      "commune of Tamanrasset",
+      "is named after",
+      "Tamanrasset"
+    ],
+    [
+      "In Dalag",
+      "also written as",
+      "I-n-Daladj"
+    ],
+    [
+      "In Dalag",
+      "is in",
+      "Algeria"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is named after",
+    "is a",
+    "also written as"
+  ]
+}

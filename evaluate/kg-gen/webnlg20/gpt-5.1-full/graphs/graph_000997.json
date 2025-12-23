@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "epoch date",
+    "apoapsis",
+    "periapsis",
+    "epoch date 31 July 2016",
+    "Julian Day 2457600.5",
+    "orbital period 1249.6 days",
+    "1147 Stavropolis",
+    "periapsis 260855000000.0",
+    "asteroid",
+    "absolute magnitude 11.5"
+  ],
+  "relations": [
+    [
+      "periapsis",
+      "has value",
+      "periapsis 260855000000.0"
+    ],
+    [
+      "1147 Stavropolis",
+      "has epoch date",
+      "epoch date 31 July 2016"
+    ],
+    [
+      "1147 Stavropolis",
+      "is a",
+      "asteroid"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "orbital period 1249.6 days"
+    ],
+    [
+      "epoch date 31 July 2016",
+      "has Julian Day",
+      "Julian Day 2457600.5"
+    ],
+    [
+      "epoch date",
+      "refers to",
+      "epoch date 31 July 2016"
+    ],
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "apoapsis"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "apoapsis"
+    ],
+    [
+      "1147 Stavropolis",
+      "has absolute magnitude",
+      "absolute magnitude 11.5"
+    ],
+    [
+      "1147 Stavropolis",
+      "has periapsis",
+      "periapsis 260855000000.0"
+    ]
+  ],
+  "edges": [
+    "has epoch date",
+    "has absolute magnitude",
+    "has apoapsis",
+    "has orbital period",
+    "has periapsis",
+    "refers to",
+    "has value",
+    "has Julian Day",
+    "is a"
+  ]
+}

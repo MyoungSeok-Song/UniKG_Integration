@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "2000 Summer Olympics",
+    "Summer Olympics",
+    "Gabi Rockmeier",
+    "human",
+    "athletics"
+  ],
+  "relations": [
+    [
+      "Gabi Rockmeier",
+      "has sport",
+      "athletics"
+    ],
+    [
+      "Gabi Rockmeier",
+      "competed in",
+      "2000 Summer Olympics"
+    ],
+    [
+      "Gabi Rockmeier",
+      "is a",
+      "human"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has sport",
+    "competed in"
+  ]
+}

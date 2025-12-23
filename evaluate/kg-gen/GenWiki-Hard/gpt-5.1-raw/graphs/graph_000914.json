@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "western Sicily",
+    "Rocca Busambra",
+    "Monti Sicani",
+    "southern Italy",
+    "Sicily",
+    "Italy"
+  ],
+  "relations": [
+    [
+      "Rocca Busambra",
+      "is the highest peak in",
+      "Monti Sicani"
+    ],
+    [
+      "Monti Sicani",
+      "is located in",
+      "western Sicily"
+    ],
+    [
+      "western Sicily",
+      "is part of",
+      "Sicily"
+    ],
+    [
+      "western Sicily",
+      "is located in",
+      "southern Italy"
+    ],
+    [
+      "southern Italy",
+      "is part of",
+      "Italy"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is part of",
+    "is the highest peak in"
+  ]
+}

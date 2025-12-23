@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "radio station",
+    "Liberman Broadcasting",
+    "United States",
+    "KRQB",
+    "1990",
+    "radio station KRQB",
+    "California"
+  ],
+  "relations": [
+    [
+      "KRQB",
+      "is owned by",
+      "Liberman Broadcasting"
+    ],
+    [
+      "radio station KRQB",
+      "is in",
+      "United States"
+    ],
+    [
+      "radio station KRQB",
+      "is in",
+      "California"
+    ],
+    [
+      "KRQB",
+      "was founded in",
+      "1990"
+    ],
+    [
+      "radio station KRQB",
+      "was founded in",
+      "1990"
+    ],
+    [
+      "radio station KRQB",
+      "is owned by",
+      "Liberman Broadcasting"
+    ],
+    [
+      "radio station KRQB",
+      "is a",
+      "radio station"
+    ],
+    [
+      "KRQB",
+      "is a",
+      "radio station"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "is a",
+    "is in",
+    "was founded in"
+  ]
+}

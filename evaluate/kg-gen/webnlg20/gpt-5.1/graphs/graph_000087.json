@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "College of William and Mary",
+    "1st June 2009",
+    "Alan B. Miller Hall"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "is owned by",
+      "College of William and Mary"
+    ],
+    [
+      "College of William and Mary",
+      "owns",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "was completed on",
+      "1st June 2009"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "was completed on",
+    "owns"
+  ]
+}

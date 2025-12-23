@@ -1,0 +1,82 @@
+{
+  "entities": [
+    "hard rock",
+    "album",
+    "27th of January, 2017",
+    "Night Ranger",
+    "music",
+    "Frontiers Records",
+    "band",
+    "Don't Let Up"
+  ],
+  "relations": [
+    [
+      "album",
+      "was released on label",
+      "Frontiers Records"
+    ],
+    [
+      "music",
+      "has genre",
+      "hard rock"
+    ],
+    [
+      "Don't Let Up",
+      "was released on label",
+      "Frontiers Records"
+    ],
+    [
+      "Night Ranger",
+      "performs",
+      "hard rock"
+    ],
+    [
+      "Night Ranger",
+      "performs",
+      "music"
+    ],
+    [
+      "Don't Let Up",
+      "was released on",
+      "27th of January, 2017"
+    ],
+    [
+      "Night Ranger",
+      "performs",
+      "Don't Let Up"
+    ],
+    [
+      "Don't Let Up",
+      "has genre",
+      "hard rock"
+    ],
+    [
+      "Don't Let Up",
+      "is",
+      "music"
+    ],
+    [
+      "album",
+      "was released on",
+      "27th of January, 2017"
+    ],
+    [
+      "Night Ranger",
+      "is a",
+      "band"
+    ],
+    [
+      "Don't Let Up",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "has genre",
+    "was released on",
+    "performs",
+    "is a",
+    "was released on label",
+    "is"
+  ]
+}

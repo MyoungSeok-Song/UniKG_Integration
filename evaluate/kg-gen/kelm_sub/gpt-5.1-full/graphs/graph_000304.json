@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "research center",
+    "Sweden",
+    "The Institute for Solar Physics"
+  ],
+  "relations": [
+    [
+      "research center",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "The Institute for Solar Physics",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "The Institute for Solar Physics",
+      "is a",
+      "research center"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

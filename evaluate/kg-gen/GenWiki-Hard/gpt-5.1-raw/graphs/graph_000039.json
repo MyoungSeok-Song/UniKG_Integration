@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "video",
+    "song",
+    "popularity",
+    "Try to Follow Me",
+    "2NE1"
+  ],
+  "relations": [
+    [
+      "video",
+      "was made because of",
+      "popularity"
+    ],
+    [
+      "Try to Follow Me",
+      "belongs to",
+      "2NE1"
+    ],
+    [
+      "video",
+      "was made for",
+      "Try to Follow Me"
+    ],
+    [
+      "Try to Follow Me",
+      "is a",
+      "song"
+    ],
+    [
+      "popularity",
+      "is of",
+      "song"
+    ]
+  ],
+  "edges": [
+    "belongs to",
+    "was made because of",
+    "is a",
+    "is of",
+    "was made for"
+  ]
+}

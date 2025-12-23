@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "car model",
+    "Lamborghini Egoista",
+    "Lamborghini"
+  ],
+  "relations": [
+    [
+      "Lamborghini Egoista",
+      "is a",
+      "car model"
+    ],
+    [
+      "Lamborghini Egoista",
+      "manufactured by",
+      "Lamborghini"
+    ]
+  ],
+  "edges": [
+    "manufactured by",
+    "is a"
+  ]
+}

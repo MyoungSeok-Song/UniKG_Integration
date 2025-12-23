@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Otkrytiye Arena",
+    "FC Spartak Moscow",
+    "Gadzhi Gadzhiyev",
+    "FC Amkar Perm",
+    "FC Spartak Moscow's youth team",
+    "Aleksandr Prudnikov"
+  ],
+  "relations": [
+    [
+      "FC Spartak Moscow",
+      "has grounds",
+      "Otkrytiye Arena"
+    ],
+    [
+      "Otkrytiye Arena",
+      "is home ground of",
+      "FC Spartak Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "previously played for",
+      "FC Spartak Moscow's youth team"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ],
+    [
+      "Gadzhi Gadzhiyev",
+      "manages",
+      "FC Amkar Perm"
+    ],
+    [
+      "FC Amkar Perm",
+      "is managed by",
+      "Gadzhi Gadzhiyev"
+    ]
+  ],
+  "edges": [
+    "has grounds",
+    "is managed by",
+    "previously played for",
+    "is home ground of",
+    "manages",
+    "plays for"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "postgraduates",
+    "Dijon",
+    "France",
+    "University of Burgundy",
+    "campus university",
+    "27400 students",
+    "students",
+    "9400 postgraduates"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "9400 postgraduates"
+    ],
+    [
+      "University of Burgundy",
+      "has",
+      "27400 students"
+    ],
+    [
+      "9400 postgraduates",
+      "are",
+      "postgraduates"
+    ],
+    [
+      "University of Burgundy",
+      "is a",
+      "campus university"
+    ],
+    [
+      "27400 students",
+      "are",
+      "students"
+    ],
+    [
+      "University of Burgundy",
+      "is in",
+      "France"
+    ],
+    [
+      "University of Burgundy",
+      "is in",
+      "Dijon"
+    ],
+    [
+      "Dijon",
+      "is in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "has",
+    "is a"
+  ]
+}

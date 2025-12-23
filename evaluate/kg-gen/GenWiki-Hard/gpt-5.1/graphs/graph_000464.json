@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Marie Ohier",
+    "croquet",
+    "13 October 1853",
+    "croquet player",
+    "French",
+    "France"
+  ],
+  "relations": [
+    [
+      "croquet player",
+      "plays",
+      "croquet"
+    ],
+    [
+      "Marie Ohier",
+      "has nationality",
+      "French"
+    ],
+    [
+      "Marie Ohier",
+      "was born on",
+      "13 October 1853"
+    ],
+    [
+      "Marie Ohier",
+      "is a",
+      "croquet player"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "was born on",
+    "is a",
+    "plays"
+  ]
+}

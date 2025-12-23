@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Mathematics",
+    "Olga Bondareva",
+    "Economics",
+    "December 9, 1991"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "has professional field",
+      "Mathematics"
+    ],
+    [
+      "Olga Bondareva",
+      "has professional field",
+      "Economics"
+    ],
+    [
+      "Olga Bondareva",
+      "died on",
+      "December 9, 1991"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "has professional field"
+  ]
+}

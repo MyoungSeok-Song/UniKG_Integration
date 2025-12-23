@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Let It Breed",
+    "album",
+    "Turn Me On",
+    "35.1 minutes"
+  ],
+  "relations": [
+    [
+      "Let It Breed",
+      "precedes",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "is preceded by",
+      "Let It Breed"
+    ],
+    [
+      "Let It Breed",
+      "is an",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "is an",
+      "album"
+    ],
+    [
+      "Turn Me On",
+      "has runtime",
+      "35.1 minutes"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "has runtime",
+    "is preceded by",
+    "precedes"
+  ]
+}

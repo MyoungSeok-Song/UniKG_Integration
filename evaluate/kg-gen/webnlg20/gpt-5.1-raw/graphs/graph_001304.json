@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "noise rock",
+    "Turn Me On",
+    "The Honeymoon Killers",
+    "noise rock genre",
+    "American band",
+    "punk blues album",
+    "punk blues",
+    "album Turn Me On",
+    "album",
+    "genre"
+  ],
+  "relations": [
+    [
+      "punk blues album",
+      "is a type of",
+      "album"
+    ],
+    [
+      "noise rock genre",
+      "is a",
+      "genre"
+    ],
+    [
+      "noise rock genre",
+      "has style",
+      "noise rock"
+    ],
+    [
+      "album Turn Me On",
+      "is by",
+      "The Honeymoon Killers"
+    ],
+    [
+      "album Turn Me On",
+      "is a",
+      "album"
+    ],
+    [
+      "punk blues album",
+      "has genre",
+      "punk blues"
+    ],
+    [
+      "The Honeymoon Killers",
+      "is an",
+      "American band"
+    ],
+    [
+      "album Turn Me On",
+      "is",
+      "Turn Me On"
+    ],
+    [
+      "album Turn Me On",
+      "is in the",
+      "noise rock genre"
+    ],
+    [
+      "album Turn Me On",
+      "is a",
+      "punk blues album"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "is in the",
+    "is a",
+    "has genre",
+    "has style",
+    "is by",
+    "is",
+    "is a type of"
+  ]
+}

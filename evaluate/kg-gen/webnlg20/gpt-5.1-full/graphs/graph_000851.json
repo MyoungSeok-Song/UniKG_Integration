@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "Afterplay",
+    "Pools of Light",
+    "Expect a Miracle",
+    "instrumental album",
+    "Brian Kelly",
+    "total length of 54.56"
+  ],
+  "relations": [
+    [
+      "Pools of Light",
+      "has title",
+      "Pools of Light"
+    ],
+    [
+      "Expect a Miracle",
+      "has",
+      "total length of 54.56"
+    ],
+    [
+      "Expect a Miracle",
+      "has title",
+      "Expect a Miracle"
+    ],
+    [
+      "Expect a Miracle",
+      "was followed by",
+      "Afterplay"
+    ],
+    [
+      "Expect a Miracle",
+      "followed",
+      "Pools of Light"
+    ],
+    [
+      "Pools of Light",
+      "is an album by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "was produced by",
+      "Brian Kelly"
+    ],
+    [
+      "Expect a Miracle",
+      "is",
+      "instrumental album"
+    ],
+    [
+      "Afterplay",
+      "has title",
+      "Afterplay"
+    ],
+    [
+      "Afterplay",
+      "is an album by",
+      "Brian Kelly"
+    ],
+    [
+      "Brian Kelly",
+      "is the same as",
+      "Brian Kelly"
+    ]
+  ],
+  "edges": [
+    "is an album by",
+    "was produced by",
+    "is",
+    "has",
+    "has title",
+    "followed",
+    "was followed by",
+    "is the same as"
+  ]
+}

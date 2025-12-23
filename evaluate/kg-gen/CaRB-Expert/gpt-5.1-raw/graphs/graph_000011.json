@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "variolation",
+    "vaccination",
+    "China"
+  ],
+  "relations": [
+    [
+      "variolation",
+      "is early form of",
+      "vaccination"
+    ],
+    [
+      "variolation",
+      "was developed in",
+      "China"
+    ],
+    [
+      "vaccination",
+      "has early form",
+      "variolation"
+    ]
+  ],
+  "edges": [
+    "is early form of",
+    "has early form",
+    "was developed in"
+  ]
+}

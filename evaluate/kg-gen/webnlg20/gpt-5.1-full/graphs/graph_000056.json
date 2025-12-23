@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "Contributing Property",
+    "Maryland",
+    "Adams County",
+    "USA",
+    "Pennsylvania",
+    "Carroll County, Maryland",
+    "11th Mississippi Infantry Monument",
+    "Gettysburg"
+  ],
+  "relations": [
+    [
+      "Carroll County, Maryland",
+      "is located in",
+      "Maryland"
+    ],
+    [
+      "Gettysburg",
+      "is located in",
+      "USA"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "Adams County"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "USA"
+    ],
+    [
+      "Carroll County, Maryland",
+      "is located southeast of",
+      "Adams County"
+    ],
+    [
+      "Gettysburg",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "Adams County",
+      "has neighboring county to southeast",
+      "Carroll County, Maryland"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is categorized as",
+      "Contributing Property"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "Adams County",
+      "is located in",
+      "USA"
+    ],
+    [
+      "Gettysburg",
+      "is located in",
+      "Adams County"
+    ],
+    [
+      "11th Mississippi Infantry Monument",
+      "is located in",
+      "Gettysburg"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is categorized as",
+    "has neighboring county to southeast",
+    "is located southeast of"
+  ]
+}

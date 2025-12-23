@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Mikel Conrad",
+    "Oceania",
+    "film",
+    "United States",
+    "Untamed Women",
+    "1953",
+    "science fiction film"
+  ],
+  "relations": [
+    [
+      "Untamed Women",
+      "is a",
+      "science fiction film"
+    ],
+    [
+      "Untamed Women",
+      "setting",
+      "Oceania"
+    ],
+    [
+      "Untamed Women",
+      "stars",
+      "Mikel Conrad"
+    ],
+    [
+      "Untamed Women",
+      "release year",
+      "1953"
+    ],
+    [
+      "Untamed Women",
+      "country of origin",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "country of origin",
+    "release year",
+    "setting",
+    "is a",
+    "stars"
+  ]
+}

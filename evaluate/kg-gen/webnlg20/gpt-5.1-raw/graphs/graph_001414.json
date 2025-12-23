@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Nord",
+    "record label",
+    "Crucial blast",
+    "Year of No Light",
+    "album"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "made",
+      "Nord"
+    ],
+    [
+      "album",
+      "was released by",
+      "record label"
+    ],
+    [
+      "Nord",
+      "was released by",
+      "Crucial blast"
+    ],
+    [
+      "Crucial blast",
+      "is a",
+      "record label"
+    ],
+    [
+      "Nord",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was released by",
+    "made"
+  ]
+}

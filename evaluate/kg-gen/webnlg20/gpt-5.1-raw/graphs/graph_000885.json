@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "New Hampshire",
+    "California",
+    "test pilot"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "is a",
+      "test pilot"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "died in",
+    "is a",
+    "was born in"
+  ]
+}

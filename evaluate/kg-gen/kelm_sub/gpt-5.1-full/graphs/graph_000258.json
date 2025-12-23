@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "0.04856 square kilometre",
+    "area",
+    "Moho Caye"
+  ],
+  "relations": [
+    [
+      "area",
+      "equals",
+      "0.04856 square kilometre"
+    ],
+    [
+      "Moho Caye",
+      "has",
+      "area"
+    ],
+    [
+      "Moho Caye",
+      "has area",
+      "0.04856 square kilometre"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has area",
+    "equals"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "California",
+    "central California",
+    "San Joaquin Valley",
+    "Neogene Period",
+    "Santa Margarita Formation"
+  ],
+  "relations": [
+    [
+      "Santa Margarita Formation",
+      "is of geologic period",
+      "Neogene Period"
+    ],
+    [
+      "San Joaquin Valley",
+      "is in",
+      "central California"
+    ],
+    [
+      "central California",
+      "is part of",
+      "California"
+    ],
+    [
+      "Santa Margarita Formation",
+      "is in",
+      "San Joaquin Valley"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is of geologic period"
+  ]
+}

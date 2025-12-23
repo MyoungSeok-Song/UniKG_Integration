@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "village",
+    "Kainoor",
+    "India",
+    "Kerala",
+    "Thrissur district"
+  ],
+  "relations": [
+    [
+      "Kainoor",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Kainoor",
+      "is a",
+      "village"
+    ],
+    [
+      "Thrissur district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Kainoor",
+      "is in",
+      "Thrissur district"
+    ],
+    [
+      "Kainoor",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

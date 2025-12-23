@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Claus Lamm",
+    "1973",
+    "University of Vienna",
+    "Austria",
+    "The Man Who Stole the World",
+    "Lustenau"
+  ],
+  "relations": [
+    [
+      "Claus Lamm",
+      "was born in",
+      "Lustenau"
+    ],
+    [
+      "Lustenau",
+      "is located in",
+      "Austria"
+    ],
+    [
+      "Claus Lamm",
+      "is author of",
+      "The Man Who Stole the World"
+    ],
+    [
+      "Claus Lamm",
+      "was born in",
+      "1973"
+    ],
+    [
+      "Claus Lamm",
+      "was born in",
+      "Austria"
+    ],
+    [
+      "Claus Lamm",
+      "studied at",
+      "University of Vienna"
+    ]
+  ],
+  "edges": [
+    "studied at",
+    "is located in",
+    "is author of",
+    "was born in"
+  ]
+}

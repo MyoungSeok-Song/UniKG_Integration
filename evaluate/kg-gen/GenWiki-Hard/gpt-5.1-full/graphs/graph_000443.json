@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "1976",
+    "French microcar ( automobile ) manufacturer",
+    "Jean Bellier",
+    "Les Sables-d'Olonne",
+    "Société Bel Motors"
+  ],
+  "relations": [
+    [
+      "1976",
+      "established",
+      "Société Bel Motors"
+    ],
+    [
+      "Société Bel Motors",
+      "established",
+      "Jean Bellier"
+    ],
+    [
+      "Société Bel Motors",
+      "established",
+      "1976"
+    ],
+    [
+      "Les Sables-d'Olonne",
+      "established",
+      "Société Bel Motors"
+    ],
+    [
+      "Société Bel Motors",
+      "is a",
+      "French microcar ( automobile ) manufacturer"
+    ],
+    [
+      "Jean Bellier",
+      "established",
+      "Société Bel Motors"
+    ],
+    [
+      "Société Bel Motors",
+      "established",
+      "Les Sables-d'Olonne"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "established"
+  ]
+}

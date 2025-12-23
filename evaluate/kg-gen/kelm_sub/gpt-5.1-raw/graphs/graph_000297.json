@@ -1,0 +1,24 @@
+{
+  "entities": [
+    "human body",
+    "work",
+    "Kenneth Lalla",
+    "Kenneth Lalla's work"
+  ],
+  "relations": [
+    [
+      "Kenneth Lalla's work",
+      "is concerned with",
+      "human body"
+    ],
+    [
+      "Kenneth Lalla",
+      "has work",
+      "Kenneth Lalla's work"
+    ]
+  ],
+  "edges": [
+    "has work",
+    "is concerned with"
+  ]
+}

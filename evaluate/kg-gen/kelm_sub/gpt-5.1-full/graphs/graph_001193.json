@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "confectionery",
+    "honey",
+    "food",
+    "Sesame seed candy",
+    "sesame seed"
+  ],
+  "relations": [
+    [
+      "Sesame seed candy",
+      "is a type of",
+      "confectionery"
+    ],
+    [
+      "Sesame seed candy",
+      "is made with",
+      "honey"
+    ],
+    [
+      "Sesame seed candy",
+      "is a type of",
+      "food"
+    ]
+  ],
+  "edges": [
+    "is a type of",
+    "is made with"
+  ]
+}

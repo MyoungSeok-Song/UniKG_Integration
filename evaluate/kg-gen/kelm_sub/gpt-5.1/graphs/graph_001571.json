@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "rugby union",
+    "men's tournament",
+    "Bordeaux",
+    "rugby union player",
+    "May 20, 1973",
+    "France",
+    "Christophe Laussucq"
+  ],
+  "relations": [
+    [
+      "Christophe Laussucq",
+      "was born on",
+      "May 20, 1973"
+    ],
+    [
+      "Christophe Laussucq",
+      "was born on",
+      "Bordeaux"
+    ],
+    [
+      "Christophe Laussucq",
+      "was born on",
+      "France"
+    ],
+    [
+      "Christophe Laussucq",
+      "is a",
+      "rugby union player"
+    ],
+    [
+      "Christophe Laussucq",
+      "competed in",
+      "men's tournament"
+    ],
+    [
+      "rugby union player",
+      "is a type of",
+      "rugby union"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a type of",
+    "competed in",
+    "is a"
+  ]
+}

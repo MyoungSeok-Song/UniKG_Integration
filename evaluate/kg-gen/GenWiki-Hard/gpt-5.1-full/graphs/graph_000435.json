@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Karnataka",
+    "Agsur"
+  ],
+  "relations": [
+    [
+      "Agsur",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Agsur",
+      "is in",
+      "India"
+    ],
+    [
+      "Agsur",
+      "is a",
+      "village"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

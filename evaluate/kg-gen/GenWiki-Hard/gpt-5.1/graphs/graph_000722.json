@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "municipal council",
+    "state of Haryana",
+    "city",
+    "Ambala Sadar",
+    "Haryana",
+    "Ambala district",
+    "India"
+  ],
+  "relations": [
+    [
+      "Ambala Sadar",
+      "is in",
+      "Ambala district"
+    ],
+    [
+      "Ambala Sadar",
+      "is a",
+      "city"
+    ],
+    [
+      "state of Haryana",
+      "is a",
+      "Haryana"
+    ],
+    [
+      "state of Haryana",
+      "is in",
+      "India"
+    ],
+    [
+      "Ambala Sadar",
+      "is a",
+      "municipal council"
+    ],
+    [
+      "Ambala district",
+      "is in",
+      "state of Haryana"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "entities": [
+    "John Mills",
+    "1956",
+    "94 minutes",
+    "Gilbert Taylor",
+    "£282,838",
+    "It's Great to Be Young",
+    "duration of the film",
+    "lead role",
+    "cinematographer",
+    "film"
+  ],
+  "relations": [
+    [
+      "94 minutes",
+      "is",
+      "duration of the film"
+    ],
+    [
+      "It's Great to Be Young",
+      "received",
+      "£282,838"
+    ],
+    [
+      "It's Great to Be Young",
+      "release year",
+      "1956"
+    ],
+    [
+      "John Mills",
+      "had",
+      "lead role"
+    ],
+    [
+      "It's Great to Be Young",
+      "featured",
+      "John Mills"
+    ],
+    [
+      "duration of the film",
+      "equals",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "has duration",
+      "94 minutes"
+    ],
+    [
+      "It's Great to Be Young",
+      "had cinematographer",
+      "Gilbert Taylor"
+    ],
+    [
+      "It's Great to Be Young",
+      "instance of",
+      "film"
+    ],
+    [
+      "Gilbert Taylor",
+      "was",
+      "cinematographer"
+    ],
+    [
+      "John Mills",
+      "played in",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "release year",
+    "featured",
+    "received",
+    "equals",
+    "was",
+    "is",
+    "instance of",
+    "has duration",
+    "had cinematographer",
+    "played in",
+    "had"
+  ]
+}

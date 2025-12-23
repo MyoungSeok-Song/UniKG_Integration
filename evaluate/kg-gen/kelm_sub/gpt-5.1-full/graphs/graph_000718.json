@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "flowering plants",
+    "Mairia",
+    "Asteraceae",
+    "genus"
+  ],
+  "relations": [
+    [
+      "Mairia",
+      "is a",
+      "genus"
+    ],
+    [
+      "Mairia",
+      "is a genus of",
+      "flowering plants"
+    ],
+    [
+      "Mairia",
+      "is in",
+      "Asteraceae"
+    ]
+  ],
+  "edges": [
+    "is a genus of",
+    "is a",
+    "is in"
+  ]
+}

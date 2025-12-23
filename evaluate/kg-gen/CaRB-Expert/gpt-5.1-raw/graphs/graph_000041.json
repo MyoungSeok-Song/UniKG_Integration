@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "player",
+    "regular enemies",
+    "boss"
+  ],
+  "relations": [
+    [
+      "boss",
+      "is tougher than",
+      "regular enemies"
+    ],
+    [
+      "boss",
+      "is considerably larger than",
+      "regular enemies"
+    ],
+    [
+      "player",
+      "confronts",
+      "boss"
+    ]
+  ],
+  "edges": [
+    "confronts",
+    "is considerably larger than",
+    "is tougher than"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "kayaker",
+    "canoer",
+    "kayaking",
+    "Virág Balla",
+    "family name",
+    "Balla",
+    "human centered canoeing",
+    "canoeing",
+    "human centered kayaking"
+  ],
+  "relations": [
+    [
+      "Virág Balla",
+      "competes in",
+      "human centered kayaking"
+    ],
+    [
+      "Virág Balla",
+      "is a",
+      "canoer"
+    ],
+    [
+      "Virág Balla",
+      "is a",
+      "kayaker"
+    ],
+    [
+      "Virág Balla",
+      "has",
+      "family name"
+    ],
+    [
+      "Virág Balla",
+      "has family name",
+      "Balla"
+    ],
+    [
+      "Virág Balla",
+      "competes in",
+      "human centered canoeing"
+    ],
+    [
+      "family name",
+      "is",
+      "Balla"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has family name",
+    "is a",
+    "is",
+    "competes in"
+  ]
+}

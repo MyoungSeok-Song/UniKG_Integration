@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Telangana",
+    "Nalgonda district",
+    "Anumula"
+  ],
+  "relations": [
+    [
+      "Nalgonda district",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Anumula",
+      "is in",
+      "Telangana"
+    ],
+    [
+      "Nalgonda district",
+      "is in",
+      "India"
+    ],
+    [
+      "Anumula",
+      "is a",
+      "village"
+    ],
+    [
+      "Anumula",
+      "is in",
+      "India"
+    ],
+    [
+      "Anumula",
+      "is in",
+      "Nalgonda district"
+    ],
+    [
+      "Telangana",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

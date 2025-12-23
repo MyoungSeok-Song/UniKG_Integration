@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Bangalore",
+    "Acharya Institute of Technology",
+    "Visvesvaraya Technological University",
+    "president",
+    "B.M. Reddy"
+  ],
+  "relations": [
+    [
+      "Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "B.M. Reddy",
+      "is president of",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "Acharya Institute of Technology",
+      "is affiliated to",
+      "Visvesvaraya Technological University"
+    ]
+  ],
+  "edges": [
+    "is president of",
+    "is located in",
+    "is affiliated to"
+  ]
+}

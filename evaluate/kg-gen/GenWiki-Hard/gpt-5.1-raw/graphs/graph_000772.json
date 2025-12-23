@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Luftwaffe",
+    "World War II",
+    "Alfons Luczny",
+    "German",
+    "4 June 1894",
+    "general",
+    "12 August 1985"
+  ],
+  "relations": [
+    [
+      "Alfons Luczny",
+      "has nationality",
+      "German"
+    ],
+    [
+      "Alfons Luczny",
+      "was a",
+      "general"
+    ],
+    [
+      "Luftwaffe",
+      "participated in",
+      "World War II"
+    ],
+    [
+      "Alfons Luczny",
+      "served in",
+      "Luftwaffe"
+    ],
+    [
+      "Alfons Luczny",
+      "was born on",
+      "4 June 1894"
+    ],
+    [
+      "Alfons Luczny",
+      "served during",
+      "World War II"
+    ],
+    [
+      "Alfons Luczny",
+      "died on",
+      "12 August 1985"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was a",
+    "has nationality",
+    "participated in",
+    "died on",
+    "served during",
+    "served in"
+  ]
+}

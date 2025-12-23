@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Theater of Eternal music",
+    "The Velvet Underground",
+    "associated group",
+    "Bootleg Series Volume I: The Quine Tapes",
+    "The Velvet Underground band"
+  ],
+  "relations": [
+    [
+      "The Velvet Underground band",
+      "produced",
+      "Bootleg Series Volume I: The Quine Tapes"
+    ],
+    [
+      "associated group",
+      "called",
+      "Theater of Eternal music"
+    ],
+    [
+      "The Velvet Underground band",
+      "drew inspiration from",
+      "Theater of Eternal music"
+    ],
+    [
+      "The Velvet Underground band",
+      "drew inspiration from",
+      "associated group"
+    ]
+  ],
+  "edges": [
+    "drew inspiration from",
+    "called",
+    "produced"
+  ]
+}

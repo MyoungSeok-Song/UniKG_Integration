@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Toulaman River",
+    "Dominica",
+    "Saint Andrew Parish"
+  ],
+  "relations": [
+    [
+      "Saint Andrew Parish",
+      "is located in",
+      "Dominica"
+    ],
+    [
+      "Toulaman River",
+      "is found in",
+      "Dominica"
+    ],
+    [
+      "Toulaman River",
+      "is found in",
+      "Saint Andrew Parish"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is found in"
+  ]
+}

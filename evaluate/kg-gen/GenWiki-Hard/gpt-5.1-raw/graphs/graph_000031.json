@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Gwersyllt",
+    "North Wales",
+    "Wrexham",
+    "town of Wrexham",
+    "Gwersyllt railway station"
+  ],
+  "relations": [
+    [
+      "Gwersyllt railway station",
+      "serves",
+      "Gwersyllt"
+    ],
+    [
+      "town of Wrexham",
+      "is in",
+      "North Wales"
+    ],
+    [
+      "Wrexham",
+      "is in",
+      "North Wales"
+    ],
+    [
+      "Gwersyllt",
+      "is in",
+      "town of Wrexham"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "serves"
+  ]
+}

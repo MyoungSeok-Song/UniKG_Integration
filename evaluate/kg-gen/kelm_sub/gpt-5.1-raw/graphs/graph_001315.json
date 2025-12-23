@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Democratic Party",
+    "United States",
+    "Thomas",
+    "English",
+    "human being",
+    "Thomas Cunningham"
+  ],
+  "relations": [
+    [
+      "Thomas",
+      "speaks",
+      "English"
+    ],
+    [
+      "Democratic Party",
+      "is in country",
+      "United States"
+    ],
+    [
+      "Thomas Cunningham",
+      "is in country",
+      "United States"
+    ],
+    [
+      "Thomas Cunningham",
+      "is member of",
+      "Democratic Party"
+    ],
+    [
+      "Thomas Cunningham",
+      "is a",
+      "human being"
+    ],
+    [
+      "Thomas Cunningham",
+      "has name",
+      "Thomas"
+    ],
+    [
+      "Thomas Cunningham",
+      "speaks",
+      "English"
+    ]
+  ],
+  "edges": [
+    "speaks",
+    "has name",
+    "is member of",
+    "is a",
+    "is in country"
+  ]
+}

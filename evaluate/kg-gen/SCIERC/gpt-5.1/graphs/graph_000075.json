@@ -1,0 +1,176 @@
+{
+  "entities": [
+    "advantages of our method",
+    "statistical behavior of specific words",
+    "word as a correction unit",
+    "variety of methods for preparing a segmented corpus",
+    "raw corpus",
+    "decrease of productivity",
+    "application",
+    "experiments",
+    "segment the raw corpus automatically",
+    "model",
+    "general method",
+    "speech recognition accuracies",
+    "sentence-by-sentence error correction method",
+    "segmented corpus",
+    "positions in which the words in the list appear",
+    "language model adaptation methods",
+    "annotator",
+    "output sentences",
+    "word list",
+    "grammatically complicated positions",
+    "language models"
+  ],
+  "relations": [
+    [
+      "language model adaptation methods",
+      "are given",
+      "word list"
+    ],
+    [
+      "grammatically complicated positions",
+      "result in",
+      "decrease of productivity"
+    ],
+    [
+      "word as a correction unit",
+      "supports capturing",
+      "statistical behavior of specific words"
+    ],
+    [
+      "experiments",
+      "used",
+      "variety of methods for preparing a segmented corpus"
+    ],
+    [
+      "word as a correction unit",
+      "is used to correct",
+      "positions in which the words in the list appear"
+    ],
+    [
+      "variety of methods for preparing a segmented corpus",
+      "prepare",
+      "segmented corpus"
+    ],
+    [
+      "segment the raw corpus automatically",
+      "produces",
+      "output sentences"
+    ],
+    [
+      "annotator",
+      "encounters",
+      "grammatically complicated positions"
+    ],
+    [
+      "general method",
+      "consists of step",
+      "segment the raw corpus automatically"
+    ],
+    [
+      "positions in which the words in the list appear",
+      "are corrected using",
+      "word as a correction unit"
+    ],
+    [
+      "language models",
+      "were evaluated by",
+      "speech recognition accuracies"
+    ],
+    [
+      "segment the raw corpus automatically",
+      "uses",
+      "word list"
+    ],
+    [
+      "statistical behavior of specific words",
+      "is captured in",
+      "application"
+    ],
+    [
+      "segment the raw corpus automatically",
+      "produces",
+      "segmented corpus"
+    ],
+    [
+      "speech recognition accuracies",
+      "indicated",
+      "advantages of our method"
+    ],
+    [
+      "general method",
+      "builds",
+      "model"
+    ],
+    [
+      "model",
+      "is built from",
+      "segmented corpus"
+    ],
+    [
+      "sentence-by-sentence error correction method",
+      "result in",
+      "decrease of productivity"
+    ],
+    [
+      "sentence-by-sentence error correction method",
+      "involves",
+      "annotator"
+    ],
+    [
+      "language model adaptation methods",
+      "are given",
+      "raw corpus"
+    ],
+    [
+      "positions in which the words in the list appear",
+      "are associated with",
+      "word list"
+    ],
+    [
+      "experiments",
+      "compared",
+      "language models"
+    ],
+    [
+      "segment the raw corpus automatically",
+      "acts on",
+      "raw corpus"
+    ],
+    [
+      "experiments",
+      "showed",
+      "advantages of our method"
+    ],
+    [
+      "sentence-by-sentence error correction method",
+      "is applied to",
+      "output sentences"
+    ]
+  ],
+  "edges": [
+    "encounters",
+    "acts on",
+    "is captured in",
+    "builds",
+    "supports capturing",
+    "is used to correct",
+    "were evaluated by",
+    "compared",
+    "result in",
+    "prepare",
+    "used",
+    "are given",
+    "showed",
+    "consists of step",
+    "is applied to",
+    "indicated",
+    "are corrected using",
+    "involves",
+    "are associated with",
+    "uses",
+    "produces",
+    "is built from"
+  ]
+}

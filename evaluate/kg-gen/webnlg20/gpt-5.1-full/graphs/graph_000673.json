@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "producer",
+    "July 7th, 1944",
+    "89 minute",
+    "Anatole de Grunwald",
+    "music",
+    "film",
+    "English Without Tears",
+    "Nicholas Brodszky"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "is a",
+      "film"
+    ],
+    [
+      "English Without Tears",
+      "has music",
+      "music"
+    ],
+    [
+      "English Without Tears",
+      "has runtime",
+      "89 minute"
+    ],
+    [
+      "Anatole de Grunwald",
+      "is a",
+      "producer"
+    ],
+    [
+      "music",
+      "was composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "English Without Tears",
+      "was released on",
+      "July 7th, 1944"
+    ],
+    [
+      "film",
+      "has producer",
+      "Anatole de Grunwald"
+    ]
+  ],
+  "edges": [
+    "has producer",
+    "has runtime",
+    "was composed by",
+    "has music",
+    "was released on",
+    "is a"
+  ]
+}

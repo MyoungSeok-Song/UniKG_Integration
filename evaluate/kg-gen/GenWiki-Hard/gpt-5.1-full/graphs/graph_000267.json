@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "Indonesian",
+    "Australian-Indonesian parentage",
+    "Melbourne",
+    "Australia",
+    "6 March 2000",
+    "Indonesian expatriate",
+    "Maria Leeds",
+    "Luis Leeds",
+    "née Eni",
+    "Dean Leeds"
+  ],
+  "relations": [
+    [
+      "Dean Leeds",
+      "has parentage",
+      "Luis Leeds"
+    ],
+    [
+      "Australian-Indonesian parentage",
+      "has nationality",
+      "Australia"
+    ],
+    [
+      "Indonesian expatriate",
+      "has nationality",
+      "Indonesian"
+    ],
+    [
+      "Australian-Indonesian parentage",
+      "has nationality",
+      "Indonesian"
+    ],
+    [
+      "Luis Leeds",
+      "was born on",
+      "6 March 2000"
+    ],
+    [
+      "Luis Leeds",
+      "has parentage",
+      "Australian-Indonesian parentage"
+    ],
+    [
+      "Maria Leeds",
+      "has parentage",
+      "Luis Leeds"
+    ],
+    [
+      "Luis Leeds",
+      "was born on",
+      "Melbourne"
+    ],
+    [
+      "Dean Leeds",
+      "has nationality",
+      "Australia"
+    ],
+    [
+      "Maria Leeds",
+      "is",
+      "Indonesian expatriate"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "was born on",
+    "has parentage",
+    "is"
+  ]
+}

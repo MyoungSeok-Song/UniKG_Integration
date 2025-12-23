@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Ontario",
+    "Lake Temagami",
+    "northeastern Ontario",
+    "Lady Evelyn-Smoothwater Provincial Park",
+    "remote park",
+    "Canada"
+  ],
+  "relations": [
+    [
+      "Lady Evelyn-Smoothwater Provincial Park",
+      "is",
+      "remote park"
+    ],
+    [
+      "Lady Evelyn-Smoothwater Provincial Park",
+      "is near",
+      "Lake Temagami"
+    ],
+    [
+      "Lady Evelyn-Smoothwater Provincial Park",
+      "is in",
+      "northeastern Ontario"
+    ],
+    [
+      "Lady Evelyn-Smoothwater Provincial Park",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is near",
+    "is in"
+  ]
+}

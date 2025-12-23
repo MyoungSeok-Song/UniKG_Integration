@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "instruments",
+    "Post-metal music",
+    "synthesizers"
+  ],
+  "relations": [
+    [
+      "synthesizers",
+      "are among",
+      "instruments"
+    ],
+    [
+      "Post-metal music",
+      "uses",
+      "instruments"
+    ],
+    [
+      "Post-metal music",
+      "includes",
+      "synthesizers"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "are among",
+    "uses"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "entities": [
+    "Convolutional Neural Networks (CNN)",
+    "pose information",
+    "deep architectures",
+    "object pose estimation",
+    "object category representations",
+    "categorization of objects",
+    "object category recognition",
+    "large and challenging multi-view datasets",
+    "task of simultaneous object recognition and pose estimation",
+    "Object Recognition task",
+    "layers of various CNN models",
+    "Deep learning methods",
+    "view-invariant representation",
+    "distributed representations within CNNs",
+    "object pose information",
+    "different categories of objects",
+    "state-of-the-art",
+    "estimating object pose",
+    "CNN architectures"
+  ],
+  "relations": [
+    [
+      "estimating object pose",
+      "requires",
+      "pose information"
+    ],
+    [
+      "Object Recognition task",
+      "has dichotomy between",
+      "estimating object pose"
+    ],
+    [
+      "layers of various CNN models",
+      "are part of",
+      "CNN architectures"
+    ],
+    [
+      "object pose information",
+      "contradicts with",
+      "object category representations"
+    ],
+    [
+      "object pose estimation",
+      "receives less attention than",
+      "object category recognition"
+    ],
+    [
+      "task of simultaneous object recognition and pose estimation",
+      "includes",
+      "object pose estimation"
+    ],
+    [
+      "task of simultaneous object recognition and pose estimation",
+      "includes",
+      "object category recognition"
+    ],
+    [
+      "Object Recognition task",
+      "has dichotomy between",
+      "categorization of objects"
+    ],
+    [
+      "CNN architectures",
+      "are adapted to",
+      "task of simultaneous object recognition and pose estimation"
+    ],
+    [
+      "distributed representations within CNNs",
+      "represent",
+      "object pose information"
+    ],
+    [
+      "distributed representations within CNNs",
+      "represent",
+      "object category representations"
+    ],
+    [
+      "state-of-the-art",
+      "is outperformed on",
+      "large and challenging multi-view datasets"
+    ],
+    [
+      "Convolutional Neural Networks (CNN)",
+      "have",
+      "CNN architectures"
+    ],
+    [
+      "deep architectures",
+      "focus on",
+      "object category recognition"
+    ],
+    [
+      "large and challenging multi-view datasets",
+      "are used to evaluate against",
+      "state-of-the-art"
+    ],
+    [
+      "categorization of objects",
+      "necessitates",
+      "view-invariant representation"
+    ],
+    [
+      "Deep learning methods",
+      "achieve success in",
+      "object category recognition"
+    ],
+    [
+      "object pose estimation",
+      "uses",
+      "Deep learning methods"
+    ],
+    [
+      "estimating object pose",
+      "concerns",
+      "different categories of objects"
+    ],
+    [
+      "layers of various CNN models",
+      "contain",
+      "distributed representations within CNNs"
+    ]
+  ],
+  "edges": [
+    "necessitates",
+    "are used to evaluate against",
+    "includes",
+    "requires",
+    "has dichotomy between",
+    "receives less attention than",
+    "is outperformed on",
+    "represent",
+    "concerns",
+    "are adapted to",
+    "achieve success in",
+    "focus on",
+    "contain",
+    "contradicts with",
+    "are part of",
+    "have",
+    "uses"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Germany",
+    "Saxon Elbeland",
+    "Saxony",
+    "administrative territory"
+  ],
+  "relations": [
+    [
+      "Saxon Elbeland",
+      "is located in",
+      "administrative territory"
+    ],
+    [
+      "Saxony",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "administrative territory",
+      "of",
+      "Saxony"
+    ],
+    [
+      "administrative territory",
+      "of",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "of"
+  ]
+}

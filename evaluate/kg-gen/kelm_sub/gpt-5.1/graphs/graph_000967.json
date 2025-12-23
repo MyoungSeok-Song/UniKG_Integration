@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "village",
+    "Agnam Lidoubé",
+    "Senegal",
+    "Matam Department",
+    "human settlement"
+  ],
+  "relations": [
+    [
+      "Matam Department",
+      "is in",
+      "Senegal"
+    ],
+    [
+      "Agnam Lidoubé",
+      "is a",
+      "village"
+    ],
+    [
+      "Agnam Lidoubé",
+      "is in",
+      "Matam Department"
+    ],
+    [
+      "Agnam Lidoubé",
+      "is a",
+      "human settlement"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

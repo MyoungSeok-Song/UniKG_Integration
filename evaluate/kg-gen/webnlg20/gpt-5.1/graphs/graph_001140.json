@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Imagine",
+    "FIMI",
+    "FIMI certification",
+    "song Imagine",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "song Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Imagine",
+      "earned",
+      "FIMI certification"
+    ],
+    [
+      "song Imagine",
+      "earned",
+      "FIMI certification"
+    ]
+  ],
+  "edges": [
+    "earned",
+    "is by"
+  ]
+}

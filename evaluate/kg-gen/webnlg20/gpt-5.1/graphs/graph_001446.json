@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Liselotte Grschebina",
+    "German Empire",
+    "Karlsruhe",
+    "May 2, 1908",
+    "Oberbürgermeister"
+  ],
+  "relations": [
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "Karlsruhe"
+    ],
+    [
+      "Liselotte Grschebina",
+      "was born on",
+      "May 2, 1908"
+    ],
+    [
+      "Karlsruhe",
+      "is led by",
+      "Oberbürgermeister"
+    ],
+    [
+      "Karlsruhe",
+      "is part of",
+      "German Empire"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "was born on",
+    "is led by"
+  ]
+}

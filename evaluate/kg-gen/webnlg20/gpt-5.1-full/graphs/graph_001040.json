@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Bedford Aerodrome",
+    "Jonathan Palmer",
+    "Thurleigh",
+    "MotorSport Vision",
+    "2004"
+  ],
+  "relations": [
+    [
+      "MotorSport Vision",
+      "was founded in",
+      "2004"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "MotorSport Vision",
+      "was founded in",
+      "Jonathan Palmer"
+    ],
+    [
+      "MotorSport Vision",
+      "operates",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was founded in",
+    "operates"
+  ]
+}

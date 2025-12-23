@@ -1,0 +1,76 @@
+{
+  "entities": [
+    "hamlet",
+    "Ullswater",
+    "Cumbria",
+    "Howtown",
+    "Lake District",
+    "England",
+    "small harbour",
+    "east shore"
+  ],
+  "relations": [
+    [
+      "Howtown",
+      "is in",
+      "England"
+    ],
+    [
+      "Howtown",
+      "is in",
+      "Cumbria"
+    ],
+    [
+      "Cumbria",
+      "is in",
+      "England"
+    ],
+    [
+      "Howtown",
+      "is in",
+      "Lake District"
+    ],
+    [
+      "small harbour",
+      "is on",
+      "east shore"
+    ],
+    [
+      "Ullswater",
+      "is in",
+      "Lake District"
+    ],
+    [
+      "Howtown",
+      "is on",
+      "Ullswater"
+    ],
+    [
+      "Howtown",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Howtown",
+      "is situated at",
+      "small harbour"
+    ],
+    [
+      "east shore",
+      "is shore of",
+      "Ullswater"
+    ],
+    [
+      "Howtown",
+      "is on",
+      "east shore"
+    ]
+  ],
+  "edges": [
+    "is situated at",
+    "is shore of",
+    "is in",
+    "is a",
+    "is on"
+  ]
+}

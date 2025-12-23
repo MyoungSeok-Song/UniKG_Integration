@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "radio station",
+    "1939",
+    "WFVA",
+    "Virginia",
+    "United States",
+    "Centennial Broadcasting",
+    "The station"
+  ],
+  "relations": [
+    [
+      "The station",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "The station",
+      "refers to",
+      "WFVA"
+    ],
+    [
+      "The station",
+      "was started in",
+      "1939"
+    ],
+    [
+      "The station",
+      "is a",
+      "radio station"
+    ],
+    [
+      "WFVA",
+      "is a",
+      "radio station"
+    ],
+    [
+      "WFVA",
+      "is owned by",
+      "Centennial Broadcasting"
+    ],
+    [
+      "Virginia",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WFVA",
+      "is located in",
+      "Virginia"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "refers to",
+    "was started in",
+    "is located in",
+    "is a"
+  ]
+}

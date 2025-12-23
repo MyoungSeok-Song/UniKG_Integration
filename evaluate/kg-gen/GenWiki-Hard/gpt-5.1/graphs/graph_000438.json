@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Payariq District",
+    "Samarqand Region",
+    "Uzbekistan",
+    "capital",
+    "Payariq",
+    "district"
+  ],
+  "relations": [
+    [
+      "capital",
+      "is a",
+      "Payariq"
+    ],
+    [
+      "Samarqand Region",
+      "is in",
+      "Uzbekistan"
+    ],
+    [
+      "Payariq District",
+      "is a district of",
+      "Samarqand Region"
+    ],
+    [
+      "Payariq District",
+      "has capital",
+      "Payariq"
+    ],
+    [
+      "Payariq District",
+      "is a",
+      "district"
+    ],
+    [
+      "Payariq District",
+      "is in",
+      "Uzbekistan"
+    ]
+  ],
+  "edges": [
+    "has capital",
+    "is a district of",
+    "is a",
+    "is in"
+  ]
+}

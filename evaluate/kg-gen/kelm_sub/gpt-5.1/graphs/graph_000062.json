@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Elo rating",
+    "2440",
+    "Zhou Weiqi"
+  ],
+  "relations": [
+    [
+      "Zhou Weiqi",
+      "has",
+      "Elo rating"
+    ],
+    [
+      "Zhou Weiqi",
+      "has Elo rating",
+      "2440"
+    ],
+    [
+      "Elo rating",
+      "has value",
+      "2440"
+    ]
+  ],
+  "edges": [
+    "has value",
+    "has",
+    "has Elo rating"
+  ]
+}

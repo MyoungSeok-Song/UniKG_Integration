@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "April 1990",
+    "Dangaioh",
+    "Japan",
+    "PC-8801",
+    "adventure game"
+  ],
+  "relations": [
+    [
+      "adventure game",
+      "was released in",
+      "April 1990"
+    ],
+    [
+      "Dangaioh",
+      "has associated work",
+      "adventure game"
+    ],
+    [
+      "adventure game",
+      "was released for",
+      "PC-8801"
+    ],
+    [
+      "adventure game",
+      "was released in",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "was released for",
+    "has associated work",
+    "was released in"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Dana",
+    "woman",
+    "Alberta",
+    "Canada",
+    "curler",
+    "St. Albert, Alberta",
+    "February 25, 1987",
+    "Dana Ferguson",
+    "Canadian curler"
+  ],
+  "relations": [
+    [
+      "Dana Ferguson",
+      "was born on",
+      "February 25, 1987"
+    ],
+    [
+      "Dana",
+      "is the name of",
+      "woman"
+    ],
+    [
+      "St. Albert, Alberta",
+      "is in",
+      "Alberta"
+    ],
+    [
+      "Canadian curler",
+      "is a",
+      "curler"
+    ],
+    [
+      "Dana Ferguson",
+      "was born in",
+      "St. Albert, Alberta"
+    ],
+    [
+      "woman",
+      "is a",
+      "curler"
+    ],
+    [
+      "Dana Ferguson",
+      "is a",
+      "Canadian curler"
+    ]
+  ],
+  "edges": [
+    "is the name of",
+    "was born in",
+    "is a",
+    "is in",
+    "was born on"
+  ]
+}

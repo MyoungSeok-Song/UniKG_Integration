@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "United Kingdom",
+    "Metropolitan Borough of St Helens",
+    "train station",
+    "Sutton Oak railway station",
+    "St Helens"
+  ],
+  "relations": [
+    [
+      "Metropolitan Borough of St Helens",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Sutton Oak railway station",
+      "is in",
+      "Metropolitan Borough of St Helens"
+    ],
+    [
+      "Sutton Oak railway station",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Sutton Oak railway station",
+      "is a",
+      "train station"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

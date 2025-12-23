@@ -1,0 +1,140 @@
+{
+  "entities": [
+    "system combination",
+    "SemCor data set",
+    "results",
+    "Combination methods",
+    "SemCor",
+    "Senseval-3",
+    "state-of-the-art",
+    "arbiter-based combination strategies",
+    "diverse pool of unsupervised WSD systems",
+    "system performance",
+    "unsupervised WSD",
+    "voting-based combination strategies",
+    "Senseval-3 data set",
+    "Experiments",
+    "raw text",
+    "ensembles",
+    "predominant senses"
+  ],
+  "relations": [
+    [
+      "system combination",
+      "is used for",
+      "unsupervised WSD"
+    ],
+    [
+      "Combination methods",
+      "improve",
+      "system performance"
+    ],
+    [
+      "Experiments",
+      "use",
+      "Senseval-3"
+    ],
+    [
+      "predominant senses",
+      "are derived automatically from",
+      "raw text"
+    ],
+    [
+      "voting-based combination strategies",
+      "operate over",
+      "diverse pool of unsupervised WSD systems"
+    ],
+    [
+      "Experiments",
+      "use",
+      "SemCor"
+    ],
+    [
+      "Experiments",
+      "use",
+      "Senseval-3 data set"
+    ],
+    [
+      "arbiter-based combination strategies",
+      "operate over",
+      "diverse pool of unsupervised WSD systems"
+    ],
+    [
+      "Combination methods",
+      "rely on",
+      "predominant senses"
+    ],
+    [
+      "results",
+      "are better than",
+      "state-of-the-art"
+    ],
+    [
+      "Senseval-3 data set",
+      "corresponds to",
+      "Senseval-3"
+    ],
+    [
+      "system combination",
+      "provides benefits for",
+      "unsupervised WSD"
+    ],
+    [
+      "Experiments",
+      "use",
+      "SemCor data set"
+    ],
+    [
+      "ensembles",
+      "yield better results than",
+      "state-of-the-art"
+    ],
+    [
+      "SemCor data set",
+      "corresponds to",
+      "SemCor"
+    ],
+    [
+      "ensembles",
+      "yield significantly better",
+      "results"
+    ],
+    [
+      "Experiments",
+      "demonstrate that",
+      "ensembles"
+    ],
+    [
+      "voting-based combination strategies",
+      "are investigated together with",
+      "arbiter-based combination strategies"
+    ],
+    [
+      "ensembles",
+      "yield",
+      "results"
+    ],
+    [
+      "Combination methods",
+      "are an effective way of improving",
+      "system performance"
+    ]
+  ],
+  "edges": [
+    "are derived automatically from",
+    "rely on",
+    "yield",
+    "demonstrate that",
+    "are an effective way of improving",
+    "operate over",
+    "are better than",
+    "are investigated together with",
+    "use",
+    "is used for",
+    "corresponds to",
+    "yield significantly better",
+    "yield better results than",
+    "improve",
+    "provides benefits for"
+  ]
+}

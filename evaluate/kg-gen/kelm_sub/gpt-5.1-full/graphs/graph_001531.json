@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Los Angeles",
+    "Nikki Reed",
+    "American",
+    "screenwriter",
+    "May 17th 1988",
+    "film actress"
+  ],
+  "relations": [
+    [
+      "Nikki Reed",
+      "was born in",
+      "Los Angeles"
+    ],
+    [
+      "Nikki Reed",
+      "is",
+      "American"
+    ],
+    [
+      "Nikki Reed",
+      "is",
+      "screenwriter"
+    ],
+    [
+      "Nikki Reed",
+      "is",
+      "film actress"
+    ],
+    [
+      "Nikki Reed",
+      "was born in",
+      "May 17th 1988"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was born in"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "watercourse",
+    "river",
+    "Forchheim district",
+    "Ailsbach",
+    "Püttlach",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Ailsbach",
+      "is in",
+      "Forchheim district"
+    ],
+    [
+      "Ailsbach",
+      "is a",
+      "watercourse"
+    ],
+    [
+      "Ailsbach",
+      "is a",
+      "river"
+    ],
+    [
+      "Forchheim district",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Ailsbach",
+      "flows into",
+      "Püttlach"
+    ]
+  ],
+  "edges": [
+    "flows into",
+    "is a",
+    "is in"
+  ]
+}

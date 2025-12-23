@@ -1,0 +1,72 @@
+{
+  "entities": [
+    "census village",
+    "Savoi Verem",
+    "India",
+    "Goa",
+    "Ponda taluk",
+    "North Goa district",
+    "state of Goa"
+  ],
+  "relations": [
+    [
+      "Savoi Verem",
+      "is in",
+      "North Goa district"
+    ],
+    [
+      "Ponda taluk",
+      "is in",
+      "North Goa district"
+    ],
+    [
+      "Savoi Verem",
+      "is in",
+      "India"
+    ],
+    [
+      "Savoi Verem",
+      "is in",
+      "Ponda taluk"
+    ],
+    [
+      "Savoi Verem",
+      "is in",
+      "state of Goa"
+    ],
+    [
+      "Ponda taluk",
+      "is in",
+      "India"
+    ],
+    [
+      "Ponda taluk",
+      "is in",
+      "state of Goa"
+    ],
+    [
+      "North Goa district",
+      "is in",
+      "India"
+    ],
+    [
+      "North Goa district",
+      "is in",
+      "state of Goa"
+    ],
+    [
+      "state of Goa",
+      "is in",
+      "India"
+    ],
+    [
+      "Savoi Verem",
+      "is",
+      "census village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is"
+  ]
+}

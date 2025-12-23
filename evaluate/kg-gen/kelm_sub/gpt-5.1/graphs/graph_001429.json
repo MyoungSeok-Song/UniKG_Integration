@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "village",
+    "India",
+    "Malappuram district",
+    "human settlement",
+    "Veliyankode",
+    "Kerala"
+  ],
+  "relations": [
+    [
+      "Malappuram district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Veliyankode",
+      "is in",
+      "Malappuram district"
+    ],
+    [
+      "Veliyankode",
+      "is a",
+      "human settlement"
+    ],
+    [
+      "Veliyankode",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

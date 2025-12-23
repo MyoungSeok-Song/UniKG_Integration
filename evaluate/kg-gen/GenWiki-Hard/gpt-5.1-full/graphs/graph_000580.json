@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "West Yorkshire",
+    "Don Froggett",
+    "West Riding of Yorkshire",
+    "Wakefield",
+    "England"
+  ],
+  "relations": [
+    [
+      "Wakefield",
+      "is in",
+      "West Yorkshire"
+    ],
+    [
+      "West Yorkshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Wakefield",
+      "is in",
+      "England"
+    ],
+    [
+      "Wakefield",
+      "is in",
+      "West Riding of Yorkshire"
+    ],
+    [
+      "Don Froggett",
+      "was born in",
+      "England"
+    ],
+    [
+      "West Riding of Yorkshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Don Froggett",
+      "died in",
+      "West Yorkshire"
+    ],
+    [
+      "Don Froggett",
+      "was born in",
+      "West Riding of Yorkshire"
+    ],
+    [
+      "Don Froggett",
+      "was born in",
+      "Wakefield"
+    ],
+    [
+      "Don Froggett",
+      "died in",
+      "England"
+    ],
+    [
+      "Don Froggett",
+      "died in",
+      "Wakefield"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "died in",
+    "is in"
+  ]
+}

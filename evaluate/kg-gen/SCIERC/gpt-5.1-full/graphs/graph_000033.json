@@ -1,0 +1,212 @@
+{
+  "entities": [
+    "correlation-based information",
+    "Multiple Instance Learning (MIL)",
+    "correspondences between static cameras",
+    "camera handoff",
+    "state-of-the-art approaches",
+    "static cameras",
+    "model transfer",
+    "PTZ cameras",
+    "previous approaches",
+    "MAP estimation framework",
+    "incoming imagery",
+    "loose registration",
+    "appearance information",
+    "geometric information",
+    "logistic softmax function",
+    "typical outdoor surveillance settings",
+    "limitations",
+    "multiple PTZ camera sequences",
+    "master",
+    "wide-area surveillance scenarios",
+    "covariance-based region features",
+    "novel approach",
+    "target",
+    "slave camera",
+    "objects"
+  ],
+  "relations": [
+    [
+      "novel approach",
+      "is evaluated in",
+      "typical outdoor surveillance settings"
+    ],
+    [
+      "Multiple Instance Learning (MIL)",
+      "is based on",
+      "logistic softmax function"
+    ],
+    [
+      "correlation-based information",
+      "uses",
+      "correspondences between static cameras"
+    ],
+    [
+      "wide-area surveillance scenarios",
+      "includes",
+      "PTZ cameras"
+    ],
+    [
+      "novel approach",
+      "avoids need to perform",
+      "model transfer"
+    ],
+    [
+      "multiple PTZ camera sequences",
+      "occur in",
+      "typical outdoor surveillance settings"
+    ],
+    [
+      "novel approach",
+      "uses",
+      "wide-area surveillance scenarios"
+    ],
+    [
+      "slave camera",
+      "bootstraps itself from",
+      "incoming imagery"
+    ],
+    [
+      "Multiple Instance Learning (MIL)",
+      "is within",
+      "MAP estimation framework"
+    ],
+    [
+      "previous approaches",
+      "relied on",
+      "appearance information"
+    ],
+    [
+      "appearance information",
+      "uses",
+      "correspondences between static cameras"
+    ],
+    [
+      "previous approaches",
+      "are not extendable to",
+      "PTZ cameras"
+    ],
+    [
+      "novel approach",
+      "is compared with",
+      "state-of-the-art approaches"
+    ],
+    [
+      "previous approaches",
+      "are not extendable to",
+      "wide-area surveillance scenarios"
+    ],
+    [
+      "camera handoff",
+      "uses",
+      "wide-area surveillance scenarios"
+    ],
+    [
+      "geometric information",
+      "uses",
+      "correspondences between static cameras"
+    ],
+    [
+      "slave camera",
+      "follows",
+      "target"
+    ],
+    [
+      "correspondences between static cameras",
+      "involve",
+      "static cameras"
+    ],
+    [
+      "Multiple Instance Learning (MIL)",
+      "uses",
+      "covariance-based region features"
+    ],
+    [
+      "slave camera",
+      "uses",
+      "loose registration"
+    ],
+    [
+      "previous approaches",
+      "relied on",
+      "correlation-based information"
+    ],
+    [
+      "novel approach",
+      "associates across",
+      "PTZ cameras"
+    ],
+    [
+      "novel approach",
+      "uses",
+      "camera handoff"
+    ],
+    [
+      "previous approaches",
+      "have",
+      "limitations"
+    ],
+    [
+      "novel approach",
+      "circumvents problems faced by",
+      "previous approaches"
+    ],
+    [
+      "Multiple Instance Learning (MIL)",
+      "is",
+      "Multiple Instance Learning (MIL)"
+    ],
+    [
+      "novel approach",
+      "associates",
+      "objects"
+    ],
+    [
+      "previous approaches",
+      "relied on",
+      "geometric information"
+    ],
+    [
+      "logistic softmax function",
+      "is of",
+      "covariance-based region features"
+    ],
+    [
+      "loose registration",
+      "is with",
+      "master"
+    ],
+    [
+      "novel approach",
+      "is demonstrated with",
+      "multiple PTZ camera sequences"
+    ],
+    [
+      "novel approach",
+      "includes",
+      "Multiple Instance Learning (MIL)"
+    ]
+  ],
+  "edges": [
+    "involve",
+    "are not extendable to",
+    "circumvents problems faced by",
+    "is demonstrated with",
+    "is of",
+    "is",
+    "have",
+    "is within",
+    "is evaluated in",
+    "includes",
+    "is compared with",
+    "occur in",
+    "is with",
+    "follows",
+    "uses",
+    "is based on",
+    "associates",
+    "avoids need to perform",
+    "associates across"
+  ]
+}

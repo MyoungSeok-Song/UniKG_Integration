@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "village",
+    "Bihar state",
+    "Saharsa district",
+    "India",
+    "Bihar",
+    "Bariahi",
+    "Saharsa"
+  ],
+  "relations": [
+    [
+      "Bariahi",
+      "is in",
+      "India"
+    ],
+    [
+      "Bihar state",
+      "is in",
+      "India"
+    ],
+    [
+      "Bariahi",
+      "is in",
+      "Saharsa district"
+    ],
+    [
+      "Bariahi",
+      "is in",
+      "Bihar state"
+    ],
+    [
+      "Saharsa district",
+      "is in",
+      "Bihar state"
+    ],
+    [
+      "Bariahi",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

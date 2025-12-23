@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Temple Hill",
+    "Canada",
+    "Alberta",
+    "County of Warner Number 5"
+  ],
+  "relations": [
+    [
+      "County of Warner Number 5",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Temple Hill",
+      "is located in",
+      "County of Warner Number 5"
+    ],
+    [
+      "Temple Hill",
+      "is located in",
+      "Alberta"
+    ],
+    [
+      "Alberta",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "County of Warner Number 5",
+      "is located in",
+      "Alberta"
+    ],
+    [
+      "Temple Hill",
+      "is located in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is located in"
+  ]
+}

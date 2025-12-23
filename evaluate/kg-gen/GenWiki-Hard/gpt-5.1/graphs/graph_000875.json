@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "live EP",
+    "1995",
+    "Greek artist",
+    "Zontana Stous Vrahous",
+    "Eleftheria Arvanitaki"
+  ],
+  "relations": [
+    [
+      "Zontana Stous Vrahous",
+      "is by",
+      "Greek artist"
+    ],
+    [
+      "Eleftheria Arvanitaki",
+      "is a",
+      "Greek artist"
+    ],
+    [
+      "Zontana Stous Vrahous",
+      "is by",
+      "Eleftheria Arvanitaki"
+    ],
+    [
+      "Zontana Stous Vrahous",
+      "is a",
+      "live EP"
+    ],
+    [
+      "Zontana Stous Vrahous",
+      "was released in",
+      "1995"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is by",
+    "is a"
+  ]
+}

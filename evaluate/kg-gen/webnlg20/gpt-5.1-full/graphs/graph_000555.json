@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "John N. Dempsey",
+    "Casey Ribicoff",
+    "USA",
+    "Abraham Ribicoff"
+  ],
+  "relations": [
+    [
+      "Abraham Ribicoff",
+      "was married to",
+      "Casey Ribicoff"
+    ],
+    [
+      "Abraham Ribicoff",
+      "was born in",
+      "USA"
+    ],
+    [
+      "Abraham Ribicoff",
+      "was succeeded by",
+      "John N. Dempsey"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was married to",
+    "was succeeded by"
+  ]
+}

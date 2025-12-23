@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Tehran",
+    "keyboard",
+    "Brian Wayy",
+    "human being",
+    "songwriter"
+  ],
+  "relations": [
+    [
+      "Brian Wayy",
+      "is a",
+      "human being"
+    ],
+    [
+      "Brian Wayy",
+      "plays",
+      "keyboard"
+    ],
+    [
+      "Brian Wayy",
+      "is a",
+      "songwriter"
+    ],
+    [
+      "Brian Wayy",
+      "was born in",
+      "Tehran"
+    ]
+  ],
+  "edges": [
+    "plays",
+    "was born in",
+    "is a"
+  ]
+}

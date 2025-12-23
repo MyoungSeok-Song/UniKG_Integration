@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "London",
+    "Broadcasting House",
+    "BBC programme",
+    "BBC",
+    "Bananaman",
+    "Bill Oddie"
+  ],
+  "relations": [
+    [
+      "BBC programme",
+      "called",
+      "Bananaman"
+    ],
+    [
+      "Bananaman",
+      "is a",
+      "BBC programme"
+    ],
+    [
+      "BBC",
+      "based in",
+      "London"
+    ],
+    [
+      "Broadcasting House",
+      "located in",
+      "London"
+    ],
+    [
+      "BBC",
+      "based in",
+      "Broadcasting House"
+    ],
+    [
+      "Bill Oddie",
+      "stars in",
+      "Bananaman"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "is a",
+    "called",
+    "stars in",
+    "based in"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "Universal Music Group",
+    "Polydor Records",
+    "The Bootleg Series Volume 1: The Quine Tapes",
+    "Squeeze",
+    "rock music genre",
+    "The Quine Tapes",
+    "October 16, 2001",
+    "The Velvet Underground"
+  ],
+  "relations": [
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "has artist",
+      "The Velvet Underground"
+    ],
+    [
+      "The Velvet Underground",
+      "is of genre",
+      "rock music genre"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Polydor Records"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Universal Music Group"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "October 16, 2001"
+    ],
+    [
+      "The Velvet Underground",
+      "is also known as",
+      "The Velvet Underground"
+    ],
+    [
+      "The Quine Tapes",
+      "was preceded by",
+      "Squeeze"
+    ],
+    [
+      "Squeeze",
+      "is by",
+      "The Velvet Underground"
+    ],
+    [
+      "The Bootleg Series Volume 1: The Quine Tapes",
+      "has alternative title",
+      "The Quine Tapes"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is by",
+    "was released by",
+    "has artist",
+    "is of genre",
+    "has alternative title",
+    "was preceded by"
+  ]
+}

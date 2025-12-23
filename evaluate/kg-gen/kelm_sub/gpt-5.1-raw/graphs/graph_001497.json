@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Nectarinia moreaui",
+    "near threatened species",
+    "taxon",
+    "Cinnyris",
+    "Moreau's sunbird",
+    "sunbird",
+    "parent taxon"
+  ],
+  "relations": [
+    [
+      "sunbird",
+      "has parent taxon",
+      "Cinnyris"
+    ],
+    [
+      "Moreau's sunbird",
+      "is a",
+      "near threatened species"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "sunbird"
+    ],
+    [
+      "Moreau's sunbird",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Moreau's sunbird",
+      "contains synonym",
+      "Nectarinia moreaui"
+    ]
+  ],
+  "edges": [
+    "has parent taxon",
+    "contains synonym",
+    "is a",
+    "of"
+  ]
+}

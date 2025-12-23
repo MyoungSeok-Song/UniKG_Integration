@@ -1,0 +1,204 @@
+{
+  "entities": [
+    "continuous pen motion",
+    "matching of cursive scripts",
+    "estimation",
+    "general pen trajectory",
+    "slow modulations",
+    "on-line handwriting",
+    "phase lags",
+    "recognition",
+    "complete cursive handwriting recognition",
+    "quantization",
+    "two coupled oscillations",
+    "word spotting",
+    "model parameters",
+    "dynamic representation",
+    "discrete motor control representation",
+    "writing intelligibility",
+    "modulation",
+    "general procedure",
+    "parameters",
+    "simple cycloidal pen motion",
+    "arbitrary handwriting",
+    "quantized levels",
+    "model",
+    "on-line cursive handwriting analysis",
+    "model-based approach",
+    "small number of values",
+    "cycloidal motion parameters",
+    "experiments",
+    "amplitudes",
+    "constant linear drift",
+    "cursive scripts",
+    "line of the writing",
+    "two oscillators"
+  ],
+  "relations": [
+    [
+      "general procedure",
+      "applies to",
+      "estimation"
+    ],
+    [
+      "model-based approach",
+      "targets",
+      "on-line cursive handwriting analysis"
+    ],
+    [
+      "discrete motor control representation",
+      "represents",
+      "continuous pen motion"
+    ],
+    [
+      "model",
+      "concerns",
+      "on-line handwriting"
+    ],
+    [
+      "amplitudes",
+      "are properties of",
+      "two oscillators"
+    ],
+    [
+      "matching of cursive scripts",
+      "applies to",
+      "cursive scripts"
+    ],
+    [
+      "constant linear drift",
+      "along",
+      "line of the writing"
+    ],
+    [
+      "general procedure",
+      "applies to",
+      "arbitrary handwriting"
+    ],
+    [
+      "estimation",
+      "applies to",
+      "cycloidal motion parameters"
+    ],
+    [
+      "slow modulations",
+      "applies to",
+      "phase lags"
+    ],
+    [
+      "discrete motor control representation",
+      "enables",
+      "word spotting"
+    ],
+    [
+      "general procedure",
+      "applies to",
+      "quantization"
+    ],
+    [
+      "quantization",
+      "applies to",
+      "cycloidal motion parameters"
+    ],
+    [
+      "slow modulations",
+      "applies to",
+      "amplitudes"
+    ],
+    [
+      "quantized levels",
+      "are levels of",
+      "model parameters"
+    ],
+    [
+      "simple cycloidal pen motion",
+      "is described by",
+      "two coupled oscillations"
+    ],
+    [
+      "dynamic representation",
+      "applies to",
+      "complete cursive handwriting recognition"
+    ],
+    [
+      "general procedure",
+      "produces",
+      "discrete motor control representation"
+    ],
+    [
+      "experiments",
+      "indicate potential of",
+      "dynamic representation"
+    ],
+    [
+      "modulation",
+      "of",
+      "simple cycloidal pen motion"
+    ],
+    [
+      "discrete motor control representation",
+      "is via",
+      "quantized levels"
+    ],
+    [
+      "phase lags",
+      "are properties of",
+      "two oscillators"
+    ],
+    [
+      "model-based approach",
+      "targets",
+      "recognition"
+    ],
+    [
+      "simple cycloidal pen motion",
+      "has",
+      "constant linear drift"
+    ],
+    [
+      "slow modulations",
+      "encode",
+      "general pen trajectory"
+    ],
+    [
+      "on-line handwriting",
+      "is considered as",
+      "modulation"
+    ],
+    [
+      "small number of values",
+      "preserve",
+      "writing intelligibility"
+    ],
+    [
+      "parameters",
+      "are quantized into",
+      "small number of values"
+    ],
+    [
+      "discrete motor control representation",
+      "enables",
+      "matching of cursive scripts"
+    ]
+  ],
+  "edges": [
+    "are properties of",
+    "produces",
+    "are levels of",
+    "represents",
+    "applies to",
+    "is described by",
+    "along",
+    "indicate potential of",
+    "encode",
+    "of",
+    "has",
+    "targets",
+    "is considered as",
+    "concerns",
+    "are quantized into",
+    "is via",
+    "preserve",
+    "enables"
+  ]
+}

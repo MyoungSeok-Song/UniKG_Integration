@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "birth name",
+    "Olga Nikolaevna Bondareva",
+    "Olga Bondareva"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "has birth name",
+      "Olga Nikolaevna Bondareva"
+    ],
+    [
+      "Olga Nikolaevna Bondareva",
+      "is birth name of",
+      "Olga Bondareva"
+    ]
+  ],
+  "edges": [
+    "is birth name of",
+    "has birth name"
+  ]
+}

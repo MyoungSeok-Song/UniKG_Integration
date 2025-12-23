@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Rossini",
+    "Italian",
+    "coloratura soprano music",
+    "piano",
+    "soprano",
+    "Toti Dal Monte",
+    "cycle Rossini"
+  ],
+  "relations": [
+    [
+      "Toti Dal Monte",
+      "plays",
+      "piano"
+    ],
+    [
+      "cycle Rossini",
+      "is related to",
+      "Rossini"
+    ],
+    [
+      "Toti Dal Monte",
+      "is a",
+      "soprano"
+    ],
+    [
+      "Toti Dal Monte",
+      "was a participant in",
+      "cycle Rossini"
+    ],
+    [
+      "Toti Dal Monte",
+      "can perform",
+      "coloratura soprano music"
+    ],
+    [
+      "Toti Dal Monte",
+      "speaks",
+      "Italian"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "can perform",
+    "plays",
+    "is related to",
+    "speaks",
+    "was a participant in"
+  ]
+}

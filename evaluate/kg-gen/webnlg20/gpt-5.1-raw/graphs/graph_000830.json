@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "ALCO RS-3",
+    "12 cylinders",
+    "V12 engine",
+    "17068.8 millimetres"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "has engine type",
+      "V12 engine"
+    ],
+    [
+      "ALCO RS-3",
+      "has",
+      "12 cylinders"
+    ],
+    [
+      "ALCO RS-3",
+      "has length",
+      "17068.8 millimetres"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has engine type",
+    "has length"
+  ]
+}

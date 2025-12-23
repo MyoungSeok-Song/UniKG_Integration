@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "radio station",
+    "WESB",
+    "Pennsylvania",
+    "United States",
+    "1947"
+  ],
+  "relations": [
+    [
+      "WESB",
+      "is a",
+      "radio station"
+    ],
+    [
+      "Pennsylvania",
+      "is in",
+      "United States"
+    ],
+    [
+      "WESB",
+      "was founded in",
+      "1947"
+    ],
+    [
+      "WESB",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WESB",
+      "is located in",
+      "Pennsylvania"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is in",
+    "is a",
+    "was founded in"
+  ]
+}

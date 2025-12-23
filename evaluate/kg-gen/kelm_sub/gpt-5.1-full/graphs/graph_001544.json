@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Dark Lotus",
+    "hip hop band",
+    "Psychopathic Records",
+    "Insane Clown Posse",
+    "1999",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Dark Lotus",
+      "is signed to",
+      "Psychopathic Records"
+    ],
+    [
+      "Dark Lotus",
+      "was formed in",
+      "1999"
+    ],
+    [
+      "Dark Lotus",
+      "is a",
+      "hip hop band"
+    ],
+    [
+      "Dark Lotus",
+      "was formed in",
+      "United States"
+    ],
+    [
+      "Dark Lotus",
+      "is part of",
+      "Insane Clown Posse"
+    ]
+  ],
+  "edges": [
+    "was formed in",
+    "is a",
+    "is signed to",
+    "is part of"
+  ]
+}

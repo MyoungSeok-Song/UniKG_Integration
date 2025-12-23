@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Eastern European Summer Time",
+    "Istanbul",
+    "Nurhan Atasoy",
+    "Turkey"
+  ],
+  "relations": [
+    [
+      "Istanbul",
+      "is in",
+      "Turkey"
+    ],
+    [
+      "Istanbul",
+      "is in time zone",
+      "Eastern European Summer Time"
+    ],
+    [
+      "Eastern European Summer Time",
+      "is time zone of",
+      "Istanbul"
+    ],
+    [
+      "Turkey",
+      "contains city",
+      "Istanbul"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is resident of",
+      "Istanbul"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "contains city",
+    "is time zone of",
+    "is in time zone",
+    "is resident of"
+  ]
+}

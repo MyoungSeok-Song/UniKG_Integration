@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "old-school Greek comedians",
+    "1 January 1904",
+    "Vasilis Avlonitis",
+    "Greek comedians",
+    "10 March 1970",
+    "Greek"
+  ],
+  "relations": [
+    [
+      "Vasilis Avlonitis",
+      "date of birth",
+      "1 January 1904"
+    ],
+    [
+      "Vasilis Avlonitis",
+      "instance of",
+      "old-school Greek comedians"
+    ],
+    [
+      "Vasilis Avlonitis",
+      "date of death",
+      "10 March 1970"
+    ]
+  ],
+  "edges": [
+    "instance of",
+    "date of birth",
+    "date of death"
+  ]
+}

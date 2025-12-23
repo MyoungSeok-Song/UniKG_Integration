@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Super Capers",
+    "Tom Sizemore",
+    "98 minute movie",
+    "Stacy Katzman",
+    "Michael Rooker",
+    "English"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was filmed in",
+      "English"
+    ],
+    [
+      "Stacy Katzman",
+      "edited",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "98 minute movie"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was filmed in",
+    "edited",
+    "stars"
+  ]
+}

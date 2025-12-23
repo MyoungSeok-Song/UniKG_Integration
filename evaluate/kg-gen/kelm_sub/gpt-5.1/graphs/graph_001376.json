@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Qatar",
+    "Qatar University",
+    "Hamad bin Thamer Al Thani",
+    "House of Al Thani",
+    "Doha"
+  ],
+  "relations": [
+    [
+      "Hamad bin Thamer Al Thani",
+      "was born in",
+      "Doha"
+    ],
+    [
+      "Hamad bin Thamer Al Thani",
+      "is a member of",
+      "House of Al Thani"
+    ],
+    [
+      "Hamad bin Thamer Al Thani",
+      "was educated at",
+      "Qatar University"
+    ]
+  ],
+  "edges": [
+    "was educated at",
+    "is a member of",
+    "was born in"
+  ]
+}

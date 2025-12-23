@@ -1,0 +1,27 @@
+{
+  "entities": [
+    "Bicycle Lake",
+    "U.S.",
+    "California"
+  ],
+  "relations": [
+    [
+      "Bicycle Lake",
+      "is in",
+      "U.S."
+    ],
+    [
+      "California",
+      "is in",
+      "U.S."
+    ],
+    [
+      "Bicycle Lake",
+      "is in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "entities": [
+    "users",
+    "field exercises",
+    "Listen-Communicate-Show",
+    "tactical personnel",
+    "spoken language understanding system",
+    "human interaction with data sources",
+    "new domains",
+    "request",
+    "system",
+    "intelligent agent",
+    "new paradigm for human interaction with data sources",
+    "Marines",
+    "applications of this technology",
+    "technology",
+    "requestors",
+    "information sources",
+    "mobile agents",
+    "logistics system",
+    "information request",
+    "LCS-Marine",
+    "supply request",
+    "status of a request",
+    "appropriate database",
+    "LCS",
+    "application",
+    "data sources"
+  ],
+  "relations": [
+    [
+      "mobile agents",
+      "executes at",
+      "appropriate database"
+    ],
+    [
+      "system",
+      "notifies",
+      "requestors"
+    ],
+    [
+      "tactical personnel",
+      "converse with",
+      "logistics system"
+    ],
+    [
+      "Listen-Communicate-Show",
+      "is abbreviated as",
+      "LCS"
+    ],
+    [
+      "request",
+      "is passed to",
+      "mobile agents"
+    ],
+    [
+      "system",
+      "notifies",
+      "status of a request"
+    ],
+    [
+      "LCS",
+      "integrates",
+      "mobile agents"
+    ],
+    [
+      "Listen-Communicate-Show",
+      "\"is\"",
+      "new paradigm for human interaction with data sources"
+    ],
+    [
+      "supply request",
+      "\"is\"",
+      "request"
+    ],
+    [
+      "human interaction with data sources",
+      "involves",
+      "data sources"
+    ],
+    [
+      "field exercises",
+      "are conducted with",
+      "Marines"
+    ],
+    [
+      "LCS-Marine",
+      "\"is\"",
+      "application"
+    ],
+    [
+      "spoken language understanding system",
+      "integrates",
+      "mobile agents"
+    ],
+    [
+      "mobile agents",
+      "\"is\"",
+      "mobile agents"
+    ],
+    [
+      "technology",
+      "is used in",
+      "new domains"
+    ],
+    [
+      "LCS-Marine",
+      "are applications of",
+      "LCS"
+    ],
+    [
+      "mobile agents",
+      "\"is\"",
+      "intelligent agent"
+    ],
+    [
+      "mobile agents",
+      "mediate between",
+      "users"
+    ],
+    [
+      "LCS-Marine",
+      "use",
+      "technology"
+    ],
+    [
+      "requestors",
+      "instruct",
+      "system"
+    ],
+    [
+      "tactical personnel",
+      "place",
+      "information request"
+    ],
+    [
+      "information request",
+      "\"is\"",
+      "request"
+    ],
+    [
+      "new paradigm for human interaction with data sources",
+      "is paradigm for",
+      "human interaction with data sources"
+    ],
+    [
+      "status of a request",
+      "is status of",
+      "request"
+    ],
+    [
+      "application",
+      "is called",
+      "LCS-Marine"
+    ],
+    [
+      "mobile agents",
+      "mediate between",
+      "information sources"
+    ],
+    [
+      "LCS",
+      "integrates",
+      "spoken language understanding system"
+    ],
+    [
+      "applications of this technology",
+      "are applications of",
+      "technology"
+    ],
+    [
+      "tactical personnel",
+      "use",
+      "LCS-Marine"
+    ],
+    [
+      "tactical personnel",
+      "place",
+      "supply request"
+    ],
+    [
+      "LCS",
+      "\"is\"",
+      "new paradigm for human interaction with data sources"
+    ],
+    [
+      "applications of this technology",
+      "are developed in",
+      "new domains"
+    ]
+  ],
+  "edges": [
+    "executes at",
+    "mediate between",
+    "notifies",
+    "involves",
+    "instruct",
+    "\"is\"",
+    "converse with",
+    "is abbreviated as",
+    "is used in",
+    "place",
+    "is paradigm for",
+    "are applications of",
+    "are conducted with",
+    "is status of",
+    "are developed in",
+    "is called",
+    "is passed to",
+    "integrates",
+    "use"
+  ]
+}

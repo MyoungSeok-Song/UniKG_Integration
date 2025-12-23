@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Grozny",
+    "FC Terek Grozny",
+    "Aleksandr Prudnikov",
+    "FC Spartak Moscow youth team"
+  ],
+  "relations": [
+    [
+      "Aleksandr Prudnikov",
+      "is member of",
+      "FC Terek Grozny"
+    ],
+    [
+      "FC Terek Grozny",
+      "is based in",
+      "Grozny"
+    ],
+    [
+      "FC Terek Grozny",
+      "is also known as",
+      "FC Terek Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "is member of",
+      "FC Spartak Moscow youth team"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is member of",
+    "is based in"
+  ]
+}

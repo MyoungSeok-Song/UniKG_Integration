@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "professional wrestling event",
+    "United States",
+    "Ring of Honor",
+    "ROH 9th Anniversary Show"
+  ],
+  "relations": [
+    [
+      "ROH 9th Anniversary Show",
+      "is a",
+      "professional wrestling event"
+    ],
+    [
+      "ROH 9th Anniversary Show",
+      "took place in",
+      "United States"
+    ],
+    [
+      "ROH 9th Anniversary Show",
+      "was produced by",
+      "Ring of Honor"
+    ]
+  ],
+  "edges": [
+    "took place in",
+    "is a",
+    "was produced by"
+  ]
+}

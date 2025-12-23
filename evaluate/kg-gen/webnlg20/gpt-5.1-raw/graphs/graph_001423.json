@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "1604.0",
+    "metropolitan area",
+    "metropolitan area of Ciudad Ayala",
+    "government of Ciudad Ayala",
+    "UTC offset",
+    "council-manager government",
+    "population density",
+    "-6",
+    "population",
+    "1,777,539",
+    "government"
+  ],
+  "relations": [
+    [
+      "population density",
+      "has value",
+      "1604.0"
+    ],
+    [
+      "metropolitan area of Ciudad Ayala",
+      "has population",
+      "1,777,539"
+    ],
+    [
+      "UTC offset",
+      "has value",
+      "-6"
+    ],
+    [
+      "government of Ciudad Ayala",
+      "is a",
+      "government"
+    ],
+    [
+      "government of Ciudad Ayala",
+      "is a",
+      "council-manager government"
+    ],
+    [
+      "metropolitan area of Ciudad Ayala",
+      "is of",
+      "Ciudad Ayala"
+    ],
+    [
+      "population",
+      "has value",
+      "1,777,539"
+    ],
+    [
+      "metropolitan area of Ciudad Ayala",
+      "is a",
+      "metropolitan area"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "is a",
+    "has value",
+    "is of"
+  ]
+}

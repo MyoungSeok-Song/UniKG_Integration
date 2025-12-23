@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Juan Nolasco",
+    "sea level",
+    "1147.0",
+    "elevation of 1147.0 above sea level",
+    "Ciudad Ayala",
+    "city",
+    "leader"
+  ],
+  "relations": [
+    [
+      "elevation of 1147.0 above sea level",
+      "is above",
+      "sea level"
+    ],
+    [
+      "leader",
+      "is named",
+      "Juan Nolasco"
+    ],
+    [
+      "Ciudad Ayala",
+      "has leader",
+      "Juan Nolasco"
+    ],
+    [
+      "Ciudad Ayala",
+      "has elevation",
+      "1147.0"
+    ],
+    [
+      "Ciudad Ayala",
+      "has",
+      "elevation of 1147.0 above sea level"
+    ],
+    [
+      "Ciudad Ayala",
+      "is a",
+      "city"
+    ]
+  ],
+  "edges": [
+    "is named",
+    "has leader",
+    "has",
+    "has elevation",
+    "is a",
+    "is above"
+  ]
+}

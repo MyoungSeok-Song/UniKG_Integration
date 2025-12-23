@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Centre-Val de Loire",
+    "La Chapelotte",
+    "commune",
+    "Cher department",
+    "Cher",
+    "France",
+    "Centre-Val de Loire region"
+  ],
+  "relations": [
+    [
+      "La Chapelotte",
+      "is in",
+      "Cher department"
+    ],
+    [
+      "Cher department",
+      "is in",
+      "Centre-Val de Loire region"
+    ],
+    [
+      "La Chapelotte",
+      "is a",
+      "commune"
+    ],
+    [
+      "Centre-Val de Loire region",
+      "is in",
+      "France"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

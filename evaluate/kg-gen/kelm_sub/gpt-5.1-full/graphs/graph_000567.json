@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "software package",
+    "CORSIKA",
+    "science industry"
+  ],
+  "relations": [
+    [
+      "software package",
+      "is used in",
+      "science industry"
+    ],
+    [
+      "CORSIKA",
+      "is a",
+      "software package"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is used in"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "Train",
+    "Mermaid",
+    "Imagine",
+    "John Lennon"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is song by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "refers to",
+      "Mermaid"
+    ],
+    [
+      "Imagine",
+      "refers to",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is song by",
+      "John Lennon"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "refers to",
+    "is song by"
+  ]
+}

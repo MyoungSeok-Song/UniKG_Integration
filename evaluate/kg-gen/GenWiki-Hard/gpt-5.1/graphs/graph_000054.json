@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "electrical history of Manitoba",
+    "Manitoba",
+    "Winnipeg",
+    "Manitoba Electrical Museum and Education Centre",
+    "museum"
+  ],
+  "relations": [
+    [
+      "Manitoba Electrical Museum and Education Centre",
+      "is dedicated to",
+      "electrical history of Manitoba"
+    ],
+    [
+      "Manitoba Electrical Museum and Education Centre",
+      "is a",
+      "museum"
+    ],
+    [
+      "Manitoba Electrical Museum and Education Centre",
+      "is in",
+      "Winnipeg"
+    ],
+    [
+      "electrical history of Manitoba",
+      "is about",
+      "Manitoba"
+    ],
+    [
+      "Winnipeg",
+      "is in",
+      "Manitoba"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "is about",
+    "is dedicated to"
+  ]
+}

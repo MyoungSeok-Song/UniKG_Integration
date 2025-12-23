@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "sludge metal genre",
+    "Nord",
+    "sludge metal",
+    "album Nord",
+    "Year of No Light",
+    "album of the year"
+  ],
+  "relations": [
+    [
+      "album Nord",
+      "won",
+      "album of the year"
+    ],
+    [
+      "Nord",
+      "is",
+      "album Nord"
+    ],
+    [
+      "album of the year",
+      "is in",
+      "sludge metal genre"
+    ],
+    [
+      "sludge metal genre",
+      "is the genre of",
+      "sludge metal"
+    ],
+    [
+      "album Nord",
+      "was produced by",
+      "Year of No Light"
+    ]
+  ],
+  "edges": [
+    "is",
+    "won",
+    "is the genre of",
+    "is in",
+    "was produced by"
+  ]
+}

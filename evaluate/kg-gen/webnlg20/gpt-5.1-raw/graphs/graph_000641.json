@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "John Mills",
+    "1956",
+    "It's Great to Be Young",
+    "It's Great to Be Young (1956)",
+    "North Elmham"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young (1956)",
+      "stars",
+      "John Mills"
+    ],
+    [
+      "John Mills",
+      "was born in",
+      "North Elmham"
+    ]
+  ],
+  "edges": [
+    "stars",
+    "was born in"
+  ]
+}

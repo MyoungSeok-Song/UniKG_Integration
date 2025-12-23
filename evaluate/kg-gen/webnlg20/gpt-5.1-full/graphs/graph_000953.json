@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "GMA New Media",
+    "January 1, 2000",
+    "mobile applications",
+    "websites",
+    "company",
+    "products"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "makes",
+      "websites"
+    ],
+    [
+      "GMA New Media",
+      "is a",
+      "company"
+    ],
+    [
+      "GMA New Media",
+      "was founded on",
+      "January 1, 2000"
+    ],
+    [
+      "GMA New Media",
+      "offers",
+      "products"
+    ],
+    [
+      "products",
+      "include",
+      "mobile applications"
+    ]
+  ],
+  "edges": [
+    "was founded on",
+    "include",
+    "offers",
+    "makes",
+    "is a"
+  ]
+}

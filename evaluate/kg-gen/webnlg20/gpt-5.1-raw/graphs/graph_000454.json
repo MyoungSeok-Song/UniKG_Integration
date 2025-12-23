@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Mexico",
+    "Bionico",
+    "Cookie",
+    "currency",
+    "dessert",
+    "peso"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "peso"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dessert"
+    ],
+    [
+      "Cookie",
+      "is a",
+      "dessert"
+    ],
+    [
+      "peso",
+      "is a",
+      "currency"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is found in",
+    "has currency"
+  ]
+}

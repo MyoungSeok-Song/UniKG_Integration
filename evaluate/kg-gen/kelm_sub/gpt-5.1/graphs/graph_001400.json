@@ -1,0 +1,120 @@
+{
+  "entities": [
+    "Rokot",
+    "Earth observation satellite",
+    "Plesetsk Cosmodrome",
+    "operator",
+    "launch of the CryoSat-1",
+    "CryoSat-1",
+    "Plesetsk Cosmodrome Site 133",
+    "October 8, 2005",
+    "rocket carrier",
+    "launchpad",
+    "European Space Agency",
+    "CryoSat-1 Earth observation satellite"
+  ],
+  "relations": [
+    [
+      "launch of the CryoSat-1",
+      "used",
+      "rocket carrier"
+    ],
+    [
+      "operator",
+      "of",
+      "CryoSat-1 Earth observation satellite"
+    ],
+    [
+      "rocket carrier",
+      "used",
+      "launch of the CryoSat-1"
+    ],
+    [
+      "Rokot",
+      "was used for",
+      "launch of the CryoSat-1"
+    ],
+    [
+      "European Space Agency",
+      "is",
+      "operator"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "had launchpad at",
+      "Plesetsk Cosmodrome Site 133"
+    ],
+    [
+      "launchpad",
+      "was on",
+      "Plesetsk Cosmodrome Site 133"
+    ],
+    [
+      "CryoSat-1 Earth observation satellite",
+      "is",
+      "Earth observation satellite"
+    ],
+    [
+      "European Space Agency",
+      "is operator of",
+      "CryoSat-1 Earth observation satellite"
+    ],
+    [
+      "rocket carrier",
+      "is",
+      "Rokot"
+    ],
+    [
+      "CryoSat-1",
+      "is",
+      "CryoSat-1 Earth observation satellite"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "occurred on",
+      "October 8, 2005"
+    ],
+    [
+      "Plesetsk Cosmodrome Site 133",
+      "is site of",
+      "Plesetsk Cosmodrome"
+    ],
+    [
+      "CryoSat-1",
+      "is",
+      "Earth observation satellite"
+    ],
+    [
+      "Rokot",
+      "is",
+      "rocket carrier"
+    ],
+    [
+      "launchpad",
+      "was on",
+      "October 8, 2005"
+    ],
+    [
+      "CryoSat-1 Earth observation satellite",
+      "is operated by",
+      "European Space Agency"
+    ],
+    [
+      "launch of the CryoSat-1",
+      "used",
+      "Rokot"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is operated by",
+    "had launchpad at",
+    "of",
+    "was on",
+    "was used for",
+    "used",
+    "is site of",
+    "occurred on",
+    "is operator of"
+  ]
+}

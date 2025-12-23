@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "Dijon",
+    "University of Burgundy",
+    "students",
+    "27400 students",
+    "27400"
+  ],
+  "relations": [
+    [
+      "University of Burgundy",
+      "has",
+      "27400 students"
+    ],
+    [
+      "University of Burgundy",
+      "is located in",
+      "Dijon"
+    ]
+  ],
+  "edges": [
+    "has",
+    "is located in"
+  ]
+}

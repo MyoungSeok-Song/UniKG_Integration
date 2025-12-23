@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "rock and pop band",
+    "1983",
+    "Uruguay",
+    "Los Estomagos"
+  ],
+  "relations": [
+    [
+      "Uruguay",
+      "is from",
+      "Los Estomagos"
+    ],
+    [
+      "Los Estomagos",
+      "is from",
+      "Uruguay"
+    ],
+    [
+      "Los Estomagos",
+      "is a",
+      "rock and pop band"
+    ],
+    [
+      "Los Estomagos",
+      "was formed in",
+      "1983"
+    ],
+    [
+      "1983",
+      "is formation year of",
+      "Los Estomagos"
+    ]
+  ],
+  "edges": [
+    "was formed in",
+    "is a",
+    "is from"
+  ]
+}

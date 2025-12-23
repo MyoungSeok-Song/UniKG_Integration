@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Jards Macalé",
+    "human being",
+    "singer",
+    "composer",
+    "da Silva",
+    "family name"
+  ],
+  "relations": [
+    [
+      "Jards Macalé",
+      "has family name",
+      "da Silva"
+    ],
+    [
+      "family name",
+      "is",
+      "da Silva"
+    ],
+    [
+      "Jards Macalé",
+      "is",
+      "human being"
+    ],
+    [
+      "Jards Macalé",
+      "has",
+      "family name"
+    ],
+    [
+      "Jards Macalé",
+      "is",
+      "singer"
+    ],
+    [
+      "Jards Macalé",
+      "is",
+      "composer"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has",
+    "has family name"
+  ]
+}

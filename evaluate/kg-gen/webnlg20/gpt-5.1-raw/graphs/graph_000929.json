@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "theory",
+    "US citizen",
+    "United States",
+    "Darinka Dentcheva",
+    "Humboldt University",
+    "mathematician",
+    "mathematical optimization",
+    "January 1, 1958",
+    "Andrzej Piotr Ruszczynski"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is a",
+      "US citizen"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is a",
+      "mathematician"
+    ],
+    [
+      "Darinka Dentcheva",
+      "attended",
+      "Humboldt University"
+    ],
+    [
+      "theory",
+      "was influenced by",
+      "Andrzej Piotr Ruszczynski"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was born on",
+      "January 1, 1958"
+    ],
+    [
+      "Darinka Dentcheva",
+      "developed",
+      "theory"
+    ],
+    [
+      "theory",
+      "is in the field of",
+      "mathematical optimization"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "is in the field of",
+    "developed",
+    "attended",
+    "was influenced by"
+  ]
+}

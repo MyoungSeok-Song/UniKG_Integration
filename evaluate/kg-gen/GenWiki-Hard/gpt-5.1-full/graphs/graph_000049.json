@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "eight provinces",
+    "Peru",
+    "Piura Region",
+    "Sechura Province"
+  ],
+  "relations": [
+    [
+      "Piura Region",
+      "is in",
+      "Peru"
+    ],
+    [
+      "Sechura Province",
+      "is the largest of",
+      "eight provinces"
+    ],
+    [
+      "eight provinces",
+      "are of",
+      "Piura Region"
+    ],
+    [
+      "Sechura Province",
+      "is a province of",
+      "Piura Region"
+    ]
+  ],
+  "edges": [
+    "is the largest of",
+    "is a province of",
+    "is in",
+    "are of"
+  ]
+}

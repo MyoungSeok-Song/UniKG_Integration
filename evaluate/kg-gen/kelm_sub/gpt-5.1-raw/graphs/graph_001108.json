@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "sport of athletics",
+    "Kazumi Matsuo",
+    "athletics",
+    "human being",
+    "Kazumi"
+  ],
+  "relations": [
+    [
+      "Kazumi Matsuo",
+      "is a",
+      "human being"
+    ],
+    [
+      "Kazumi Matsuo",
+      "competes in",
+      "sport of athletics"
+    ],
+    [
+      "Kazumi Matsuo",
+      "has name",
+      "Kazumi"
+    ],
+    [
+      "Kazumi",
+      "is name of",
+      "Kazumi Matsuo"
+    ],
+    [
+      "sport of athletics",
+      "is",
+      "athletics"
+    ]
+  ],
+  "edges": [
+    "has name",
+    "competes in",
+    "is a",
+    "is name of",
+    "is"
+  ]
+}

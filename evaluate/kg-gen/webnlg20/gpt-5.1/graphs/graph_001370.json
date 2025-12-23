@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Leningrad",
+    "Olga Nikolaevna Bondareva",
+    "April 27th, 1937",
+    "Olga Bondareva",
+    "USSR"
+  ],
+  "relations": [
+    [
+      "Olga Bondareva",
+      "was born in",
+      "April 27th, 1937"
+    ],
+    [
+      "Olga Bondareva",
+      "has birth name",
+      "Olga Nikolaevna Bondareva"
+    ],
+    [
+      "Leningrad",
+      "was part of",
+      "USSR"
+    ],
+    [
+      "Olga Bondareva",
+      "was born in",
+      "Leningrad"
+    ],
+    [
+      "Olga Nikolaevna Bondareva",
+      "is birth name of",
+      "Olga Bondareva"
+    ]
+  ],
+  "edges": [
+    "has birth name",
+    "was part of",
+    "is birth name of",
+    "was born in"
+  ]
+}

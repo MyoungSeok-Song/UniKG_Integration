@@ -1,0 +1,71 @@
+{
+  "entities": [
+    "DMMC Institute of Health Sciences",
+    "new allied health professionals",
+    "Tanauan",
+    "August 2002",
+    "Health Educators Incorporated",
+    "Batangas",
+    "institution of higher learning"
+  ],
+  "relations": [
+    [
+      "Health Educators Incorporated",
+      "trains",
+      "new allied health professionals"
+    ],
+    [
+      "DMMC Institute of Health Sciences",
+      "is located in",
+      "Batangas"
+    ],
+    [
+      "Health Educators Incorporated",
+      "is a",
+      "institution of higher learning"
+    ],
+    [
+      "Batangas",
+      "refers to",
+      "Batangas"
+    ],
+    [
+      "DMMC Institute of Health Sciences",
+      "is located in",
+      "Tanauan"
+    ],
+    [
+      "DMMC Institute of Health Sciences",
+      "was originally named",
+      "Health Educators Incorporated"
+    ],
+    [
+      "DMMC Institute of Health Sciences",
+      "is a",
+      "institution of higher learning"
+    ],
+    [
+      "Tanauan",
+      "refers to",
+      "Tanauan"
+    ],
+    [
+      "DMMC Institute of Health Sciences",
+      "was established in",
+      "August 2002"
+    ],
+    [
+      "new allied health professionals",
+      "is a",
+      "new allied health professionals"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "refers to",
+    "was originally named",
+    "trains",
+    "was established in",
+    "is located in"
+  ]
+}

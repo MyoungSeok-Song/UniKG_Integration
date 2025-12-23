@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "province of Flevoland",
+    "province",
+    "Flevoland",
+    "Noordoostpolder",
+    "Flevopolder",
+    "Netherlands"
+  ],
+  "relations": [
+    [
+      "province of Flevoland",
+      "is a",
+      "province"
+    ],
+    [
+      "province of Flevoland",
+      "is a province of",
+      "Netherlands"
+    ],
+    [
+      "Flevopolder",
+      "together with",
+      "Noordoostpolder"
+    ],
+    [
+      "Noordoostpolder",
+      "forms",
+      "province of Flevoland"
+    ],
+    [
+      "Flevoland",
+      "is a",
+      "province"
+    ],
+    [
+      "province of Flevoland",
+      "is",
+      "Flevoland"
+    ],
+    [
+      "Flevopolder",
+      "forms",
+      "province of Flevoland"
+    ],
+    [
+      "Flevoland",
+      "is a province of",
+      "Netherlands"
+    ]
+  ],
+  "edges": [
+    "is",
+    "together with",
+    "is a",
+    "is a province of",
+    "forms"
+  ]
+}

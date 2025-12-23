@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "actor",
+    "human music",
+    "musician",
+    "United States",
+    "Contemporary R&B",
+    "performer",
+    "Contemporary R&B music",
+    "R&B music",
+    "Lovely Hoffman"
+  ],
+  "relations": [
+    [
+      "Lovely Hoffman",
+      "performs",
+      "R&B music"
+    ],
+    [
+      "Lovely Hoffman",
+      "performs",
+      "Contemporary R&B"
+    ],
+    [
+      "Lovely Hoffman",
+      "performs",
+      "Contemporary R&B music"
+    ],
+    [
+      "Lovely Hoffman",
+      "is a",
+      "performer"
+    ],
+    [
+      "Lovely Hoffman",
+      "is a",
+      "actor"
+    ],
+    [
+      "Lovely Hoffman",
+      "is a performer of",
+      "human music"
+    ],
+    [
+      "Lovely Hoffman",
+      "is from",
+      "United States"
+    ],
+    [
+      "Lovely Hoffman",
+      "is a",
+      "musician"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "is a performer of",
+    "performs",
+    "is a"
+  ]
+}

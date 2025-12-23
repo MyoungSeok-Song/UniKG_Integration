@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "cricket",
+    "Sri Lankan cricket team",
+    "Sri Lanka",
+    "cricketer",
+    "12 February 1995",
+    "human",
+    "Sumedha Dissanayake"
+  ],
+  "relations": [
+    [
+      "Sumedha Dissanayake",
+      "plays for",
+      "Sri Lankan cricket team"
+    ],
+    [
+      "Sumedha Dissanayake",
+      "is a",
+      "human"
+    ],
+    [
+      "Sumedha Dissanayake",
+      "has sport",
+      "cricket"
+    ],
+    [
+      "Sumedha Dissanayake",
+      "was born on",
+      "12 February 1995"
+    ],
+    [
+      "Sumedha Dissanayake",
+      "is a",
+      "cricketer"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is a",
+    "has sport",
+    "plays for"
+  ]
+}

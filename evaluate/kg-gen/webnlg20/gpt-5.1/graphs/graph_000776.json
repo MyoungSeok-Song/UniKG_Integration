@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Terence Rattigan",
+    "English Without Tears",
+    "December 25th 1910",
+    "Anatole Grunwald"
+  ],
+  "relations": [
+    [
+      "Terence Rattigan",
+      "is coauthor of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole Grunwald",
+      "is coauthor of",
+      "English Without Tears"
+    ],
+    [
+      "Anatole Grunwald",
+      "was born on",
+      "December 25th 1910"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "is coauthor of"
+  ]
+}

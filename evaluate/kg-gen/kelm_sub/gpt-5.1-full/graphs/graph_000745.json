@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "La Mort aux Juifs",
+    "hamlet",
+    "Courtemaux",
+    "France"
+  ],
+  "relations": [
+    [
+      "La Mort aux Juifs",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "La Mort aux Juifs",
+      "is in",
+      "France"
+    ],
+    [
+      "Courtemaux",
+      "is in",
+      "France"
+    ],
+    [
+      "La Mort aux Juifs",
+      "is in",
+      "Courtemaux"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Elbflorenz",
+    "ZDF",
+    "German language",
+    "5 April 1994",
+    "TV series",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Elbflorenz",
+      "began airing on",
+      "5 April 1994"
+    ],
+    [
+      "Elbflorenz",
+      "aired on",
+      "ZDF"
+    ],
+    [
+      "Elbflorenz",
+      "is in",
+      "German language"
+    ],
+    [
+      "Elbflorenz",
+      "is a",
+      "TV series"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "aired on"
+  ]
+}

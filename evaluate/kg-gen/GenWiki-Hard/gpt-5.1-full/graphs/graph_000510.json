@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Wuhan University",
+    "cherry blossom garden",
+    "China"
+  ],
+  "relations": [
+    [
+      "Wuhan University",
+      "is in",
+      "China"
+    ],
+    [
+      "Wuhan University",
+      "has",
+      "cherry blossom garden"
+    ],
+    [
+      "cherry blossom garden",
+      "is at",
+      "Wuhan University"
+    ],
+    [
+      "Wuhan University",
+      "is known for",
+      "cherry blossom garden"
+    ]
+  ],
+  "edges": [
+    "is known for",
+    "is at",
+    "is in",
+    "has"
+  ]
+}

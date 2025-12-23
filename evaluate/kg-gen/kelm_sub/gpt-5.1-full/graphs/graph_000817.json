@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Spain",
+    "Boal",
+    "Casa de la Apicultura",
+    "museum"
+  ],
+  "relations": [
+    [
+      "Casa de la Apicultura",
+      "is a",
+      "museum"
+    ],
+    [
+      "Casa de la Apicultura",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "Boal",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "Casa de la Apicultura",
+      "is located in",
+      "Boal"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in"
+  ]
+}

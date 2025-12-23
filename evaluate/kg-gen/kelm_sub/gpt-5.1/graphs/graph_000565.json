@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Hogebiezendijk Street",
+    "Rijksmonument",
+    "Gerbrandy Tower"
+  ],
+  "relations": [
+    [
+      "Gerbrandy Tower",
+      "is protected by",
+      "Rijksmonument"
+    ],
+    [
+      "Gerbrandy Tower",
+      "is located on",
+      "Hogebiezendijk Street"
+    ]
+  ],
+  "edges": [
+    "is located on",
+    "is protected by"
+  ]
+}

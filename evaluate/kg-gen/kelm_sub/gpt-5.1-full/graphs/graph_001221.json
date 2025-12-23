@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "English",
+    "2003",
+    "novel",
+    "Peter Straub",
+    "Lost Boy, Lost Girl"
+  ],
+  "relations": [
+    [
+      "Lost Boy, Lost Girl",
+      "was written in",
+      "English"
+    ],
+    [
+      "Lost Boy, Lost Girl",
+      "is a",
+      "novel"
+    ],
+    [
+      "Lost Boy, Lost Girl",
+      "was written in",
+      "Peter Straub"
+    ],
+    [
+      "Lost Boy, Lost Girl",
+      "was published in",
+      "2003"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was written in",
+    "was published in"
+  ]
+}

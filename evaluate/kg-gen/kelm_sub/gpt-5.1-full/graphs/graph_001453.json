@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Brazilian",
+    "Rede Globo",
+    "Portuguese",
+    "March 25th 1999",
+    "Zorra Total",
+    "TV series"
+  ],
+  "relations": [
+    [
+      "Zorra Total",
+      "was broadcast in",
+      "Brazilian"
+    ],
+    [
+      "Zorra Total",
+      "has original language",
+      "Portuguese"
+    ],
+    [
+      "Zorra Total",
+      "was broadcast in",
+      "Rede Globo"
+    ],
+    [
+      "Zorra Total",
+      "is a",
+      "TV series"
+    ],
+    [
+      "Zorra Total",
+      "began broadcasting on",
+      "March 25th 1999"
+    ]
+  ],
+  "edges": [
+    "has original language",
+    "is a",
+    "was broadcast in",
+    "began broadcasting on"
+  ]
+}

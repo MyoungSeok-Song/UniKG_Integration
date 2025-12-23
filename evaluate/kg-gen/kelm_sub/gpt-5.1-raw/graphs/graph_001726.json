@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "disc jockey",
+    "Ebs Akintade",
+    "United Kingdom",
+    "December 5th, 1981",
+    "television presenter",
+    "Tooting"
+  ],
+  "relations": [
+    [
+      "Ebs Akintade",
+      "is from",
+      "United Kingdom"
+    ],
+    [
+      "Ebs Akintade",
+      "was born in",
+      "Tooting"
+    ],
+    [
+      "Ebs Akintade",
+      "was born on",
+      "December 5th, 1981"
+    ],
+    [
+      "Ebs Akintade",
+      "is a",
+      "disc jockey"
+    ],
+    [
+      "Ebs Akintade",
+      "is a",
+      "television presenter"
+    ]
+  ],
+  "edges": [
+    "is from",
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

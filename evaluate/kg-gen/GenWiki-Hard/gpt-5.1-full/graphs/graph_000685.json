@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "governmental organization",
+    "Bangalore",
+    "Bangalore Development Authority",
+    "India",
+    "principal planning authority",
+    "parastatal entity"
+  ],
+  "relations": [
+    [
+      "Bangalore Development Authority",
+      "is a",
+      "principal planning authority"
+    ],
+    [
+      "Bangalore Development Authority",
+      "is in",
+      "Bangalore"
+    ],
+    [
+      "Bangalore Development Authority",
+      "is also known as",
+      "Bangalore Development Authority"
+    ],
+    [
+      "principal planning authority",
+      "is for",
+      "Bangalore"
+    ],
+    [
+      "governmental organization",
+      "is also known as",
+      "parastatal entity"
+    ],
+    [
+      "Bangalore",
+      "is in",
+      "India"
+    ],
+    [
+      "Bangalore Development Authority",
+      "is a",
+      "governmental organization"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in",
+    "is for",
+    "is also known as"
+  ]
+}

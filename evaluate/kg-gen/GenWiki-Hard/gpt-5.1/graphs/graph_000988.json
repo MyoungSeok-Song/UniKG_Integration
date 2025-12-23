@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "classical and alternative singer-songwriter",
+    "singer-songwriter",
+    "British",
+    "1984",
+    "transgender rights activist",
+    "transgender rights",
+    "LGBT and transgender rights activist",
+    "LGBT",
+    "CN Lester"
+  ],
+  "relations": [
+    [
+      "classical and alternative singer-songwriter",
+      "is a",
+      "singer-songwriter"
+    ],
+    [
+      "CN Lester",
+      "is a",
+      "LGBT and transgender rights activist"
+    ],
+    [
+      "CN Lester",
+      "is a",
+      "British"
+    ],
+    [
+      "CN Lester",
+      "born in",
+      "1984"
+    ],
+    [
+      "transgender rights activist",
+      "advocates for",
+      "transgender rights"
+    ],
+    [
+      "LGBT and transgender rights activist",
+      "includes",
+      "LGBT"
+    ],
+    [
+      "CN Lester",
+      "is a",
+      "classical and alternative singer-songwriter"
+    ],
+    [
+      "LGBT and transgender rights activist",
+      "includes",
+      "transgender rights activist"
+    ]
+  ],
+  "edges": [
+    "advocates for",
+    "is a",
+    "born in",
+    "includes"
+  ]
+}

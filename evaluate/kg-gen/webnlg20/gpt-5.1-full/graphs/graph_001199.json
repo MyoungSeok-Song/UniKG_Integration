@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "rock music",
+    "fusion genre",
+    "Noise rock"
+  ],
+  "relations": [
+    [
+      "Noise rock",
+      "is a fusion genre of",
+      "rock music"
+    ],
+    [
+      "Noise rock",
+      "is a",
+      "fusion genre"
+    ]
+  ],
+  "edges": [
+    "is a fusion genre of",
+    "is a"
+  ]
+}

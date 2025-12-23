@@ -1,0 +1,83 @@
+{
+  "entities": [
+    "Leicestershire",
+    "Cold Newton",
+    "Hungarton",
+    "Jacobean house",
+    "Quenby Hall",
+    "parkland",
+    "England"
+  ],
+  "relations": [
+    [
+      "Quenby Hall",
+      "is near",
+      "Hungarton"
+    ],
+    [
+      "parkland",
+      "is near",
+      "Cold Newton"
+    ],
+    [
+      "Hungarton",
+      "is in",
+      "Leicestershire"
+    ],
+    [
+      "Leicestershire",
+      "is in",
+      "England"
+    ],
+    [
+      "Quenby Hall",
+      "is near",
+      "Cold Newton"
+    ],
+    [
+      "Quenby Hall",
+      "is in",
+      "Leicestershire"
+    ],
+    [
+      "Quenby Hall",
+      "is in",
+      "England"
+    ],
+    [
+      "Quenby Hall",
+      "is in",
+      "parkland"
+    ],
+    [
+      "Cold Newton",
+      "is in",
+      "England"
+    ],
+    [
+      "Cold Newton",
+      "is in",
+      "Leicestershire"
+    ],
+    [
+      "parkland",
+      "is near",
+      "Hungarton"
+    ],
+    [
+      "Quenby Hall",
+      "is a",
+      "Jacobean house"
+    ],
+    [
+      "Hungarton",
+      "is in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is near",
+    "is in"
+  ]
+}

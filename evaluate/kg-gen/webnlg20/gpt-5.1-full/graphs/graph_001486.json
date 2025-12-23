@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Andrzej Piotr Ruszczynski",
+    "USA",
+    "stochastic programming",
+    "Humboldt University",
+    "New Jersey",
+    "Darinka Dentcheva"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "alma mater",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is known for",
+      "stochastic programming"
+    ],
+    [
+      "Darinka Dentcheva",
+      "was influenced by",
+      "Andrzej Piotr Ruszczynski"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is located in",
+      "New Jersey"
+    ],
+    [
+      "New Jersey",
+      "is located in",
+      "USA"
+    ]
+  ],
+  "edges": [
+    "was influenced by",
+    "is located in",
+    "is known for",
+    "alma mater"
+  ]
+}

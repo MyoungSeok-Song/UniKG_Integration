@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Victoria",
+    "Melbourne",
+    "east",
+    "20 kilometres ( 12 mi )",
+    "City of Nunawading",
+    "state capital",
+    "local government area",
+    "Australia",
+    "state capital of Victoria"
+  ],
+  "relations": [
+    [
+      "City of Nunawading",
+      "was the",
+      "20 kilometres ( 12 mi )"
+    ],
+    [
+      "City of Nunawading",
+      "was the",
+      "local government area"
+    ],
+    [
+      "City of Nunawading",
+      "was east of",
+      "Melbourne"
+    ],
+    [
+      "Victoria",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Melbourne",
+      "was the",
+      "state capital of Victoria"
+    ],
+    [
+      "state capital of Victoria",
+      "is a",
+      "state capital"
+    ]
+  ],
+  "edges": [
+    "was the",
+    "is a",
+    "was east of",
+    "is in"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "entities": [
+    "London",
+    "Steve Bright",
+    "Broadcasting House",
+    "Broadcasting House in London",
+    "April 15th, 1986",
+    "BBC",
+    "Steve Bright's Bananaman",
+    "creator Steve Bright",
+    "Bananaman",
+    "Bill Oddie"
+  ],
+  "relations": [
+    [
+      "BBC",
+      "is located in",
+      "Broadcasting House in London"
+    ],
+    [
+      "Steve Bright's Bananaman",
+      "last aired",
+      "April 15th, 1986"
+    ],
+    [
+      "BBC",
+      "last aired",
+      "April 15th, 1986"
+    ],
+    [
+      "Bill Oddie",
+      "starred in",
+      "Bananaman"
+    ],
+    [
+      "Bananaman",
+      "last aired",
+      "April 15th, 1986"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "London"
+    ],
+    [
+      "Bill Oddie",
+      "starred in",
+      "Steve Bright's Bananaman"
+    ],
+    [
+      "BBC",
+      "last aired",
+      "Steve Bright's Bananaman"
+    ],
+    [
+      "creator Steve Bright",
+      "created",
+      "Steve Bright's Bananaman"
+    ],
+    [
+      "Steve Bright",
+      "created",
+      "Steve Bright's Bananaman"
+    ]
+  ],
+  "edges": [
+    "created",
+    "is located in",
+    "starred in",
+    "last aired"
+  ]
+}

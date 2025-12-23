@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "World Wide Web",
+    "entertainment industry company",
+    "GMA New Media",
+    "mass media and entertainment industry company",
+    "mass media",
+    "online games"
+  ],
+  "relations": [
+    [
+      "GMA New Media",
+      "offers services regarding",
+      "online games"
+    ],
+    [
+      "GMA New Media",
+      "offers services regarding",
+      "World Wide Web"
+    ],
+    [
+      "GMA New Media",
+      "is a",
+      "mass media and entertainment industry company"
+    ]
+  ],
+  "edges": [
+    "offers services regarding",
+    "is a"
+  ]
+}

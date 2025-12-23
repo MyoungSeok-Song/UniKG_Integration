@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Super Capers",
+    "Michael Rooker",
+    "Stacy Katzman",
+    "English-language film"
+  ],
+  "relations": [
+    [
+      "Stacy Katzman",
+      "edited",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "English-language film"
+    ],
+    [
+      "Michael Rooker",
+      "played in",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "was played by",
+      "Michael Rooker"
+    ],
+    [
+      "Super Capers",
+      "was edited by",
+      "Stacy Katzman"
+    ]
+  ],
+  "edges": [
+    "edited",
+    "was edited by",
+    "is",
+    "was played by",
+    "played in"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "John Mills",
+    "It's Great to Be Young",
+    "box office",
+    "282,838 pounds",
+    "movie",
+    "main role"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "has taken",
+      "282,838 pounds"
+    ],
+    [
+      "282,838 pounds",
+      "at the",
+      "box office"
+    ],
+    [
+      "John Mills",
+      "had a main role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "It's Great to Be Young",
+      "is a",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "had a main role in",
+    "has taken",
+    "is a",
+    "at the"
+  ]
+}

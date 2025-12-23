@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "village",
+    "Karnataka",
+    "India",
+    "A. Kalenahalli",
+    "southern state of Karnataka"
+  ],
+  "relations": [
+    [
+      "A. Kalenahalli",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "A. Kalenahalli",
+      "is in",
+      "southern state of Karnataka"
+    ],
+    [
+      "southern state of Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "A. Kalenahalli",
+      "is in",
+      "India"
+    ],
+    [
+      "A. Kalenahalli",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

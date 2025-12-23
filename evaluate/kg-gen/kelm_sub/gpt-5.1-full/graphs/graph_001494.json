@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "University of Liberia",
+    "Bachelor of Arts",
+    "Human Rights",
+    "Liberian People's Party",
+    "Liberia",
+    "Amos Sawyer"
+  ],
+  "relations": [
+    [
+      "Amos Sawyer",
+      "graduated with",
+      "Bachelor of Arts"
+    ],
+    [
+      "Amos Sawyer",
+      "graduated with",
+      "University of Liberia"
+    ],
+    [
+      "Amos Sawyer",
+      "has degree in",
+      "Human Rights"
+    ],
+    [
+      "Amos Sawyer",
+      "was born in",
+      "Liberia"
+    ],
+    [
+      "Bachelor of Arts",
+      "is member of",
+      "Human Rights"
+    ],
+    [
+      "Amos Sawyer",
+      "is member of",
+      "Liberian People's Party"
+    ]
+  ],
+  "edges": [
+    "has degree in",
+    "is member of",
+    "was born in"
+  ]
+}

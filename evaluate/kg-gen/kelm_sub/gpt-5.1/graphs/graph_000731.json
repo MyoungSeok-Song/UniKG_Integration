@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "Miss International beauty pageant",
+    "Tania",
+    "human",
+    "Miss International",
+    "Tania Verstak",
+    "beauty pageant"
+  ],
+  "relations": [
+    [
+      "Tania Verstak",
+      "is a",
+      "human"
+    ],
+    [
+      "Miss International beauty pageant",
+      "is a",
+      "beauty pageant"
+    ],
+    [
+      "Tania",
+      "won",
+      "Miss International beauty pageant"
+    ],
+    [
+      "Tania Verstak",
+      "won",
+      "Miss International beauty pageant"
+    ],
+    [
+      "Tania Verstak",
+      "also known as",
+      "Tania"
+    ],
+    [
+      "Tania",
+      "is a",
+      "human"
+    ],
+    [
+      "Miss International",
+      "is a",
+      "beauty pageant"
+    ]
+  ],
+  "edges": [
+    "won",
+    "is a",
+    "also known as"
+  ]
+}

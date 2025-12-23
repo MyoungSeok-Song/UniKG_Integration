@@ -1,0 +1,61 @@
+{
+  "entities": [
+    "American band",
+    "Turn Me On",
+    "Honeymoon Killers",
+    "35.1 minutes",
+    "self produced",
+    "run time",
+    "Let It Breed",
+    "Wharton Tiers"
+  ],
+  "relations": [
+    [
+      "run time",
+      "of",
+      "Turn Me On"
+    ],
+    [
+      "Turn Me On",
+      "was self produced by",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "was preceded by",
+      "Let It Breed"
+    ],
+    [
+      "run time",
+      "is",
+      "35.1 minutes"
+    ],
+    [
+      "Turn Me On",
+      "has run time",
+      "35.1 minutes"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "self produced"
+    ],
+    [
+      "Turn Me On",
+      "was self produced by",
+      "Wharton Tiers"
+    ],
+    [
+      "Honeymoon Killers",
+      "is",
+      "American band"
+    ]
+  ],
+  "edges": [
+    "was self produced by",
+    "has run time",
+    "is",
+    "was preceded by",
+    "of"
+  ]
+}

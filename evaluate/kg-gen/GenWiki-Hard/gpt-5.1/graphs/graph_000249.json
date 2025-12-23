@@ -1,0 +1,98 @@
+{
+  "entities": [
+    "Typotheria",
+    "five families",
+    "Oldfieldthomasiidae",
+    "Archaeopithecidae",
+    "Notoungulata",
+    "Campanorcidae",
+    "Mesotheriidae",
+    "extinct mammalian order Notoungulata",
+    "Interatheriidae",
+    "suborder"
+  ],
+  "relations": [
+    [
+      "Typotheria",
+      "includes family",
+      "Archaeopithecidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Oldfieldthomasiidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Campanorcidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Interatheriidae"
+    ],
+    [
+      "Typotheria",
+      "is a suborder of",
+      "Notoungulata"
+    ],
+    [
+      "Typotheria",
+      "includes",
+      "five families"
+    ],
+    [
+      "Typotheria",
+      "includes family",
+      "Oldfieldthomasiidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Archaeopithecidae"
+    ],
+    [
+      "Typotheria",
+      "includes family",
+      "Mesotheriidae"
+    ],
+    [
+      "Typotheria",
+      "is a",
+      "suborder"
+    ],
+    [
+      "extinct mammalian order Notoungulata",
+      "has name",
+      "Notoungulata"
+    ],
+    [
+      "Typotheria",
+      "includes family",
+      "Campanorcidae"
+    ],
+    [
+      "Typotheria",
+      "is a suborder of",
+      "extinct mammalian order Notoungulata"
+    ],
+    [
+      "Typotheria",
+      "includes family",
+      "Interatheriidae"
+    ],
+    [
+      "five families",
+      "includes",
+      "Mesotheriidae"
+    ]
+  ],
+  "edges": [
+    "includes family",
+    "has name",
+    "is a",
+    "includes",
+    "is a suborder of"
+  ]
+}

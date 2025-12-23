@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "village",
+    "Norway",
+    "Vestland county",
+    "Sunnfjord Municipality",
+    "Helgheim"
+  ],
+  "relations": [
+    [
+      "Helgheim",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Helgheim",
+      "is a",
+      "village"
+    ],
+    [
+      "Vestland county",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Helgheim",
+      "is in",
+      "Vestland county"
+    ],
+    [
+      "Sunnfjord Municipality",
+      "is in",
+      "Vestland county"
+    ],
+    [
+      "Helgheim",
+      "is in",
+      "Sunnfjord Municipality"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

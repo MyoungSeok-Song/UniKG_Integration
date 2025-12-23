@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Jaine Fenn",
+    "author",
+    "science fiction author",
+    "British"
+  ],
+  "relations": [
+    [
+      "Jaine Fenn",
+      "is",
+      "British"
+    ],
+    [
+      "Jaine Fenn",
+      "is",
+      "science fiction author"
+    ],
+    [
+      "science fiction author",
+      "is a type of",
+      "author"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is a type of"
+  ]
+}

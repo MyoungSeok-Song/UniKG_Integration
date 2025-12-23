@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Mexican state of Morelos",
+    "leaders",
+    "city manager",
+    "Ciudad Ayala",
+    "Adrian Rivera Perez"
+  ],
+  "relations": [
+    [
+      "Adrian Rivera Perez",
+      "is one of the leaders of",
+      "Mexican state of Morelos"
+    ],
+    [
+      "city manager",
+      "is one of the leaders of",
+      "Ciudad Ayala"
+    ],
+    [
+      "Mexican state of Morelos",
+      "is the same as",
+      "Mexican state of Morelos"
+    ],
+    [
+      "Ciudad Ayala",
+      "is part of",
+      "Mexican state of Morelos"
+    ]
+  ],
+  "edges": [
+    "is one of the leaders of",
+    "is the same as",
+    "is part of"
+  ]
+}

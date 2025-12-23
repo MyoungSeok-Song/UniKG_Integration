@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "François Petit",
+    "human",
+    "brother",
+    "Arnaud Petit",
+    "climber"
+  ],
+  "relations": [
+    [
+      "François Petit",
+      "is a",
+      "human"
+    ],
+    [
+      "François Petit",
+      "is a",
+      "climber"
+    ],
+    [
+      "François Petit",
+      "is brother of",
+      "Arnaud Petit"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is brother of"
+  ]
+}

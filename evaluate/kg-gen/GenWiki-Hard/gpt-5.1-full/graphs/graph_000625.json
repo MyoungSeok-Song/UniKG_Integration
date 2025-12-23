@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Exoporia",
+    "primitive Lepidoptera",
+    "group",
+    "Lepidoptera",
+    "Hepialoidea",
+    "superfamilies",
+    "Mnesarchaeoidea"
+  ],
+  "relations": [
+    [
+      "Exoporia",
+      "are a",
+      "group"
+    ],
+    [
+      "Exoporia",
+      "comprise",
+      "Mnesarchaeoidea"
+    ],
+    [
+      "primitive Lepidoptera",
+      "are a",
+      "Lepidoptera"
+    ],
+    [
+      "Exoporia",
+      "comprise",
+      "Hepialoidea"
+    ],
+    [
+      "Exoporia",
+      "comprise",
+      "Lepidoptera"
+    ],
+    [
+      "Hepialoidea",
+      "are a",
+      "superfamilies"
+    ],
+    [
+      "group",
+      "of",
+      "primitive Lepidoptera"
+    ],
+    [
+      "Exoporia",
+      "comprise",
+      "primitive Lepidoptera"
+    ],
+    [
+      "group",
+      "of",
+      "Lepidoptera"
+    ],
+    [
+      "Exoporia",
+      "comprise",
+      "superfamilies"
+    ],
+    [
+      "Mnesarchaeoidea",
+      "are a",
+      "superfamilies"
+    ]
+  ],
+  "edges": [
+    "of",
+    "are a",
+    "comprise"
+  ]
+}

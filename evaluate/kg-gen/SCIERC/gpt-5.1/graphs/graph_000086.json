@@ -1,0 +1,129 @@
+{
+  "entities": [
+    "97.24 % accuracy",
+    "priors",
+    "lexical features",
+    "best previous single automatically learned tagging result",
+    "fine-grained modeling",
+    "preceding tag contexts",
+    "multiple consecutive words",
+    "conditional loglinear models",
+    "part-of-speech tagger",
+    "dependency network representation",
+    "Penn Treebank WSJ",
+    "error reduction of 4.4 %",
+    "unknown word features",
+    "following tag contexts"
+  ],
+  "relations": [
+    [
+      "priors",
+      "are used in",
+      "conditional loglinear models"
+    ],
+    [
+      "following tag contexts",
+      "are represented via",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "achieves",
+      "97.24 % accuracy"
+    ],
+    [
+      "part-of-speech tagger",
+      "yields",
+      "error reduction of 4.4 %"
+    ],
+    [
+      "part-of-speech tagger",
+      "is evaluated on",
+      "Penn Treebank WSJ"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "lexical features"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "fine-grained modeling"
+    ],
+    [
+      "lexical features",
+      "include",
+      "multiple consecutive words"
+    ],
+    [
+      "part-of-speech tagger",
+      "jointly conditions on",
+      "multiple consecutive words"
+    ],
+    [
+      "part-of-speech tagger",
+      "models",
+      "unknown word features"
+    ],
+    [
+      "97.24 % accuracy",
+      "is measured on",
+      "Penn Treebank WSJ"
+    ],
+    [
+      "fine-grained modeling",
+      "is applied to",
+      "unknown word features"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "following tag contexts"
+    ],
+    [
+      "preceding tag contexts",
+      "are represented via",
+      "dependency network representation"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "preceding tag contexts"
+    ],
+    [
+      "error reduction of 4.4 %",
+      "is relative to",
+      "best previous single automatically learned tagging result"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "conditional loglinear models"
+    ],
+    [
+      "part-of-speech tagger",
+      "uses",
+      "priors"
+    ]
+  ],
+  "edges": [
+    "yields",
+    "models",
+    "are used in",
+    "uses",
+    "is relative to",
+    "include",
+    "is measured on",
+    "achieves",
+    "are represented via",
+    "is applied to",
+    "jointly conditions on",
+    "is evaluated on"
+  ]
+}

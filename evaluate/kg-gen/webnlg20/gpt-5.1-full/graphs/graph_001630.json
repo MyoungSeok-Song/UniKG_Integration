@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "John Mills",
+    "It's Great to Be Young",
+    "Cecil Parker",
+    "Buckinghamshire",
+    "Denham, Buckinghamshire"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young",
+      "has main cast member",
+      "John Mills"
+    ],
+    [
+      "John Mills",
+      "had main role in",
+      "It's Great to Be Young"
+    ],
+    [
+      "John Mills",
+      "died in",
+      "Denham, Buckinghamshire"
+    ],
+    [
+      "John Mills",
+      "starred alongside",
+      "Cecil Parker"
+    ],
+    [
+      "It's Great to Be Young",
+      "has main cast member",
+      "Cecil Parker"
+    ],
+    [
+      "Denham, Buckinghamshire",
+      "located in",
+      "Buckinghamshire"
+    ],
+    [
+      "It's Great to Be Young",
+      "has title",
+      "It's Great to Be Young"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "has main cast member",
+    "had main role in",
+    "starred alongside",
+    "has title",
+    "died in"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "gastropub restaurant",
+    "United Kingdom",
+    "Michelin star",
+    "The Hind's Head"
+  ],
+  "relations": [
+    [
+      "The Hind's Head",
+      "is a",
+      "gastropub restaurant"
+    ],
+    [
+      "The Hind's Head",
+      "has won",
+      "Michelin star"
+    ],
+    [
+      "The Hind's Head",
+      "is in",
+      "United Kingdom"
+    ],
+    [
+      "Michelin star",
+      "was awarded to",
+      "The Hind's Head"
+    ]
+  ],
+  "edges": [
+    "has won",
+    "is in",
+    "is a",
+    "was awarded to"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "South German gulden",
+    "German Empire",
+    "German Empire's currency"
+  ],
+  "relations": [
+    [
+      "German Empire",
+      "has currency",
+      "South German gulden"
+    ],
+    [
+      "German Empire's currency",
+      "is",
+      "South German gulden"
+    ]
+  ],
+  "edges": [
+    "has currency",
+    "is"
+  ]
+}

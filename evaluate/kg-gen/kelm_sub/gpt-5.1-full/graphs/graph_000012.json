@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "La Férée",
+    "neighbouring municipality",
+    "Maranwez"
+  ],
+  "relations": [
+    [
+      "La Férée",
+      "is of",
+      "La Férée"
+    ],
+    [
+      "Maranwez",
+      "is located in",
+      "La Férée"
+    ],
+    [
+      "Maranwez",
+      "is located in",
+      "neighbouring municipality"
+    ],
+    [
+      "neighbouring municipality",
+      "is of",
+      "La Férée"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is of"
+  ]
+}

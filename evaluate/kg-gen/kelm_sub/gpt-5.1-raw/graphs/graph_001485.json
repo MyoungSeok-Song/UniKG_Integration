@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Diving",
+    "diver",
+    "Aleksandr Bondar",
+    "Oleksandr",
+    "CSKA Moscow team",
+    "2012 Summer Olympics",
+    "CSKA Moscow",
+    "human being"
+  ],
+  "relations": [
+    [
+      "Aleksandr Bondar",
+      "is known as",
+      "Oleksandr"
+    ],
+    [
+      "Aleksandr Bondar",
+      "is a",
+      "human being"
+    ],
+    [
+      "Aleksandr Bondar",
+      "is a member of",
+      "CSKA Moscow team"
+    ],
+    [
+      "Aleksandr Bondar",
+      "is a",
+      "diver"
+    ],
+    [
+      "Aleksandr Bondar",
+      "competed in",
+      "2012 Summer Olympics"
+    ],
+    [
+      "Aleksandr Bondar",
+      "has sport",
+      "Diving"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "is a member of",
+    "is known as",
+    "is a",
+    "has sport"
+  ]
+}

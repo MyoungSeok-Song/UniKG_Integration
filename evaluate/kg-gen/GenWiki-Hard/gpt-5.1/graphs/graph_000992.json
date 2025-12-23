@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Vitor Meireles",
+    "South region of Brazil",
+    "Santa Catarina",
+    "South region",
+    "Brazil",
+    "municipality"
+  ],
+  "relations": [
+    [
+      "Santa Catarina",
+      "is in",
+      "South region of Brazil"
+    ],
+    [
+      "South region",
+      "corresponds to",
+      "South region of Brazil"
+    ],
+    [
+      "Vitor Meireles",
+      "is in",
+      "Brazil"
+    ],
+    [
+      "Vitor Meireles",
+      "is in",
+      "Santa Catarina"
+    ],
+    [
+      "South region",
+      "is region of",
+      "Brazil"
+    ],
+    [
+      "Vitor Meireles",
+      "is a",
+      "municipality"
+    ],
+    [
+      "South region of Brazil",
+      "is part of",
+      "Brazil"
+    ],
+    [
+      "Vitor Meireles",
+      "is in",
+      "South region of Brazil"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "corresponds to",
+    "is region of",
+    "is part of",
+    "is in"
+  ]
+}

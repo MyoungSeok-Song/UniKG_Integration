@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Missouri",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "St. Louis, Missouri",
+    "Pacific Time Zone",
+    "San Francisco",
+    "St. Louis"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "St. Louis, Missouri"
+    ],
+    [
+      "St. Louis",
+      "is in",
+      "Missouri"
+    ],
+    [
+      "San Francisco",
+      "is in",
+      "Pacific Time Zone"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded in",
+      "San Francisco"
+    ]
+  ],
+  "edges": [
+    "was recorded in",
+    "is in"
+  ]
+}

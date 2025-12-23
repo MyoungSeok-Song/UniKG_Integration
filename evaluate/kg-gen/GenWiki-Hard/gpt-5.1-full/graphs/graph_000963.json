@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "arrondissement",
+    "Diouloulou Arrondissement",
+    "urban commune",
+    "Diouloulou",
+    "Kataba Arrondissement",
+    "Senegal",
+    "2008",
+    "Bignona Department",
+    "Ziguinchor Region"
+  ],
+  "relations": [
+    [
+      "Diouloulou",
+      "was upgraded to",
+      "2008"
+    ],
+    [
+      "Bignona Department",
+      "is in",
+      "Ziguinchor Region"
+    ],
+    [
+      "Diouloulou",
+      "was upgraded to",
+      "urban commune"
+    ],
+    [
+      "Diouloulou Arrondissement",
+      "is an arrondissement of",
+      "Bignona Department"
+    ],
+    [
+      "Diouloulou Arrondissement",
+      "was renamed",
+      "Kataba Arrondissement"
+    ],
+    [
+      "Ziguinchor Region",
+      "is in",
+      "Senegal"
+    ],
+    [
+      "Diouloulou Arrondissement",
+      "is a",
+      "arrondissement"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was upgraded to",
+    "is an arrondissement of",
+    "is in",
+    "was renamed"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "species of beetle",
+    "Fossarus bellus",
+    "Cerambycidae",
+    "family Cerambycidae",
+    "parent taxon",
+    "species",
+    "beetle"
+  ],
+  "relations": [
+    [
+      "Fossarus bellus",
+      "is in the family",
+      "Cerambycidae"
+    ],
+    [
+      "Fossarus bellus",
+      "is a",
+      "species of beetle"
+    ],
+    [
+      "Fossarus bellus",
+      "is a",
+      "species"
+    ],
+    [
+      "Fossarus bellus",
+      "is a",
+      "parent taxon"
+    ],
+    [
+      "Fossarus bellus",
+      "is a",
+      "beetle"
+    ],
+    [
+      "Fossarus bellus",
+      "is in the",
+      "family Cerambycidae"
+    ],
+    [
+      "Fossarus bellus",
+      "is the parent taxon of",
+      "Fossarus bellus"
+    ]
+  ],
+  "edges": [
+    "is the parent taxon of",
+    "is in the family",
+    "is a",
+    "is in the"
+  ]
+}

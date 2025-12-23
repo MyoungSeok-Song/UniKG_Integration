@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Phase 4 Films",
+    "American Milkshake",
+    "film",
+    "United States",
+    "2013",
+    "Tyler Ross",
+    "comedy film"
+  ],
+  "relations": [
+    [
+      "American Milkshake",
+      "is a",
+      "comedy film"
+    ],
+    [
+      "American Milkshake",
+      "country of origin",
+      "United States"
+    ],
+    [
+      "American Milkshake",
+      "is a",
+      "film"
+    ],
+    [
+      "comedy film",
+      "is a",
+      "film"
+    ],
+    [
+      "American Milkshake",
+      "distributed by",
+      "Phase 4 Films"
+    ],
+    [
+      "American Milkshake",
+      "stars",
+      "Tyler Ross"
+    ],
+    [
+      "American Milkshake",
+      "release year",
+      "2013"
+    ]
+  ],
+  "edges": [
+    "country of origin",
+    "release year",
+    "is a",
+    "stars",
+    "distributed by"
+  ]
+}

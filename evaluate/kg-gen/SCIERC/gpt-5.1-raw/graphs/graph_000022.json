@@ -1,0 +1,166 @@
+{
+  "entities": [
+    "paper",
+    "question-answer pairing",
+    "detection of question-answer pairs",
+    "utterances",
+    "lexical similarity of discourse segments",
+    "discourse segments",
+    "structure of email-threads",
+    "email communication",
+    "email-threads",
+    "task of email summarization",
+    "email conversation",
+    "various features",
+    "approach to summarization",
+    "conversational nature of email communication",
+    "email summarization",
+    "features",
+    "summarization",
+    "question-answer pairs",
+    "summary",
+    "segments of dialogue",
+    "documents",
+    "sentence extraction",
+    "genres",
+    "documents of certain genres",
+    "necessary segments of dialogue"
+  ],
+  "relations": [
+    [
+      "various features",
+      "are based on",
+      "structure of email-threads"
+    ],
+    [
+      "conversational nature of email communication",
+      "is a property of",
+      "email communication"
+    ],
+    [
+      "documents of certain genres",
+      "have",
+      "genres"
+    ],
+    [
+      "lexical similarity of discourse segments",
+      "is a property of",
+      "discourse segments"
+    ],
+    [
+      "task of email summarization",
+      "is a",
+      "email summarization"
+    ],
+    [
+      "documents of certain genres",
+      "are",
+      "documents"
+    ],
+    [
+      "detection of question-answer pairs",
+      "targets",
+      "question-answer pairs"
+    ],
+    [
+      "various features",
+      "are",
+      "features"
+    ],
+    [
+      "paper",
+      "presents",
+      "detection of question-answer pairs"
+    ],
+    [
+      "sentence extraction",
+      "may not capture",
+      "necessary segments of dialogue"
+    ],
+    [
+      "lexical similarity of discourse segments",
+      "is used for",
+      "question-answer pairing"
+    ],
+    [
+      "detection of question-answer pairs",
+      "is applied to",
+      "email conversation"
+    ],
+    [
+      "detection of question-answer pairs",
+      "is for",
+      "task of email summarization"
+    ],
+    [
+      "question-answer pairing",
+      "targets",
+      "question-answer pairs"
+    ],
+    [
+      "utterances",
+      "are made in",
+      "email communication"
+    ],
+    [
+      "necessary segments of dialogue",
+      "are",
+      "segments of dialogue"
+    ],
+    [
+      "question-answer pairs",
+      "occur in",
+      "email conversation"
+    ],
+    [
+      "sentence extraction",
+      "has been shown to work in",
+      "documents of certain genres"
+    ],
+    [
+      "various features",
+      "can be used to improve upon",
+      "lexical similarity of discourse segments"
+    ],
+    [
+      "approach to summarization",
+      "is used for",
+      "summarization"
+    ],
+    [
+      "structure of email-threads",
+      "is structure of",
+      "email-threads"
+    ],
+    [
+      "necessary segments of dialogue",
+      "would make coherent",
+      "summary"
+    ],
+    [
+      "sentence extraction",
+      "is an",
+      "approach to summarization"
+    ]
+  ],
+  "edges": [
+    "would make coherent",
+    "is applied to",
+    "may not capture",
+    "are",
+    "is an",
+    "is for",
+    "is a",
+    "is a property of",
+    "are based on",
+    "targets",
+    "can be used to improve upon",
+    "is used for",
+    "occur in",
+    "has been shown to work in",
+    "are made in",
+    "is structure of",
+    "have",
+    "presents"
+  ]
+}

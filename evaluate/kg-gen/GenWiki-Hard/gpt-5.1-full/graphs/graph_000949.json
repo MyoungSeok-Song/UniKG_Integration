@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "TLC",
+    "TLC's album",
+    "My Secret Enemy",
+    "single",
+    "B-side rap track",
+    "TLC fans",
+    "song",
+    "long-time TLC fans",
+    "group rapper",
+    "Lisa \"Left Eye\" Lopes",
+    "group's more matured style",
+    "Red Light Special"
+  ],
+  "relations": [
+    [
+      "group rapper",
+      "is",
+      "Lisa \"Left Eye\" Lopes"
+    ],
+    [
+      "song",
+      "kept up with",
+      "group's more matured style"
+    ],
+    [
+      "My Secret Enemy",
+      "is",
+      "song"
+    ],
+    [
+      "song",
+      "is praised by",
+      "long-time TLC fans"
+    ],
+    [
+      "Red Light Special",
+      "came with",
+      "B-side rap track"
+    ],
+    [
+      "TLC",
+      "has",
+      "group's more matured style"
+    ],
+    [
+      "B-side rap track",
+      "titled",
+      "My Secret Enemy"
+    ],
+    [
+      "song",
+      "did not make",
+      "TLC's album"
+    ],
+    [
+      "TLC's album",
+      "belongs to",
+      "TLC"
+    ],
+    [
+      "long-time TLC fans",
+      "is",
+      "TLC fans"
+    ]
+  ],
+  "edges": [
+    "kept up with",
+    "is praised by",
+    "is",
+    "has",
+    "did not make",
+    "came with",
+    "titled",
+    "belongs to"
+  ]
+}

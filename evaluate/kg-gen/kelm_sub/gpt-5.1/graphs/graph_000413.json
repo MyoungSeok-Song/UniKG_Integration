@@ -1,0 +1,25 @@
+{
+  "entities": [
+    "hamlet",
+    "Magee",
+    "Magee, New York",
+    "New York",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Magee, New York",
+      "is a",
+      "hamlet"
+    ],
+    [
+      "Magee, New York",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

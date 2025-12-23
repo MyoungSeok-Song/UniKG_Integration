@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Bangalore",
+    "Visvesvaraya Technological University",
+    "The Acharya Institute of Technology",
+    "2000"
+  ],
+  "relations": [
+    [
+      "The Acharya Institute of Technology",
+      "is affiliated with",
+      "Visvesvaraya Technological University"
+    ],
+    [
+      "The Acharya Institute of Technology",
+      "is also known as",
+      "The Acharya Institute of Technology"
+    ],
+    [
+      "The Acharya Institute of Technology",
+      "is located in",
+      "Bangalore"
+    ],
+    [
+      "The Acharya Institute of Technology",
+      "was established in",
+      "2000"
+    ]
+  ],
+  "edges": [
+    "was established in",
+    "is also known as",
+    "is affiliated with",
+    "is located in"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "silent film era",
+    "June 6, 1958",
+    "Lloyd Hughes",
+    "sound film era",
+    "American",
+    "October 21, 1897",
+    "actor"
+  ],
+  "relations": [
+    [
+      "Lloyd Hughes",
+      "was born on",
+      "October 21, 1897"
+    ],
+    [
+      "Lloyd Hughes",
+      "was an actor of",
+      "sound film era"
+    ],
+    [
+      "Lloyd Hughes",
+      "was an",
+      "American"
+    ],
+    [
+      "Lloyd Hughes",
+      "was an",
+      "actor"
+    ],
+    [
+      "Lloyd Hughes",
+      "died on",
+      "June 6, 1958"
+    ],
+    [
+      "Lloyd Hughes",
+      "was an actor of",
+      "silent film era"
+    ],
+    [
+      "American",
+      "modifies",
+      "actor"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "was an actor of",
+    "was an",
+    "modifies",
+    "was born on"
+  ]
+}

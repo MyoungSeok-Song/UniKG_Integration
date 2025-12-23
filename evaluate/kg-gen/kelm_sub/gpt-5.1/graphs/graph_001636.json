@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Joseph Yagil",
+    "academic",
+    "University of Haifa",
+    "May 15, 1947",
+    "Israel",
+    "Hebrew University of Jerusalem",
+    "man of letters",
+    "Jerusalem"
+  ],
+  "relations": [
+    [
+      "Joseph Yagil",
+      "is a",
+      "academic"
+    ],
+    [
+      "Joseph Yagil",
+      "was born on",
+      "Israel"
+    ],
+    [
+      "Joseph Yagil",
+      "was born on",
+      "May 15, 1947"
+    ],
+    [
+      "Joseph Yagil",
+      "is an academic at",
+      "University of Haifa"
+    ],
+    [
+      "Joseph Yagil",
+      "graduated from",
+      "Hebrew University of Jerusalem"
+    ],
+    [
+      "Hebrew University of Jerusalem",
+      "is located in",
+      "Jerusalem"
+    ],
+    [
+      "Joseph Yagil",
+      "is a",
+      "man of letters"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was born on",
+    "is an academic at",
+    "is a",
+    "graduated from"
+  ]
+}

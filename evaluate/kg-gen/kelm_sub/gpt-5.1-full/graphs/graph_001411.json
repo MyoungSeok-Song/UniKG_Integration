@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Boris Davidovich",
+    "Visvaldis",
+    "Knyaz",
+    "Vyachko",
+    "Rurik dynasty"
+  ],
+  "relations": [
+    [
+      "Visvaldis",
+      "is son of",
+      "Boris Davidovich"
+    ],
+    [
+      "Visvaldis",
+      "is",
+      "Knyaz"
+    ],
+    [
+      "Vyachko",
+      "is brother of",
+      "Visvaldis"
+    ],
+    [
+      "Visvaldis",
+      "was born in",
+      "Rurik dynasty"
+    ],
+    [
+      "Visvaldis",
+      "is member of",
+      "Rurik dynasty"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "is",
+    "is brother of",
+    "is member of",
+    "is son of"
+  ]
+}

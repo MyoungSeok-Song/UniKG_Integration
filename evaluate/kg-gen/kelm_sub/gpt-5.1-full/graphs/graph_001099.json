@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "nonprofit organization",
+    "United States",
+    "Fight OUT Loud",
+    "advocacy services"
+  ],
+  "relations": [
+    [
+      "nonprofit organization",
+      "is in",
+      "United States"
+    ],
+    [
+      "Fight OUT Loud",
+      "is a",
+      "nonprofit organization"
+    ],
+    [
+      "Fight OUT Loud",
+      "is in",
+      "United States"
+    ],
+    [
+      "Fight OUT Loud",
+      "provides",
+      "advocacy services"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "provides"
+  ]
+}

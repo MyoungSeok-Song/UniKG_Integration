@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "citizen",
+    "stochastic programming",
+    "United States of America",
+    "Darinka Dentcheva",
+    "work",
+    "Humboldt University"
+  ],
+  "relations": [
+    [
+      "Darinka Dentcheva",
+      "is",
+      "citizen"
+    ],
+    [
+      "citizen",
+      "of",
+      "United States of America"
+    ],
+    [
+      "Darinka Dentcheva",
+      "attended",
+      "Humboldt University"
+    ],
+    [
+      "Darinka Dentcheva",
+      "is known for",
+      "work"
+    ],
+    [
+      "work",
+      "with",
+      "stochastic programming"
+    ]
+  ],
+  "edges": [
+    "is",
+    "of",
+    "with",
+    "attended",
+    "is known for"
+  ]
+}

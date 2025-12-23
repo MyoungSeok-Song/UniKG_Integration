@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Steve Bright",
+    "BBC",
+    "Bananaman",
+    "creator of Bananaman",
+    "10/03/1983",
+    "Broadcasting House"
+  ],
+  "relations": [
+    [
+      "creator of Bananaman",
+      "was",
+      "Steve Bright"
+    ],
+    [
+      "Bananaman",
+      "was broadcast by",
+      "BBC"
+    ],
+    [
+      "BBC",
+      "is located in",
+      "Broadcasting House"
+    ],
+    [
+      "Bananaman",
+      "first shown on",
+      "10/03/1983"
+    ]
+  ],
+  "edges": [
+    "was broadcast by",
+    "was",
+    "first shown on",
+    "is located in"
+  ]
+}

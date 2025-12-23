@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "1974",
+    "human being",
+    "2000",
+    "Steve Lingren",
+    "Kalamazoo Wings",
+    "Steve",
+    "defenceman"
+  ],
+  "relations": [
+    [
+      "Steve Lingren",
+      "is a",
+      "human being"
+    ],
+    [
+      "Steve Lingren",
+      "is a",
+      "defenceman"
+    ],
+    [
+      "Steve",
+      "refers to",
+      "Steve Lingren"
+    ],
+    [
+      "Steve Lingren",
+      "played for until",
+      "2000"
+    ],
+    [
+      "Steve Lingren",
+      "is known as",
+      "Steve"
+    ],
+    [
+      "Steve Lingren",
+      "played for",
+      "Kalamazoo Wings"
+    ],
+    [
+      "Steve Lingren",
+      "played for starting in",
+      "1974"
+    ]
+  ],
+  "edges": [
+    "played for until",
+    "is known as",
+    "played for",
+    "played for starting in",
+    "refers to",
+    "is a"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "protected national park",
+    "New South Wales",
+    "north-west region of New South Wales",
+    "Australia",
+    "eastern Australia",
+    "Gundabooka National Park"
+  ],
+  "relations": [
+    [
+      "Gundabooka National Park",
+      "is a",
+      "protected national park"
+    ],
+    [
+      "north-west region of New South Wales",
+      "is in",
+      "eastern Australia"
+    ],
+    [
+      "north-west region of New South Wales",
+      "is a region of",
+      "New South Wales"
+    ],
+    [
+      "Gundabooka National Park",
+      "is located in",
+      "north-west region of New South Wales"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a region of",
+    "is a",
+    "is in"
+  ]
+}

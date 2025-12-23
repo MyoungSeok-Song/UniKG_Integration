@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "Kalluvathukal Panchayath",
+    "India",
+    "Kerala",
+    "Kollam district",
+    "UKF College of Engineering and Technology",
+    "engineering college"
+  ],
+  "relations": [
+    [
+      "Kalluvathukal Panchayath",
+      "is in",
+      "Kollam district"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "UKF College of Engineering and Technology",
+      "is situated in",
+      "India"
+    ],
+    [
+      "UKF College of Engineering and Technology",
+      "is situated in",
+      "Kollam district"
+    ],
+    [
+      "Kollam district",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "UKF College of Engineering and Technology",
+      "is situated in",
+      "Kalluvathukal Panchayath"
+    ],
+    [
+      "UKF College of Engineering and Technology",
+      "is situated in",
+      "Kerala"
+    ],
+    [
+      "UKF College of Engineering and Technology",
+      "is an",
+      "engineering college"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is an",
+    "is situated in"
+  ]
+}

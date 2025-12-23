@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "leader",
+    "India",
+    "Pranab Mukherjee"
+  ],
+  "relations": [
+    [
+      "leader",
+      "of",
+      "India"
+    ],
+    [
+      "Pranab Mukherjee",
+      "was a leader of",
+      "India"
+    ],
+    [
+      "Pranab Mukherjee",
+      "was a",
+      "leader"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "was a leader of",
+    "of"
+  ]
+}

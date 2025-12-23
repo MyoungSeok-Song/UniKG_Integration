@@ -1,0 +1,234 @@
+{
+  "entities": [
+    "final output",
+    "Named Entity",
+    "morphological analysis problem",
+    "Japanese information extraction",
+    "numerical expressions",
+    "segmented strings",
+    "temporal expressions",
+    "Japanese text",
+    "dictionary lookup",
+    "morphological analyzer",
+    "Multi-lingual Evaluation Task",
+    "proper nouns",
+    "Amorph",
+    "dictionaries",
+    "Japanese text processing",
+    "morphological analysis",
+    "MET",
+    "rule application"
+  ],
+  "relations": [
+    [
+      "morphological analyzer",
+      "is called",
+      "Amorph"
+    ],
+    [
+      "morphological analysis",
+      "is part of",
+      "Japanese text processing"
+    ],
+    [
+      "morphological analyzer",
+      "recognizes and classifies",
+      "temporal expressions"
+    ],
+    [
+      "Amorph",
+      "recognizes NE items in the stage",
+      "dictionary lookup"
+    ],
+    [
+      "dictionary lookup",
+      "segments",
+      "Japanese text"
+    ],
+    [
+      "temporal expressions",
+      "are a type of",
+      "Named Entity"
+    ],
+    [
+      "rule application",
+      "is a stage of",
+      "Amorph"
+    ],
+    [
+      "final output",
+      "includes information about",
+      "NE items"
+    ],
+    [
+      "rule application",
+      "recognizes",
+      "NE items"
+    ],
+    [
+      "rule application",
+      "is applied to",
+      "segmented strings"
+    ],
+    [
+      "morphological analysis problem",
+      "is applied to",
+      "Japanese text"
+    ],
+    [
+      "Multi-lingual Evaluation Task",
+      "is for",
+      "Japanese text"
+    ],
+    [
+      "MET",
+      "is for",
+      "Japanese text"
+    ],
+    [
+      "Named Entity",
+      "is called",
+      "NE items"
+    ],
+    [
+      "Amorph",
+      "is a",
+      "morphological analyzer"
+    ],
+    [
+      "proper nouns",
+      "recognition has been studied in the framework of",
+      "Japanese information extraction"
+    ],
+    [
+      "Amorph",
+      "recognizes",
+      "NE items"
+    ],
+    [
+      "Amorph",
+      "generates",
+      "final output"
+    ],
+    [
+      "dictionary lookup",
+      "is a stage of",
+      "Amorph"
+    ],
+    [
+      "MET",
+      "is considered as",
+      "morphological analysis problem"
+    ],
+    [
+      "numerical expressions",
+      "are a type of",
+      "Named Entity"
+    ],
+    [
+      "Amorph",
+      "recognizes NE items in the stage",
+      "rule application"
+    ],
+    [
+      "NE items",
+      "occur in",
+      "Japanese text"
+    ],
+    [
+      "proper nouns",
+      "are a type of",
+      "Named Entity"
+    ],
+    [
+      "segmented strings",
+      "contain",
+      "NE items"
+    ],
+    [
+      "NE items",
+      "are used to generate",
+      "final output"
+    ],
+    [
+      "proper nouns",
+      "occur in",
+      "Japanese text"
+    ],
+    [
+      "segmented strings",
+      "are produced from",
+      "Japanese text"
+    ],
+    [
+      "Named Entity",
+      "stands for",
+      "Named Entity"
+    ],
+    [
+      "morphological analyzer",
+      "recognizes and classifies",
+      "NE items"
+    ],
+    [
+      "dictionary lookup",
+      "uses",
+      "dictionaries"
+    ],
+    [
+      "morphological analyzer",
+      "processes",
+      "Japanese text"
+    ],
+    [
+      "NE items",
+      "is a",
+      "Named Entity"
+    ],
+    [
+      "morphological analyzer",
+      "recognizes and classifies",
+      "proper nouns"
+    ],
+    [
+      "Multi-lingual Evaluation Task",
+      "stands for",
+      "MET"
+    ],
+    [
+      "morphological analyzer",
+      "recognizes and classifies",
+      "numerical expressions"
+    ],
+    [
+      "proper nouns",
+      "recognition has been studied as part of",
+      "morphological analysis"
+    ],
+    [
+      "dictionaries",
+      "are used to segment",
+      "Japanese text"
+    ]
+  ],
+  "edges": [
+    "is part of",
+    "contain",
+    "is a",
+    "recognizes and classifies",
+    "stands for",
+    "are used to generate",
+    "is for",
+    "generates",
+    "recognizes NE items in the stage",
+    "is called",
+    "are produced from",
+    "uses",
+    "processes",
+    "recognizes",
+    "segments",
+    "is applied to",
+    "occur in",
+    "is a stage of"
+  ]
+}

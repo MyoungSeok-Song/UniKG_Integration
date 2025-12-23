@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "175.26 cm",
+    "Piotr Hallmann",
+    "height"
+  ],
+  "relations": [
+    [
+      "175.26 cm",
+      "has height",
+      "Piotr Hallmann"
+    ],
+    [
+      "height",
+      "equals",
+      "175.26 cm"
+    ],
+    [
+      "height",
+      "of",
+      "Piotr Hallmann"
+    ],
+    [
+      "Piotr Hallmann",
+      "has height",
+      "175.26 cm"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "of",
+    "has height"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "dance music",
+    "woman",
+    "August 13, 1958",
+    "US born woman",
+    "singer of dance music",
+    "1958",
+    "US",
+    "singer",
+    "Eleanor"
+  ],
+  "relations": [
+    [
+      "Eleanor",
+      "is a",
+      "US born woman"
+    ],
+    [
+      "Eleanor",
+      "is a",
+      "woman"
+    ],
+    [
+      "Eleanor",
+      "is a",
+      "singer"
+    ],
+    [
+      "singer of dance music",
+      "is a type of",
+      "singer"
+    ],
+    [
+      "Eleanor",
+      "is a",
+      "singer of dance music"
+    ],
+    [
+      "Eleanor",
+      "is from",
+      "US"
+    ],
+    [
+      "August 13, 1958",
+      "is in year",
+      "1958"
+    ],
+    [
+      "Eleanor",
+      "was born on",
+      "August 13, 1958"
+    ],
+    [
+      "singer of dance music",
+      "performs",
+      "dance music"
+    ]
+  ],
+  "edges": [
+    "performs",
+    "is from",
+    "is in year",
+    "is a",
+    "was born on",
+    "is a type of"
+  ]
+}

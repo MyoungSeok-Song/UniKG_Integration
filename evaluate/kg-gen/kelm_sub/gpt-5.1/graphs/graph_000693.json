@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "fish",
+    "Tricypha nigrescens",
+    "taxon",
+    "species of fish"
+  ],
+  "relations": [
+    [
+      "Tricypha nigrescens",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Tricypha nigrescens",
+      "is a",
+      "species of fish"
+    ],
+    [
+      "species of fish",
+      "is a",
+      "fish"
+    ]
+  ],
+  "edges": [
+    "is a"
+  ]
+}

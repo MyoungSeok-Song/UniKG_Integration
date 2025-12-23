@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "film industry",
+    "It's Great to Be Young (1956, 94 minutes)",
+    "1947",
+    "Cyril Frankel",
+    "film",
+    "It's Great to Be Young",
+    "Max Benedict",
+    "director of the movie"
+  ],
+  "relations": [
+    [
+      "It's Great to Be Young (1956, 94 minutes)",
+      "is a",
+      "film"
+    ],
+    [
+      "Max Benedict",
+      "has been active since",
+      "1947"
+    ],
+    [
+      "It's Great to Be Young (1956, 94 minutes)",
+      "has alternative title",
+      "It's Great to Be Young"
+    ],
+    [
+      "Max Benedict",
+      "has been active in",
+      "film industry"
+    ],
+    [
+      "director of the movie",
+      "is a",
+      "Cyril Frankel"
+    ],
+    [
+      "It's Great to Be Young (1956, 94 minutes)",
+      "was edited by",
+      "Max Benedict"
+    ],
+    [
+      "It's Great to Be Young (1956, 94 minutes)",
+      "has director",
+      "Cyril Frankel"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has director",
+    "was edited by",
+    "has been active since",
+    "has alternative title",
+    "has been active in"
+  ]
+}

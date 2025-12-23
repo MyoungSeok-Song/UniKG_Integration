@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Germany",
+    "Donnersbergkreis",
+    "municipality",
+    "Rhineland-Palatinate",
+    "Dreisen",
+    "Donnersbergkreis district"
+  ],
+  "relations": [
+    [
+      "Dreisen",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "is in",
+      "Germany"
+    ],
+    [
+      "Dreisen",
+      "is in",
+      "Donnersbergkreis district"
+    ],
+    [
+      "Donnersbergkreis district",
+      "is in",
+      "Rhineland-Palatinate"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

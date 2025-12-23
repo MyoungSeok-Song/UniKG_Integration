@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "John Henry Schaffner",
+    "human",
+    "botany",
+    "profession",
+    "man"
+  ],
+  "relations": [
+    [
+      "John Henry Schaffner",
+      "is a",
+      "man"
+    ],
+    [
+      "John Henry Schaffner",
+      "profession is",
+      "botany"
+    ],
+    [
+      "botany",
+      "is a",
+      "profession"
+    ],
+    [
+      "John Henry Schaffner",
+      "is a",
+      "human"
+    ]
+  ],
+  "edges": [
+    "profession is",
+    "is a"
+  ]
+}

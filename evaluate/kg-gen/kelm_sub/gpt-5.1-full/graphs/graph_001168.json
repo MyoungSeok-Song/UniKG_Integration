@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "The Museum of Art and Archaeology",
+    "Missouri",
+    "1961",
+    "city of Missouri",
+    "United States"
+  ],
+  "relations": [
+    [
+      "The Museum of Art and Archaeology",
+      "is located in",
+      "city of Missouri"
+    ],
+    [
+      "The Museum of Art and Archaeology",
+      "was founded in",
+      "1961"
+    ],
+    [
+      "Missouri",
+      "is located in",
+      "United States"
+    ],
+    [
+      "city of Missouri",
+      "is located in",
+      "Missouri"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "is located in"
+  ]
+}

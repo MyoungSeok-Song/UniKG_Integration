@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "Tom Sizemore",
+    "Super Capers",
+    "98 minute film",
+    "$2000000.0 budget",
+    "Ray Griggs",
+    "Michael Rooker"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "stars in",
+      "Michael Rooker"
+    ],
+    [
+      "Michael Rooker",
+      "stars in",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has budget",
+      "$2000000.0 budget"
+    ],
+    [
+      "Super Capers",
+      "was written and directed by",
+      "Ray Griggs"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "98 minute film"
+    ],
+    [
+      "Ray Griggs",
+      "wrote and directed",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars in",
+      "Tom Sizemore"
+    ],
+    [
+      "Tom Sizemore",
+      "stars in",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "is",
+    "wrote and directed",
+    "stars in",
+    "was written and directed by",
+    "has budget"
+  ]
+}

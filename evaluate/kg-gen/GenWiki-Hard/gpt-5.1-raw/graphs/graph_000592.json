@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Aralam Wildlife Sanctuary",
+    "India",
+    "Kerala",
+    "northernmost wildlife sanctuary",
+    "southwest India"
+  ],
+  "relations": [
+    [
+      "southwest India",
+      "is part of",
+      "India"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "India"
+    ],
+    [
+      "Kerala",
+      "is in",
+      "southwest India"
+    ],
+    [
+      "Aralam Wildlife Sanctuary",
+      "is in",
+      "Kerala"
+    ],
+    [
+      "Aralam Wildlife Sanctuary",
+      "is the",
+      "northernmost wildlife sanctuary"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is part of",
+    "is the"
+  ]
+}

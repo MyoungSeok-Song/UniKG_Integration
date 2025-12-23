@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "England",
+    "January 1st, 1942",
+    "no-hair theorem",
+    "Brandon Carter"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "contributed to",
+      "no-hair theorem"
+    ],
+    [
+      "England",
+      "is birthplace of",
+      "Brandon Carter"
+    ],
+    [
+      "January 1st, 1942",
+      "is birth date of",
+      "Brandon Carter"
+    ],
+    [
+      "no-hair theorem",
+      "has contributor",
+      "Brandon Carter"
+    ],
+    [
+      "Brandon Carter",
+      "was born on",
+      "January 1st, 1942"
+    ],
+    [
+      "Brandon Carter",
+      "was born in",
+      "England"
+    ]
+  ],
+  "edges": [
+    "is birth date of",
+    "is birthplace of",
+    "was born on",
+    "contributed to",
+    "was born in",
+    "has contributor"
+  ]
+}

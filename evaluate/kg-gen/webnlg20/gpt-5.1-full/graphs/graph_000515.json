@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Pools of Light",
+    "Expect a Miracle",
+    "instrumental",
+    "54.56 minutes",
+    "Brian Kelly",
+    "album"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "is",
+      "instrumental"
+    ],
+    [
+      "Expect a Miracle",
+      "is by",
+      "Brian Kelly"
+    ],
+    [
+      "Pools of Light",
+      "was succeeded by",
+      "Expect a Miracle"
+    ],
+    [
+      "Pools of Light",
+      "is",
+      "album"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "54.56 minutes"
+    ],
+    [
+      "Brian Kelly",
+      "created",
+      "Expect a Miracle"
+    ],
+    [
+      "Expect a Miracle",
+      "succeeded",
+      "Pools of Light"
+    ]
+  ],
+  "edges": [
+    "succeeded",
+    "has runtime",
+    "created",
+    "is",
+    "is by",
+    "was succeeded by"
+  ]
+}

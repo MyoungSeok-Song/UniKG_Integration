@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Oslo",
+    "Kim Andre Arnesen",
+    "Norwegian University of Science and Technology",
+    "human being",
+    "student"
+  ],
+  "relations": [
+    [
+      "Kim Andre Arnesen",
+      "is a student at",
+      "Norwegian University of Science and Technology"
+    ],
+    [
+      "Kim Andre Arnesen",
+      "has given name",
+      "Kim Andre Arnesen"
+    ],
+    [
+      "Kim Andre Arnesen",
+      "has family name",
+      "Kim Andre Arnesen"
+    ],
+    [
+      "Kim Andre Arnesen",
+      "is a",
+      "human being"
+    ],
+    [
+      "student",
+      "at",
+      "Norwegian University of Science and Technology"
+    ],
+    [
+      "Kim Andre Arnesen",
+      "is a",
+      "student"
+    ],
+    [
+      "Kim Andre Arnesen",
+      "lives in",
+      "Oslo"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "at",
+    "is a student at",
+    "lives in",
+    "has given name",
+    "has family name"
+  ]
+}

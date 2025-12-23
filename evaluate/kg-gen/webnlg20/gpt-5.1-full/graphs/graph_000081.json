@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Year of No Light",
+    "sludge metal",
+    "Live at Roadburn 2008",
+    "post metal",
+    "06-09-2006",
+    "Nord",
+    "Crucial blast"
+  ],
+  "relations": [
+    [
+      "album Nord",
+      "was released by",
+      "06-09-2006"
+    ],
+    [
+      "album Nord",
+      "is a",
+      "post metal"
+    ],
+    [
+      "album Nord",
+      "is a",
+      "sludge metal"
+    ],
+    [
+      "album Nord",
+      "was released by",
+      "Crucial blast"
+    ],
+    [
+      "album Nord",
+      "was produced by",
+      "Year of No Light"
+    ],
+    [
+      "Nord",
+      "was followed by",
+      "Live at Roadburn 2008"
+    ]
+  ],
+  "edges": [
+    "was produced by",
+    "was followed by",
+    "is a",
+    "was released by"
+  ]
+}

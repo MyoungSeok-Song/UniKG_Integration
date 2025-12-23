@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Educational Media Foundation",
+    "Georgia",
+    "radio station",
+    "WLXF",
+    "United States",
+    "1968"
+  ],
+  "relations": [
+    [
+      "WLXF",
+      "was founded in",
+      "1968"
+    ],
+    [
+      "WLXF",
+      "is located in",
+      "Georgia"
+    ],
+    [
+      "Georgia",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WLXF",
+      "is located in",
+      "United States"
+    ],
+    [
+      "WLXF",
+      "is a",
+      "radio station"
+    ],
+    [
+      "Educational Media Foundation",
+      "owns",
+      "WLXF"
+    ],
+    [
+      "WLXF",
+      "is owned by",
+      "Educational Media Foundation"
+    ]
+  ],
+  "edges": [
+    "is owned by",
+    "was founded in",
+    "is a",
+    "owns",
+    "is located in"
+  ]
+}

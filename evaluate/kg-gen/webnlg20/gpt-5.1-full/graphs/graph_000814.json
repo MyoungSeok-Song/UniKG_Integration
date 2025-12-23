@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Gdynia, Poland",
+    "February 10, 1926",
+    "135,000,000.0",
+    "70.308 kg",
+    "August 25, 1987",
+    "Piotr Hallmann",
+    "Poland"
+  ],
+  "relations": [
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "August 25, 1987"
+    ],
+    [
+      "Piotr Hallmann",
+      "was born on",
+      "Gdynia, Poland"
+    ],
+    [
+      "Gdynia, Poland",
+      "was founded on",
+      "February 10, 1926"
+    ],
+    [
+      "Piotr Hallmann",
+      "weighs",
+      "70.308 kg"
+    ],
+    [
+      "Gdynia, Poland",
+      "has total area",
+      "135,000,000.0"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "weighs",
+    "was founded on",
+    "has total area"
+  ]
+}

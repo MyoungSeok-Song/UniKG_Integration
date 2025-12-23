@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Pratapgarh district",
+    "Bela Pratapgarh",
+    "city",
+    "India",
+    "municipal board",
+    "Uttar Pradesh"
+  ],
+  "relations": [
+    [
+      "Bela Pratapgarh",
+      "is in",
+      "Pratapgarh district"
+    ],
+    [
+      "Bela Pratapgarh",
+      "is a",
+      "city"
+    ],
+    [
+      "Uttar Pradesh",
+      "is in",
+      "India"
+    ],
+    [
+      "Bela Pratapgarh",
+      "is a",
+      "municipal board"
+    ],
+    [
+      "Pratapgarh district",
+      "is in",
+      "Uttar Pradesh"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

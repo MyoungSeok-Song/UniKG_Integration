@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "places",
+    "Adeola",
+    "name"
+  ],
+  "relations": [
+    [
+      "name",
+      "can be found in",
+      "places"
+    ],
+    [
+      "Adeola",
+      "is a",
+      "name"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "can be found in"
+  ]
+}

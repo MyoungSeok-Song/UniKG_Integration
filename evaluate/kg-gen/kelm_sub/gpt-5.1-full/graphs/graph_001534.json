@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "agronomist",
+    "biochemist",
+    "Berlin, Germany",
+    "Ellen Kandeler",
+    "chemist",
+    "June 16th 1957",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Ellen Kandeler",
+      "is a",
+      "agronomist"
+    ],
+    [
+      "Ellen Kandeler",
+      "is a",
+      "biochemist"
+    ],
+    [
+      "Eellen Kandeler",
+      "is a",
+      "chemist"
+    ],
+    [
+      "Ellen Kandeler",
+      "was born on",
+      "June 16th 1957"
+    ],
+    [
+      "Ellen Kandeler",
+      "was born on",
+      "Germany"
+    ],
+    [
+      "Ellen Kandeler",
+      "was born on",
+      "Berlin, Germany"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on"
+  ]
+}

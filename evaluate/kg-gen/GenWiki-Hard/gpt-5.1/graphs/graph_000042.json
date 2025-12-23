@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "British Columbia",
+    "Bella Coola",
+    "northern British Columbia",
+    "Hazelton Mountains",
+    "Canada",
+    "Tesla Lake",
+    "Pattullo Range"
+  ],
+  "relations": [
+    [
+      "Pattullo Range",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "Pattullo Range",
+      "is located in",
+      "British Columbia"
+    ],
+    [
+      "Pattullo Range",
+      "is subrange of",
+      "Hazelton Mountains"
+    ],
+    [
+      "Pattullo Range",
+      "is located south of",
+      "Tesla Lake"
+    ],
+    [
+      "Pattullo Range",
+      "is located northeast of",
+      "Bella Coola"
+    ],
+    [
+      "Pattullo Range",
+      "is located in",
+      "northern British Columbia"
+    ],
+    [
+      "northern British Columbia",
+      "is located in",
+      "Canada"
+    ],
+    [
+      "northern British Columbia",
+      "is part of",
+      "British Columbia"
+    ],
+    [
+      "British Columbia",
+      "is located in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "is located northeast of",
+    "is located south of",
+    "is subrange of",
+    "is located in",
+    "is part of"
+  ]
+}

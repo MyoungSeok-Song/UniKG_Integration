@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "province of Rovigo",
+    "Rovigo",
+    "Italy",
+    "Bagnolo di Po",
+    "Veneto",
+    "northern Italy"
+  ],
+  "relations": [
+    [
+      "Veneto",
+      "is in",
+      "northern Italy"
+    ],
+    [
+      "Bagnolo di Po",
+      "is in",
+      "northern Italy"
+    ],
+    [
+      "Bagnolo di Po",
+      "is in",
+      "Veneto"
+    ],
+    [
+      "Bagnolo di Po",
+      "is in",
+      "province of Rovigo"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Alan B. Miller Hall",
+    "campus",
+    "College of William and Mary",
+    "Mason School of Business",
+    "William and Mary's campus",
+    "Virginia"
+  ],
+  "relations": [
+    [
+      "Mason School of Business",
+      "is located in",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "William and Mary's campus",
+      "is located in",
+      "Virginia"
+    ],
+    [
+      "William and Mary's campus",
+      "is the campus of",
+      "College of William and Mary"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is on",
+      "William and Mary's campus"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is on",
+    "is the campus of"
+  ]
+}

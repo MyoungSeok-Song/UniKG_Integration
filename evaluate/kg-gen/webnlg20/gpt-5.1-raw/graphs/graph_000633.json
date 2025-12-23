@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Death on a Factory Farm",
+    "Sarah Teale",
+    "director",
+    "movie"
+  ],
+  "relations": [
+    [
+      "director",
+      "of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Sarah Teale",
+      "is",
+      "director"
+    ],
+    [
+      "Sarah Teale",
+      "is director of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "director",
+      "of",
+      "movie"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has director",
+      "Sarah Teale"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "is director of",
+    "is",
+    "has director",
+    "of"
+  ]
+}

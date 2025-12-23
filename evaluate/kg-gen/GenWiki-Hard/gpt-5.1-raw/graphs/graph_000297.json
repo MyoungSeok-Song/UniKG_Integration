@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "South Ockendon",
+    "academy status",
+    "Essex",
+    "England",
+    "Beacon Hill School",
+    "coeducational special school",
+    "Beacon Hill Academy"
+  ],
+  "relations": [
+    [
+      "Beacon Hill Academy",
+      "formerly known as",
+      "Beacon Hill School"
+    ],
+    [
+      "Essex",
+      "located in",
+      "England"
+    ],
+    [
+      "Beacon Hill Academy",
+      "has",
+      "academy status"
+    ],
+    [
+      "Beacon Hill Academy",
+      "located in",
+      "South Ockendon"
+    ],
+    [
+      "South Ockendon",
+      "located in",
+      "Essex"
+    ],
+    [
+      "Beacon Hill Academy",
+      "is a",
+      "coeducational special school"
+    ]
+  ],
+  "edges": [
+    "formerly known as",
+    "is a",
+    "located in",
+    "has"
+  ]
+}

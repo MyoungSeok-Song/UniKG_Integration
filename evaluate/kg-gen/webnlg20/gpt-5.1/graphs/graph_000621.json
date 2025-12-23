@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Ciudad Ayala metropolitan area",
+    "population",
+    "1777539"
+  ],
+  "relations": [
+    [
+      "population",
+      "of",
+      "Ciudad Ayala metropolitan area"
+    ],
+    [
+      "population",
+      "equals",
+      "1777539"
+    ],
+    [
+      "Ciudad Ayala metropolitan area",
+      "has population",
+      "1777539"
+    ]
+  ],
+  "edges": [
+    "has population",
+    "equals",
+    "of"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Lenti District",
+    "municipality",
+    "Lenti",
+    "Kányavár",
+    "Hungary"
+  ],
+  "relations": [
+    [
+      "Lenti District",
+      "is in",
+      "Hungary"
+    ],
+    [
+      "Kányavár",
+      "is in",
+      "Lenti District"
+    ],
+    [
+      "Kányavár",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Kányavár",
+      "is in",
+      "Hungary"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

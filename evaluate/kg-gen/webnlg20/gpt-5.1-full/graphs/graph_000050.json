@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "California",
+    "November 18th, 1923",
+    "Apollo 14",
+    "Alan Shepard",
+    "New Hampshire"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was crew member of",
+      "Apollo 14"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "November 18th, 1923"
+    ]
+  ],
+  "edges": [
+    "was born in",
+    "was crew member of",
+    "died in"
+  ]
+}

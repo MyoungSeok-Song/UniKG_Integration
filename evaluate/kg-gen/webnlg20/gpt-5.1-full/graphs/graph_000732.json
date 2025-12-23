@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Turn me on",
+    "35.1 minutes",
+    "the honeymoon killers",
+    "Wharton Tiers",
+    "Let it Breed",
+    "song",
+    "album"
+  ],
+  "relations": [
+    [
+      "Turn me on",
+      "is described as",
+      "song"
+    ],
+    [
+      "Turn me on",
+      "is a",
+      "album"
+    ],
+    [
+      "Turn me on",
+      "lasts",
+      "35.1 minutes"
+    ],
+    [
+      "Let it Breed",
+      "is a",
+      "album"
+    ],
+    [
+      "Wharton Tiers",
+      "produced",
+      "Turn me on"
+    ],
+    [
+      "Turn me on",
+      "was preceded by",
+      "Let it Breed"
+    ],
+    [
+      "Turn me on",
+      "produced",
+      "the honeymoon killers"
+    ]
+  ],
+  "edges": [
+    "is described as",
+    "lasts",
+    "produced",
+    "was preceded by",
+    "is a"
+  ]
+}

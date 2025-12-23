@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "birthplace",
+    "Brandon Carter",
+    "Anthropic principle theory",
+    "England"
+  ],
+  "relations": [
+    [
+      "Brandon Carter",
+      "is well-known for",
+      "Anthropic principle theory"
+    ],
+    [
+      "Brandon Carter",
+      "calls birthplace",
+      "England"
+    ],
+    [
+      "England",
+      "is",
+      "birthplace"
+    ]
+  ],
+  "edges": [
+    "is",
+    "calls birthplace",
+    "is well-known for"
+  ]
+}

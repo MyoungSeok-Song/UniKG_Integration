@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Modern Hebrew",
+    "Liselotte Grschebina",
+    "Karlsruhe",
+    "Israeli nationality",
+    "Israel"
+  ],
+  "relations": [
+    [
+      "Karlsruhe",
+      "\"was born in\"",
+      "Liselotte Grschebina"
+    ],
+    [
+      "Liselotte Grschebina",
+      "\"was born in\"",
+      "Karlsruhe"
+    ],
+    [
+      "Israel",
+      "has language",
+      "Modern Hebrew"
+    ],
+    [
+      "Liselotte Grschebina",
+      "has nationality",
+      "Israeli nationality"
+    ],
+    [
+      "Israeli nationality",
+      "has nationality",
+      "Liselotte Grschebina"
+    ],
+    [
+      "Modern Hebrew",
+      "has language",
+      "Israel"
+    ]
+  ],
+  "edges": [
+    "\"was born in\"",
+    "has language",
+    "has nationality"
+  ]
+}

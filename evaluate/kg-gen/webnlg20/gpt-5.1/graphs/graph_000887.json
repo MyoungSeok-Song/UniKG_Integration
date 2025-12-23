@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "101 Ukrop Way",
+    "Robert A.M. Stern",
+    "Georgian architectural style",
+    "30th of March 2007",
+    "Alan B Miller Hall",
+    "The Mason School of Business"
+  ],
+  "relations": [
+    [
+      "Alan B Miller Hall",
+      "is in the",
+      "Georgian architectural style"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has address",
+      "101 Ukrop Way"
+    ],
+    [
+      "Alan B Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is owned by",
+      "The College of William and Mary"
+    ],
+    [
+      "Alan B Miller Hall",
+      "has construction start date",
+      "30th of March 2007"
+    ],
+    [
+      "The Mason School of Business",
+      "are the current tenants of",
+      "Alan B Miller Hall"
+    ]
+  ],
+  "edges": [
+    "are the current tenants of",
+    "is in the",
+    "has address",
+    "has construction start date",
+    "was designed by",
+    "is owned by"
+  ]
+}

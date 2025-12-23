@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "sports car racing series",
+    "1986",
+    "1989",
+    "The Supercup"
+  ],
+  "relations": [
+    [
+      "The Supercup",
+      "is a",
+      "sports car racing series"
+    ],
+    [
+      "The Supercup",
+      "was created in",
+      "1986"
+    ],
+    [
+      "sports car racing series",
+      "was created in",
+      "1986"
+    ],
+    [
+      "The Supercup",
+      "was dissolved in",
+      "1989"
+    ],
+    [
+      "sports car racing series",
+      "was dissolved in",
+      "1989"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was created in",
+    "was dissolved in"
+  ]
+}

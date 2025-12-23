@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "1956 film It's Great to be Young",
+    "1956",
+    "Cecil Parker",
+    "It's Great to be Young",
+    "1897"
+  ],
+  "relations": [
+    [
+      "1956 film It's Great to be Young",
+      "has title",
+      "It's Great to be Young"
+    ],
+    [
+      "Cecil Parker",
+      "stars in",
+      "1956 film It's Great to be Young"
+    ],
+    [
+      "Cecil Parker",
+      "was born in year",
+      "1897"
+    ],
+    [
+      "1956 film It's Great to be Young",
+      "was released in year",
+      "1956"
+    ]
+  ],
+  "edges": [
+    "was born in year",
+    "stars in",
+    "has title",
+    "was released in year"
+  ]
+}

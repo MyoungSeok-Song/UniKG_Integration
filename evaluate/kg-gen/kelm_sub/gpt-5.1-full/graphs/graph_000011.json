@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "population",
+    "Candasnos",
+    "470"
+  ],
+  "relations": [
+    [
+      "Candasnos",
+      "has population of",
+      "470"
+    ],
+    [
+      "Candasnos",
+      "has",
+      "population"
+    ],
+    [
+      "population",
+      "equals",
+      "470"
+    ]
+  ],
+  "edges": [
+    "has",
+    "has population of",
+    "equals"
+  ]
+}

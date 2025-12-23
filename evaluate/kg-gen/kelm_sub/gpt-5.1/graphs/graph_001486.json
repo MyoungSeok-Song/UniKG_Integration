@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "artist",
+    "human body",
+    "1924-1968",
+    "Maniam"
+  ],
+  "relations": [
+    [
+      "Maniam",
+      "worked with",
+      "human body"
+    ],
+    [
+      "Maniam",
+      "has lifespan",
+      "1924-1968"
+    ],
+    [
+      "Maniam",
+      "was an",
+      "artist"
+    ]
+  ],
+  "edges": [
+    "has lifespan",
+    "was an",
+    "worked with"
+  ]
+}

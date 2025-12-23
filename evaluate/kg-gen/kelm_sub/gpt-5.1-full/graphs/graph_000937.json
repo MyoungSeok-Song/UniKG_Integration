@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Nestor Urechia",
+    "Politehnica University of Bucharest",
+    "human being",
+    "French",
+    "Ecole Polytechnique"
+  ],
+  "relations": [
+    [
+      "Nestor Urechia",
+      "speaks",
+      "French"
+    ],
+    [
+      "Nestor Urechia",
+      "is a",
+      "human being"
+    ],
+    [
+      "Nestor Urechia",
+      "attended",
+      "Ecole Polytechnique"
+    ],
+    [
+      "Nestor Urechia",
+      "is an employee of",
+      "Politehnica University of Bucharest"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is an employee of",
+    "attended",
+    "speaks"
+  ]
+}

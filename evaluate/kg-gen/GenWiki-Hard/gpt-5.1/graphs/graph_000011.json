@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "MacSpeech Dictate",
+    "Mac OS X",
+    "MacSpeech",
+    "speech recognition program"
+  ],
+  "relations": [
+    [
+      "MacSpeech",
+      "developed",
+      "MacSpeech Dictate"
+    ],
+    [
+      "MacSpeech Dictate",
+      "is a",
+      "speech recognition program"
+    ],
+    [
+      "MacSpeech Dictate",
+      "was developed for",
+      "MacSpeech"
+    ],
+    [
+      "MacSpeech Dictate",
+      "was developed for",
+      "Mac OS X"
+    ]
+  ],
+  "edges": [
+    "was developed for",
+    "is a",
+    "developed"
+  ]
+}

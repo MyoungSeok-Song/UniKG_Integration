@@ -1,0 +1,69 @@
+{
+  "entities": [
+    "England",
+    "London",
+    "genealogist",
+    "antiquary",
+    "British banker",
+    "29 October 1808",
+    "6 December 1863",
+    "Stafford",
+    "William Salt Library",
+    "William Salt"
+  ],
+  "relations": [
+    [
+      "London",
+      "is in",
+      "England"
+    ],
+    [
+      "William Salt Library",
+      "was founded in memory of",
+      "William Salt"
+    ],
+    [
+      "William Salt",
+      "was an",
+      "antiquary"
+    ],
+    [
+      "William Salt",
+      "was an",
+      "British banker"
+    ],
+    [
+      "William Salt",
+      "was born on",
+      "29 October 1808"
+    ],
+    [
+      "William Salt",
+      "worked in",
+      "London"
+    ],
+    [
+      "William Salt",
+      "died on",
+      "6 December 1863"
+    ],
+    [
+      "William Salt Library",
+      "is in",
+      "Stafford"
+    ],
+    [
+      "William Salt",
+      "was an",
+      "genealogist"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "was founded in memory of",
+    "worked in",
+    "was an",
+    "was born on",
+    "is in"
+  ]
+}

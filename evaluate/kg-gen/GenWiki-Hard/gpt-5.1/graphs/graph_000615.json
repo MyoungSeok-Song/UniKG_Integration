@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Victoria",
+    "Australia",
+    "Merbein South",
+    "Mildura"
+  ],
+  "relations": [
+    [
+      "Merbein South",
+      "is in",
+      "Victoria"
+    ],
+    [
+      "Victoria",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Merbein South",
+      "is in",
+      "Australia"
+    ],
+    [
+      "Merbein South",
+      "is approximately 16 kilometres from",
+      "Mildura"
+    ]
+  ],
+  "edges": [
+    "is approximately 16 kilometres from",
+    "is in"
+  ]
+}

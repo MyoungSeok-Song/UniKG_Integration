@@ -1,0 +1,123 @@
+{
+  "entities": [
+    "system",
+    "questions",
+    "automatic Q/A applications",
+    "information",
+    "real-world environments",
+    "user",
+    "Q/A system",
+    "predictive questioning",
+    "answers",
+    "interactive question-answering system",
+    "FERRET",
+    "particular scenario",
+    "paper",
+    "challenges"
+  ],
+  "relations": [
+    [
+      "FERRET",
+      "is",
+      "Q/A system"
+    ],
+    [
+      "interactive question-answering system",
+      "is",
+      "Q/A system"
+    ],
+    [
+      "paper",
+      "describes",
+      "FERRET"
+    ],
+    [
+      "predictive questioning",
+      "identifies",
+      "questions"
+    ],
+    [
+      "FERRET",
+      "is",
+      "interactive question-answering system"
+    ],
+    [
+      "paper",
+      "describes",
+      "interactive question-answering system"
+    ],
+    [
+      "FERRET",
+      "utilizes",
+      "predictive questioning"
+    ],
+    [
+      "predictive questioning",
+      "analyzes how",
+      "user"
+    ],
+    [
+      "user",
+      "need",
+      "answers"
+    ],
+    [
+      "user",
+      "interacts with",
+      "system"
+    ],
+    [
+      "information",
+      "relate to",
+      "particular scenario"
+    ],
+    [
+      "user",
+      "need",
+      "questions"
+    ],
+    [
+      "FERRET",
+      "addresses",
+      "challenges"
+    ],
+    [
+      "automatic Q/A applications",
+      "are integrated into",
+      "real-world environments"
+    ],
+    [
+      "challenges",
+      "relate to",
+      "automatic Q/A applications"
+    ],
+    [
+      "challenges",
+      "relate to",
+      "real-world environments"
+    ],
+    [
+      "user",
+      "gathers",
+      "information"
+    ],
+    [
+      "predictive questioning",
+      "identifies",
+      "answers"
+    ]
+  ],
+  "edges": [
+    "addresses",
+    "analyzes how",
+    "utilizes",
+    "describes",
+    "identifies",
+    "gathers",
+    "are integrated into",
+    "relate to",
+    "need",
+    "interacts with",
+    "is"
+  ]
+}

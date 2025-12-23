@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "+90 356",
+    "area code",
+    "Tokat"
+  ],
+  "relations": [
+    [
+      "Tokat",
+      "has area code",
+      "+90 356"
+    ],
+    [
+      "+90 356",
+      "is area code of",
+      "Tokat"
+    ],
+    [
+      "area code",
+      "of",
+      "Tokat"
+    ]
+  ],
+  "edges": [
+    "of",
+    "is area code of",
+    "has area code"
+  ]
+}

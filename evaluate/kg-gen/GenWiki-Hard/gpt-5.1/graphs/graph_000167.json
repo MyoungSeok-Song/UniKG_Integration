@@ -1,0 +1,94 @@
+{
+  "entities": [
+    "band",
+    "England",
+    "2010",
+    "Peter Hook",
+    "The Rainband",
+    "guitarist",
+    "lead singer",
+    "Monaco (band)",
+    "five-piece indie rock band",
+    "Phil Rainey",
+    "Martin Finnigan",
+    "indie rock",
+    "cult combo",
+    "Manchester"
+  ],
+  "relations": [
+    [
+      "The Rainband",
+      "plays genre",
+      "indie rock"
+    ],
+    [
+      "The Rainband",
+      "is",
+      "band"
+    ],
+    [
+      "cult combo",
+      "is associated with",
+      "Peter Hook"
+    ],
+    [
+      "Martin Finnigan",
+      "is",
+      "lead singer"
+    ],
+    [
+      "Monaco (band)",
+      "is",
+      "cult combo"
+    ],
+    [
+      "Phil Rainey",
+      "made his name with",
+      "Monaco (band)"
+    ],
+    [
+      "The Rainband",
+      "was founded in",
+      "Phil Rainey"
+    ],
+    [
+      "The Rainband",
+      "is",
+      "five-piece indie rock band"
+    ],
+    [
+      "Phil Rainey",
+      "is",
+      "guitarist"
+    ],
+    [
+      "The Rainband",
+      "is from",
+      "Manchester"
+    ],
+    [
+      "The Rainband",
+      "was founded in",
+      "Martin Finnigan"
+    ],
+    [
+      "Manchester",
+      "is in",
+      "England"
+    ],
+    [
+      "The Rainband",
+      "was founded in",
+      "2010"
+    ]
+  ],
+  "edges": [
+    "made his name with",
+    "was founded in",
+    "is from",
+    "is associated with",
+    "plays genre",
+    "is",
+    "is in"
+  ]
+}

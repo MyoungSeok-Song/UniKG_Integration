@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "artist",
+    "record label",
+    "Year of No Light",
+    "06-09-2006",
+    "Crucial blast",
+    "Nord",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "was released on",
+      "Crucial blast"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "06-09-2006"
+    ],
+    [
+      "Year of No Light",
+      "is",
+      "artist"
+    ],
+    [
+      "Crucial blast",
+      "is",
+      "record label"
+    ],
+    [
+      "Nord",
+      "is",
+      "album"
+    ],
+    [
+      "Nord",
+      "was produced and created by",
+      "Year of No Light"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was released on",
+    "was produced and created by"
+  ]
+}

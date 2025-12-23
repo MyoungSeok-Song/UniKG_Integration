@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "runway length of 1095",
+    "Bedford Aerodrome",
+    "Thurleigh",
+    "sea level",
+    "ICAO location identifier",
+    "83.2 metres above sea level",
+    "aerodrome"
+  ],
+  "relations": [
+    [
+      "83.2 metres above sea level",
+      "is above",
+      "sea level"
+    ],
+    [
+      "aerodrome",
+      "is",
+      "83.2 metres above sea level"
+    ],
+    [
+      "aerodrome",
+      "is located in",
+      "Thurleigh"
+    ],
+    [
+      "ICAO location identifier",
+      "is for",
+      "Bedford Aerodrome"
+    ],
+    [
+      "aerodrome",
+      "has value",
+      "runway length of 1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is",
+      "aerodrome"
+    ],
+    [
+      "ICAO location identifier",
+      "has value",
+      "Bedford Aerodrome"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is for",
+    "has value",
+    "is located in",
+    "is above"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Culex",
+    "species",
+    "taxon",
+    "Culex rubithoracis",
+    "flowering plant"
+  ],
+  "relations": [
+    [
+      "Culex rubithoracis",
+      "is a",
+      "species"
+    ],
+    [
+      "Culex rubithoracis",
+      "is taxon for",
+      "Culex rubithoracis"
+    ],
+    [
+      "Culex",
+      "refers to",
+      "Culex"
+    ],
+    [
+      "Culex rubithoracis",
+      "is a",
+      "flowering plant"
+    ],
+    [
+      "Culex rubithoracis",
+      "is in genus",
+      "Culex"
+    ]
+  ],
+  "edges": [
+    "is in genus",
+    "refers to",
+    "is a",
+    "is taxon for"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "fungus",
+    "species of fungus",
+    "family Helicobasidium",
+    "taxon",
+    "Helicobasidium longisporum"
+  ],
+  "relations": [
+    [
+      "Helicobasidium longisporum",
+      "is in",
+      "family Helicobasidium"
+    ],
+    [
+      "family Helicobasidium",
+      "has name",
+      "family Helicobasidium"
+    ],
+    [
+      "Helicobasidium longisporum",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Helicobasidium longisporum",
+      "is a",
+      "species of fungus"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a",
+    "has name"
+  ]
+}

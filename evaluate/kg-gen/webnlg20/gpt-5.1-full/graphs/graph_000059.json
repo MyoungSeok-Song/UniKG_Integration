@@ -1,0 +1,60 @@
+{
+  "entities": [
+    "apoapsis",
+    "orbital period",
+    "Grigory Neujmin",
+    "1249.6 days",
+    "1927",
+    "1147 Stavropolis",
+    "418476000000"
+  ],
+  "relations": [
+    [
+      "1147 Stavropolis",
+      "has apoapsis",
+      "418476000000"
+    ],
+    [
+      "apoapsis",
+      "has value",
+      "418476000000"
+    ],
+    [
+      "1147 Stavropolis",
+      "has",
+      "orbital period"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "Grigory Neujmin"
+    ],
+    [
+      "1147 Stavropolis",
+      "has orbital period",
+      "1249.6 days"
+    ],
+    [
+      "1147 Stavropolis",
+      "was discovered by",
+      "1927"
+    ],
+    [
+      "1147 Stavropolis",
+      "has",
+      "apoapsis"
+    ],
+    [
+      "orbital period",
+      "has value",
+      "1249.6 days"
+    ]
+  ],
+  "edges": [
+    "has apoapsis",
+    "has orbital period",
+    "has",
+    "has value",
+    "was discovered by"
+  ]
+}

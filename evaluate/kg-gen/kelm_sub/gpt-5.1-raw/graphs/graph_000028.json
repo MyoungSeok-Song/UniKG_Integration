@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Saint-Quentin-de-Chalais",
+    "Parcoul-Chenaud",
+    "region"
+  ],
+  "relations": [
+    [
+      "region",
+      "of",
+      "Saint-Quentin-de-Chalais"
+    ],
+    [
+      "Parcoul-Chenaud",
+      "is located in the region of",
+      "Saint-Quentin-de-Chalais"
+    ]
+  ],
+  "edges": [
+    "is located in the region of",
+    "of"
+  ]
+}

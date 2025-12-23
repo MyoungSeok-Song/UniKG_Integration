@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Louisville",
+    "Hopewell",
+    "Kentucky",
+    "United States",
+    "Tucker Station"
+  ],
+  "relations": [
+    [
+      "Tucker Station",
+      "is located in",
+      "Louisville"
+    ],
+    [
+      "Tucker Station",
+      "is neighbouring",
+      "Hopewell"
+    ],
+    [
+      "Hopewell",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Hopewell",
+      "is located in",
+      "Kentucky"
+    ],
+    [
+      "Kentucky",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Louisville",
+      "is located in",
+      "Kentucky"
+    ],
+    [
+      "Hopewell",
+      "is located in",
+      "Louisville"
+    ],
+    [
+      "Hopewell",
+      "is neighbouring",
+      "Tucker Station"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is neighbouring"
+  ]
+}

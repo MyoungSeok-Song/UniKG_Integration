@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "runway",
+    "work on the runway",
+    "15 May 1996",
+    "Air Stord",
+    "Sørstokken",
+    "Air Stord's first Do 328",
+    "Do 328"
+  ],
+  "relations": [
+    [
+      "work on the runway",
+      "is work on",
+      "runway"
+    ],
+    [
+      "Air Stord",
+      "has first aircraft",
+      "Air Stord's first Do 328"
+    ],
+    [
+      "Air Stord's first Do 328",
+      "is type of",
+      "Do 328"
+    ],
+    [
+      "Air Stord's first Do 328",
+      "could land at",
+      "Sørstokken"
+    ],
+    [
+      "Air Stord's first Do 328",
+      "could land on date",
+      "15 May 1996"
+    ]
+  ],
+  "edges": [
+    "is type of",
+    "has first aircraft",
+    "could land on date",
+    "could land at",
+    "is work on"
+  ]
+}

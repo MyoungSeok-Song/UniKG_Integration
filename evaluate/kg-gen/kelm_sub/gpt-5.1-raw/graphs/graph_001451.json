@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "record label",
+    "Gershon Kingsley",
+    "Music to Moog By",
+    "Audio Fidelity Records",
+    "1969",
+    "synth-pop album"
+  ],
+  "relations": [
+    [
+      "Music to Moog By",
+      "was released on",
+      "Audio Fidelity Records"
+    ],
+    [
+      "Audio Fidelity Records",
+      "is",
+      "record label"
+    ],
+    [
+      "Music to Moog By",
+      "is",
+      "synth-pop album"
+    ],
+    [
+      "Music to Moog By",
+      "was released by",
+      "Gershon Kingsley"
+    ],
+    [
+      "Music to Moog By",
+      "was released in",
+      "1969"
+    ]
+  ],
+  "edges": [
+    "was released by",
+    "was released on",
+    "is",
+    "was released in"
+  ]
+}

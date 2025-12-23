@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Williamsburg, Virginia",
+    "The Mason School of Business",
+    "Robert A.M. Stern",
+    "the College of William and Mary",
+    "Alan B Miller Hall"
+  ],
+  "relations": [
+    [
+      "Alan B Miller Hall",
+      "is owned by",
+      "the College of William and Mary"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located in",
+      "Williamsburg, Virginia"
+    ],
+    [
+      "The Mason School of Business",
+      "is current tenant of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "was designed by",
+      "Robert A.M. Stern"
+    ]
+  ],
+  "edges": [
+    "was designed by",
+    "is current tenant of",
+    "is owned by",
+    "is located in"
+  ]
+}

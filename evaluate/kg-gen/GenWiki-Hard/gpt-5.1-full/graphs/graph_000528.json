@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Jinan",
+    "Greenland Puli Center",
+    "Shandong",
+    "China",
+    "skyscraper"
+  ],
+  "relations": [
+    [
+      "Greenland Puli Center",
+      "is a",
+      "skyscraper"
+    ],
+    [
+      "Greenland Puli Center",
+      "is in",
+      "China"
+    ],
+    [
+      "Shandong",
+      "is in",
+      "China"
+    ],
+    [
+      "Greenland Puli Center",
+      "is in",
+      "Jinan"
+    ],
+    [
+      "Greenland Puli Center",
+      "is in",
+      "Shandong"
+    ],
+    [
+      "Jinan",
+      "is in",
+      "Shandong"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

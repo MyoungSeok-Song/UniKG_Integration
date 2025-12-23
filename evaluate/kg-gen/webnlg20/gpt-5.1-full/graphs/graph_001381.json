@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "drug maker",
+    "key person",
+    "108,600,000",
+    "CEO",
+    "pharmaceutical industry",
+    "Jan 1 2001",
+    "Hypermarcas",
+    "Brazil",
+    "net income"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "has",
+      "key person"
+    ],
+    [
+      "key person",
+      "is a",
+      "CEO"
+    ],
+    [
+      "net income",
+      "amount",
+      "108,600,000"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "net income"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "Jan 1 2001"
+    ],
+    [
+      "Hypermarcas",
+      "was founded on",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "operates in",
+      "pharmaceutical industry"
+    ],
+    [
+      "Hypermarcas",
+      "has net income",
+      "108,600,000"
+    ],
+    [
+      "Hypermarcas",
+      "is a",
+      "drug maker"
+    ]
+  ],
+  "edges": [
+    "amount",
+    "was founded on",
+    "has net income",
+    "has",
+    "operates in",
+    "is a"
+  ]
+}

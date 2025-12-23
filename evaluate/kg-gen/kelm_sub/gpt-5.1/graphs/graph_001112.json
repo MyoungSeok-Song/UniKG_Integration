@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "human being",
+    "James Townsend",
+    "English language",
+    "British politician"
+  ],
+  "relations": [
+    [
+      "James Townsend",
+      "is",
+      "human being"
+    ],
+    [
+      "James Townsend",
+      "is name of",
+      "British politician"
+    ],
+    [
+      "James Townsend",
+      "speaks",
+      "English language"
+    ],
+    [
+      "James Townsend",
+      "is",
+      "British politician"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is name of",
+    "speaks"
+  ]
+}

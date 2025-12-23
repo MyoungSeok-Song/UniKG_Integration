@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Isuzu",
+    "bus",
+    "J-Bus",
+    "Isuzu Erga Mio",
+    "medium-duty single-decker bus",
+    "joint venture",
+    "いすゞ・エルガミオ"
+  ],
+  "relations": [
+    [
+      "Isuzu Erga Mio",
+      "is a",
+      "bus"
+    ],
+    [
+      "medium-duty single-decker bus",
+      "is a type of",
+      "bus"
+    ],
+    [
+      "J-Bus",
+      "is a",
+      "joint venture"
+    ],
+    [
+      "Isuzu",
+      "produces",
+      "Isuzu Erga Mio"
+    ],
+    [
+      "Isuzu Erga Mio",
+      "is produced through",
+      "J-Bus"
+    ],
+    [
+      "Isuzu Erga Mio",
+      "is a",
+      "medium-duty single-decker bus"
+    ],
+    [
+      "Isuzu Erga Mio",
+      "has kana name",
+      "いすゞ・エルガミオ"
+    ]
+  ],
+  "edges": [
+    "is produced through",
+    "has kana name",
+    "is a type of",
+    "produces",
+    "is a"
+  ]
+}

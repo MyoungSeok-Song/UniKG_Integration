@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "runway length",
+    "Bedford Aerodrome",
+    "1095.0",
+    "MotorSport Vision"
+  ],
+  "relations": [
+    [
+      "Bedford Aerodrome",
+      "has runway length",
+      "1095.0"
+    ],
+    [
+      "MotorSport Vision",
+      "operates",
+      "Bedford Aerodrome"
+    ],
+    [
+      "runway length",
+      "equals",
+      "1095.0"
+    ]
+  ],
+  "edges": [
+    "equals",
+    "operates",
+    "has runway length"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "baseball team",
+    "Williamsport Grays",
+    "Irv Bartling",
+    "human",
+    "man"
+  ],
+  "relations": [
+    [
+      "Williamsport Grays",
+      "is a",
+      "baseball team"
+    ],
+    [
+      "Irv Bartling",
+      "played for",
+      "Williamsport Grays"
+    ],
+    [
+      "Irv Bartling",
+      "is a",
+      "human"
+    ],
+    [
+      "Irv Bartling",
+      "is a",
+      "man"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "is a"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "Emmott Hall",
+    "Colne",
+    "Laneshawbridge",
+    "England",
+    "country house",
+    "village of Laneshawbridge",
+    "Lancashire"
+  ],
+  "relations": [
+    [
+      "Emmott Hall",
+      "was in",
+      "Colne"
+    ],
+    [
+      "village of Laneshawbridge",
+      "refers to",
+      "Laneshawbridge"
+    ],
+    [
+      "Emmott Hall",
+      "was in",
+      "Lancashire"
+    ],
+    [
+      "Emmott Hall",
+      "was in",
+      "England"
+    ],
+    [
+      "Emmott Hall",
+      "was a",
+      "country house"
+    ],
+    [
+      "Lancashire",
+      "is in",
+      "England"
+    ],
+    [
+      "Emmott Hall",
+      "was in",
+      "village of Laneshawbridge"
+    ],
+    [
+      "Laneshawbridge",
+      "is near / in",
+      "Colne"
+    ],
+    [
+      "Colne",
+      "is in",
+      "Lancashire"
+    ],
+    [
+      "Emmott Hall",
+      "was in",
+      "Laneshawbridge"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "is near / in",
+    "was a",
+    "is in",
+    "was in"
+  ]
+}

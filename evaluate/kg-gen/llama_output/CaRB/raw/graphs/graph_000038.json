@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Portuguese Division",
+    "Spanish Division",
+    "Vitoria",
+    "France",
+    "William Stewart",
+    "Hill",
+    "2nd Division",
+    "Pablo Morillo",
+    "Wellington"
+  ],
+  "relations": [
+    [
+      "William Stewart's 2nd Division",
+      "was led by",
+      "William Stewart"
+    ],
+    [
+      "the Portuguese Division",
+      "was part of",
+      "Hill corps"
+    ],
+    [
+      "Hill",
+      "consisted of",
+      "Pablo Morillo's Spanish Division"
+    ],
+    [
+      "Hill",
+      "consisted of",
+      "William Stewart's 2nd Division"
+    ],
+    [
+      "Vitoria",
+      "invasion",
+      "southern France"
+    ],
+    [
+      "Pablo Morillo's Spanish Division",
+      "was part of",
+      "Hill corps"
+    ],
+    [
+      "Hill",
+      "consisted of",
+      "the Portuguese Division"
+    ]
+  ],
+  "edges": [
+    "was led by",
+    "consisted of",
+    "was part of",
+    "invasion"
+  ]
+}

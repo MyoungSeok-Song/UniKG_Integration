@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Super Capers",
+    "Michael Rooker",
+    "Tom Sizemore"
+  ],
+  "relations": [
+    [
+      "Tom Sizemore",
+      "stars in",
+      "Super Capers"
+    ],
+    [
+      "Michael Rooker",
+      "starred in",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "stars in",
+    "starred in"
+  ]
+}

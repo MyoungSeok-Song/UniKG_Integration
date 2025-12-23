@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "first Baptist church in the South",
+    "Reformed Baptist church planter",
+    "William Screven",
+    "preacher",
+    "the South",
+    "Baptist church",
+    "England"
+  ],
+  "relations": [
+    [
+      "William Screven",
+      "founded",
+      "first Baptist church in the South"
+    ],
+    [
+      "William Screven",
+      "was from",
+      "preacher"
+    ],
+    [
+      "William Screven",
+      "was from",
+      "Reformed Baptist church planter"
+    ],
+    [
+      "William Screven",
+      "was from",
+      "England"
+    ],
+    [
+      "first Baptist church in the South",
+      "is a",
+      "Baptist church"
+    ],
+    [
+      "first Baptist church in the South",
+      "is located in",
+      "the South"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is located in",
+    "founded",
+    "was from"
+  ]
+}

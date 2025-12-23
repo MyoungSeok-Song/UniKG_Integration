@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "native language",
+    "French",
+    "human being",
+    "César Domboy",
+    "man"
+  ],
+  "relations": [
+    [
+      "native language",
+      "is",
+      "French"
+    ],
+    [
+      "César Domboy",
+      "is",
+      "man"
+    ],
+    [
+      "César Domboy",
+      "also known as",
+      "César Domboy"
+    ],
+    [
+      "César Domboy",
+      "has native language",
+      "French"
+    ],
+    [
+      "César Domboy",
+      "is",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has native language",
+    "also known as"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Lancashire",
+    "England",
+    "Listed building",
+    "16th-century barn",
+    "Rivington",
+    "Great House Barn"
+  ],
+  "relations": [
+    [
+      "Lancashire",
+      "located in",
+      "England"
+    ],
+    [
+      "Great House Barn",
+      "is a",
+      "16th-century barn"
+    ],
+    [
+      "Great House Barn",
+      "located in",
+      "Lancashire"
+    ],
+    [
+      "Rivington",
+      "located in",
+      "England"
+    ],
+    [
+      "Great House Barn",
+      "located in",
+      "Rivington"
+    ],
+    [
+      "Great House Barn",
+      "located in",
+      "England"
+    ],
+    [
+      "Great House Barn",
+      "is a",
+      "Listed building"
+    ],
+    [
+      "Rivington",
+      "located in",
+      "Lancashire"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

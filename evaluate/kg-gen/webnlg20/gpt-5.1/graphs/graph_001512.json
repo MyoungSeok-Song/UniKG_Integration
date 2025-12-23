@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "Jalisco",
+    "Jalisco region",
+    "dish",
+    "dessert",
+    "Bionico"
+  ],
+  "relations": [
+    [
+      "Bionico",
+      "is served for",
+      "Jalisco region"
+    ],
+    [
+      "Bionico",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is served for"
+  ]
+}

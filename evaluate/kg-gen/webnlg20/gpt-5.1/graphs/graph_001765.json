@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "three minute sixteen seconds",
+    "Columbia Records",
+    "Train",
+    "Mermaid song",
+    "band Train",
+    "Mermaid"
+  ],
+  "relations": [
+    [
+      "Mermaid song",
+      "has duration",
+      "three minute sixteen seconds"
+    ],
+    [
+      "Mermaid song",
+      "written by",
+      "band Train"
+    ],
+    [
+      "Mermaid song",
+      "is on label",
+      "Columbia Records"
+    ],
+    [
+      "band Train",
+      "also known as",
+      "Train"
+    ],
+    [
+      "Mermaid song",
+      "has title",
+      "Mermaid"
+    ]
+  ],
+  "edges": [
+    "is on label",
+    "has title",
+    "also known as",
+    "written by",
+    "has duration"
+  ]
+}

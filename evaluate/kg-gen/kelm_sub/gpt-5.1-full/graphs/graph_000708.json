@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "Myanmar national football team",
+    "Human",
+    "Myanmar",
+    "Kyaw Zin Lwin",
+    "Defender"
+  ],
+  "relations": [
+    [
+      "Kyaw Zin Lwin",
+      "has speciality",
+      "Human"
+    ],
+    [
+      "Kyaw Zin Lwin",
+      "is a member of",
+      "Myanmar national football team"
+    ],
+    [
+      "Kyaw Zin Lwin",
+      "plays position",
+      "Defender"
+    ]
+  ],
+  "edges": [
+    "plays position",
+    "is a member of",
+    "has speciality"
+  ]
+}

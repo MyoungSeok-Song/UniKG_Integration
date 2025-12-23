@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Devshirme",
+    "Ayas Mehmed Pasha",
+    "human rights"
+  ],
+  "relations": [
+    [
+      "Ayas Mehmed Pasha",
+      "fought for",
+      "human rights"
+    ],
+    [
+      "Devshirme",
+      "involved fight for",
+      "human rights"
+    ],
+    [
+      "Ayas Mehmed Pasha",
+      "had significant event",
+      "Devshirme"
+    ]
+  ],
+  "edges": [
+    "had significant event",
+    "involved fight for",
+    "fought for"
+  ]
+}

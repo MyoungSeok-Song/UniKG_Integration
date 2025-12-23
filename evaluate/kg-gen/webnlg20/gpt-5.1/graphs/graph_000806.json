@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Turn Me On",
+    "The album Turn Me On",
+    "The album Take It Off!",
+    "Take It Off!"
+  ],
+  "relations": [
+    [
+      "The album Take It Off!",
+      "is preceded by",
+      "The album Turn Me On"
+    ],
+    [
+      "Take It Off!",
+      "is preceded by",
+      "Turn Me On"
+    ]
+  ],
+  "edges": [
+    "is preceded by"
+  ]
+}

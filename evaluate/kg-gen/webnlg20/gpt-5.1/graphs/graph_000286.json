@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Alan Jaggs",
+    "English Without Tears",
+    "the film",
+    "Anatole de Grunwald"
+  ],
+  "relations": [
+    [
+      "English Without Tears",
+      "was produced by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "Alan Jaggs",
+      "was editor for",
+      "the film"
+    ],
+    [
+      "the film",
+      "has editor",
+      "Alan Jaggs"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Anatole de Grunwald"
+    ]
+  ],
+  "edges": [
+    "has editor",
+    "was editor for",
+    "was written by",
+    "was produced by"
+  ]
+}

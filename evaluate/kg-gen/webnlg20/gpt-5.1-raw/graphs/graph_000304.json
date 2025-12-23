@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Apollo 11",
+    "Buzz Aldrin",
+    "crew member",
+    "retired"
+  ],
+  "relations": [
+    [
+      "Buzz Aldrin",
+      "is",
+      "crew member"
+    ],
+    [
+      "Buzz Aldrin",
+      "was crew member of",
+      "Apollo 11"
+    ],
+    [
+      "Buzz Aldrin",
+      "is",
+      "retired"
+    ],
+    [
+      "crew member",
+      "of",
+      "Apollo 11"
+    ]
+  ],
+  "edges": [
+    "was crew member of",
+    "is",
+    "of"
+  ]
+}

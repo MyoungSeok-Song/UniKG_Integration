@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Pennsylvania",
+    "King of Prussia",
+    "United States",
+    "AmeriGas",
+    "capital of the United States",
+    "Washington, D.C.",
+    "King of Prussia, Pennsylvania"
+  ],
+  "relations": [
+    [
+      "King of Prussia, Pennsylvania",
+      "includes",
+      "King of Prussia"
+    ],
+    [
+      "capital of the United States",
+      "is",
+      "Washington, D.C."
+    ],
+    [
+      "AmeriGas",
+      "actively works in",
+      "King of Prussia, Pennsylvania"
+    ],
+    [
+      "King of Prussia, Pennsylvania",
+      "is in",
+      "Pennsylvania"
+    ],
+    [
+      "AmeriGas",
+      "chose to locate in",
+      "King of Prussia, Pennsylvania"
+    ],
+    [
+      "Washington, D.C.",
+      "is capital of",
+      "United States"
+    ],
+    [
+      "King of Prussia",
+      "is in",
+      "Pennsylvania"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "chose to locate in",
+    "is",
+    "is capital of",
+    "actively works in",
+    "includes"
+  ]
+}

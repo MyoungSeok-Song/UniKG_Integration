@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "monument",
+    "Tower of Botafuegos",
+    "Bien de Interés Cultural",
+    "Spain",
+    "heritage designation",
+    "Los Barrios"
+  ],
+  "relations": [
+    [
+      "heritage designation",
+      "is",
+      "Bien de Interés Cultural"
+    ],
+    [
+      "Los Barrios",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "Tower of Botafuegos",
+      "is located in",
+      "Los Barrios"
+    ],
+    [
+      "Tower of Botafuegos",
+      "is",
+      "monument"
+    ],
+    [
+      "Tower of Botafuegos",
+      "has",
+      "heritage designation"
+    ],
+    [
+      "Tower of Botafuegos",
+      "is located in",
+      "Spain"
+    ],
+    [
+      "Tower of Botafuegos",
+      "has heritage designation",
+      "Bien de Interés Cultural"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is",
+    "has",
+    "has heritage designation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "music composed by Nicholas Brodszky",
+    "editing",
+    "Alan Jaggs",
+    "music",
+    "English Without Tears",
+    "Nicholas Brodszky"
+  ],
+  "relations": [
+    [
+      "music composed by Nicholas Brodszky",
+      "was composed by",
+      "Nicholas Brodszky"
+    ],
+    [
+      "editing",
+      "was in charge of",
+      "Alan Jaggs"
+    ],
+    [
+      "music composed by Nicholas Brodszky",
+      "is a type of",
+      "music"
+    ],
+    [
+      "Alan Jaggs",
+      "was in charge of",
+      "editing"
+    ],
+    [
+      "English Without Tears",
+      "includes",
+      "music composed by Nicholas Brodszky"
+    ]
+  ],
+  "edges": [
+    "was composed by",
+    "includes",
+    "was in charge of",
+    "is a type of"
+  ]
+}

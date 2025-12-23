@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "magician",
+    "Dean Carnegie",
+    "given name",
+    "Dean",
+    "man"
+  ],
+  "relations": [
+    [
+      "Dean Carnegie",
+      "is a",
+      "man"
+    ],
+    [
+      "Dean Carnegie",
+      "has given name",
+      "Dean"
+    ],
+    [
+      "Dean Carnegie",
+      "is a",
+      "magician"
+    ],
+    [
+      "Dean",
+      "is a",
+      "given name"
+    ]
+  ],
+  "edges": [
+    "has given name",
+    "is a"
+  ]
+}

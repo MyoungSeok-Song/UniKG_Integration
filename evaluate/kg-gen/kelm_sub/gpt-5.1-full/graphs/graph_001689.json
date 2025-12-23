@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "men's 50 metre freestyle",
+    "Argentina",
+    "Francisco Uranga",
+    "1905",
+    "1928 Summer Olympics"
+  ],
+  "relations": [
+    [
+      "Francisco Uranga",
+      "was born in",
+      "1905"
+    ],
+    [
+      "Francisco Uranga",
+      "competed in",
+      "men's 50 metre freestyle"
+    ],
+    [
+      "Francisco Uranga",
+      "represented",
+      "Argentina"
+    ],
+    [
+      "men's 50 metre freestyle",
+      "was event at",
+      "1928 Summer Olympics"
+    ],
+    [
+      "Francisco Uranga",
+      "represented",
+      "1928 Summer Olympics"
+    ]
+  ],
+  "edges": [
+    "competed in",
+    "represented",
+    "was event at",
+    "was born in"
+  ]
+}

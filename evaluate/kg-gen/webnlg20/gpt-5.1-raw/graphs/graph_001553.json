@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "HBO Film",
+    "Death on a Factory Farm",
+    "Tom Simon",
+    "Geof Bartz"
+  ],
+  "relations": [
+    [
+      "Geof Bartz",
+      "is editor of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is",
+      "HBO Film"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is directed and produced by",
+      "Tom Simon"
+    ]
+  ],
+  "edges": [
+    "is directed and produced by",
+    "is",
+    "is editor of"
+  ]
+}

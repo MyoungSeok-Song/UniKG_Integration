@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "The Year of No Light",
+    "2006-09-06",
+    "sludge metal",
+    "Roadburn 2008",
+    "Live at Roadburn 2008",
+    "Nord"
+  ],
+  "relations": [
+    [
+      "The Year of No Light",
+      "released",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "has genre",
+      "sludge metal"
+    ],
+    [
+      "Nord",
+      "is by",
+      "The Year of No Light"
+    ],
+    [
+      "Nord",
+      "released",
+      "2006-09-06"
+    ],
+    [
+      "Live at Roadburn 2008",
+      "is associated with",
+      "Roadburn 2008"
+    ],
+    [
+      "Nord",
+      "is also known as",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "was followed by",
+      "Live at Roadburn 2008"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "released",
+    "has genre",
+    "was followed by",
+    "is by",
+    "is associated with"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Nord",
+    "The Year of No Light",
+    "E-Vinyl",
+    "Nord's record label"
+  ],
+  "relations": [
+    [
+      "The Year of No Light",
+      "has album",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "is album by",
+      "The Year of No Light"
+    ],
+    [
+      "Nord's record label",
+      "is",
+      "E-Vinyl"
+    ],
+    [
+      "Nord",
+      "has record label",
+      "E-Vinyl"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has album",
+    "has record label",
+    "is album by"
+  ]
+}

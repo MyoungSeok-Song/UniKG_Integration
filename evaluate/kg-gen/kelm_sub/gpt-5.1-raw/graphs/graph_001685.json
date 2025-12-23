@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "association football player",
+    "Antony Golec",
+    "Sydney",
+    "man",
+    "Australia",
+    "29 May 1990"
+  ],
+  "relations": [
+    [
+      "Antony Golec",
+      "was born in",
+      "Sydney"
+    ],
+    [
+      "Antony Golec",
+      "was born in",
+      "Australia"
+    ],
+    [
+      "Antony Golec",
+      "is a",
+      "association football player"
+    ],
+    [
+      "Antony Golec",
+      "is a",
+      "man"
+    ],
+    [
+      "Antony Golec",
+      "was born on",
+      "29 May 1990"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "was born in",
+    "is a"
+  ]
+}

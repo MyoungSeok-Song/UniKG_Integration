@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "US military",
+    "Okinawa",
+    "1972",
+    "Japan Air Self-Defense Force",
+    "1982",
+    "US military control",
+    "Naha Airport",
+    "Japan"
+  ],
+  "relations": [
+    [
+      "Naha Airport",
+      "was transferred from",
+      "US military control"
+    ],
+    [
+      "Naha Airport",
+      "was transferred in",
+      "1982"
+    ],
+    [
+      "Okinawa",
+      "was returned in",
+      "1972"
+    ],
+    [
+      "Naha Airport",
+      "was transferred to",
+      "Japan Air Self-Defense Force"
+    ],
+    [
+      "Okinawa",
+      "was returned to",
+      "Japan"
+    ]
+  ],
+  "edges": [
+    "was returned in",
+    "was returned to",
+    "was transferred in",
+    "was transferred to",
+    "was transferred from"
+  ]
+}

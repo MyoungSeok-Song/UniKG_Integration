@@ -1,0 +1,205 @@
+{
+  "entities": [
+    "parser",
+    "time-complexity",
+    "purely functional implementation of LR-parsers",
+    "LR-parser for normal CF grammars",
+    "non-LR grammars",
+    "memo-functions",
+    "recursive descent parser",
+    "normal CF grammars",
+    "generalization of the recursive descent parser",
+    "parse forest",
+    "regular expressions at the right hand side",
+    "Kruse-man Aretz",
+    "CF grammars",
+    "recursive ascent parsers",
+    "simple correctness proof",
+    "Roberts",
+    "time-complexity of our parser",
+    "Extended CF grammars",
+    "grammars with regular expressions at the right hand side",
+    "functions",
+    "results of previous invocations",
+    "LR (0) grammars",
+    "our algorithm",
+    "right hand side",
+    "representation of the parse forest",
+    "functions that constitute the parser",
+    "LR-parsers"
+  ],
+  "relations": [
+    [
+      "functions that constitute the parser",
+      "are implemented as",
+      "memo-functions"
+    ],
+    [
+      "LR (0) grammars",
+      "are subtype of",
+      "LR (0) grammars"
+    ],
+    [
+      "LR-parser for normal CF grammars",
+      "parses",
+      "normal CF grammars"
+    ],
+    [
+      "functions that constitute the parser",
+      "are",
+      "functions"
+    ],
+    [
+      "Extended CF grammars",
+      "extend",
+      "CF grammars"
+    ],
+    [
+      "parser",
+      "is a",
+      "parser"
+    ],
+    [
+      "memo-functions",
+      "memorize",
+      "results of previous invocations"
+    ],
+    [
+      "memo-functions",
+      "implement",
+      "functions that constitute the parser"
+    ],
+    [
+      "LR-parser for normal CF grammars",
+      "is a parser for",
+      "CF grammars"
+    ],
+    [
+      "our algorithm",
+      "is described for",
+      "LR (0) grammars"
+    ],
+    [
+      "generalization of the recursive descent parser",
+      "is generalization of",
+      "recursive descent parser"
+    ],
+    [
+      "results of previous invocations",
+      "are memorized by",
+      "memo-functions"
+    ],
+    [
+      "our algorithm",
+      "is closely related to",
+      "recursive ascent parsers"
+    ],
+    [
+      "Extended CF grammars",
+      "can be parsed with modification of",
+      "LR-parser for normal CF grammars"
+    ],
+    [
+      "regular expressions at the right hand side",
+      "occur at",
+      "right hand side"
+    ],
+    [
+      "purely functional implementation of LR-parsers",
+      "is accompanied by",
+      "simple correctness proof"
+    ],
+    [
+      "functions that constitute the parser",
+      "constitute",
+      "parser"
+    ],
+    [
+      "time-complexity of our parser",
+      "is property of",
+      "parser"
+    ],
+    [
+      "purely functional implementation of LR-parsers",
+      "is implementation of",
+      "LR-parsers"
+    ],
+    [
+      "purely functional implementation of LR-parsers",
+      "is presented as",
+      "generalization of the recursive descent parser"
+    ],
+    [
+      "time-complexity of our parser",
+      "is a",
+      "time-complexity"
+    ],
+    [
+      "grammars with regular expressions at the right hand side",
+      "have",
+      "regular expressions at the right hand side"
+    ],
+    [
+      "representation of the parse forest",
+      "represents",
+      "parse forest"
+    ],
+    [
+      "normal CF grammars",
+      "are",
+      "CF grammars"
+    ],
+    [
+      "recursive ascent parsers",
+      "were discovered by",
+      "Kruse-man Aretz"
+    ],
+    [
+      "time-complexity of our parser",
+      "applies to",
+      "non-LR grammars"
+    ],
+    [
+      "recursive ascent parsers",
+      "were discovered by",
+      "Roberts"
+    ],
+    [
+      "Extended CF grammars",
+      "are",
+      "grammars with regular expressions at the right hand side"
+    ],
+    [
+      "memo-functions",
+      "facilitate construction of",
+      "representation of the parse forest"
+    ]
+  ],
+  "edges": [
+    "facilitate construction of",
+    "is a",
+    "parses",
+    "are",
+    "is accompanied by",
+    "is described for",
+    "are memorized by",
+    "extend",
+    "occur at",
+    "represents",
+    "were discovered by",
+    "are subtype of",
+    "constitute",
+    "is presented as",
+    "implement",
+    "is closely related to",
+    "is property of",
+    "is generalization of",
+    "applies to",
+    "memorize",
+    "is implementation of",
+    "can be parsed with modification of",
+    "have",
+    "are implemented as",
+    "is a parser for"
+  ]
+}

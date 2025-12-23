@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Apollo 11",
+    "Buzz Aldrin",
+    "crew member",
+    "Sc.D",
+    "Massachusetts Institute of Technology",
+    "1963"
+  ],
+  "relations": [
+    [
+      "Buzz Aldrin",
+      "graduated from",
+      "Massachusetts Institute of Technology"
+    ],
+    [
+      "Sc.D",
+      "was awarded in",
+      "1963"
+    ],
+    [
+      "Buzz Aldrin",
+      "was a",
+      "crew member"
+    ],
+    [
+      "Buzz Aldrin",
+      "graduated in",
+      "1963"
+    ],
+    [
+      "Buzz Aldrin",
+      "received",
+      "Sc.D"
+    ],
+    [
+      "Buzz Aldrin",
+      "was a crew member of",
+      "Apollo 11"
+    ],
+    [
+      "crew member",
+      "of",
+      "Apollo 11"
+    ]
+  ],
+  "edges": [
+    "was a",
+    "was a crew member of",
+    "graduated in",
+    "was awarded in",
+    "received",
+    "graduated from",
+    "of"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "soft rock musician",
+    "album",
+    "James Taylor",
+    "debut album",
+    "June 1, 1977",
+    "Peter Asher",
+    "Columbia Records"
+  ],
+  "relations": [
+    [
+      "James Taylor",
+      "is",
+      "album"
+    ],
+    [
+      "James Taylor",
+      "is",
+      "soft rock musician"
+    ],
+    [
+      "James Taylor",
+      "is",
+      "debut album"
+    ],
+    [
+      "James Taylor",
+      "was produced by",
+      "Peter Asher"
+    ],
+    [
+      "James Taylor",
+      "was released on",
+      "Columbia Records"
+    ],
+    [
+      "James Taylor",
+      "is debut album of",
+      "James Taylor"
+    ],
+    [
+      "James Taylor",
+      "was released on",
+      "June 1, 1977"
+    ]
+  ],
+  "edges": [
+    "is",
+    "was produced by",
+    "was released on",
+    "is debut album of"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "entities": [
+    "June 9, 2006",
+    "Nord",
+    "sludge metal",
+    "band",
+    "Year of No Light",
+    "album",
+    "post metal"
+  ],
+  "relations": [
+    [
+      "Year of No Light",
+      "was released by",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "plays genre",
+      "sludge metal"
+    ],
+    [
+      "post metal",
+      "is genre of",
+      "Nord"
+    ],
+    [
+      "Nord",
+      "is",
+      "band"
+    ],
+    [
+      "Year of No Light",
+      "was released by",
+      "June 9, 2006"
+    ],
+    [
+      "Nord",
+      "plays genre",
+      "post metal"
+    ],
+    [
+      "Year of No Light",
+      "is",
+      "album"
+    ],
+    [
+      "sludge metal",
+      "is genre of",
+      "Nord"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is genre of",
+    "was released by",
+    "plays genre"
+  ]
+}

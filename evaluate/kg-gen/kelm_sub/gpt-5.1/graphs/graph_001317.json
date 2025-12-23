@@ -1,0 +1,53 @@
+{
+  "entities": [
+    "airport",
+    "Overton, Nevada",
+    "Perkins Field",
+    "Nevada",
+    "6 January 1948",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Perkins Field",
+      "was established on",
+      "6 January 1948"
+    ],
+    [
+      "airport",
+      "serves",
+      "Overton, Nevada"
+    ],
+    [
+      "Overton, Nevada",
+      "is located in",
+      "Nevada"
+    ],
+    [
+      "Nevada",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Perkins Field",
+      "serves",
+      "Overton, Nevada"
+    ],
+    [
+      "Perkins Field",
+      "is a",
+      "airport"
+    ],
+    [
+      "Perkins Field",
+      "is located in",
+      "Overton, Nevada"
+    ]
+  ],
+  "edges": [
+    "was established on",
+    "is located in",
+    "serves",
+    "is a"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "entities": [
+    "village of Shiroro",
+    "Shiroro Airfield",
+    "Shiroro reservoir",
+    "airstrip",
+    "Shiroro Airstrip",
+    "Nigeria",
+    "power station",
+    "Niger State",
+    "Shiroro",
+    "shore",
+    "Shiroro Hydroelectric Power Station",
+    "runway"
+  ],
+  "relations": [
+    [
+      "Shiroro Hydroelectric Power Station",
+      "is a",
+      "power station"
+    ],
+    [
+      "Shiroro Airfield",
+      "is a",
+      "airstrip"
+    ],
+    [
+      "Shiroro Airfield",
+      "also known as",
+      "Shiroro Airstrip"
+    ],
+    [
+      "Shiroro Airstrip",
+      "serves",
+      "Shiroro Hydroelectric Power Station"
+    ],
+    [
+      "runway",
+      "is near",
+      "Shiroro reservoir"
+    ],
+    [
+      "runway",
+      "is near",
+      "shore"
+    ],
+    [
+      "Niger State",
+      "is in",
+      "Nigeria"
+    ],
+    [
+      "Shiroro Airstrip",
+      "is a",
+      "airstrip"
+    ],
+    [
+      "Shiroro Airstrip",
+      "serves",
+      "village of Shiroro"
+    ],
+    [
+      "Shiroro Airstrip",
+      "also known as",
+      "Shiroro Airfield"
+    ],
+    [
+      "Shiroro Hydroelectric Power Station",
+      "is in",
+      "Niger State"
+    ],
+    [
+      "runway",
+      "is south of",
+      "power station"
+    ],
+    [
+      "shore",
+      "is of",
+      "Shiroro reservoir"
+    ]
+  ],
+  "edges": [
+    "is south of",
+    "is in",
+    "also known as",
+    "is a",
+    "is near",
+    "is of",
+    "serves"
+  ]
+}

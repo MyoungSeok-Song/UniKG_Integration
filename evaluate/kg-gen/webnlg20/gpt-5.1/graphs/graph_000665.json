@@ -1,0 +1,55 @@
+{
+  "entities": [
+    "Harry Carey (actor, born in 1878)",
+    "film",
+    "Cyril Bruce",
+    "1878",
+    "McVeagh of the South Seas",
+    "Harry Carey",
+    "actor"
+  ],
+  "relations": [
+    [
+      "Harry Carey (actor, born in 1878)",
+      "is also known as",
+      "Harry Carey"
+    ],
+    [
+      "Harry Carey",
+      "is also known as",
+      "Harry Carey (actor, born in 1878)"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "was directed by",
+      "Cyril Bruce"
+    ],
+    [
+      "Harry Carey (actor, born in 1878)",
+      "was the writer of",
+      "McVeagh of the South Seas"
+    ],
+    [
+      "Harry Carey (actor, born in 1878)",
+      "is a",
+      "actor"
+    ],
+    [
+      "Harry Carey (actor, born in 1878)",
+      "was born in",
+      "1878"
+    ],
+    [
+      "McVeagh of the South Seas",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is also known as",
+    "is a",
+    "was directed by",
+    "was the writer of",
+    "was born in"
+  ]
+}

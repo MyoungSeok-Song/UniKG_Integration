@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "keyboard",
+    "woman",
+    "rhythm and blues",
+    "Rad ( musician )",
+    "Rad",
+    "United States national",
+    "United States",
+    "singer-songwriter"
+  ],
+  "relations": [
+    [
+      "Rad ( musician )",
+      "is",
+      "woman"
+    ],
+    [
+      "Rad",
+      "is",
+      "singer-songwriter"
+    ],
+    [
+      "Rad",
+      "is",
+      "rhythm and blues"
+    ],
+    [
+      "Rad",
+      "plays",
+      "keyboard"
+    ],
+    [
+      "Rad ( musician )",
+      "is",
+      "United States national"
+    ]
+  ],
+  "edges": [
+    "is",
+    "plays"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "entities": [
+    "music",
+    "83 minutes",
+    "Sarah Teale",
+    "Death on a Factory Farm",
+    "HBO",
+    "Jamie Lawrence",
+    "Tom Simon",
+    "editor",
+    "director",
+    "film",
+    "Geof Bartz"
+  ],
+  "relations": [
+    [
+      "Death on a Factory Farm",
+      "is produced by",
+      "Sarah Teale"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is produced by",
+      "Tom Simon"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed",
+      "music"
+    ],
+    [
+      "Geof Bartz",
+      "is editor of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "is director of",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Tom Simon",
+      "has role",
+      "director"
+    ],
+    [
+      "Death on a Factory Farm",
+      "runs for",
+      "83 minutes"
+    ],
+    [
+      "Jamie Lawrence",
+      "composed music for",
+      "Death on a Factory Farm"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is an HBO film on",
+      "HBO"
+    ],
+    [
+      "Geof Bartz",
+      "has role",
+      "editor"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has music by",
+      "Jamie Lawrence"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has editor",
+      "Geof Bartz"
+    ],
+    [
+      "Death on a Factory Farm",
+      "has director",
+      "Tom Simon"
+    ],
+    [
+      "Death on a Factory Farm",
+      "is a",
+      "film"
+    ]
+  ],
+  "edges": [
+    "is produced by",
+    "composed music for",
+    "has music by",
+    "is a",
+    "is editor of",
+    "has director",
+    "is an HBO film on",
+    "runs for",
+    "is director of",
+    "has role",
+    "has editor",
+    "composed"
+  ]
+}

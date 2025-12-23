@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Roberto Gil Zuarth",
+    "Mexico",
+    "leader of Mexico"
+  ],
+  "relations": [
+    [
+      "leader of Mexico",
+      "is",
+      "Roberto Gil Zuarth"
+    ],
+    [
+      "Mexico",
+      "has leader",
+      "Roberto Gil Zuarth"
+    ],
+    [
+      "leader of Mexico",
+      "of",
+      "Mexico"
+    ],
+    [
+      "Roberto Gil Zuarth",
+      "is",
+      "leader of Mexico"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has leader",
+    "of"
+  ]
+}

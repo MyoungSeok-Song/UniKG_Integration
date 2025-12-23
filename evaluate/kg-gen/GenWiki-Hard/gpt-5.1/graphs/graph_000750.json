@@ -1,0 +1,45 @@
+{
+  "entities": [
+    "Schleswig-Holstein",
+    "Rendsburg-Eckernförde",
+    "Klein Wittensee",
+    "municipality",
+    "Germany"
+  ],
+  "relations": [
+    [
+      "Klein Wittensee",
+      "is located in",
+      "Schleswig-Holstein"
+    ],
+    [
+      "Klein Wittensee",
+      "is located in",
+      "Rendsburg-Eckernförde"
+    ],
+    [
+      "Rendsburg-Eckernförde",
+      "is located in",
+      "Schleswig-Holstein"
+    ],
+    [
+      "Schleswig-Holstein",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Klein Wittensee",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Klein Wittensee",
+      "is a",
+      "municipality"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "is a"
+  ]
+}

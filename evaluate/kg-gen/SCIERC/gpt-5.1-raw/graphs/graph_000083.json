@@ -1,0 +1,305 @@
+{
+  "entities": [
+    "rays",
+    "light field space",
+    "3D line constraints",
+    "triangulation algorithms",
+    "synthetic data",
+    "state-of-the-art solutions",
+    "piecewise-linear interpolant",
+    "LAGC",
+    "analysis",
+    "sampled points",
+    "continuous simplices",
+    "direct triangulation",
+    "light field triangulation",
+    "line-assisted graph-cut algorithm",
+    "stereo matching",
+    "densely sampled rays",
+    "triangulation problem",
+    "Light fields",
+    "non-overlapping simplices",
+    "Constrained Delaunay Triangulation",
+    "ray space",
+    "light field super-resolution",
+    "line constraints",
+    "visual quality",
+    "large errors",
+    "light field stereo matching",
+    "scene",
+    "3D lines",
+    "image-based representations",
+    "real data",
+    "scene description",
+    "experiments",
+    "accuracy",
+    "geometric structures",
+    "algorithm",
+    "LAGC algorithm",
+    "bi-linear subspaces",
+    "3D line segments",
+    "CDT"
+  ],
+  "relations": [
+    [
+      "experiments",
+      "are conducted on",
+      "synthetic data"
+    ],
+    [
+      "direct triangulation",
+      "is applied to",
+      "bi-linear subspaces"
+    ],
+    [
+      "continuous simplices",
+      "are anchored at",
+      "sampled points"
+    ],
+    [
+      "Light fields",
+      "use",
+      "densely sampled rays"
+    ],
+    [
+      "3D line constraints",
+      "are encoded into",
+      "light field stereo matching"
+    ],
+    [
+      "light field stereo matching",
+      "is improved by",
+      "LAGC algorithm"
+    ],
+    [
+      "triangulation problem",
+      "aims to fill in",
+      "ray space"
+    ],
+    [
+      "LAGC algorithm",
+      "outperforms in",
+      "accuracy"
+    ],
+    [
+      "triangulation algorithms",
+      "provide",
+      "piecewise-linear interpolant"
+    ],
+    [
+      "light field space",
+      "is largely composed of",
+      "bi-linear subspaces"
+    ],
+    [
+      "light field triangulation",
+      "is performed by",
+      "triangulation algorithms"
+    ],
+    [
+      "CDT",
+      "refers to",
+      "Constrained Delaunay Triangulation"
+    ],
+    [
+      "geometric structures",
+      "are of",
+      "3D lines"
+    ],
+    [
+      "densely sampled rays",
+      "serve as",
+      "scene description"
+    ],
+    [
+      "analysis",
+      "leads to",
+      "line-assisted graph-cut algorithm"
+    ],
+    [
+      "LAGC algorithm",
+      "outperforms in",
+      "visual quality"
+    ],
+    [
+      "triangulation algorithms",
+      "outperform",
+      "state-of-the-art solutions"
+    ],
+    [
+      "piecewise-linear interpolant",
+      "is useful for",
+      "light field super-resolution"
+    ],
+    [
+      "experiments",
+      "evaluate",
+      "LAGC algorithm"
+    ],
+    [
+      "3D lines",
+      "are in",
+      "ray space"
+    ],
+    [
+      "Light fields",
+      "induce",
+      "light field space"
+    ],
+    [
+      "triangulation algorithms",
+      "outperform in",
+      "accuracy"
+    ],
+    [
+      "geometric structures",
+      "are used for improving",
+      "light field triangulation"
+    ],
+    [
+      "line-assisted graph-cut algorithm",
+      "encodes",
+      "3D line constraints"
+    ],
+    [
+      "Constrained Delaunay Triangulation",
+      "is abbreviated as",
+      "CDT"
+    ],
+    [
+      "3D line constraints",
+      "are",
+      "line constraints"
+    ],
+    [
+      "algorithm",
+      "maps to",
+      "line constraints"
+    ],
+    [
+      "LAGC algorithm",
+      "outperforms",
+      "state-of-the-art solutions"
+    ],
+    [
+      "bi-linear subspaces",
+      "are due to",
+      "3D line segments"
+    ],
+    [
+      "triangulation algorithms",
+      "outperform in",
+      "visual quality"
+    ],
+    [
+      "LAGC algorithm",
+      "is abbreviated as",
+      "LAGC"
+    ],
+    [
+      "non-overlapping simplices",
+      "are anchored at",
+      "sampled points"
+    ],
+    [
+      "3D line segments",
+      "are in",
+      "scene"
+    ],
+    [
+      "direct triangulation",
+      "leads to",
+      "large errors"
+    ],
+    [
+      "algorithm",
+      "applies",
+      "Constrained Delaunay Triangulation"
+    ],
+    [
+      "triangulation problem",
+      "uses",
+      "non-overlapping simplices"
+    ],
+    [
+      "Light fields",
+      "are",
+      "image-based representations"
+    ],
+    [
+      "LAGC",
+      "refers to",
+      "LAGC algorithm"
+    ],
+    [
+      "triangulation problem",
+      "uses",
+      "continuous simplices"
+    ],
+    [
+      "geometric structures",
+      "are used for improving",
+      "stereo matching"
+    ],
+    [
+      "experiments",
+      "evaluate",
+      "triangulation algorithms"
+    ],
+    [
+      "algorithm",
+      "maps",
+      "bi-linear subspaces"
+    ],
+    [
+      "sampled points",
+      "correspond to",
+      "rays"
+    ],
+    [
+      "experiments",
+      "are conducted on",
+      "real data"
+    ],
+    [
+      "line-assisted graph-cut algorithm",
+      "is",
+      "LAGC algorithm"
+    ]
+  ],
+  "edges": [
+    "aims to fill in",
+    "is performed by",
+    "are",
+    "is abbreviated as",
+    "are used for improving",
+    "maps",
+    "encodes",
+    "is largely composed of",
+    "induce",
+    "is",
+    "are of",
+    "outperform in",
+    "is improved by",
+    "outperforms in",
+    "applies",
+    "evaluate",
+    "outperform",
+    "maps to",
+    "serve as",
+    "use",
+    "correspond to",
+    "are anchored at",
+    "uses",
+    "refers to",
+    "is applied to",
+    "leads to",
+    "is useful for",
+    "are due to",
+    "outperforms",
+    "are encoded into",
+    "provide",
+    "are conducted on",
+    "are in"
+  ]
+}

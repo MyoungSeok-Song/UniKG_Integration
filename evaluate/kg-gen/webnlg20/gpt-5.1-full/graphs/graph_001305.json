@@ -1,0 +1,97 @@
+{
+  "entities": [
+    "The College of William and Mary",
+    "building",
+    "hall",
+    "101 Ukrop Way",
+    "30th of March 2007",
+    "The Mason School of Business",
+    "Robert A M Stern",
+    "Alan B Miller Hall",
+    "construction",
+    "architect",
+    "tenant",
+    "Virginia"
+  ],
+  "relations": [
+    [
+      "The College of William and Mary",
+      "owns",
+      "hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is a",
+      "hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "The Mason School of Business",
+      "is a tenant of",
+      "hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is a",
+      "building"
+    ],
+    [
+      "The College of William and Mary",
+      "owns",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "is located at",
+      "Virginia"
+    ],
+    [
+      "construction",
+      "began",
+      "30th of March 2007"
+    ],
+    [
+      "The Mason School of Business",
+      "is a tenant of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "The Mason School of Business",
+      "is a",
+      "tenant"
+    ],
+    [
+      "tenant",
+      "of",
+      "hall"
+    ],
+    [
+      "Robert A M Stern",
+      "is architect of",
+      "Alan B Miller Hall"
+    ],
+    [
+      "Alan B Miller Hall",
+      "began",
+      "construction"
+    ],
+    [
+      "Robert A M Stern",
+      "is a",
+      "architect"
+    ]
+  ],
+  "edges": [
+    "began",
+    "is located at",
+    "is architect of",
+    "owns",
+    "is a tenant of",
+    "of",
+    "is a"
+  ]
+}

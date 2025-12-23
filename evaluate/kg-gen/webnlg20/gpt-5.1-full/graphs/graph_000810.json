@@ -1,0 +1,79 @@
+{
+  "entities": [
+    "Lionsgate",
+    "Super Capers",
+    "Tom Sizemore",
+    "Roadside Attractions",
+    "film",
+    "Michael Rooker",
+    "98 minutes"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "distributed by",
+      "Lionsgate"
+    ],
+    [
+      "film",
+      "has length",
+      "98 minutes"
+    ],
+    [
+      "film",
+      "is",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "has length",
+      "98 minutes"
+    ],
+    [
+      "Super Capers",
+      "is",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "Super Capers",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "film",
+      "distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "film",
+      "stars",
+      "Tom Sizemore"
+    ],
+    [
+      "film",
+      "stars",
+      "Michael Rooker"
+    ],
+    [
+      "film",
+      "distributed by",
+      "Lionsgate"
+    ]
+  ],
+  "edges": [
+    "is",
+    "stars",
+    "distributed by",
+    "has length"
+  ]
+}

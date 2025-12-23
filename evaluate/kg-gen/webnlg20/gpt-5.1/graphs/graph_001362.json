@@ -1,0 +1,74 @@
+{
+  "entities": [
+    "currency",
+    "Mexicans",
+    "Mexico",
+    "food",
+    "Mexican peso",
+    "granola",
+    "country",
+    "Bionico",
+    "Guadalajara"
+  ],
+  "relations": [
+    [
+      "Mexico",
+      "has currency",
+      "Mexican peso"
+    ],
+    [
+      "currency",
+      "is a",
+      "Mexican peso"
+    ],
+    [
+      "currency",
+      "in",
+      "Mexico"
+    ],
+    [
+      "Mexico",
+      "is a",
+      "country"
+    ],
+    [
+      "Bionico",
+      "is made with",
+      "granola"
+    ],
+    [
+      "Guadalajara",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "country",
+      "is inhabited by",
+      "Mexicans"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "Bionico",
+      "is found in",
+      "Guadalajara"
+    ],
+    [
+      "Mexico",
+      "is inhabited by",
+      "Mexicans"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "in",
+    "is found in",
+    "is inhabited by",
+    "has currency",
+    "is made with",
+    "is in"
+  ]
+}

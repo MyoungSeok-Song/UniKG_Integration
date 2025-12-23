@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "E-Vinyl",
+    "Nord",
+    "58.41 minutes",
+    "Year of No Light's album Demo 2004",
+    "Year of No Light",
+    "Demo 2004",
+    "2006-09-06",
+    "album Nord"
+  ],
+  "relations": [
+    [
+      "album Nord",
+      "is also known as",
+      "Nord"
+    ],
+    [
+      "album Nord",
+      "has duration",
+      "58.41 minutes"
+    ],
+    [
+      "Demo 2004",
+      "precedes",
+      "album Nord"
+    ],
+    [
+      "Year of No Light's album Demo 2004",
+      "precedes",
+      "album Nord"
+    ],
+    [
+      "album Nord",
+      "was preceded by",
+      "Year of No Light's album Demo 2004"
+    ],
+    [
+      "album Nord",
+      "label",
+      "E-Vinyl"
+    ],
+    [
+      "album Nord",
+      "was released on",
+      "2006-09-06"
+    ],
+    [
+      "album Nord",
+      "was preceded by",
+      "Demo 2004"
+    ],
+    [
+      "Year of No Light",
+      "created",
+      "album Nord"
+    ]
+  ],
+  "edges": [
+    "label",
+    "was preceded by",
+    "was released on",
+    "created",
+    "has duration",
+    "precedes",
+    "is also known as"
+  ]
+}

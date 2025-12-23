@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "late 2011",
+    "Alternative 4",
+    "Avantgarde Music",
+    "debut album",
+    "2011"
+  ],
+  "relations": [
+    [
+      "Alternative 4",
+      "signed to",
+      "Avantgarde Music"
+    ],
+    [
+      "debut album",
+      "released in",
+      "late 2011"
+    ],
+    [
+      "Alternative 4",
+      "has",
+      "debut album"
+    ],
+    [
+      "Alternative 4",
+      "signed in",
+      "2011"
+    ],
+    [
+      "debut album",
+      "released in",
+      "2011"
+    ]
+  ],
+  "edges": [
+    "signed to",
+    "released in",
+    "signed in",
+    "has"
+  ]
+}

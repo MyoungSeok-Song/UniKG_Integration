@@ -1,0 +1,81 @@
+{
+  "entities": [
+    "2004",
+    "post-metal",
+    "Year of No Light band",
+    "Nord",
+    "Demo",
+    "September 6, 2006",
+    "sludge metal",
+    "Year of No Light",
+    "58 minutes and 41 seconds",
+    "album"
+  ],
+  "relations": [
+    [
+      "Nord",
+      "has genre",
+      "post-metal"
+    ],
+    [
+      "Nord",
+      "was released after",
+      "Demo"
+    ],
+    [
+      "Year of No Light band",
+      "released",
+      "Nord"
+    ],
+    [
+      "Year of No Light band",
+      "released",
+      "Demo"
+    ],
+    [
+      "Nord",
+      "has genre",
+      "sludge metal"
+    ],
+    [
+      "Nord",
+      "has length",
+      "58 minutes and 41 seconds"
+    ],
+    [
+      "Demo",
+      "was released in",
+      "2004"
+    ],
+    [
+      "Nord",
+      "was released on",
+      "September 6, 2006"
+    ],
+    [
+      "Year of No Light",
+      "is",
+      "Year of No Light band"
+    ],
+    [
+      "Demo",
+      "is a",
+      "album"
+    ],
+    [
+      "Nord",
+      "is a",
+      "album"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is a",
+    "has genre",
+    "has length",
+    "was released on",
+    "is",
+    "was released after",
+    "released"
+  ]
+}

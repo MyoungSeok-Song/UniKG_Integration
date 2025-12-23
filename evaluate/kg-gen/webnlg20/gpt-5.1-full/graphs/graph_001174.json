@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Turkey",
+    "Turkish national",
+    "State Award for Superior Achievement",
+    "January 1, 1934",
+    "Nurhan Atasoy",
+    "Tesvikiye, Turkey"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "won",
+      "State Award for Superior Achievement"
+    ],
+    [
+      "State Award for Superior Achievement",
+      "is a type of",
+      "State Award for Superior Achievement"
+    ],
+    [
+      "Nurhan Atasoy",
+      "has nationality",
+      "Turkish national"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "January 1, 1934"
+    ],
+    [
+      "Nurhan Atasoy",
+      "is located in",
+      "Tesvikiye, Turkey"
+    ],
+    [
+      "Nurhan Atasoy",
+      "was born on",
+      "Turkey"
+    ],
+    [
+      "Tesvikiye, Turkey",
+      "is located in",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "won",
+    "has nationality",
+    "is located in",
+    "is a type of"
+  ]
+}

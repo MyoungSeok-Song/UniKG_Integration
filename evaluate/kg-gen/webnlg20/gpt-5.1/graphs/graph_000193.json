@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Alan Shepard",
+    "United States Navy",
+    "New Hampshire",
+    "1923",
+    "Distinguished Service Medal",
+    "United States",
+    "California",
+    "US"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "was born in",
+      "1923"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "has nationality",
+      "US"
+    ],
+    [
+      "Alan Shepard",
+      "was awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "United States Navy",
+      "is part of",
+      "United States"
+    ],
+    [
+      "Distinguished Service Medal",
+      "was awarded",
+      "United States Navy"
+    ]
+  ],
+  "edges": [
+    "was awarded",
+    "has nationality",
+    "died in",
+    "was born in",
+    "is part of"
+  ]
+}

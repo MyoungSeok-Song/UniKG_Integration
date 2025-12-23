@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "taxon",
+    "species of beetle",
+    "Olepa schleini",
+    "Cerambycidae",
+    "family Cerambycidae",
+    "parent taxon",
+    "Olepa",
+    "beetle"
+  ],
+  "relations": [
+    [
+      "family Cerambycidae",
+      "refers to",
+      "Cerambycidae"
+    ],
+    [
+      "Olepa schleini",
+      "has",
+      "parent taxon"
+    ],
+    [
+      "Olepa schleini",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Olepa schleini",
+      "is in family",
+      "Cerambycidae"
+    ],
+    [
+      "parent taxon",
+      "is",
+      "Olepa"
+    ],
+    [
+      "species of beetle",
+      "is a",
+      "beetle"
+    ],
+    [
+      "Olepa schleini",
+      "is a",
+      "species of beetle"
+    ]
+  ],
+  "edges": [
+    "refers to",
+    "has",
+    "is in family",
+    "is a",
+    "is"
+  ]
+}

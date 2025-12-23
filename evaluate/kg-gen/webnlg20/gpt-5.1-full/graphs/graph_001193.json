@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "employees",
+    "revenue",
+    "Hypermarcas",
+    "$1,800,000,000"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "has",
+      "employees"
+    ],
+    [
+      "employees",
+      "are",
+      "employees"
+    ],
+    [
+      "Hypermarcas",
+      "earns a revenue of",
+      "$1,800,000,000"
+    ]
+  ],
+  "edges": [
+    "has",
+    "are",
+    "earns a revenue of"
+  ]
+}

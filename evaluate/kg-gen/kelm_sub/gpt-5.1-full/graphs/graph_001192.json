@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "mountain",
+    "Antarctic Treaty area",
+    "Antarctic",
+    "Mount Borcik",
+    "Hays Mountains"
+  ],
+  "relations": [
+    [
+      "Mount Borcik",
+      "is in",
+      "Hays Mountains"
+    ],
+    [
+      "Mount Borcik",
+      "is a",
+      "mountain"
+    ],
+    [
+      "Hays Mountains",
+      "is in",
+      "Antarctic Treaty area"
+    ],
+    [
+      "Hays Mountains",
+      "also known as",
+      "Hays Mountains"
+    ]
+  ],
+  "edges": [
+    "also known as",
+    "is in",
+    "is a"
+  ]
+}

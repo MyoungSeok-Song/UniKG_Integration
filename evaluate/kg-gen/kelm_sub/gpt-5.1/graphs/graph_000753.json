@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Coleophora",
+    "Turkestan species",
+    "parent taxon",
+    "Coleophora turkestanica",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Coleophora turkestanica",
+      "has parent taxon",
+      "Coleophora"
+    ],
+    [
+      "parent taxon",
+      "is",
+      "Coleophora"
+    ],
+    [
+      "Turkestan species",
+      "has taxon",
+      "Coleophora turkestanica"
+    ],
+    [
+      "Coleophora turkestanica",
+      "is taxon of",
+      "Turkestan species"
+    ],
+    [
+      "parent taxon",
+      "of",
+      "Coleophora turkestanica"
+    ],
+    [
+      "Coleophora turkestanica",
+      "is",
+      "taxon"
+    ],
+    [
+      "Coleophora",
+      "is parent taxon of",
+      "Coleophora turkestanica"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is taxon of",
+    "of",
+    "has taxon",
+    "has parent taxon",
+    "is parent taxon of"
+  ]
+}

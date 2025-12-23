@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "surname",
+    "profession",
+    "Illinois",
+    "Darren Bailey",
+    "human being",
+    "politician",
+    "Illinois House of Representatives",
+    "member"
+  ],
+  "relations": [
+    [
+      "Darren Bailey",
+      "is a member of",
+      "Illinois House of Representatives"
+    ],
+    [
+      "Darren Bailey",
+      "has surname",
+      "Darren Bailey"
+    ],
+    [
+      "Darren Bailey",
+      "has profession",
+      "human being"
+    ],
+    [
+      "Darren Bailey",
+      "is a",
+      "politician"
+    ]
+  ],
+  "edges": [
+    "has profession",
+    "is a",
+    "is a member of",
+    "has surname"
+  ]
+}

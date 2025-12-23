@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Dundee",
+    "Midfielder",
+    "Ross Callachan",
+    "professional footballer",
+    "St Johnstone",
+    "4 September 1993"
+  ],
+  "relations": [
+    [
+      "Ross Callachan",
+      "plays for",
+      "Midfielder"
+    ],
+    [
+      "Ross Callachan",
+      "is a",
+      "professional footballer"
+    ],
+    [
+      "Ross Callachan",
+      "was born on",
+      "4 September 1993"
+    ],
+    [
+      "Ross Callachan",
+      "is on loan from",
+      "St Johnstone"
+    ],
+    [
+      "Ross Callachan",
+      "plays for",
+      "Dundee"
+    ]
+  ],
+  "edges": [
+    "was born on",
+    "plays for",
+    "is a",
+    "is on loan from"
+  ]
+}

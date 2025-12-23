@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "March 30, 2007",
+    "101 Ukrop Way",
+    "Alan B. Miller Hall",
+    "Robert A.M. Stern",
+    "Mason School of Business",
+    "College of William and Mary",
+    "Robert Gates",
+    "Virginia"
+  ],
+  "relations": [
+    [
+      "Alan B. Miller Hall",
+      "is located at",
+      "101 Ukrop Way"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "has building start date",
+      "March 30, 2007"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "currently houses",
+      "Mason School of Business"
+    ],
+    [
+      "College of William and Mary",
+      "has chancellor",
+      "Robert Gates"
+    ],
+    [
+      "Alan B. Miller Hall",
+      "is located at",
+      "Virginia"
+    ],
+    [
+      "Mason School of Business",
+      "is located at",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Robert A.M. Stern",
+      "designed",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "College of William and Mary",
+      "owns",
+      "Alan B. Miller Hall"
+    ],
+    [
+      "Robert Gates",
+      "is chancellor of",
+      "College of William and Mary"
+    ]
+  ],
+  "edges": [
+    "has chancellor",
+    "is located at",
+    "designed",
+    "has building start date",
+    "owns",
+    "currently houses",
+    "is chancellor of"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "entities": [
+    "Terence Rattigan",
+    "English Without Tears",
+    "Anatole de Grunwald"
+  ],
+  "relations": [
+    [
+      "Terence Rattigan",
+      "co-wrote",
+      "English Without Tears"
+    ],
+    [
+      "Anatole de Grunwald",
+      "co-wrote",
+      "English Without Tears"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Anatole de Grunwald"
+    ],
+    [
+      "English Without Tears",
+      "was written by",
+      "Terence Rattigan"
+    ]
+  ],
+  "edges": [
+    "was written by",
+    "co-wrote"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "entities": [
+    "Belgaum district",
+    "village",
+    "India",
+    "Karnataka",
+    "Belgaum",
+    "Kodaganoor"
+  ],
+  "relations": [
+    [
+      "Kodaganoor",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Belgaum district",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Kodaganoor",
+      "is a",
+      "village"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ],
+    [
+      "Kodaganoor",
+      "is in",
+      "India"
+    ],
+    [
+      "Belgaum district",
+      "is in",
+      "India"
+    ],
+    [
+      "Kodaganoor",
+      "is in",
+      "Belgaum district"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

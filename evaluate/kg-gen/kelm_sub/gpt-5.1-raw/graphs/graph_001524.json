@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "1996",
+    "West Coast hip hop group",
+    "Uncle Sam's Curse",
+    "Above the Law",
+    "Time Will Reveal",
+    "second album",
+    "Tommy Boy Records"
+  ],
+  "relations": [
+    [
+      "Time Will Reveal",
+      "is",
+      "second album"
+    ],
+    [
+      "Time Will Reveal",
+      "is follow up to",
+      "Uncle Sam's Curse"
+    ],
+    [
+      "Time Will Reveal",
+      "was produced by",
+      "Tommy Boy Records"
+    ],
+    [
+      "Time Will Reveal",
+      "was released in",
+      "1996"
+    ],
+    [
+      "Above the Law",
+      "released",
+      "Time Will Reveal"
+    ],
+    [
+      "Above the Law",
+      "is",
+      "West Coast hip hop group"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "released",
+    "is follow up to",
+    "was produced by",
+    "is"
+  ]
+}

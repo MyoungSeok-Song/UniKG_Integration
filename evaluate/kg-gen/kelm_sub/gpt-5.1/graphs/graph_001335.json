@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "language",
+    "German",
+    "aged king",
+    "Book of Kings",
+    "Hagith",
+    "doctor",
+    "young king"
+  ],
+  "relations": [
+    [
+      "Hagith",
+      "is based on",
+      "Book of Kings"
+    ],
+    [
+      "German",
+      "is the language of",
+      "Hagith"
+    ],
+    [
+      "young king",
+      "is a character in",
+      "Hagith"
+    ],
+    [
+      "doctor",
+      "is a character in",
+      "Hagith"
+    ],
+    [
+      "aged king",
+      "is a character in",
+      "Hagith"
+    ]
+  ],
+  "edges": [
+    "is based on",
+    "is the language of",
+    "is a character in"
+  ]
+}

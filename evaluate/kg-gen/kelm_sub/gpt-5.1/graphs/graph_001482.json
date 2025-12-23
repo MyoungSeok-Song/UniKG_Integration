@@ -1,0 +1,32 @@
+{
+  "entities": [
+    "Australian Grand Prix",
+    "New Zealand",
+    "auto racing event",
+    "1964",
+    "1964 Australian Grand Prix",
+    "winner",
+    "Jack Brabham"
+  ],
+  "relations": [
+    [
+      "1964 Australian Grand Prix",
+      "was",
+      "auto racing event"
+    ],
+    [
+      "Jack Brabham",
+      "was",
+      "winner"
+    ],
+    [
+      "1964 Australian Grand Prix",
+      "was held in",
+      "New Zealand"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was held in"
+  ]
+}

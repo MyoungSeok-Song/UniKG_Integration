@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Louis Levy",
+    "Max Benedict",
+    "Gilbert Taylor",
+    "1956 film",
+    "cinematography",
+    "It's Great to Be Young (1956 film)",
+    "editor",
+    "music composer"
+  ],
+  "relations": [
+    [
+      "Gilbert Taylor",
+      "is responsible for cinematography of",
+      "It's Great to Be Young (1956 film)"
+    ],
+    [
+      "Gilbert Taylor",
+      "has role",
+      "cinematography"
+    ],
+    [
+      "Max Benedict",
+      "has role",
+      "editor"
+    ],
+    [
+      "Louis Levy",
+      "is music composer of",
+      "It's Great to Be Young (1956 film)"
+    ],
+    [
+      "Max Benedict",
+      "is editor of",
+      "It's Great to Be Young (1956 film)"
+    ],
+    [
+      "Louis Levy",
+      "has role",
+      "music composer"
+    ]
+  ],
+  "edges": [
+    "has role",
+    "is editor of",
+    "is responsible for cinematography of",
+    "is music composer of"
+  ]
+}

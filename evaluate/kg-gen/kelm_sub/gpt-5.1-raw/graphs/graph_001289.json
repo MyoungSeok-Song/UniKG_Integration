@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Sawtooth Range",
+    "Mickey's Spire",
+    "Idaho",
+    "United States",
+    "Horstmann Peak"
+  ],
+  "relations": [
+    [
+      "Idaho",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Horstmann Peak",
+      "has parent peak",
+      "Mickey's Spire"
+    ],
+    [
+      "Sawtooth Range",
+      "is located in",
+      "Idaho"
+    ],
+    [
+      "Horstmann Peak",
+      "is located in",
+      "Idaho"
+    ],
+    [
+      "Horstmann Peak",
+      "is located in",
+      "Sawtooth Range"
+    ],
+    [
+      "Horstmann Peak",
+      "is located in",
+      "United States"
+    ],
+    [
+      "Sawtooth Range",
+      "is located in",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "has parent peak",
+    "is located in"
+  ]
+}

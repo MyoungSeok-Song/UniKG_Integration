@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "Lake Pomacochas",
+    "Peru",
+    "Amazonas",
+    "Department of Amazonas"
+  ],
+  "relations": [
+    [
+      "Lake Pomacochas",
+      "is in",
+      "Peru"
+    ],
+    [
+      "Department of Amazonas",
+      "is in",
+      "Peru"
+    ],
+    [
+      "Lake Pomacochas",
+      "is in",
+      "Department of Amazonas"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

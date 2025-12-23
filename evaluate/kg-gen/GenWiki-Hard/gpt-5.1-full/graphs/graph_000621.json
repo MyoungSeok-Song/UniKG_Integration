@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "Sweden",
+    "Stockholm",
+    "Spånga",
+    "Viking Airlines",
+    "head office"
+  ],
+  "relations": [
+    [
+      "Viking Airlines",
+      "had its head office",
+      "Sweden"
+    ],
+    [
+      "head office",
+      "is in",
+      "Spånga"
+    ],
+    [
+      "Stockholm",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Spånga",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "Spånga",
+      "is in",
+      "Stockholm"
+    ],
+    [
+      "head office",
+      "is in",
+      "Sweden"
+    ],
+    [
+      "head office",
+      "is in",
+      "Stockholm"
+    ],
+    [
+      "Viking Airlines",
+      "had its head office",
+      "Spånga"
+    ],
+    [
+      "Viking Airlines",
+      "had its head office",
+      "head office"
+    ],
+    [
+      "Viking Airlines",
+      "had its head office",
+      "Stockholm"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "had its head office"
+  ]
+}

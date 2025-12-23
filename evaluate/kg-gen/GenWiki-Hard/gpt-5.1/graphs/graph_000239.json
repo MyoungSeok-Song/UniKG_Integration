@@ -1,0 +1,40 @@
+{
+  "entities": [
+    "BDC Marcpol",
+    "cycling team",
+    "UCI Continental",
+    "Polish"
+  ],
+  "relations": [
+    [
+      "BDC Marcpol",
+      "was a",
+      "cycling team"
+    ],
+    [
+      "cycling team",
+      "had nationality",
+      "Polish"
+    ],
+    [
+      "BDC Marcpol",
+      "was a",
+      "UCI Continental"
+    ],
+    [
+      "BDC Marcpol",
+      "was a",
+      "Polish"
+    ],
+    [
+      "cycling team",
+      "had status",
+      "UCI Continental"
+    ]
+  ],
+  "edges": [
+    "had status",
+    "was a",
+    "had nationality"
+  ]
+}

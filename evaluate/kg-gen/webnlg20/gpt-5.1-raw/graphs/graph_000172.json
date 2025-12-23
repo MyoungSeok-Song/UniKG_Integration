@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "noise rock",
+    "Turn Me On",
+    "Noise pop",
+    "fusion genre",
+    "album Turn Me On",
+    "genre"
+  ],
+  "relations": [
+    [
+      "noise rock",
+      "is a",
+      "genre"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album Turn Me On"
+    ],
+    [
+      "Noise pop",
+      "is",
+      "fusion genre"
+    ],
+    [
+      "album Turn Me On",
+      "has genre",
+      "noise rock"
+    ],
+    [
+      "fusion genre",
+      "has elements from",
+      "noise rock"
+    ],
+    [
+      "noise rock",
+      "is genre of",
+      "album Turn Me On"
+    ],
+    [
+      "noise rock",
+      "is genre of",
+      "Turn Me On"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has genre",
+    "has elements from",
+    "is",
+    "is genre of"
+  ]
+}

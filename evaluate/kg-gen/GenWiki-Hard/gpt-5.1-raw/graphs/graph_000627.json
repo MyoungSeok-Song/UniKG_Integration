@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "double compilation album",
+    "Thorleifs Hit Collection",
+    "Thorleifs",
+    "2002"
+  ],
+  "relations": [
+    [
+      "Thorleifs Hit Collection",
+      "is by",
+      "Thorleifs"
+    ],
+    [
+      "Thorleifs Hit Collection",
+      "is",
+      "double compilation album"
+    ],
+    [
+      "Thorleifs Hit Collection",
+      "was released in",
+      "2002"
+    ],
+    [
+      "Thorleifs",
+      "released",
+      "Thorleifs Hit Collection"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "is",
+    "released",
+    "is by"
+  ]
+}

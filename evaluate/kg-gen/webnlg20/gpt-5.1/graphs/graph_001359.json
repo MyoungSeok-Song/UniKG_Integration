@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "broadcast programming service",
+    "Lionsgate",
+    "Super Capers",
+    "Roadside Attractions",
+    "film",
+    "digital distribution"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "film"
+    ],
+    [
+      "digital distribution",
+      "provided by",
+      "Lionsgate"
+    ],
+    [
+      "broadcast programming service",
+      "provided by",
+      "Lionsgate"
+    ]
+  ],
+  "edges": [
+    "distributed by",
+    "is a",
+    "provided by"
+  ]
+}

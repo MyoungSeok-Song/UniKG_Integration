@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "accountants",
+    "commissioners",
+    "tribunals",
+    "merchants",
+    "providers",
+    "war councils",
+    "army",
+    "generals"
+  ],
+  "relations": [
+    [
+      "commissioners",
+      "attend",
+      "war councils"
+    ],
+    [
+      "commissioners",
+      "in charge of",
+      "provisioning the army"
+    ],
+    [
+      "commissioners",
+      "attend",
+      "tribunals"
+    ],
+    [
+      "commissioners",
+      "supervise",
+      "merchants"
+    ],
+    [
+      "commissioners",
+      "sent to",
+      "army"
+    ],
+    [
+      "commissioners",
+      "in charge of",
+      "policing"
+    ],
+    [
+      "commissioners",
+      "in charge of",
+      "finances"
+    ],
+    [
+      "commissioners",
+      "supervise",
+      "providers"
+    ],
+    [
+      "commissioners",
+      "supervise",
+      "accountants"
+    ],
+    [
+      "commissioners",
+      "supervise",
+      "generals"
+    ]
+  ],
+  "edges": [
+    "sent to",
+    "supervise",
+    "attend",
+    "in charge of"
+  ]
+}

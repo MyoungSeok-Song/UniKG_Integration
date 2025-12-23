@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "What We Have Sown",
+    "10 Stories Down",
+    "The Pineapple Thief",
+    "Little Man",
+    "debut album",
+    "band",
+    "2006"
+  ],
+  "relations": [
+    [
+      "The Pineapple Thief",
+      "is",
+      "band"
+    ],
+    [
+      "Little Man",
+      "was followed by",
+      "What We Have Sown"
+    ],
+    [
+      "Little Man",
+      "was released in",
+      "2006"
+    ],
+    [
+      "Little Man",
+      "was preceded by",
+      "10 Stories Down"
+    ],
+    [
+      "Little Man",
+      "is",
+      "debut album"
+    ],
+    [
+      "Little Man",
+      "is debut album of",
+      "The Pineapple Thief"
+    ]
+  ],
+  "edges": [
+    "was released in",
+    "was preceded by",
+    "was followed by",
+    "is debut album of",
+    "is"
+  ]
+}

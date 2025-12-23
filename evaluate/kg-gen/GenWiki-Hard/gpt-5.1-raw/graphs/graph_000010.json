@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Lake County",
+    "seven high schools",
+    "iPad-based education",
+    "Central Florida",
+    "2011",
+    "Lake Minneola High School"
+  ],
+  "relations": [
+    [
+      "Lake Minneola High School",
+      "was established in",
+      "2011"
+    ],
+    [
+      "Lake Minneola High School",
+      "implements",
+      "iPad-based education"
+    ],
+    [
+      "Lake Minneola High School",
+      "is in",
+      "Lake County"
+    ],
+    [
+      "Lake Minneola High School",
+      "is one of the first in",
+      "Central Florida"
+    ],
+    [
+      "Lake Minneola High School",
+      "is one of",
+      "seven high schools"
+    ],
+    [
+      "seven high schools",
+      "are in",
+      "Lake County"
+    ]
+  ],
+  "edges": [
+    "are in",
+    "implements",
+    "is one of",
+    "is in",
+    "is one of the first in",
+    "was established in"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Campeonato Brasileiro Série C",
+    "Agremiação Sportiva Arapiraquense's full name",
+    "champions",
+    "Vila Nova Futebol Clube"
+  ],
+  "relations": [
+    [
+      "champions",
+      "of",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense's full name",
+      "plays in",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "have been champions of",
+      "Campeonato Brasileiro Série C"
+    ],
+    [
+      "Vila Nova Futebol Clube",
+      "have been",
+      "champions"
+    ],
+    [
+      "Agremiação Sportiva Arapiraquense's full name",
+      "is",
+      "Agremiação Sportiva Arapiraquense's full name"
+    ],
+    [
+      "Campeonato Brasileiro Série C",
+      "is also known as",
+      "Campeonato Brasileiro Série C"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "is",
+    "is also known as",
+    "of",
+    "have been champions of",
+    "have been"
+  ]
+}

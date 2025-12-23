@@ -1,0 +1,80 @@
+{
+  "entities": [
+    "East Germany",
+    "theater",
+    "Ulrike Mai",
+    "German",
+    "actress",
+    "television",
+    "movie",
+    "Ulrike Kunze",
+    "Dresden",
+    "6 January 1960",
+    "voice"
+  ],
+  "relations": [
+    [
+      "Ulrike Mai",
+      "works in",
+      "voice"
+    ],
+    [
+      "Ulrike Mai",
+      "has nationality",
+      "German"
+    ],
+    [
+      "Ulrike Mai",
+      "has birth name",
+      "Ulrike Kunze"
+    ],
+    [
+      "Ulrike Mai",
+      "works in",
+      "theater"
+    ],
+    [
+      "Ulrike Mai",
+      "works in",
+      "television"
+    ],
+    [
+      "Dresden",
+      "is located in",
+      "East Germany"
+    ],
+    [
+      "Ulrike Mai",
+      "was born in",
+      "6 January 1960"
+    ],
+    [
+      "Ulrike Mai",
+      "was born in",
+      "East Germany"
+    ],
+    [
+      "Ulrike Mai",
+      "was born in",
+      "Dresden"
+    ],
+    [
+      "Ulrike Mai",
+      "is an",
+      "actress"
+    ],
+    [
+      "Ulrike Mai",
+      "works in",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "was born in",
+    "has nationality",
+    "is located in",
+    "has birth name",
+    "works in"
+  ]
+}

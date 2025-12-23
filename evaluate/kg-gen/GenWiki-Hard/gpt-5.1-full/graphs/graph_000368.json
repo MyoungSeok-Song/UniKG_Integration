@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Con-Version",
+    "Calgary",
+    "Canada",
+    "annual science fiction and fantasy convention",
+    "Alberta"
+  ],
+  "relations": [
+    [
+      "Alberta",
+      "is in",
+      "Canada"
+    ],
+    [
+      "Con-Version",
+      "was held in",
+      "Calgary"
+    ],
+    [
+      "Calgary",
+      "is in",
+      "Alberta"
+    ],
+    [
+      "Con-Version",
+      "was",
+      "annual science fiction and fantasy convention"
+    ],
+    [
+      "Calgary",
+      "is in",
+      "Canada"
+    ]
+  ],
+  "edges": [
+    "was",
+    "was held in",
+    "is in"
+  ]
+}

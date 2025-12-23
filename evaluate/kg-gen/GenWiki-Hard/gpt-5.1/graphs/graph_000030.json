@@ -1,0 +1,65 @@
+{
+  "entities": [
+    "Lancashire",
+    "England",
+    "Downholland Cross",
+    "small village",
+    "Downholland",
+    "West Lancashire Coastal Plain",
+    "county of Lancashire",
+    "civil parish of Downholland",
+    "village"
+  ],
+  "relations": [
+    [
+      "Downholland Cross",
+      "is in",
+      "county of Lancashire"
+    ],
+    [
+      "Downholland Cross",
+      "is",
+      "small village"
+    ],
+    [
+      "Downholland Cross",
+      "is in",
+      "civil parish of Downholland"
+    ],
+    [
+      "Downholland Cross",
+      "is in",
+      "England"
+    ],
+    [
+      "Downholland Cross",
+      "is on",
+      "West Lancashire Coastal Plain"
+    ],
+    [
+      "West Lancashire Coastal Plain",
+      "is in",
+      "England"
+    ],
+    [
+      "county of Lancashire",
+      "is",
+      "Lancashire"
+    ],
+    [
+      "Downholland Cross",
+      "is",
+      "village"
+    ],
+    [
+      "civil parish of Downholland",
+      "is in",
+      "county of Lancashire"
+    ]
+  ],
+  "edges": [
+    "is on",
+    "is",
+    "is in"
+  ]
+}

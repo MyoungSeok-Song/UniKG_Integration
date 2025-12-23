@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Shepard",
+    "M.A.",
+    "Distinguished Service Medal",
+    "The United States Navy",
+    "November 18th, 1923",
+    "United States",
+    "New Hampshire",
+    "1957",
+    "United States Navy",
+    "Alan Shepard",
+    "NWC"
+  ],
+  "relations": [
+    [
+      "The United States Navy",
+      "awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Shepard",
+      "obtained degree",
+      "M.A."
+    ],
+    [
+      "Shepard",
+      "graduated in",
+      "1957"
+    ],
+    [
+      "Shepard",
+      "graduated from",
+      "NWC"
+    ],
+    [
+      "Alan Shepard",
+      "has nationality",
+      "United States"
+    ],
+    [
+      "Alan Shepard",
+      "was born on",
+      "November 18th, 1923"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Shepard",
+      "was awarded",
+      "Distinguished Service Medal"
+    ],
+    [
+      "Distinguished Service Medal",
+      "was awarded by",
+      "The United States Navy"
+    ]
+  ],
+  "edges": [
+    "has nationality",
+    "awarded",
+    "was awarded",
+    "was awarded by",
+    "graduated in",
+    "was born on",
+    "was born in",
+    "graduated from",
+    "obtained degree"
+  ]
+}

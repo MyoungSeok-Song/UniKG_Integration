@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "fifteen films",
+    "Pekka Lehto",
+    "1976",
+    "film director",
+    "14 March 1948",
+    "Finnish"
+  ],
+  "relations": [
+    [
+      "Pekka Lehto",
+      "is a",
+      "film director"
+    ],
+    [
+      "Pekka Lehto",
+      "has nationality",
+      "Finnish"
+    ],
+    [
+      "fifteen films",
+      "since",
+      "1976"
+    ],
+    [
+      "Pekka Lehto",
+      "was born on",
+      "14 March 1948"
+    ],
+    [
+      "Pekka Lehto",
+      "has directed",
+      "fifteen films"
+    ]
+  ],
+  "edges": [
+    "since",
+    "was born on",
+    "has nationality",
+    "has directed",
+    "is a"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "California",
+    "Polydor Records",
+    "Bootleg Series Volume 1: The Quine Tapes",
+    "Santa Monica, California",
+    "Universal Music Group",
+    "London"
+  ],
+  "relations": [
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded by",
+      "Polydor Records"
+    ],
+    [
+      "Universal Music Group",
+      "is located in",
+      "Santa Monica, California"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was released by",
+      "Universal Music Group"
+    ],
+    [
+      "Bootleg Series Volume 1: The Quine Tapes",
+      "was recorded by",
+      "London"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "was recorded by",
+    "was released by"
+  ]
+}

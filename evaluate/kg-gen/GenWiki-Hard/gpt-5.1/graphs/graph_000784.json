@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Iran",
+    "north-western Iran",
+    "north-east of Ardabil",
+    "Ardabil",
+    "OITL",
+    "ADU",
+    "Ardabil Airport"
+  ],
+  "relations": [
+    [
+      "Ardabil Airport",
+      "has ICAO code",
+      "OITL"
+    ],
+    [
+      "Ardabil Airport",
+      "is located in",
+      "north-western Iran"
+    ],
+    [
+      "north-east of Ardabil",
+      "is relative location of",
+      "Ardabil"
+    ],
+    [
+      "Ardabil Airport",
+      "is located in",
+      "north-east of Ardabil"
+    ],
+    [
+      "Ardabil Airport",
+      "is located in",
+      "Iran"
+    ],
+    [
+      "Ardabil Airport",
+      "has IATA code",
+      "ADU"
+    ]
+  ],
+  "edges": [
+    "is located in",
+    "has IATA code",
+    "is relative location of",
+    "has ICAO code"
+  ]
+}

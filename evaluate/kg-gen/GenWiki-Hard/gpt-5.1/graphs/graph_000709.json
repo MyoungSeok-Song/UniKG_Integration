@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Dharwad district",
+    "Jeeragiwad",
+    "Karnataka",
+    "Dharwad",
+    "India",
+    "village"
+  ],
+  "relations": [
+    [
+      "Jeeragiwad",
+      "is a",
+      "village"
+    ],
+    [
+      "Dharwad district",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Jeeragiwad",
+      "is in",
+      "Karnataka"
+    ],
+    [
+      "Jeeragiwad",
+      "is in",
+      "Dharwad district"
+    ],
+    [
+      "Jeeragiwad",
+      "is in",
+      "India"
+    ],
+    [
+      "Karnataka",
+      "is in",
+      "India"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

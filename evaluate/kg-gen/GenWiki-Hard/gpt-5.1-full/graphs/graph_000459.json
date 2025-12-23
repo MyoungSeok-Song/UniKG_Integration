@@ -1,0 +1,63 @@
+{
+  "entities": [
+    "sound editor",
+    "films",
+    "sound editing",
+    "James Bond",
+    "British",
+    "1935",
+    "early James Bond films",
+    "Norman Wanstall",
+    "James Bond films"
+  ],
+  "relations": [
+    [
+      "James Bond films",
+      "are related to",
+      "James Bond"
+    ],
+    [
+      "early James Bond films",
+      "are",
+      "James Bond films"
+    ],
+    [
+      "sound editing",
+      "was for",
+      "early James Bond films"
+    ],
+    [
+      "James Bond films",
+      "are",
+      "films"
+    ],
+    [
+      "Norman Wanstall",
+      "did",
+      "sound editing"
+    ],
+    [
+      "Norman Wanstall",
+      "is a",
+      "British"
+    ],
+    [
+      "Norman Wanstall",
+      "is a",
+      "sound editor"
+    ],
+    [
+      "Norman Wanstall",
+      "was born in",
+      "1935"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "did",
+    "are related to",
+    "was for",
+    "was born in",
+    "are"
+  ]
+}

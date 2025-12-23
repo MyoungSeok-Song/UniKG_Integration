@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "Bagholi",
+    "village",
+    "India",
+    "Jhunjhunu district",
+    "Rajasthan"
+  ],
+  "relations": [
+    [
+      "Bagholi",
+      "located in",
+      "India"
+    ],
+    [
+      "Bagholi",
+      "located in",
+      "Rajasthan"
+    ],
+    [
+      "Rajasthan",
+      "located in",
+      "India"
+    ],
+    [
+      "Jhunjhunu district",
+      "located in",
+      "India"
+    ],
+    [
+      "Jhunjhunu district",
+      "located in",
+      "Rajasthan"
+    ],
+    [
+      "Bagholi",
+      "located in",
+      "Jhunjhunu district"
+    ],
+    [
+      "Bagholi",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "located in"
+  ]
+}

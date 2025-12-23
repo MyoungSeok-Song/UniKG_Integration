@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "southern Norway",
+    "Oppland",
+    "mountain",
+    "Norway",
+    "Finnshalspiggen"
+  ],
+  "relations": [
+    [
+      "Oppland",
+      "is in",
+      "southern Norway"
+    ],
+    [
+      "Finnshalspiggen",
+      "is a",
+      "mountain"
+    ],
+    [
+      "southern Norway",
+      "is in",
+      "Norway"
+    ],
+    [
+      "Finnshalspiggen",
+      "is in",
+      "Oppland"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

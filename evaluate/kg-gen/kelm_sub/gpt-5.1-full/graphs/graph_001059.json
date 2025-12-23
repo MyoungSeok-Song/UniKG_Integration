@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "year",
+    "Mike Haviland",
+    "human being",
+    "Stanley Cup"
+  ],
+  "relations": [
+    [
+      "Mike Haviland",
+      "is a",
+      "human being"
+    ],
+    [
+      "Mike Haviland",
+      "has real name",
+      "Mike Haviland"
+    ],
+    [
+      "Mike Haviland",
+      "won",
+      "Stanley Cup"
+    ],
+    [
+      "Mike Haviland",
+      "won the Stanley Cup in",
+      "year"
+    ]
+  ],
+  "edges": [
+    "won",
+    "is a",
+    "has real name",
+    "won the Stanley Cup in"
+  ]
+}

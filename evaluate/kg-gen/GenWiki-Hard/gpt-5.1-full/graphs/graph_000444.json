@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Auvergne-Rhône-Alpes",
+    "Brenat",
+    "commune",
+    "France",
+    "central France",
+    "Puy-de-Dôme"
+  ],
+  "relations": [
+    [
+      "Auvergne-Rhône-Alpes",
+      "is in",
+      "central France"
+    ],
+    [
+      "central France",
+      "is in",
+      "France"
+    ],
+    [
+      "Brenat",
+      "is in",
+      "Puy-de-Dôme"
+    ],
+    [
+      "Puy-de-Dôme",
+      "is in",
+      "Auvergne-Rhône-Alpes"
+    ],
+    [
+      "Brenat",
+      "is a",
+      "commune"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

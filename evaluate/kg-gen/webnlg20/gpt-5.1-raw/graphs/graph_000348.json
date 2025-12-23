@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "12 cylinders",
+    "17068.8 millimetres in length",
+    "Montreal Locomotive Works",
+    "August 1956",
+    "ALCO RS-3",
+    "May 1950"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "was produced between",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "was built by",
+      "Montreal Locomotive Works"
+    ],
+    [
+      "ALCO RS-3",
+      "has",
+      "12 cylinders"
+    ],
+    [
+      "ALCO RS-3",
+      "was produced until",
+      "August 1956"
+    ],
+    [
+      "ALCO RS-3",
+      "has",
+      "17068.8 millimetres in length"
+    ]
+  ],
+  "edges": [
+    "has",
+    "was produced between",
+    "was produced until",
+    "was built by"
+  ]
+}

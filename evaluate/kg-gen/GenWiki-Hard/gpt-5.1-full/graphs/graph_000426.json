@@ -1,0 +1,87 @@
+{
+  "entities": [
+    "vocational colleges",
+    "schools",
+    "South Worcestershire College",
+    "GCSE",
+    "agricultural campus",
+    "county",
+    "Sixth-form education",
+    "Worcester",
+    "A-level courses",
+    "adult education",
+    "Pershore",
+    "Warwickshire College"
+  ],
+  "relations": [
+    [
+      "schools",
+      "provide",
+      "Sixth-form education"
+    ],
+    [
+      "vocational colleges",
+      "provide",
+      "adult education"
+    ],
+    [
+      "South Worcestershire College",
+      "is a",
+      "vocational colleges"
+    ],
+    [
+      "schools",
+      "are located in",
+      "county"
+    ],
+    [
+      "vocational colleges",
+      "include",
+      "South Worcestershire College"
+    ],
+    [
+      "Sixth-form education",
+      "is provided in",
+      "Worcester"
+    ],
+    [
+      "vocational colleges",
+      "provide",
+      "A-level courses"
+    ],
+    [
+      "schools",
+      "are located in",
+      "Worcester"
+    ],
+    [
+      "agricultural campus",
+      "is part of",
+      "Warwickshire College"
+    ],
+    [
+      "agricultural campus",
+      "are located in",
+      "Pershore"
+    ],
+    [
+      "Warwickshire College",
+      "has campus",
+      "agricultural campus"
+    ],
+    [
+      "vocational colleges",
+      "provide",
+      "GCSE"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is provided in",
+    "has campus",
+    "are located in",
+    "is part of",
+    "include",
+    "provide"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "FunPlus",
+    "Beijing",
+    "interactive entertainment services",
+    "2010"
+  ],
+  "relations": [
+    [
+      "FunPlus",
+      "was founded in",
+      "2010"
+    ],
+    [
+      "FunPlus",
+      "offers",
+      "interactive entertainment services"
+    ],
+    [
+      "FunPlus",
+      "was founded in",
+      "Beijing"
+    ]
+  ],
+  "edges": [
+    "was founded in",
+    "offers"
+  ]
+}

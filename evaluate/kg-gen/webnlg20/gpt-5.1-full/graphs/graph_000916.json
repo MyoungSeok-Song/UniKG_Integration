@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "pharmaceutical drugs",
+    "home base",
+    "healthcare products",
+    "Hypermarcas",
+    "Brazil"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "is based in",
+      "Brazil"
+    ],
+    [
+      "home base",
+      "is based in",
+      "Brazil"
+    ],
+    [
+      "Hypermarcas",
+      "is based in",
+      "home base"
+    ],
+    [
+      "Hypermarcas",
+      "produces",
+      "healthcare products"
+    ],
+    [
+      "Hypermarcas",
+      "produces",
+      "pharmaceutical drugs"
+    ],
+    [
+      "Brazil",
+      "is",
+      "Brazil"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "is",
+    "produces"
+  ]
+}

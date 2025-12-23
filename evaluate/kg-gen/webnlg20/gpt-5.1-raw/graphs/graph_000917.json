@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "cosmetics",
+    "healthcare products",
+    "$108,600,000 net income",
+    "Hypermarcas",
+    "$1,800,000,000 revenue",
+    "10,252 people"
+  ],
+  "relations": [
+    [
+      "Hypermarcas",
+      "sells",
+      "cosmetics"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "$108,600,000 net income"
+    ],
+    [
+      "Hypermarcas",
+      "has",
+      "$1,800,000,000 revenue"
+    ],
+    [
+      "Hypermarcas",
+      "employs",
+      "10,252 people"
+    ],
+    [
+      "Hypermarcas",
+      "makes",
+      "healthcare products"
+    ]
+  ],
+  "edges": [
+    "makes",
+    "sells",
+    "has",
+    "employs"
+  ]
+}

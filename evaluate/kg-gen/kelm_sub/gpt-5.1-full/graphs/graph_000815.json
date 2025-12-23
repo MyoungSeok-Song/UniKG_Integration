@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "The Stockholm Industry Water Award",
+    "Cambodia",
+    "Phnom Penh Water Supply Authority",
+    "public water system",
+    "The Authority"
+  ],
+  "relations": [
+    [
+      "The Stockholm Industry Water Award",
+      "is given to",
+      "Phnom Penh Water Supply Authority"
+    ],
+    [
+      "Phnom Penh Water Supply Authority",
+      "is in",
+      "Cambodia"
+    ],
+    [
+      "The Authority",
+      "is",
+      "public water system"
+    ],
+    [
+      "Phnom Penh Water Supply Authority",
+      "refers to",
+      "Phnom Penh Water Supply Authority"
+    ],
+    [
+      "The Stockholm Industry Water Award",
+      "refers to",
+      "The Stockholm Industry Water Award"
+    ]
+  ],
+  "edges": [
+    "is given to",
+    "is in",
+    "is",
+    "refers to"
+  ]
+}

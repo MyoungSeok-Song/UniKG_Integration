@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "Mauritz Stensson Leijonhufvud",
+    "Ebba Leijonhufvud",
+    "child",
+    "human being",
+    "Amalia von Hatzfeld"
+  ],
+  "relations": [
+    [
+      "Amalia von Hatzfeld",
+      "has child",
+      "Ebba Leijonhufvud"
+    ],
+    [
+      "Mauritz Stensson Leijonhufvud",
+      "has child",
+      "Ebba Leijonhufvud"
+    ],
+    [
+      "Amalia von Hatzfeld",
+      "is married to",
+      "Mauritz Stensson Leijonhufvud"
+    ],
+    [
+      "Amalia von Hatzfeld",
+      "is a",
+      "human being"
+    ],
+    [
+      "Mauritz Stensson Leijonhufvud",
+      "is married to",
+      "Amalia von Hatzfeld"
+    ],
+    [
+      "Ebba Leijonhufvud",
+      "is a",
+      "child"
+    ]
+  ],
+  "edges": [
+    "is married to",
+    "has child",
+    "is a"
+  ]
+}

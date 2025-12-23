@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "radio station",
+    "UK",
+    "Greatest Hits West Yorkshire",
+    "Leeds",
+    "1990",
+    "West Yorkshire",
+    "Bauer Radio"
+  ],
+  "relations": [
+    [
+      "Leeds",
+      "located in",
+      "UK"
+    ],
+    [
+      "Greatest Hits West Yorkshire",
+      "created in",
+      "1990"
+    ],
+    [
+      "Greatest Hits West Yorkshire",
+      "located in",
+      "UK"
+    ],
+    [
+      "Greatest Hits West Yorkshire",
+      "is a",
+      "radio station"
+    ],
+    [
+      "Greatest Hits West Yorkshire",
+      "located in",
+      "Leeds"
+    ],
+    [
+      "Greatest Hits West Yorkshire",
+      "owned by",
+      "Bauer Radio"
+    ]
+  ],
+  "edges": [
+    "located in",
+    "owned by",
+    "is a",
+    "created in"
+  ]
+}

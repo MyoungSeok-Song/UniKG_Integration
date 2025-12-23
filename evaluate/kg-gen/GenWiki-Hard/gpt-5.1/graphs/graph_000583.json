@@ -1,0 +1,95 @@
+{
+  "entities": [
+    "Stockholm",
+    "Parkinson’s disease",
+    "Per Svenningsson",
+    "Sweden",
+    "Karolinska Institutet",
+    "neuropharmacology",
+    "Department of Clinical Neuroscience",
+    "neurologist",
+    "Department of Neurology",
+    "Karolinska University Hospital",
+    "movement disorders",
+    "professor of neurology"
+  ],
+  "relations": [
+    [
+      "Per Svenningsson",
+      "is professor of neurology at",
+      "Department of Neurology"
+    ],
+    [
+      "Per Svenningsson",
+      "is professor of neurology at",
+      "Karolinska University Hospital"
+    ],
+    [
+      "Per Svenningsson",
+      "specializes in",
+      "neuropharmacology"
+    ],
+    [
+      "Department of Clinical Neuroscience",
+      "is part of",
+      "Karolinska Institutet"
+    ],
+    [
+      "Per Svenningsson",
+      "is a",
+      "professor of neurology"
+    ],
+    [
+      "Per Svenningsson",
+      "specializes in",
+      "Parkinson’s disease"
+    ],
+    [
+      "Per Svenningsson",
+      "specializes in",
+      "movement disorders"
+    ],
+    [
+      "Per Svenningsson",
+      "is professor of neurology at",
+      "Karolinska Institutet"
+    ],
+    [
+      "Karolinska University Hospital",
+      "is located in",
+      "Stockholm"
+    ],
+    [
+      "Stockholm",
+      "is located in",
+      "Sweden"
+    ],
+    [
+      "Karolinska University Hospital",
+      "is located in",
+      "Sweden"
+    ],
+    [
+      "Per Svenningsson",
+      "is professor of neurology at",
+      "Department of Clinical Neuroscience"
+    ],
+    [
+      "Department of Neurology",
+      "is part of",
+      "Karolinska University Hospital"
+    ],
+    [
+      "Per Svenningsson",
+      "is a",
+      "neurologist"
+    ]
+  ],
+  "edges": [
+    "specializes in",
+    "is located in",
+    "is a",
+    "is professor of neurology at",
+    "is part of"
+  ]
+}

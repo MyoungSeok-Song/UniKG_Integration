@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Super Capers",
+    "Ray Griggs",
+    "Michael Rooker",
+    "director",
+    "1974"
+  ],
+  "relations": [
+    [
+      "Ray Griggs",
+      "born in",
+      "1974"
+    ],
+    [
+      "Ray Griggs",
+      "is a",
+      "director"
+    ],
+    [
+      "Super Capers",
+      "written by",
+      "Ray Griggs"
+    ],
+    [
+      "Michael Rooker",
+      "starring in",
+      "Super Capers"
+    ]
+  ],
+  "edges": [
+    "born in",
+    "written by",
+    "starring in",
+    "is a"
+  ]
+}

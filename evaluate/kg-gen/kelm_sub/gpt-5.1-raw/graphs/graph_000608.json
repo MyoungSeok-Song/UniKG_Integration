@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "taxon",
+    "species",
+    "Boreogadus",
+    "class",
+    "species of fish",
+    "fish",
+    "Boreogadus saida"
+  ],
+  "relations": [
+    [
+      "species of fish",
+      "includes",
+      "species"
+    ],
+    [
+      "Boreogadus saida",
+      "is a",
+      "taxon"
+    ],
+    [
+      "Boreogadus saida",
+      "is in class",
+      "Boreogadus"
+    ],
+    [
+      "Boreogadus",
+      "is a",
+      "class"
+    ],
+    [
+      "Boreogadus saida",
+      "is a",
+      "species of fish"
+    ],
+    [
+      "species of fish",
+      "includes",
+      "fish"
+    ]
+  ],
+  "edges": [
+    "includes",
+    "is a",
+    "is in class"
+  ]
+}

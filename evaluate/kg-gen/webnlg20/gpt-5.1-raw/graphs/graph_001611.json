@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "primary language",
+    "Nurhan Atasoy",
+    "Turkish",
+    "Turkey",
+    "Turkish national",
+    "Turkish language"
+  ],
+  "relations": [
+    [
+      "Nurhan Atasoy",
+      "is a",
+      "Turkish national"
+    ],
+    [
+      "Turkish",
+      "is",
+      "Turkish language"
+    ],
+    [
+      "primary language",
+      "is",
+      "Turkish"
+    ],
+    [
+      "Turkey",
+      "has",
+      "primary language"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is",
+    "has"
+  ]
+}

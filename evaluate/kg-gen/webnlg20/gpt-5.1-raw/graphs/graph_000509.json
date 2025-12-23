@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "Ciudad Ayala",
+    "the Governator",
+    "leader",
+    "Ciudad Ayala, Mexico",
+    "Governator",
+    "Mexico"
+  ],
+  "relations": [
+    [
+      "leader",
+      "called",
+      "the Governator"
+    ],
+    [
+      "Ciudad Ayala, Mexico",
+      "has leader",
+      "Governator"
+    ],
+    [
+      "leader",
+      "called",
+      "Governator"
+    ],
+    [
+      "Ciudad Ayala, Mexico",
+      "has leader",
+      "the Governator"
+    ]
+  ],
+  "edges": [
+    "called",
+    "has leader"
+  ]
+}

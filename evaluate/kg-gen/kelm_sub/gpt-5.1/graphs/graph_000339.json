@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "farewell addresses",
+    "speeches",
+    "main category of farewell addresses"
+  ],
+  "relations": [
+    [
+      "main category of farewell addresses",
+      "are",
+      "speeches"
+    ],
+    [
+      "farewell addresses",
+      "are a type of",
+      "speeches"
+    ]
+  ],
+  "edges": [
+    "are a type of",
+    "are"
+  ]
+}

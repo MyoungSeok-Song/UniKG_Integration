@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "weapons",
+    "officers"
+  ],
+  "relations": [
+    [
+      "officers",
+      "are equipped with",
+      "less-lethal weapons"
+    ],
+    [
+      "officers",
+      "use",
+      "less-lethal weapons"
+    ]
+  ],
+  "edges": [
+    "use",
+    "are equipped with"
+  ]
+}

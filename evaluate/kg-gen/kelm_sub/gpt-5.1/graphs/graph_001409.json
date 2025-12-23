@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "species",
+    "Conus nobrei",
+    "genus Conus",
+    "parent taxon",
+    "Conus",
+    "Lautoconus",
+    "near-threatened species",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Conus nobrei",
+      "is a taxon of",
+      "genus Conus"
+    ],
+    [
+      "Conus nobrei",
+      "is a",
+      "near-threatened species"
+    ],
+    [
+      "Conus nobrei",
+      "has parent taxon",
+      "Lautoconus"
+    ],
+    [
+      "Conus nobrei",
+      "is a",
+      "taxon"
+    ],
+    [
+      "parent taxon",
+      "is a",
+      "Lautoconus"
+    ],
+    [
+      "Conus nobrei",
+      "is a",
+      "species"
+    ]
+  ],
+  "edges": [
+    "is a taxon of",
+    "has parent taxon",
+    "is a"
+  ]
+}

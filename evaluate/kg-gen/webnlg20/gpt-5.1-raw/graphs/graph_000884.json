@@ -1,0 +1,122 @@
+{
+  "entities": [
+    "1095",
+    "runway name 08/26",
+    "83.2104 meters",
+    "Bedford Aerodrome",
+    "runway surface",
+    "83.2104 meters above sea level",
+    "runway length 1095",
+    "EGBF",
+    "runway",
+    "concrete",
+    "sea level",
+    "aerodrome",
+    "08/26",
+    "ICAO location identifier"
+  ],
+  "relations": [
+    [
+      "runway",
+      "has length",
+      "runway length 1095"
+    ],
+    [
+      "runway",
+      "has name code",
+      "08/26"
+    ],
+    [
+      "aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "runway length 1095",
+      "has value",
+      "1095"
+    ],
+    [
+      "runway",
+      "has length value",
+      "1095"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has elevation",
+      "83.2104 meters above sea level"
+    ],
+    [
+      "83.2104 meters above sea level",
+      "is relative to",
+      "sea level"
+    ],
+    [
+      "ICAO location identifier",
+      "has code",
+      "EGBF"
+    ],
+    [
+      "Bedford Aerodrome",
+      "is a",
+      "aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has runway",
+      "runway"
+    ],
+    [
+      "runway",
+      "has surface",
+      "runway surface"
+    ],
+    [
+      "83.2104 meters above sea level",
+      "has value",
+      "83.2104 meters"
+    ],
+    [
+      "runway name 08/26",
+      "refers to",
+      "08/26"
+    ],
+    [
+      "ICAO location identifier",
+      "identifies",
+      "aerodrome"
+    ],
+    [
+      "Bedford Aerodrome",
+      "has ICAO location identifier",
+      "EGBF"
+    ],
+    [
+      "runway",
+      "has name",
+      "runway name 08/26"
+    ],
+    [
+      "runway surface",
+      "is made of",
+      "concrete"
+    ]
+  ],
+  "edges": [
+    "has runway",
+    "is made of",
+    "has elevation",
+    "has name code",
+    "is a",
+    "has code",
+    "has length",
+    "is relative to",
+    "has name",
+    "has value",
+    "has ICAO location identifier",
+    "has surface",
+    "refers to",
+    "identifies",
+    "has length value"
+  ]
+}

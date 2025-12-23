@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "road",
+    "United States",
+    "Doheny Drive",
+    "Los Angeles County",
+    "California"
+  ],
+  "relations": [
+    [
+      "Doheny Drive",
+      "is in",
+      "Los Angeles County"
+    ],
+    [
+      "Doheny Drive",
+      "is a",
+      "road"
+    ],
+    [
+      "Los Angeles County",
+      "is in",
+      "California"
+    ],
+    [
+      "Los Angeles County",
+      "is in",
+      "United States"
+    ],
+    [
+      "California",
+      "is in",
+      "United States"
+    ],
+    [
+      "Doheny Drive",
+      "is in",
+      "United States"
+    ],
+    [
+      "Doheny Drive",
+      "is in",
+      "California"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

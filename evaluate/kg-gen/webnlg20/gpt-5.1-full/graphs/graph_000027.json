@@ -1,0 +1,35 @@
+{
+  "entities": [
+    "Lady Anne Monson",
+    "George Monson",
+    "botanist",
+    "February 18, 1776"
+  ],
+  "relations": [
+    [
+      "George Monson",
+      "was married to",
+      "Lady Anne Monson"
+    ],
+    [
+      "Lady Anne Monson",
+      "is a",
+      "botanist"
+    ],
+    [
+      "Lady Anne Monson",
+      "died on",
+      "February 18, 1776"
+    ],
+    [
+      "Lady Anne Monson",
+      "was married to",
+      "George Monson"
+    ]
+  ],
+  "edges": [
+    "died on",
+    "is a",
+    "was married to"
+  ]
+}

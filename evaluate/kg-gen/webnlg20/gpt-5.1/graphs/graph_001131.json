@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "98 minute run time",
+    "movie",
+    "Lionsgate",
+    "Super Capers",
+    "Roadside Attractions",
+    "Ray Griggs"
+  ],
+  "relations": [
+    [
+      "Super Capers",
+      "was distributed by",
+      "Roadside Attractions"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "had",
+      "98 minute run time"
+    ],
+    [
+      "Super Capers",
+      "was directed by",
+      "Ray Griggs"
+    ],
+    [
+      "Super Capers",
+      "is a",
+      "movie"
+    ]
+  ],
+  "edges": [
+    "had",
+    "is a",
+    "was directed by",
+    "was distributed by"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "entities": [
+    "conditional random field",
+    "NIST sentence boundary detection task in speech",
+    "sentence boundary detection",
+    "HMM",
+    "CRF",
+    "two corpora",
+    "prior work",
+    "knowledge sources",
+    "this paper",
+    "Max-ent models",
+    "this task",
+    "sentence boundaries",
+    "previous work",
+    "textual knowledge sources",
+    "error rate",
+    "speech",
+    "CRF model",
+    "classifiers",
+    "humans",
+    "HMM models",
+    "Maxent",
+    "three-way voting",
+    "model strengths",
+    "downstream modules",
+    "model weaknesses",
+    "speech recognition output",
+    "maximum entropy",
+    "hidden Markov model",
+    "conversational telephone speech",
+    "human transcriptions",
+    "broadcast news speech",
+    "prosodic knowledge sources"
+  ],
+  "relations": [
+    [
+      "maximum entropy",
+      "is",
+      "Maxent"
+    ],
+    [
+      "sentence boundary detection",
+      "is important for",
+      "speech recognition output"
+    ],
+    [
+      "this paper",
+      "relates results to",
+      "prior work"
+    ],
+    [
+      "HMM models",
+      "evaluated on",
+      "NIST sentence boundary detection task in speech"
+    ],
+    [
+      "textual knowledge sources",
+      "used for detecting",
+      "sentence boundaries"
+    ],
+    [
+      "prosodic knowledge sources",
+      "used for detecting",
+      "sentence boundaries"
+    ],
+    [
+      "previous work",
+      "developed",
+      "HMM"
+    ],
+    [
+      "HMM",
+      "are",
+      "classifiers"
+    ],
+    [
+      "two corpora",
+      "include",
+      "broadcast news speech"
+    ],
+    [
+      "sentence boundary detection",
+      "is important for enriching",
+      "speech recognition output"
+    ],
+    [
+      "Maxent",
+      "are",
+      "classifiers"
+    ],
+    [
+      "conditional random field",
+      "is",
+      "CRF"
+    ],
+    [
+      "maximum entropy",
+      "are",
+      "classifiers"
+    ],
+    [
+      "classifiers",
+      "integrate",
+      "textual knowledge sources"
+    ],
+    [
+      "classifiers",
+      "integrate",
+      "prosodic knowledge sources"
+    ],
+    [
+      "hidden Markov model",
+      "is",
+      "HMM"
+    ],
+    [
+      "CRF model",
+      "yields lower error rate than",
+      "Max-ent models"
+    ],
+    [
+      "model weaknesses",
+      "for modeling",
+      "knowledge sources"
+    ],
+    [
+      "CRF model",
+      "yields lower error rate than",
+      "HMM models"
+    ],
+    [
+      "this paper",
+      "evaluates use of",
+      "conditional random field"
+    ],
+    [
+      "speech recognition output",
+      "is easier for",
+      "downstream modules"
+    ],
+    [
+      "CRF model",
+      "yields",
+      "error rate"
+    ],
+    [
+      "classifiers",
+      "used for detecting",
+      "sentence boundaries"
+    ],
+    [
+      "Max-ent models",
+      "evaluated on",
+      "NIST sentence boundary detection task in speech"
+    ],
+    [
+      "sentence boundary detection",
+      "occurs in",
+      "speech"
+    ],
+    [
+      "speech recognition output",
+      "is easier for",
+      "humans"
+    ],
+    [
+      "previous work",
+      "developed",
+      "Maxent"
+    ],
+    [
+      "two corpora",
+      "include",
+      "conversational telephone speech"
+    ],
+    [
+      "three-way voting",
+      "achieves",
+      "error rate"
+    ],
+    [
+      "two corpora",
+      "evaluated on",
+      "speech recognition output"
+    ],
+    [
+      "knowledge sources",
+      "used for detecting",
+      "sentence boundaries"
+    ],
+    [
+      "this paper",
+      "evaluates",
+      "CRF"
+    ],
+    [
+      "classifiers",
+      "participate in",
+      "three-way voting"
+    ],
+    [
+      "model strengths",
+      "for modeling",
+      "knowledge sources"
+    ],
+    [
+      "CRF",
+      "is used for",
+      "this task"
+    ],
+    [
+      "three-way voting",
+      "among",
+      "classifiers"
+    ],
+    [
+      "CRF model",
+      "evaluated on",
+      "NIST sentence boundary detection task in speech"
+    ],
+    [
+      "hidden Markov model",
+      "are",
+      "classifiers"
+    ],
+    [
+      "previous work",
+      "developed",
+      "hidden Markov model"
+    ],
+    [
+      "two corpora",
+      "evaluated on",
+      "human transcriptions"
+    ],
+    [
+      "previous work",
+      "developed",
+      "maximum entropy"
+    ]
+  ],
+  "edges": [
+    "relates results to",
+    "are",
+    "integrate",
+    "for modeling",
+    "achieves",
+    "developed",
+    "is important for enriching",
+    "is",
+    "participate in",
+    "yields",
+    "used for detecting",
+    "yields lower error rate than",
+    "evaluates use of",
+    "is important for",
+    "is used for",
+    "evaluates",
+    "is easier for",
+    "occurs in",
+    "evaluated on",
+    "include",
+    "among"
+  ]
+}

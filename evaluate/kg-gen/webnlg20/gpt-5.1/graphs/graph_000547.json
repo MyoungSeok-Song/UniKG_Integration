@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "dessert",
+    "Philippines",
+    "Binignit"
+  ],
+  "relations": [
+    [
+      "Binignit",
+      "comes from",
+      "Philippines"
+    ],
+    [
+      "Binignit",
+      "is a",
+      "dessert"
+    ],
+    [
+      "dessert",
+      "comes from",
+      "Philippines"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "comes from"
+  ]
+}

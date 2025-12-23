@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "wife",
+    "citizen of the United States",
+    "Abraham A. Ribicoff",
+    "Casey Ribicoff",
+    "United States"
+  ],
+  "relations": [
+    [
+      "citizen of the United States",
+      "of",
+      "United States"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was",
+      "citizen of the United States"
+    ],
+    [
+      "Casey Ribicoff",
+      "was wife of",
+      "Abraham A. Ribicoff"
+    ],
+    [
+      "Abraham A. Ribicoff",
+      "was citizen of",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "of",
+    "was citizen of",
+    "was",
+    "was wife of"
+  ]
+}

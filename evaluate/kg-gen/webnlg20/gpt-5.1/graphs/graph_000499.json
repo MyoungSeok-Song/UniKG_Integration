@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "U.S. state of Wisconsin",
+    "La Crosse County",
+    "La Crosse",
+    "U.S.",
+    "Wisconsin"
+  ],
+  "relations": [
+    [
+      "U.S. state of Wisconsin",
+      "is in",
+      "U.S."
+    ],
+    [
+      "La Crosse County",
+      "is in",
+      "U.S. state of Wisconsin"
+    ],
+    [
+      "La Crosse",
+      "is in",
+      "U.S. state of Wisconsin"
+    ],
+    [
+      "La Crosse",
+      "is in",
+      "La Crosse County"
+    ]
+  ],
+  "edges": [
+    "is in"
+  ]
+}

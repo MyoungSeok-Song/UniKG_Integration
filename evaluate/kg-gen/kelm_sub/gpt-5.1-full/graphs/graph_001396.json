@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Hulu",
+    "Vestergötland",
+    "Ulricehamn Municipality",
+    "urban area",
+    "Sweden",
+    "village"
+  ],
+  "relations": [
+    [
+      "Hulu",
+      "is in",
+      "Ulricehamn Municipality"
+    ],
+    [
+      "Hulu",
+      "is a",
+      "village"
+    ],
+    [
+      "Hulu",
+      "is in",
+      "Vestergötland"
+    ],
+    [
+      "Hulu",
+      "is a",
+      "urban area"
+    ],
+    [
+      "Hulu",
+      "is in",
+      "Sweden"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is a"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "entities": [
+    "Germany",
+    "east of Thuringia",
+    "district",
+    "Saale-Holzland-Kreis",
+    "Thuringia",
+    "Saale-Holzland"
+  ],
+  "relations": [
+    [
+      "Saale-Holzland",
+      "is a",
+      "district"
+    ],
+    [
+      "Saale-Holzland-Kreis",
+      "is located in",
+      "east of Thuringia"
+    ],
+    [
+      "east of Thuringia",
+      "is part of",
+      "Thuringia"
+    ],
+    [
+      "Thuringia",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "district",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Saale-Holzland",
+      "has official German name",
+      "Saale-Holzland-Kreis"
+    ],
+    [
+      "district",
+      "is located in",
+      "east of Thuringia"
+    ],
+    [
+      "Saale-Holzland",
+      "is located in",
+      "Germany"
+    ],
+    [
+      "Saale-Holzland-Kreis",
+      "is a",
+      "district"
+    ],
+    [
+      "Saale-Holzland",
+      "is located in",
+      "east of Thuringia"
+    ],
+    [
+      "Saale-Holzland-Kreis",
+      "is located in",
+      "Germany"
+    ]
+  ],
+  "edges": [
+    "has official German name",
+    "is part of",
+    "is located in",
+    "is a"
+  ]
+}

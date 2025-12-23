@@ -1,0 +1,90 @@
+{
+  "entities": [
+    "Mumbai",
+    "current director",
+    "Dr. G. P. Prabhukumar",
+    "Acharya Dr. Sarvapalli Radhakrishnan Road",
+    "Soldevanahalli",
+    "Hessarghatta Main Road",
+    "All India Council for Technical Education",
+    "status of Technical Campus",
+    "campus",
+    "Acharya Institute of Technology",
+    "Bangalore",
+    "Institute",
+    "Kempe Gowda I",
+    "Tennis"
+  ],
+  "relations": [
+    [
+      "All India Council for Technical Education",
+      "gave",
+      "status of Technical Campus"
+    ],
+    [
+      "status of Technical Campus",
+      "was given to",
+      "Institute"
+    ],
+    [
+      "campus",
+      "is campus of",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "All India Council for Technical Education",
+      "is located at",
+      "Mumbai"
+    ],
+    [
+      "current director",
+      "is",
+      "Dr. G. P. Prabhukumar"
+    ],
+    [
+      "Tennis",
+      "is one of the sports offered at",
+      "Institute"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Acharya Dr. Sarvapalli Radhakrishnan Road"
+    ],
+    [
+      "Institute",
+      "was founded by",
+      "Kempe Gowda I"
+    ],
+    [
+      "Institute",
+      "refers to",
+      "Acharya Institute of Technology"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Soldevanahalli"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Bangalore"
+    ],
+    [
+      "campus",
+      "is located at",
+      "Hessarghatta Main Road"
+    ]
+  ],
+  "edges": [
+    "gave",
+    "is located at",
+    "was founded by",
+    "refers to",
+    "is one of the sports offered at",
+    "was given to",
+    "is",
+    "is campus of"
+  ]
+}

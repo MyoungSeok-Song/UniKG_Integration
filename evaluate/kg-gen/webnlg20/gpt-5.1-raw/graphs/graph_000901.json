@@ -1,0 +1,50 @@
+{
+  "entities": [
+    "3500",
+    "ENAIRE",
+    "airport",
+    "Adolfo Suarez Madrid-Barajas airport",
+    "runway length",
+    "sea level",
+    "610 metres above sea level"
+  ],
+  "relations": [
+    [
+      "610 metres above sea level",
+      "relative to",
+      "sea level"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is a",
+      "airport"
+    ],
+    [
+      "Adolfo Suarez Madrid-Barajas airport",
+      "is run by",
+      "ENAIRE"
+    ],
+    [
+      "runway length",
+      "at",
+      "Adolfo Suarez Madrid-Barajas airport"
+    ],
+    [
+      "airport",
+      "is",
+      "610 metres above sea level"
+    ],
+    [
+      "runway length",
+      "is",
+      "3500"
+    ]
+  ],
+  "edges": [
+    "at",
+    "is a",
+    "is run by",
+    "is",
+    "relative to"
+  ]
+}

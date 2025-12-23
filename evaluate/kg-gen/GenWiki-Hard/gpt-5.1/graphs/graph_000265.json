@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "central France",
+    "Indre-et-Loire department",
+    "commune",
+    "La Chapelle-aux-Naux",
+    "Indre-et-Loire",
+    "France"
+  ],
+  "relations": [
+    [
+      "La Chapelle-aux-Naux",
+      "is a",
+      "commune"
+    ],
+    [
+      "La Chapelle-aux-Naux",
+      "is in",
+      "Indre-et-Loire department"
+    ],
+    [
+      "Indre-et-Loire department",
+      "is in",
+      "central France"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is in"
+  ]
+}

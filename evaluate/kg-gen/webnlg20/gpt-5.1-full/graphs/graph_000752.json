@@ -1,0 +1,87 @@
+{
+  "entities": [
+    "Mexicans",
+    "condensed milk",
+    "dessert",
+    "food",
+    "Bionico",
+    "currency",
+    "Mexico",
+    "dish",
+    "Mexican peso",
+    "people"
+  ],
+  "relations": [
+    [
+      "food",
+      "is made with",
+      "condensed milk"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "dish"
+    ],
+    [
+      "Bionico",
+      "is made with",
+      "condensed milk"
+    ],
+    [
+      "Mexicans",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexicans",
+      "is in",
+      "people"
+    ],
+    [
+      "currency",
+      "is a",
+      "Mexican peso"
+    ],
+    [
+      "Bionico",
+      "is served for",
+      "dessert"
+    ],
+    [
+      "food",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Bionico",
+      "is a",
+      "food"
+    ],
+    [
+      "currency",
+      "is in",
+      "Mexico"
+    ],
+    [
+      "Mexican peso",
+      "is a",
+      "currency"
+    ],
+    [
+      "dish",
+      "is served for",
+      "dessert"
+    ]
+  ],
+  "edges": [
+    "is in",
+    "is made with",
+    "is served for",
+    "is a"
+  ]
+}

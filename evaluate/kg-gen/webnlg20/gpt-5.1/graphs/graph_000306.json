@@ -1,0 +1,52 @@
+{
+  "entities": [
+    "The film Super Capers",
+    "Lionsgate",
+    "Super Capers",
+    "Justin Whalin",
+    "$30,955"
+  ],
+  "relations": [
+    [
+      "The film Super Capers",
+      "grossed",
+      "$30,955"
+    ],
+    [
+      "Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ],
+    [
+      "Super Capers",
+      "starred",
+      "Justin Whalin"
+    ],
+    [
+      "The film Super Capers",
+      "starred",
+      "Justin Whalin"
+    ],
+    [
+      "The film Super Capers",
+      "refers to",
+      "Super Capers"
+    ],
+    [
+      "Super Capers",
+      "grossed",
+      "$30,955"
+    ],
+    [
+      "The film Super Capers",
+      "was distributed by",
+      "Lionsgate"
+    ]
+  ],
+  "edges": [
+    "starred",
+    "grossed",
+    "was distributed by",
+    "refers to"
+  ]
+}

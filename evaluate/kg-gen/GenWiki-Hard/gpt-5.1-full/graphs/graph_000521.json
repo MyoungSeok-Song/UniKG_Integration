@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "solo artist",
+    "San Francisco House scene",
+    "Soulstice",
+    "Andy Caldwell",
+    "live House act",
+    "early part of the 2000s"
+  ],
+  "relations": [
+    [
+      "Andy Caldwell",
+      "became known through",
+      "San Francisco House scene"
+    ],
+    [
+      "San Francisco House scene",
+      "was in",
+      "early part of the 2000s"
+    ],
+    [
+      "Andy Caldwell",
+      "later became",
+      "solo artist"
+    ],
+    [
+      "Soulstice",
+      "was in",
+      "live House act"
+    ],
+    [
+      "Andy Caldwell",
+      "was a member of",
+      "Soulstice"
+    ],
+    [
+      "Andy Caldwell",
+      "was a member of",
+      "live House act"
+    ],
+    [
+      "Andy Caldwell",
+      "was active in",
+      "early part of the 2000s"
+    ]
+  ],
+  "edges": [
+    "was active in",
+    "was a member of",
+    "later became",
+    "was in",
+    "became known through"
+  ]
+}

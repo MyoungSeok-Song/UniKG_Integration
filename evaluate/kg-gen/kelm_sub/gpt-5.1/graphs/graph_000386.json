@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "human being",
+    "Thomas Millidge",
+    "Thomas"
+  ],
+  "relations": [
+    [
+      "Thomas Millidge",
+      "has given name",
+      "Thomas"
+    ],
+    [
+      "Thomas",
+      "is given name of",
+      "Thomas Millidge"
+    ],
+    [
+      "Thomas Millidge",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is given name of",
+    "has given name",
+    "is a"
+  ]
+}

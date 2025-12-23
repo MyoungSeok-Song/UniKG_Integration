@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "Pardes system",
+    "Torah",
+    "God",
+    "man",
+    "Jewish precepts",
+    "student"
+  ],
+  "relations": [
+    [
+      "God",
+      "desires",
+      "man's observance of the Jewish precepts"
+    ],
+    [
+      "student",
+      "becomes progressively understood that",
+      "God desires man's observance of the Jewish precepts"
+    ],
+    [
+      "student",
+      "ascends through the thought of",
+      "Pardes system"
+    ],
+    [
+      "interpretations",
+      "become more inward and spiritual",
+      "null"
+    ],
+    [
+      "man",
+      "observance of the Jewish precepts",
+      "desired by God"
+    ]
+  ],
+  "edges": [
+    "ascends through the thought of",
+    "observance of the Jewish precepts",
+    "desires",
+    "becomes progressively understood that",
+    "become more inward and spiritual"
+  ]
+}

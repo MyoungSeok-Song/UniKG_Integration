@@ -1,0 +1,70 @@
+{
+  "entities": [
+    "102 people",
+    "Serbia",
+    "Surdulica",
+    "population",
+    "municipality of Surdulica",
+    "2002 census",
+    "Kalabovce",
+    "village"
+  ],
+  "relations": [
+    [
+      "municipality of Surdulica",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "population",
+      "is a",
+      "102 people"
+    ],
+    [
+      "Kalabovce",
+      "is in",
+      "Surdulica"
+    ],
+    [
+      "Surdulica",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "Kalabovce",
+      "is in",
+      "municipality of Surdulica"
+    ],
+    [
+      "Kalabovce",
+      "is in",
+      "Serbia"
+    ],
+    [
+      "2002 census",
+      "reports population of",
+      "102 people"
+    ],
+    [
+      "village",
+      "has population",
+      "102 people"
+    ],
+    [
+      "Kalabovce",
+      "has population",
+      "102 people"
+    ],
+    [
+      "Kalabovce",
+      "is a",
+      "village"
+    ]
+  ],
+  "edges": [
+    "reports population of",
+    "is a",
+    "has population",
+    "is in"
+  ]
+}

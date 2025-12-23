@@ -1,0 +1,43 @@
+{
+  "entities": [
+    "Grozny",
+    "FC Spartak Moscow",
+    "FC Amkar Perm",
+    "Gadzhi Gadzhiyev",
+    "Aleksandr Prudnikov",
+    "FC Terek Grozny"
+  ],
+  "relations": [
+    [
+      "FC Terek Grozny",
+      "is based at",
+      "Grozny"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "is a member of",
+      "FC Spartak Moscow"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Terek Grozny"
+    ],
+    [
+      "FC Amkar Perm",
+      "is managed by",
+      "Gadzhi Gadzhiyev"
+    ],
+    [
+      "Aleksandr Prudnikov",
+      "plays for",
+      "FC Amkar Perm"
+    ]
+  ],
+  "edges": [
+    "plays for",
+    "is based at",
+    "is a member of",
+    "is managed by"
+  ]
+}

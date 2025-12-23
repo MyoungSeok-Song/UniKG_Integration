@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Pennsylvania",
+    "Havertown",
+    "Ardmore Junction station",
+    "SEPTA"
+  ],
+  "relations": [
+    [
+      "Ardmore Junction station",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "Ardmore Junction station",
+      "is a transit station of",
+      "SEPTA"
+    ],
+    [
+      "Havertown",
+      "is located in",
+      "Pennsylvania"
+    ],
+    [
+      "Ardmore Junction station",
+      "is located in",
+      "Havertown"
+    ]
+  ],
+  "edges": [
+    "is a transit station of",
+    "is located in"
+  ]
+}

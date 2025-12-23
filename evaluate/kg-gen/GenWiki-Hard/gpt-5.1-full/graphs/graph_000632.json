@@ -1,0 +1,48 @@
+{
+  "entities": [
+    "Baku",
+    "Milan",
+    "four boutiques",
+    "Lardini",
+    "1978",
+    "Xi'an",
+    "Moscow"
+  ],
+  "relations": [
+    [
+      "four boutiques",
+      "are located in",
+      "Xi'an"
+    ],
+    [
+      "Lardini",
+      "has opened boutiques since",
+      "1978"
+    ],
+    [
+      "Lardini",
+      "has opened",
+      "four boutiques"
+    ],
+    [
+      "four boutiques",
+      "are located in",
+      "Moscow"
+    ],
+    [
+      "four boutiques",
+      "are located in",
+      "Baku"
+    ],
+    [
+      "four boutiques",
+      "are located in",
+      "Milan"
+    ]
+  ],
+  "edges": [
+    "are located in",
+    "has opened",
+    "has opened boutiques since"
+  ]
+}

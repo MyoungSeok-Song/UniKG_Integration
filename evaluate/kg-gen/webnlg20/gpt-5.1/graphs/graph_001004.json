@@ -1,0 +1,56 @@
+{
+  "entities": [
+    "Chief of the Astronaut Office",
+    "Alan Shepard",
+    "1963",
+    "New Hampshire",
+    "November 18, 1923",
+    "California",
+    "Apollo 14"
+  ],
+  "relations": [
+    [
+      "Alan Shepard",
+      "served as crew member of",
+      "Apollo 14"
+    ],
+    [
+      "Alan Shepard",
+      "served as",
+      "Chief of the Astronaut Office"
+    ],
+    [
+      "Chief of the Astronaut Office",
+      "was held in",
+      "1963"
+    ],
+    [
+      "Alan Shepard",
+      "died in",
+      "California"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "New Hampshire"
+    ],
+    [
+      "Alan Shepard",
+      "held position in",
+      "1963"
+    ],
+    [
+      "Alan Shepard",
+      "was born in",
+      "November 18, 1923"
+    ]
+  ],
+  "edges": [
+    "was held in",
+    "held position in",
+    "served as",
+    "served as crew member of",
+    "died in",
+    "was born in"
+  ]
+}

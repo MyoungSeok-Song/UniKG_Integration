@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Turn Me On",
+    "album",
+    "The Honeymoon Killers",
+    "American band"
+  ],
+  "relations": [
+    [
+      "The Honeymoon Killers",
+      "is",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "is by",
+      "The Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "is by",
+      "American band"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "album"
+    ]
+  ],
+  "edges": [
+    "is",
+    "is by"
+  ]
+}

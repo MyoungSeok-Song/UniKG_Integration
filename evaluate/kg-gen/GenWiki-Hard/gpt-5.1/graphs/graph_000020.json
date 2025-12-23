@@ -1,0 +1,68 @@
+{
+  "entities": [
+    "England",
+    "North Yorkshire",
+    "Leeds and Bradford Extension Railway",
+    "Thornton-in-Craven railway station",
+    "Thornton-in-Craven",
+    "1848",
+    "small village of Thornton-in-Craven",
+    "West Riding of Yorkshire",
+    "railway station"
+  ],
+  "relations": [
+    [
+      "Thornton-in-Craven railway station",
+      "served",
+      "small village of Thornton-in-Craven"
+    ],
+    [
+      "Thornton-in-Craven railway station",
+      "opened in",
+      "1848"
+    ],
+    [
+      "North Yorkshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Thornton-in-Craven railway station",
+      "is a",
+      "railway station"
+    ],
+    [
+      "small village of Thornton-in-Craven",
+      "is in",
+      "Thornton-in-Craven"
+    ],
+    [
+      "North Yorkshire",
+      "was formerly",
+      "West Riding of Yorkshire"
+    ],
+    [
+      "West Riding of Yorkshire",
+      "is in",
+      "England"
+    ],
+    [
+      "Thornton-in-Craven",
+      "is in",
+      "North Yorkshire"
+    ],
+    [
+      "Thornton-in-Craven railway station",
+      "was built by",
+      "Leeds and Bradford Extension Railway"
+    ]
+  ],
+  "edges": [
+    "was formerly",
+    "served",
+    "was built by",
+    "is a",
+    "opened in",
+    "is in"
+  ]
+}

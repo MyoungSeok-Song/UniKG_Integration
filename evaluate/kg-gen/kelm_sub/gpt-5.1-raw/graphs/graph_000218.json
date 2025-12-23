@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "Places",
+    "Progression: The Art of the Trio, Volume 5"
+  ],
+  "relations": [
+    [
+      "Places",
+      "is followed by",
+      "Progression: The Art of the Trio, Volume 5"
+    ],
+    [
+      "Progression: The Art of the Trio, Volume 5",
+      "follows",
+      "Places"
+    ]
+  ],
+  "edges": [
+    "is followed by",
+    "follows"
+  ]
+}

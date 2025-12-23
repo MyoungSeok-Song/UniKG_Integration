@@ -1,0 +1,28 @@
+{
+  "entities": [
+    "soban",
+    "Soban",
+    "table"
+  ],
+  "relations": [
+    [
+      "table",
+      "is different from",
+      "soban"
+    ],
+    [
+      "Soban",
+      "is different from",
+      "soban"
+    ],
+    [
+      "Soban",
+      "is a",
+      "table"
+    ]
+  ],
+  "edges": [
+    "is different from",
+    "is a"
+  ]
+}

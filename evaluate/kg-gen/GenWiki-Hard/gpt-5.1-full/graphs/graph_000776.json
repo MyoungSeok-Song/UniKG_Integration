@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "Albania",
+    "Russia",
+    "Balkans",
+    "hospitality",
+    "Spoon sweets",
+    "spoon",
+    "Middle East",
+    "gesture of hospitality",
+    "Greece"
+  ],
+  "relations": [
+    [
+      "Middle East",
+      "are part of",
+      "Middle East"
+    ],
+    [
+      "Balkans",
+      "refers to",
+      "Balkans"
+    ],
+    [
+      "Spoon sweets",
+      "are a gesture of hospitality in",
+      "Greece"
+    ],
+    [
+      "Spoon sweets",
+      "are a gesture of hospitality in",
+      "Albania"
+    ],
+    [
+      "Spoon sweets",
+      "are served in a",
+      "spoon"
+    ],
+    [
+      "Spoon sweets",
+      "are a",
+      "Spoon sweets"
+    ],
+    [
+      "gesture of hospitality",
+      "is a form of",
+      "hospitality"
+    ],
+    [
+      "Spoon sweets",
+      "are a gesture of hospitality in",
+      "Middle East"
+    ],
+    [
+      "Spoon sweets",
+      "are a",
+      "gesture of hospitality"
+    ],
+    [
+      "Spoon sweets",
+      "are a gesture of hospitality in",
+      "Balkans"
+    ],
+    [
+      "Spoon sweets",
+      "are a gesture of hospitality in",
+      "Russia"
+    ]
+  ],
+  "edges": [
+    "are a",
+    "refers to",
+    "is a form of",
+    "are part of",
+    "are a gesture of hospitality in",
+    "are served in a"
+  ]
+}

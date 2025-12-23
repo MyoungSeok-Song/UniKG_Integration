@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "Polydor Records",
+    "rock album",
+    "The Bootleg Series Volume I: The Quine Tapes"
+  ],
+  "relations": [
+    [
+      "Polydor Records",
+      "released",
+      "The Bootleg Series Volume I: The Quine Tapes"
+    ],
+    [
+      "The Bootleg Series Volume I: The Quine Tapes",
+      "is a",
+      "rock album"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "released"
+  ]
+}

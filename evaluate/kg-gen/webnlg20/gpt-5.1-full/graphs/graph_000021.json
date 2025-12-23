@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "George Allen & Unwin",
+    "fantasy genre",
+    "The fellowship of the Ring"
+  ],
+  "relations": [
+    [
+      "The fellowship of the Ring",
+      "belongs to genre",
+      "fantasy genre"
+    ],
+    [
+      "George Allen & Unwin",
+      "published",
+      "The fellowship of the Ring"
+    ]
+  ],
+  "edges": [
+    "published",
+    "belongs to genre"
+  ]
+}

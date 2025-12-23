@@ -1,0 +1,78 @@
+{
+  "entities": [
+    "speculative fiction novel",
+    "novel",
+    "United Kingdom",
+    "Chatto & Windus",
+    "The Summer Birds",
+    "Penelope Farmer",
+    "1962"
+  ],
+  "relations": [
+    [
+      "Chatto & Windus",
+      "published",
+      "The Summer Birds"
+    ],
+    [
+      "The Summer Birds",
+      "is a",
+      "speculative fiction novel"
+    ],
+    [
+      "The Summer Birds",
+      "is a",
+      "novel"
+    ],
+    [
+      "The Summer Birds",
+      "was published by",
+      "Chatto & Windus"
+    ],
+    [
+      "United Kingdom",
+      "is publication country of",
+      "The Summer Birds"
+    ],
+    [
+      "Penelope Farmer",
+      "wrote",
+      "The Summer Birds"
+    ],
+    [
+      "1962",
+      "is publication year of",
+      "The Summer Birds"
+    ],
+    [
+      "The Summer Birds",
+      "was published in",
+      "United Kingdom"
+    ],
+    [
+      "The Summer Birds",
+      "was published in",
+      "1962"
+    ],
+    [
+      "The Summer Birds",
+      "was written by",
+      "Penelope Farmer"
+    ],
+    [
+      "speculative fiction novel",
+      "is a",
+      "novel"
+    ]
+  ],
+  "edges": [
+    "wrote",
+    "is publication country of",
+    "is publication year of",
+    "published",
+    "was written by",
+    "was published in",
+    "was published by",
+    "is a"
+  ]
+}

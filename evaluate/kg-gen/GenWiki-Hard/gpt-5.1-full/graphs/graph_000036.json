@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Rookie League",
+    "Dominican Summer League Padres",
+    "San Diego Padres",
+    "Dominican Republic"
+  ],
+  "relations": [
+    [
+      "Dominican Summer League Padres",
+      "is also known as",
+      "Dominican Summer League Padres"
+    ],
+    [
+      "Dominican Summer League Padres",
+      "has affiliate",
+      "San Diego Padres"
+    ],
+    [
+      "Dominican Summer League Padres",
+      "is based in",
+      "Dominican Republic"
+    ],
+    [
+      "Dominican Summer League Padres",
+      "plays in league",
+      "Rookie League"
+    ],
+    [
+      "San Diego Padres",
+      "has affiliate",
+      "Dominican Summer League Padres"
+    ]
+  ],
+  "edges": [
+    "is based in",
+    "has affiliate",
+    "is also known as",
+    "plays in league"
+  ]
+}

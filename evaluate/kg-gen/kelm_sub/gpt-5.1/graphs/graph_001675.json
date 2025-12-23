@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Carnegie Mellon University",
+    "Heather Mazur",
+    "actor",
+    "female"
+  ],
+  "relations": [
+    [
+      "Heather Mazur",
+      "is",
+      "actor"
+    ],
+    [
+      "Heather Mazur",
+      "is",
+      "female"
+    ],
+    [
+      "Heather Mazur",
+      "attended",
+      "Carnegie Mellon University"
+    ]
+  ],
+  "edges": [
+    "is",
+    "attended"
+  ]
+}

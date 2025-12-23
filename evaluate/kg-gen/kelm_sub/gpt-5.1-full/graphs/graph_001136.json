@@ -1,0 +1,47 @@
+{
+  "entities": [
+    "Anna Maria Chetwode",
+    "human being",
+    "Chetwode",
+    "Elizabeth Chetwode",
+    "John Chetwode"
+  ],
+  "relations": [
+    [
+      "Anna Maria Chetwode",
+      "is daughter of",
+      "John Chetwode"
+    ],
+    [
+      "Anna Maria Chetwode",
+      "has surname",
+      "Chetwode"
+    ],
+    [
+      "Elizabeth Chetwode",
+      "is parent of",
+      "Anna Maria Chetwode"
+    ],
+    [
+      "Anna Maria Chetwode",
+      "is daughter of",
+      "Elizabeth Chetwode"
+    ],
+    [
+      "John Chetwode",
+      "is parent of",
+      "Anna Maria Chetwode"
+    ],
+    [
+      "Anna Maria Chetwode",
+      "is a",
+      "human being"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has surname",
+    "is parent of",
+    "is daughter of"
+  ]
+}

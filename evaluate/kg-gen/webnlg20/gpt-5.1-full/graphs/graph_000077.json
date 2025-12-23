@@ -1,0 +1,41 @@
+{
+  "entities": [
+    "Montreal Locomotive Works",
+    "ALCO RS-3",
+    "May 1950",
+    "August 1956"
+  ],
+  "relations": [
+    [
+      "ALCO RS-3",
+      "was built starting in",
+      "May 1950"
+    ],
+    [
+      "Montreal Locomotive Works",
+      "built ALCO RS-3 until",
+      "August 1956"
+    ],
+    [
+      "Montreal Locomotive Works",
+      "built",
+      "ALCO RS-3"
+    ],
+    [
+      "Montreal Locomotive Works",
+      "was built starting in",
+      "May 1950"
+    ],
+    [
+      "ALCO RS-3",
+      "was built until",
+      "August 1956"
+    ]
+  ],
+  "edges": [
+    "was built until",
+    "was built starting in",
+    "built",
+    "built ALCO RS-3 until"
+  ]
+}

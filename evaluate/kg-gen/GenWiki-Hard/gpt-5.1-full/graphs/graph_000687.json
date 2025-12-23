@@ -1,0 +1,46 @@
+{
+  "entities": [
+    "law blog",
+    "Law and the Multiverse",
+    "James Daily",
+    "attorneys",
+    "Ryan Davidson"
+  ],
+  "relations": [
+    [
+      "Ryan Davidson",
+      "is one of the",
+      "attorneys"
+    ],
+    [
+      "Law and the Multiverse",
+      "was created by",
+      "attorneys"
+    ],
+    [
+      "Law and the Multiverse",
+      "was created by",
+      "Ryan Davidson"
+    ],
+    [
+      "James Daily",
+      "is one of the",
+      "attorneys"
+    ],
+    [
+      "Law and the Multiverse",
+      "was created by",
+      "James Daily"
+    ],
+    [
+      "Law and the Multiverse",
+      "is a",
+      "law blog"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is one of the",
+    "was created by"
+  ]
+}

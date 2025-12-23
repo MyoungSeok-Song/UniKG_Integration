@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Ust-Maya",
+    "Russia",
+    "Ust-Maysky District",
+    "posyolok",
+    "1930"
+  ],
+  "relations": [
+    [
+      "Ust-Maya",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Ust-Maya",
+      "was created in",
+      "1930"
+    ],
+    [
+      "Ust-Maya",
+      "is the capital of",
+      "Ust-Maysky District"
+    ],
+    [
+      "Ust-Maya",
+      "is a",
+      "posyolok"
+    ]
+  ],
+  "edges": [
+    "was created in",
+    "is in",
+    "is a",
+    "is the capital of"
+  ]
+}

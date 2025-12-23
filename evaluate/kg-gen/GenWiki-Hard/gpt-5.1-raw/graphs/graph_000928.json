@@ -1,0 +1,64 @@
+{
+  "entities": [
+    "Italian",
+    "French courtesan",
+    "Piedmont",
+    "Filippa Duci",
+    "French",
+    "Moncalieri",
+    "dame de Couy",
+    "courtesan",
+    "Tours"
+  ],
+  "relations": [
+    [
+      "Filippa Duci",
+      "is a",
+      "courtesan"
+    ],
+    [
+      "Filippa Duci",
+      "is a",
+      "French courtesan"
+    ],
+    [
+      "Moncalieri",
+      "is in",
+      "Piedmont"
+    ],
+    [
+      "Filippa Duci",
+      "is",
+      "French"
+    ],
+    [
+      "Filippa Duci",
+      "died near",
+      "Tours"
+    ],
+    [
+      "Filippa Duci",
+      "is originally",
+      "Italian"
+    ],
+    [
+      "Filippa Duci",
+      "has title",
+      "dame de Couy"
+    ],
+    [
+      "Filippa Duci",
+      "was born in",
+      "Moncalieri"
+    ]
+  ],
+  "edges": [
+    "is",
+    "has title",
+    "is originally",
+    "is in",
+    "is a",
+    "was born in",
+    "died near"
+  ]
+}

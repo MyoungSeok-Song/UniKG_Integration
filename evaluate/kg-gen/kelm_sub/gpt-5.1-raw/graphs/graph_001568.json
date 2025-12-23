@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "association football player",
+    "Charlie",
+    "West Ham United FC",
+    "30 September 1999",
+    "Charlie Seaman",
+    "English",
+    "man",
+    "given name"
+  ],
+  "relations": [
+    [
+      "Charlie Seaman",
+      "plays for",
+      "West Ham United FC"
+    ],
+    [
+      "Charlie Seaman",
+      "was born on",
+      "30 September 1999"
+    ],
+    [
+      "Charlie Seaman",
+      "is an",
+      "association football player"
+    ],
+    [
+      "Charlie Seaman",
+      "is a",
+      "man"
+    ],
+    [
+      "Charlie Seaman",
+      "has nationality",
+      "English"
+    ],
+    [
+      "Charlie Seaman",
+      "has given name",
+      "Charlie"
+    ],
+    [
+      "Charlie",
+      "is a",
+      "given name"
+    ]
+  ],
+  "edges": [
+    "is an",
+    "has nationality",
+    "is a",
+    "plays for",
+    "has given name",
+    "was born on"
+  ]
+}

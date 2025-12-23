@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "city",
+    "Saint Petersburg",
+    "St Petersburg",
+    "Olga Bondareva",
+    "current leader",
+    "Georgy Poltavchenko",
+    "Leningrad State University",
+    "Russia"
+  ],
+  "relations": [
+    [
+      "St Petersburg",
+      "is a",
+      "city"
+    ],
+    [
+      "St Petersburg",
+      "is in",
+      "Russia"
+    ],
+    [
+      "Leningrad State University",
+      "is alma mater of",
+      "Olga Bondareva"
+    ],
+    [
+      "Olga Bondareva",
+      "died in",
+      "Saint Petersburg"
+    ],
+    [
+      "Georgy Poltavchenko",
+      "is current leader of",
+      "St Petersburg"
+    ],
+    [
+      "Georgy Poltavchenko",
+      "is a",
+      "current leader"
+    ],
+    [
+      "St Petersburg",
+      "is a city in",
+      "Russia"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "is alma mater of",
+    "is current leader of",
+    "died in",
+    "is in",
+    "is a city in"
+  ]
+}

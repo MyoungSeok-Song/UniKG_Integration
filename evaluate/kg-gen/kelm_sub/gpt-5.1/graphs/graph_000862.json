@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "Tripudiidae",
+    "fish",
+    "family Tripudiidae",
+    "Tripudia paraplesia",
+    "Tripudia",
+    "species of fish",
+    "taxon"
+  ],
+  "relations": [
+    [
+      "Tripudia paraplesia",
+      "is a",
+      "species of fish"
+    ],
+    [
+      "Tripudia paraplesia",
+      "is in family",
+      "family Tripudiidae"
+    ],
+    [
+      "family Tripudiidae",
+      "refers to",
+      "Tripudiidae"
+    ],
+    [
+      "species of fish",
+      "is a",
+      "fish"
+    ],
+    [
+      "Tripudia paraplesia",
+      "is a taxon of",
+      "Tripudia"
+    ],
+    [
+      "Tripudia paraplesia",
+      "is a",
+      "taxon"
+    ]
+  ],
+  "edges": [
+    "is in family",
+    "is a taxon of",
+    "refers to",
+    "is a"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "entities": [
+    "The Fellowship of the Ring",
+    "The Two Towers",
+    "J.R.R. Tolkien",
+    "July 29, 1954"
+  ],
+  "relations": [
+    [
+      "The Fellowship of the Ring",
+      "was written by",
+      "J.R.R. Tolkien"
+    ],
+    [
+      "The Two Towers",
+      "was released after",
+      "July 29, 1954"
+    ],
+    [
+      "The Fellowship of the Ring",
+      "was released on",
+      "July 29, 1954"
+    ]
+  ],
+  "edges": [
+    "was released on",
+    "was written by",
+    "was released after"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    "Francois",
+    "Francois Viljoen",
+    "United States national rugby union team",
+    "Pretoria Boys High School",
+    "United States"
+  ],
+  "relations": [
+    [
+      "Francois Viljoen",
+      "has full name",
+      "Francois"
+    ],
+    [
+      "Francois Viljoen",
+      "was educated at",
+      "Pretoria Boys High School"
+    ],
+    [
+      "Francois Viljoen",
+      "played for",
+      "United States national rugby union team"
+    ],
+    [
+      "United States national rugby union team",
+      "represents",
+      "United States"
+    ]
+  ],
+  "edges": [
+    "played for",
+    "was educated at",
+    "represents",
+    "has full name"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "entities": [
+    "runtime",
+    "Pools of Light",
+    "Expect a Miracle",
+    "54.56 minutes",
+    "Brian Kelly",
+    "album",
+    "compilation album"
+  ],
+  "relations": [
+    [
+      "Expect a Miracle",
+      "has",
+      "runtime"
+    ],
+    [
+      "Brian Kelly",
+      "is",
+      "Brian Kelly"
+    ],
+    [
+      "Brian Kelly",
+      "has album",
+      "Pools of Light"
+    ],
+    [
+      "Expect a Miracle",
+      "was preceded by",
+      "Pools of Light"
+    ],
+    [
+      "Pools of Light",
+      "is",
+      "album"
+    ],
+    [
+      "Expect a Miracle",
+      "is",
+      "compilation album"
+    ],
+    [
+      "Expect a Miracle",
+      "has runtime",
+      "54.56 minutes"
+    ],
+    [
+      "Expect a Miracle",
+      "was produced by",
+      "Brian Kelly"
+    ],
+    [
+      "runtime",
+      "has runtime",
+      "54.56 minutes"
+    ]
+  ],
+  "edges": [
+    "has runtime",
+    "was produced by",
+    "is",
+    "has",
+    "was preceded by",
+    "has album"
+  ]
+}

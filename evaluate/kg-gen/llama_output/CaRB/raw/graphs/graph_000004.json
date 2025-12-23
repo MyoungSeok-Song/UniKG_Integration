@@ -1,0 +1,22 @@
+{
+  "entities": [
+    "character",
+    "country",
+    "map"
+  ],
+  "relations": [
+    [
+      "character",
+      "use",
+      "country"
+    ],
+    [
+      "character",
+      "use",
+      "map"
+    ]
+  ],
+  "edges": [
+    "use"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "entities": [
+    "taxon",
+    "Xanthomonas",
+    "Xanthomonas family",
+    "Xanthomonas populi",
+    "gram staining",
+    "species",
+    "Gram-negative bacteria"
+  ],
+  "relations": [
+    [
+      "Xanthomonas populi",
+      "is a",
+      "Gram-negative bacteria"
+    ],
+    [
+      "Xanthomonas populi",
+      "is a",
+      "taxon"
+    ],
+    [
+      "taxon",
+      "member of",
+      "Xanthomonas family"
+    ],
+    [
+      "Xanthomonas populi",
+      "has gram staining",
+      "Gram-negative bacteria"
+    ],
+    [
+      "Xanthomonas populi",
+      "is a",
+      "species"
+    ],
+    [
+      "species",
+      "of",
+      "Xanthomonas"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "has gram staining",
+    "member of",
+    "of"
+  ]
+}

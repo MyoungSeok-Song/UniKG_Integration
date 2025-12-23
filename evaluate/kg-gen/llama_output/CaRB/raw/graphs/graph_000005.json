@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "lake",
+    "creek",
+    "dam"
+  ],
+  "relations": [
+    [
+      "dam",
+      "created",
+      "lake"
+    ],
+    [
+      "dam",
+      "located on",
+      "creek"
+    ]
+  ],
+  "edges": [
+    "created",
+    "located on"
+  ]
+}

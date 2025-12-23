@@ -1,0 +1,38 @@
+{
+  "entities": [
+    "Ohio State University Moritz College of Law",
+    "human being",
+    "George Curtis Smith",
+    "Ohio State University",
+    "George",
+    "surname"
+  ],
+  "relations": [
+    [
+      "surname",
+      "is",
+      "George"
+    ],
+    [
+      "George Curtis Smith",
+      "has surname",
+      "George"
+    ],
+    [
+      "George Curtis Smith",
+      "is a",
+      "human being"
+    ],
+    [
+      "George Curtis Smith",
+      "graduated from",
+      "Ohio State University Moritz College of Law"
+    ]
+  ],
+  "edges": [
+    "has surname",
+    "is",
+    "is a",
+    "graduated from"
+  ]
+}

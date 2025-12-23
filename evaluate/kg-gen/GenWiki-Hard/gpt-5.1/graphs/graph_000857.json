@@ -1,0 +1,42 @@
+{
+  "entities": [
+    "Turkey",
+    "museum",
+    "Marmaris Castle",
+    "castles"
+  ],
+  "relations": [
+    [
+      "Marmaris Castle",
+      "is one of",
+      "castles"
+    ],
+    [
+      "castles",
+      "possess",
+      "museum"
+    ],
+    [
+      "Marmaris Castle",
+      "possesses",
+      "museum"
+    ],
+    [
+      "castles",
+      "are in",
+      "Turkey"
+    ],
+    [
+      "Marmaris Castle",
+      "is in",
+      "Turkey"
+    ]
+  ],
+  "edges": [
+    "possess",
+    "possesses",
+    "is one of",
+    "are in",
+    "is in"
+  ]
+}

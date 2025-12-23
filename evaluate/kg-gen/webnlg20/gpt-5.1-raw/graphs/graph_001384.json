@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "area code",
+    "San Francisco",
+    "628"
+  ],
+  "relations": [
+    [
+      "San Francisco",
+      "has area code",
+      "628"
+    ],
+    [
+      "628",
+      "is area code of",
+      "San Francisco"
+    ]
+  ],
+  "edges": [
+    "is area code of",
+    "has area code"
+  ]
+}

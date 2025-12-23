@@ -1,0 +1,34 @@
+{
+  "entities": [
+    "Train",
+    "Mermaid",
+    "Pat Monahan"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is",
+      "Mermaid"
+    ],
+    [
+      "Pat Monahan",
+      "is writer of",
+      "Mermaid"
+    ],
+    [
+      "Train",
+      "is",
+      "Train"
+    ]
+  ],
+  "edges": [
+    "is writer of",
+    "is",
+    "is by"
+  ]
+}

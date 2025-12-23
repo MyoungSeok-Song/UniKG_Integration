@@ -1,0 +1,54 @@
+{
+  "entities": [
+    "Mars 7",
+    "1973",
+    "Lavochkin",
+    "Mars 6",
+    "3MP spacecraft"
+  ],
+  "relations": [
+    [
+      "Mars 7",
+      "is a",
+      "3MP spacecraft"
+    ],
+    [
+      "Mars 7",
+      "was launched in",
+      "Mars 7"
+    ],
+    [
+      "Mars 6",
+      "preceded",
+      "Mars 7"
+    ],
+    [
+      "Mars 7",
+      "was launched in",
+      "1973"
+    ],
+    [
+      "Mars 7",
+      "was preceded by",
+      "Mars 6"
+    ],
+    [
+      "3MP spacecraft",
+      "were launched to",
+      "Mars 7"
+    ],
+    [
+      "Mars 7",
+      "was built by",
+      "Lavochkin"
+    ]
+  ],
+  "edges": [
+    "was built by",
+    "preceded",
+    "is a",
+    "was preceded by",
+    "were launched to",
+    "was launched in"
+  ]
+}

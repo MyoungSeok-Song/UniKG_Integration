@@ -1,0 +1,29 @@
+{
+  "entities": [
+    "Francis Paul Wilson",
+    "F. Paul Wilson",
+    "English"
+  ],
+  "relations": [
+    [
+      "F. Paul Wilson",
+      "speaks",
+      "English"
+    ],
+    [
+      "F. Paul Wilson",
+      "has given name",
+      "Francis Paul Wilson"
+    ],
+    [
+      "Francis Paul Wilson",
+      "is the given name of",
+      "F. Paul Wilson"
+    ]
+  ],
+  "edges": [
+    "speaks",
+    "has given name",
+    "is the given name of"
+  ]
+}

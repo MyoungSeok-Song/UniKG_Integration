@@ -1,0 +1,44 @@
+{
+  "entities": [
+    "home ground",
+    "club",
+    "association football club",
+    "Tatung FC",
+    "Taiwan Football Premier League",
+    "1969",
+    "Taipei Municipal Stadium"
+  ],
+  "relations": [
+    [
+      "Tatung FC",
+      "was founded in",
+      "1969"
+    ],
+    [
+      "Tatung FC",
+      "plays in",
+      "Taiwan Football Premier League"
+    ],
+    [
+      "Taipei Municipal Stadium",
+      "is home ground of",
+      "Tatung FC"
+    ],
+    [
+      "Tatung FC",
+      "is an",
+      "association football club"
+    ],
+    [
+      "club",
+      "plays in",
+      "Taiwan Football Premier League"
+    ]
+  ],
+  "edges": [
+    "plays in",
+    "was founded in",
+    "is home ground of",
+    "is an"
+  ]
+}

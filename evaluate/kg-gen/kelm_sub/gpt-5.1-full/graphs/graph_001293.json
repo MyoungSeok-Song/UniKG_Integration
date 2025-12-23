@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "sports commentator",
+    "August 29, 1964",
+    "adventure racer",
+    "Ian Adamson",
+    "men's 5000 metres race"
+  ],
+  "relations": [
+    [
+      "Ian Adamson",
+      "is a",
+      "sports commentator"
+    ],
+    [
+      "Ian Adamson",
+      "is a",
+      "adventure racer"
+    ],
+    [
+      "Ian Adamson",
+      "was born on",
+      "August 29, 1964"
+    ],
+    [
+      "Ian Adamson",
+      "has competed in",
+      "men's 5000 metres race"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "was born on",
+    "has competed in"
+  ]
+}

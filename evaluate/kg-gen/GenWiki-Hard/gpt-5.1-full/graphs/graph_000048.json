@@ -1,0 +1,57 @@
+{
+  "entities": [
+    "collective municipality",
+    "Germany",
+    "winemaking centre",
+    "municipality",
+    "Klotten",
+    "Rhineland-Palatinate",
+    "Cochem-Zell district"
+  ],
+  "relations": [
+    [
+      "Klotten",
+      "is a",
+      "municipality"
+    ],
+    [
+      "Cochem-Zell district",
+      "belongs to",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Klotten",
+      "belongs to",
+      "Germany"
+    ],
+    [
+      "Klotten",
+      "is a",
+      "winemaking centre"
+    ],
+    [
+      "Klotten",
+      "belongs to",
+      "Rhineland-Palatinate"
+    ],
+    [
+      "Rhineland-Palatinate",
+      "belongs to",
+      "Germany"
+    ],
+    [
+      "municipality",
+      "belongs to",
+      "collective municipality"
+    ],
+    [
+      "Klotten",
+      "belongs to",
+      "Cochem-Zell district"
+    ]
+  ],
+  "edges": [
+    "is a",
+    "belongs to"
+  ]
+}

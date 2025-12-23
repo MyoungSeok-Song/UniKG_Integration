@@ -1,0 +1,58 @@
+{
+  "entities": [
+    "Mermaid",
+    "Imagine",
+    "Train",
+    "John Lennon",
+    "Phil Spector",
+    "Espionage"
+  ],
+  "relations": [
+    [
+      "Mermaid",
+      "is the same as",
+      "Mermaid"
+    ],
+    [
+      "Imagine",
+      "is the same as",
+      "Imagine"
+    ],
+    [
+      "Imagine",
+      "is produced by",
+      "Phil Spector"
+    ],
+    [
+      "Mermaid",
+      "is by",
+      "Train"
+    ],
+    [
+      "Mermaid",
+      "is followed by",
+      "Imagine"
+    ],
+    [
+      "Mermaid",
+      "is produced by",
+      "Espionage production team"
+    ],
+    [
+      "Imagine",
+      "is by",
+      "John Lennon"
+    ],
+    [
+      "Espionage production team",
+      "is the same as",
+      "Espionage"
+    ]
+  ],
+  "edges": [
+    "is the same as",
+    "is followed by",
+    "is produced by",
+    "is by"
+  ]
+}

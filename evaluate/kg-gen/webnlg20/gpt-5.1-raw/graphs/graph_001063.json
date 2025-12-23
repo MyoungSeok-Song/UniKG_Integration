@@ -1,0 +1,36 @@
+{
+  "entities": [
+    "noise rock",
+    "Honeymoon Killers",
+    "Turn Me On",
+    "punk blues",
+    "self-produced album"
+  ],
+  "relations": [
+    [
+      "Turn Me On",
+      "is by",
+      "Honeymoon Killers"
+    ],
+    [
+      "Turn Me On",
+      "falls under genre",
+      "noise rock"
+    ],
+    [
+      "Turn Me On",
+      "is",
+      "self-produced album"
+    ],
+    [
+      "Turn Me On",
+      "falls under genre",
+      "punk blues"
+    ]
+  ],
+  "edges": [
+    "is",
+    "falls under genre",
+    "is by"
+  ]
+}
